@@ -1,0 +1,7 @@
+#set page(paper: "a4", margin: 64pt)
+#align(center, image("logo.svg", width: 91pt, height: 31pt, fit: "cover"))
+#v(12pt)
+#align(center, text(18pt)[A Thesis With a Cropped Logo])
+#v(12pt)
+#set par(justify: true)
+#lorem(80)

@@ -1,0 +1,664 @@
+# The benchmark corpus. Each case is a Typst project the converters turn into Word.
+#
+# A case with `excluded` names why it does not run: no such package, or a version that does not
+# compile on the Typst the converters use. It runs only when named by id.
+#
+# source = "universe": a Typst Universe template's own example, at the pinned version.
+#   An empty version is resolved once by `bench lock` and then pinned in corpus.lock.toml.
+# source = "local": a project in cases/<id>/ of this repository, written for the benchmark. Each one
+#   isolates a pattern a Word export issue names. They form the `probe` split, which runs without
+#   network and is reported apart from the Universe splits.
+# source = "quillmark-fixture": a quill in Quillmark's own fixtures, read from a checkout.
+#
+# The held-out split was drawn before any fix it could measure: the ten templates named in
+# no Word export issue whose sha256("t2w-heldout-2026-12-10" + name) sort first. No converter is tuned on it.
+
+[[case]]
+id = "quick-minutes"
+source = "universe"
+package = "quick-minutes"
+version = "1.2.5"
+split = "tuning"
+issues = [2656]
+
+[[case]]
+id = "fine-lncs"
+source = "universe"
+package = "fine-lncs"
+version = "0.6.5"
+split = "tuning"
+issues = [2675]
+
+[[case]]
+id = "check-six"
+source = "universe"
+package = "check-six"
+version = "0.1.0"
+split = "tuning"
+issues = [2678]
+
+[[case]]
+id = "pro-letter"
+source = "universe"
+package = "pro-letter"
+version = "0.1.1"
+split = "tuning"
+issues = [2677]
+
+[[case]]
+id = "sepia-memo"
+source = "universe"
+package = "sepia-memo"
+version = "0.4.1"
+split = "tuning"
+issues = [2658]
+
+[[case]]
+id = "fireside"
+source = "universe"
+package = "fireside"
+version = "1.0.0"
+split = "tuning"
+issues = [2653]
+
+[[case]]
+id = "ledger-rail"
+source = "universe"
+package = "ledger-rail"
+version = "0.1.0"
+split = "tuning"
+issues = [2655]
+
+[[case]]
+id = "yagenda"
+source = "universe"
+package = "yagenda"
+version = "0.1.0"
+split = "tuning"
+issues = [2657]
+
+[[case]]
+id = "classy-german-invoice"
+source = "universe"
+package = "classy-german-invoice"
+version = "0.3.2"
+split = "tuning"
+
+[[case]]
+id = "dashing-dept-news"
+source = "universe"
+package = "dashing-dept-news"
+version = "0.1.1"
+split = "tuning"
+
+[[case]]
+id = "crisp-invoice"
+source = "universe"
+package = "crisp-invoice"
+version = "1.2.0"
+split = "tuning"
+excluded = "Typst Universe has no package named crisp-invoice"
+
+[[case]]
+id = "tonguetoquill-usaf-memo"
+source = "universe"
+package = "tonguetoquill-usaf-memo"
+version = "5.2.0"
+split = "tuning"
+
+[[case]]
+id = "charged-ieee"
+source = "universe"
+package = "charged-ieee"
+version = ""
+split = "tuning"
+issues = [2660]
+
+[[case]]
+id = "modern-cv"
+source = "universe"
+package = "modern-cv"
+version = ""
+split = "tuning"
+issues = [2644]
+
+[[case]]
+id = "bubble"
+source = "universe"
+package = "bubble"
+version = ""
+split = "tuning"
+issues = [2710]
+
+[[case]]
+id = "clean-math-thesis"
+source = "universe"
+package = "clean-math-thesis"
+version = ""
+split = "tuning"
+issues = [2642]
+
+[[case]]
+id = "basic-resume"
+source = "universe"
+package = "basic-resume"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "brilliant-cv"
+source = "universe"
+package = "brilliant-cv"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "simple-technical-resume"
+source = "universe"
+package = "simple-technical-resume"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "imprecv"
+source = "universe"
+package = "imprecv"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "letter-pro"
+source = "universe"
+package = "letter-pro"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "wonderous-book"
+source = "universe"
+package = "wonderous-book"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "ilm"
+source = "universe"
+package = "ilm"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "arkheion"
+source = "universe"
+package = "arkheion"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "bloated-neurips"
+source = "universe"
+package = "bloated-neurips"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "clean-dhbw"
+source = "universe"
+package = "clean-dhbw"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "unequivocal-ams"
+source = "universe"
+package = "unequivocal-ams"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "ttuile"
+source = "universe"
+package = "ttuile"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "rubber-article"
+source = "universe"
+package = "rubber-article"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "tufte-memo"
+source = "universe"
+package = "tufte-memo"
+version = ""
+split = "tuning"
+excluded = "0.1.2 does not compile on Typst 0.15"
+
+[[case]]
+id = "definitely-not-isec-thesis"
+source = "universe"
+package = "definitely-not-isec-thesis"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "graceful-genetics"
+source = "universe"
+package = "graceful-genetics"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "starter-journal-article"
+source = "universe"
+package = "starter-journal-article"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "appreciated-letter"
+source = "universe"
+package = "appreciated-letter"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "springer-spaniel"
+source = "universe"
+package = "springer-spaniel"
+version = ""
+split = "tuning"
+excluded = "0.1.0 does not compile on Typst 0.15 (ctheorems 1.1.2)"
+
+[[case]]
+id = "elsearticle"
+source = "universe"
+package = "elsearticle"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "kunskap"
+source = "universe"
+package = "kunskap"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "silky-report-insa"
+source = "universe"
+package = "silky-report-insa"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "basic-report"
+source = "universe"
+package = "basic-report"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "minimal-cv"
+source = "universe"
+package = "minimal-cv"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "lapreprint"
+source = "universe"
+package = "lapreprint"
+version = ""
+split = "tuning"
+excluded = "Typst Universe has no package named lapreprint"
+
+[[case]]
+id = "modern-technique-report"
+source = "universe"
+package = "modern-technique-report"
+version = ""
+split = "tuning"
+excluded = "0.1.0 does not compile on Typst 0.15"
+
+[[case]]
+id = "invoice-maker"
+source = "universe"
+package = "invoice-maker"
+version = ""
+split = "heldout"
+
+[[case]]
+id = "scholarly-epfl-thesis"
+source = "universe"
+package = "scholarly-epfl-thesis"
+version = ""
+split = "heldout"
+
+# Added to the tuning pool on 2026-12-10, once the first tuning set was partly spent: chosen for
+# variety of document type (conference papers, books, CVs, reports, teaching, letters), not difficulty.
+
+[[case]]
+id = "lucky-icml"
+source = "universe"
+package = "lucky-icml"
+version = ""
+split = "tuning"
+excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not lay out)"
+
+[[case]]
+id = "clear-iclr"
+source = "universe"
+package = "clear-iclr"
+version = ""
+split = "tuning"
+excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not lay out)"
+
+[[case]]
+id = "smooth-tmlr"
+source = "universe"
+package = "smooth-tmlr"
+version = "0.7.0"
+split = "tuning"
+
+[[case]]
+id = "classic-jmlr"
+source = "universe"
+package = "classic-jmlr"
+version = "0.7.0"
+split = "tuning"
+
+[[case]]
+id = "abiding-ifacconf"
+source = "universe"
+package = "abiding-ifacconf"
+version = "0.2.1"
+split = "tuning"
+
+[[case]]
+id = "bookly"
+source = "universe"
+package = "bookly"
+version = "5.3.1"
+split = "tuning"
+
+[[case]]
+id = "orange-book"
+source = "universe"
+package = "orange-book"
+version = "0.7.1"
+split = "tuning"
+
+[[case]]
+id = "vantage-cv"
+source = "universe"
+package = "vantage-cv"
+version = ""
+split = "tuning"
+excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not lay out)"
+
+[[case]]
+id = "moderner-cv"
+source = "universe"
+package = "moderner-cv"
+version = "0.2.2"
+split = "tuning"
+
+[[case]]
+id = "pesha"
+source = "universe"
+package = "pesha"
+version = "0.5.0"
+split = "tuning"
+
+[[case]]
+id = "red-agora"
+source = "universe"
+package = "red-agora"
+version = "0.2.0"
+split = "tuning"
+
+[[case]]
+id = "athena-tu-darmstadt-thesis"
+source = "universe"
+package = "athena-tu-darmstadt-thesis"
+version = "0.1.2"
+split = "tuning"
+
+[[case]]
+id = "grape-suite"
+source = "universe"
+package = "grape-suite"
+version = "4.0.0"
+split = "tuning"
+
+[[case]]
+id = "fh-joanneum-iit-thesis"
+source = "universe"
+package = "fh-joanneum-iit-thesis"
+version = "2.4.0"
+split = "tuning"
+
+[[case]]
+id = "dear-letter"
+source = "universe"
+package = "dear-letter"
+version = ""
+split = "tuning"
+excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not lay out)"
+
+[[case]]
+id = "qm-numbered-letter"
+source = "quillmark-fixture"
+path = "numbered_letter/0.1.0"
+split = "tuning"
+
+[[case]]
+id = "qm-roster-form"
+source = "quillmark-fixture"
+path = "roster_form/0.1.0"
+split = "tuning"
+
+[[case]]
+id = "qm-sample-memo"
+source = "quillmark-fixture"
+path = "sample_memo/0.2.0"
+split = "tuning"
+
+[[case]]
+id = "qm-status-report"
+source = "quillmark-fixture"
+path = "status_report/0.2.0"
+split = "tuning"
+
+[[case]]
+id = "qm-taro"
+source = "quillmark-fixture"
+path = "taro/0.1.0"
+split = "tuning"
+[[case]]
+id = "page-tint"
+source = "local"
+path = "cases/page-tint"
+split = "probe"
+issues = [2658, 2653]
+
+[[case]]
+id = "card-in-grid"
+source = "local"
+path = "cases/card-in-grid"
+split = "probe"
+issues = [2655]
+
+[[case]]
+id = "margin-grid-heading"
+source = "local"
+path = "cases/margin-grid-heading"
+split = "probe"
+issues = [2656]
+
+[[case]]
+id = "runin-heading"
+source = "local"
+path = "cases/runin-heading"
+split = "probe"
+issues = [2675]
+
+[[case]]
+id = "rule-under-heading"
+source = "local"
+path = "cases/rule-under-heading"
+split = "probe"
+issues = [2678]
+
+[[case]]
+id = "smallcaps-heading-rule"
+source = "local"
+path = "cases/smallcaps-heading-rule"
+split = "probe"
+issues = [2711]
+
+[[case]]
+id = "fill-in-lines"
+source = "local"
+path = "cases/fill-in-lines"
+split = "probe"
+issues = [2677, 2610]
+
+[[case]]
+id = "inline-box-gaps"
+source = "local"
+path = "cases/inline-box-gaps"
+split = "probe"
+issues = [2710]
+
+[[case]]
+id = "curves"
+source = "local"
+path = "cases/curves"
+split = "probe"
+issues = [2660]
+
+[[case]]
+id = "right-column-dates"
+source = "local"
+path = "cases/right-column-dates"
+split = "probe"
+issues = [2644]
+
+[[case]]
+id = "margin-row-numbers"
+source = "local"
+path = "cases/margin-row-numbers"
+split = "probe"
+issues = [2657]
+
+[[case]]
+id = "equations"
+source = "local"
+path = "cases/equations"
+split = "probe"
+issues = [2713]
+# LibreOffice draws OMML with its own math renderer: the fraction bar comes out 36pt where Word and Typst draw 28pt, and `&` alignment marks read back as ∧.
+renderer_limited = { libreoffice = ["content", "placement", "spacing", "strict", "shapes"] }
+
+[[case]]
+id = "chapter-heading"
+source = "local"
+path = "cases/chapter-heading"
+split = "probe"
+issues = [2642]
+
+[[case]]
+id = "paragraphs-in-cell"
+source = "local"
+path = "cases/paragraphs-in-cell"
+split = "probe"
+issues = [2653]
+
+[[case]]
+id = "auto-columns"
+source = "local"
+path = "cases/auto-columns"
+split = "probe"
+issues = [2508]
+
+[[case]]
+id = "article-two-column"
+source = "local"
+path = "cases/article-two-column"
+split = "probe"
+issues = [2731]
+
+[[case]]
+id = "page-anchored-shapes"
+source = "local"
+path = "cases/page-anchored-shapes"
+split = "probe"
+issues = [2610]
+
+[[case]]
+id = "inline-gap-tabs"
+source = "local"
+path = "cases/inline-gap-tabs"
+split = "probe"
+issues = [2710]
+
+[[case]]
+id = "repeat-leaders"
+source = "local"
+path = "cases/repeat-leaders"
+split = "probe"
+
+
+[[case]]
+id = "gradient-sidebar"
+source = "local"
+path = "cases/gradient-sidebar"
+split = "probe"
+
+[[case]]
+id = "tiled-background"
+source = "local"
+path = "cases/tiled-background"
+split = "probe"
+
+[[case]]
+id = "page-own-callout"
+source = "local"
+path = "cases/page-own-callout"
+split = "probe"
+
+[[case]]
+id = "rounded-pills"
+source = "local"
+path = "cases/rounded-pills"
+split = "probe"
+
+[[case]]
+id = "translucent-rounded-box"
+source = "local"
+path = "cases/translucent-rounded-box"
+split = "probe"
+
+[[case]]
+id = "cover-svg"
+source = "local"
+path = "cases/cover-svg"
+split = "probe"
+
+[[case]]
+id = "half-point-column"
+source = "local"
+path = "cases/half-point-column"
+split = "probe"
+
+[[case]]
+id = "content-sized-cells"
+source = "local"
+path = "cases/content-sized-cells"
+split = "probe"
+issues = [2508]
