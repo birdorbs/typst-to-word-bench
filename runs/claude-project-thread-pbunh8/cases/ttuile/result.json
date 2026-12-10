@@ -71,7 +71,7 @@
   "painted_cells_out": 31
  },
  "editability": {
-  "follow": 97.92,
+  "follow": 100.0,
   "drawings": 48,
   "gaps": 100.0,
   "gap_pairs": 616,
@@ -87,7 +87,7 @@
   "strict": 97.47,
   "structure": 70.0,
   "paint": 99.01,
-  "follow": 97.92,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

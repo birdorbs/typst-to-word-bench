@@ -1,11 +1,126 @@
 {
-  "ok": false,
-  "files": [],
+  "ok": true,
+  "files": [
+    "work/cases/elsearticle/3.1.0/quill/images/typst-logo.svg",
+    "work/cases/elsearticle/3.1.0/quill/main.typ",
+    "work/cases/elsearticle/3.1.0/quill/refs.bib",
+    "work/cases/elsearticle/3.1.0/quill/Quill.yaml",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/LICENSE",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/README.md",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/src/els-environment.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/src/els-globals.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/src/els-paper.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/src/els-template-info.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/src/els-utils.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/src/elsearticle.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/template/images/typst-logo.svg",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/template/main.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/template/refs.bib",
+    "work/cases/elsearticle/3.1.0/quill/packages/elsearticle-3.1.0/typst.toml",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/CHANGELOG.md",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/LICENSE",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/README.md",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/assets/i18n.toml",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/assets/manual.pdf",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/assets/showcase.png",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/src/default.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/src/lib.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/src/util.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/subpar-0.2.2/typst.toml",
+    "work/cases/elsearticle/3.1.0/quill/packages/equate-0.3.2/LICENSE",
+    "work/cases/elsearticle/3.1.0/quill/packages/equate-0.3.2/README.md",
+    "work/cases/elsearticle/3.1.0/quill/packages/equate-0.3.2/src/equate.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/equate-0.3.2/src/lib.typ",
+    "work/cases/elsearticle/3.1.0/quill/packages/equate-0.3.2/typst.toml",
+    "work/cases/elsearticle/3.1.0/quill/assets/fonts/NewCM10-Bold.ttf",
+    "work/cases/elsearticle/3.1.0/quill/assets/fonts/NewCM10-BoldItalic.ttf",
+    "work/cases/elsearticle/3.1.0/quill/assets/fonts/NewCM10-Italic.ttf",
+    "work/cases/elsearticle/3.1.0/quill/assets/fonts/NewCM10-Regular.ttf",
+    "work/cases/elsearticle/3.1.0/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/elsearticle/3.1.0/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/elsearticle/3.1.0/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/elsearticle/3.1.0/quill/assets/fonts/NewCMMath-Regular.otf"
+  ],
   "diagnostics": [
     {
-      "severity": "error",
-      "message": "could not reach https://packages.typst.org/preview/subpar-0.2.2.tar.gz\n  fetch failed\n  ",
-      "code": "quillmark::failed"
+      "severity": "warning",
+      "message": "unknown font family: xits",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 52,
+      "col": 42,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: stix two text",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 52,
+      "col": 42,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: xits math",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 100,
+      "col": 38,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: stix two math",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 100,
+      "col": 38,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: xits",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 101,
+      "col": 52,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: stix two text",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 101,
+      "col": 52,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
     }
+  ],
+  "next": "npx quillmark render work/cases/elsearticle/3.1.0/quill -f docx",
+  "quill": {
+    "name": "elsearticle",
+    "version": "0.0.1",
+    "path": "work/cases/elsearticle/3.1.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/elsearticle:3.1.0",
+  "packages": [
+    {
+      "spec": "@preview/elsearticle:3.1.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/subpar:0.2.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/equate:0.3.2",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "New Computer Modern",
+    "NewComputerModern Math"
   ]
 }

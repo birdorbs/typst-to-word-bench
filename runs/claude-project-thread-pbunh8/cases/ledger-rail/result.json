@@ -11,19 +11,19 @@
  "layout": {
   "words_ref": 388,
   "words_out": 526,
-  "words_matched": 288,
+  "words_matched": 286,
   "pages_ref": 1,
   "pages_out": 2,
-  "content": 63.02,
-  "order": 69.44,
-  "recall": 74.23,
-  "precision": 54.75,
-  "strict": 18.56,
+  "content": 62.58,
+  "order": 69.23,
+  "recall": 73.71,
+  "precision": 54.37,
+  "strict": 14.95,
   "placement": 100.0,
-  "spacing": 86.36,
+  "spacing": 86.05,
   "breaks": 98.71,
   "drift_pt": {
-   "median": 47.8,
+   "median": 53.4,
    "p90": 848.4
   },
   "first_line_offset_pt": 9.1,
@@ -59,12 +59,12 @@
   }
  },
  "visual": {
-  "paint": 84.88,
+  "paint": 77.38,
   "painted_cells_ref": 357,
-  "painted_cells_out": 371
+  "painted_cells_out": 357
  },
  "editability": {
-  "follow": 93.55,
+  "follow": 96.77,
   "drawings": 93,
   "gaps": 100.0,
   "gap_pairs": 320,
@@ -73,14 +73,14 @@
  },
  "status": "ok",
  "scores": {
-  "content": 63.02,
+  "content": 62.58,
   "placement": 100.0,
-  "spacing": 86.36,
+  "spacing": 86.05,
   "breaks": 98.71,
-  "strict": 18.56,
+  "strict": 14.95,
   "structure": 100.0,
-  "paint": 84.88,
-  "follow": 93.55,
+  "paint": 77.38,
+  "follow": 96.77,
   "gaps": 100.0,
   "page_ratio": 2.0
  }
