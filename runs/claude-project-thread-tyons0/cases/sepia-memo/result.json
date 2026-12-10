@@ -1,0 +1,118 @@
+{
+ "split": "tuning",
+ "spec": "@preview/sepia-memo:0.4.1",
+ "issues": [
+  2658
+ ],
+ "warnings": {
+  "docx::probes_disabled": 1,
+  "docx::margins_assumed": 1,
+  "docx::rasterized": 1,
+  "docx::link_internal": 1,
+  "typst::compile": 2
+ },
+ "layout": {
+  "words_ref": 1099,
+  "words_out": 1098,
+  "words_matched": 1014,
+  "pages_ref": 3,
+  "pages_out": 3,
+  "content": 92.31,
+  "order": 90.14,
+  "recall": 92.27,
+  "precision": 92.35,
+  "strict": 40.31,
+  "placement": 99.29,
+  "spacing": 60.0,
+  "breaks": 96.78,
+  "drift_pt": {
+   "median": 36.4,
+   "p90": 65.1
+  },
+  "first_line_offset_pt": -0.1,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 3,
+   "list_items": 0,
+   "tables": 1,
+   "equations": 10,
+   "links": 2,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 131,
+   "headings": 3,
+   "tables": 4,
+   "equations": 10,
+   "links": 1,
+   "footnotes": 0,
+   "line_breaks": 1,
+   "pictures": 14,
+   "shapes": 21,
+   "text_boxes": 18,
+   "fields": {}
+  },
+  "structure": 87.5,
+  "kinds": {
+   "headings": 100.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 50.0
+  }
+ },
+ "visual": {
+  "paint": 0.0,
+  "painted_cells_ref": 2520,
+  "painted_cells_out": 102
+ },
+ "drawings": {
+  "shapes": 50.0,
+  "drawings_ref": 24,
+  "drawings_out": 16,
+  "lost": [],
+  "changed": [
+   "7 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
+   "7 vectors p2 595\u00d7842 at (0, 0) rasterized as one picture",
+   "10 vectors p3 595\u00d7842 at (0, 0) rasterized as one picture"
+  ],
+  "extra": [
+   "p1 picture 595\u00d7842 at (0, 0)",
+   "p1 picture 595\u00d7842 at (0, 0)",
+   "p2 picture 595\u00d7842 at (0, 0)",
+   "p2 picture 595\u00d7842 at (0, 0)",
+   "p3 picture 595\u00d7842 at (0, 0)",
+   "p3 picture 595\u00d7842 at (0, 0)",
+   "p2 vector #000000 422\u00d71 at (76, 504)",
+   "p2 vector #000000 422\u00d71 at (76, 104)",
+   "p2 vector #000000 422\u00d70 at (76, 169)",
+   "p1 vector #231f1a 33\u00d73 at (266, 132)",
+   "p1 vector #231f1a 79\u00d71 at (303, 133)",
+   "p1 vector #231f1a 79\u00d71 at (182, 133)"
+  ]
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 7,
+  "gaps": 100.0,
+  "gap_pairs": 320,
+  "ragged_before": 5,
+  "ragged_after": 5
+ },
+ "status": "ok",
+ "scores": {
+  "content": 92.31,
+  "placement": 99.29,
+  "spacing": 60.0,
+  "breaks": 96.78,
+  "strict": 40.31,
+  "structure": 87.5,
+  "paint": 0.0,
+  "shapes": 50.0,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
