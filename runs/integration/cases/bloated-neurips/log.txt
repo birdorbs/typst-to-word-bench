@@ -1,0 +1,66 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/bloated-neurips/0.8.0/quill --today 2026-01-01 -o runs/ci/cases/bloated-neurips/ref.pdf
+[exit 0]
+runs/ci/cases/bloated-neurips/ref.pdf
+
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> logo.typ:17:58
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:262:37
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:265:37
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:266:37
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:267:43
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:276:46
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:302:13
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:302:35
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:316:70
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:316:76
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:317:6
+  hint: make sure your images and equations have alt text
+[WARN] unknown font family: times new roman (typst::compile)
+  --> @preview/bloated-neurips:0.8.0/neurips2023.typ:303:18
+[WARN] unknown font family: nimbus roman (typst::compile)
+  --> @preview/bloated-neurips:0.8.0/neurips2023.typ:303:18
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/bloated-neurips/0.8.0/quill --today 2026-01-01 -o runs/ci/cases/bloated-neurips/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-41ixayrn --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bloated-neurips/lo runs/ci/cases/bloated-neurips/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bloated-neurips/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bloated-neurips/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-41ixayrn --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bloated-neurips/lo runs/ci/cases/bloated-neurips/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bloated-neurips/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bloated-neurips/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-41ixayrn --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bloated-neurips/lo runs/ci/cases/bloated-neurips/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bloated-neurips/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bloated-neurips/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+

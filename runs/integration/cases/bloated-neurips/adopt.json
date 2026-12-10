@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/bloated-neurips/0.8.0/quill/appendix.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/checklist.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/logo.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/main.bib",
+    "work/cases/bloated-neurips/0.8.0/quill/main.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/Quill.yaml",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/LICENSE",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/README.md",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/natbib.csl",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/neurips.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/neurips2023.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/neurips2024.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/neurips2025.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/neurips2026.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/template/appendix.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/template/checklist.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/template/logo.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/template/main.bib",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/template/main.typ",
+    "work/cases/bloated-neurips/0.8.0/quill/packages/bloated-neurips-0.8.0/typst.toml",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/DejaVuSansMono-Bold.ttf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/DejaVuSansMono.ttf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/NewCMMath-Regular.otf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/texgyretermes-regular.otf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/texgyretermes-italic.otf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/texgyretermes-bold.otf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/texgyretermes-bolditalic.otf",
+    "work/cases/bloated-neurips/0.8.0/quill/assets/fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: times new roman",
+      "code": "typst::compile",
+      "file": "@preview/bloated-neurips:0.8.0/neurips2023.typ",
+      "line": 303,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: nimbus roman",
+      "code": "typst::compile",
+      "file": "@preview/bloated-neurips:0.8.0/neurips2023.typ",
+      "line": 303,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/bloated-neurips/0.8.0/quill -f docx",
+  "quill": {
+    "name": "bloated_neurips",
+    "version": "0.0.1",
+    "path": "work/cases/bloated-neurips/0.8.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/bloated-neurips:0.8.0",
+  "packages": [
+    {
+      "spec": "@preview/bloated-neurips:0.8.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "DejaVu Sans Mono",
+    "NewComputerModern Math",
+    "TeX Gyre Termes"
+  ]
+}
