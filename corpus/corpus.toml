@@ -501,3 +501,45 @@ source = "local"
 path = "cases/repeat-leaders"
 split = "probe"
 
+
+[[case]]
+id = "gradient-sidebar"
+source = "local"
+path = "cases/gradient-sidebar"
+split = "probe"
+
+[[case]]
+id = "tiled-background"
+source = "local"
+path = "cases/tiled-background"
+split = "probe"
+
+[[case]]
+id = "page-own-callout"
+source = "local"
+path = "cases/page-own-callout"
+split = "probe"
+
+[[case]]
+id = "rounded-pills"
+source = "local"
+path = "cases/rounded-pills"
+split = "probe"
+
+[[case]]
+id = "translucent-rounded-box"
+source = "local"
+path = "cases/translucent-rounded-box"
+split = "probe"
+
+[[case]]
+id = "cover-svg"
+source = "local"
+path = "cases/cover-svg"
+split = "probe"
+
+[[case]]
+id = "half-point-column"
+source = "local"
+path = "cases/half-point-column"
+split = "probe"
