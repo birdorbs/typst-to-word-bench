@@ -28,6 +28,18 @@ def median(values):
     return round(statistics.median(v), 2) if v else None
 
 
+def font_note(c: dict) -> str:
+    f = c.get("fonts") or {}
+    if not f or f.get("ok", True):
+        return ""
+    parts = []
+    if f.get("substituted"):
+        parts.append("substituted " + ", ".join(f["substituted"]))
+    if f.get("synthesized"):
+        parts.append("synthesized " + ", ".join(f["synthesized"]))
+    return "; ".join(parts)
+
+
 def infra(c: dict | None) -> bool:
     return c is not None and c.get("failed_at") == "infra"
 
@@ -64,7 +76,7 @@ def compare(base: dict, new: dict, threshold: float = 2.0) -> dict:
         if b["status"] == "ok" and n["status"] != "ok":
             regressions.append(f"{cid}: stopped converting ({n.get('error', '')})")
         rows.append({"id": cid, "split": n["split"], "scores": n["scores"], "delta": deltas,
-                     "limited": sorted(limited.get(cid, ()))})
+                     "limited": sorted(limited.get(cid, ())), "fonts": font_note(n)})
     return {
         "base": base["meta"],
         "new": new["meta"],
@@ -98,11 +110,15 @@ def markdown(cmp: dict) -> str:
         if not any(r["delta"].get(k) for k in LAYERS):
             continue
         lines.append(
-            f"| {r['id']} | "
+            f"| {r['id']}{' ‡' if r.get('fonts') else ''} | "
             + " | ".join(fmt(r["scores"].get(k)) + dfmt(r["delta"].get(k)) + ("†" if k in r.get("limited", ()) else "")
                          for k in LAYERS)
             + f" | {fmt(r['scores'].get('page_ratio'))} |"
         )
+    fonts = [(cid, note) for cid, note in ((r["id"], r.get("fonts")) for r in cmp["rows"]) if note]
+    if fonts:
+        lines += ["", f"‡ fonts substituted in the renderer ({len(fonts)} cases): widths and breaks there may differ for that reason, not the export."]
+        lines += [f"- {cid}: {note}" for cid, note in fonts]
     if any(r.get("limited") for r in cmp["rows"]):
         lines += ["", "† limited by this renderer (see `renderer_limited` in corpus.toml); not gated."]
     if cmp.get("infra"):

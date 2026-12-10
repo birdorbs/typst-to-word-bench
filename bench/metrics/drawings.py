@@ -35,6 +35,10 @@ FRAME_STRAIGHT = 0.5
 THIN_PT = 2.0
 UNDERLINE_GAP_PT = 6.0
 MIN_WEIGHT = 2.0
+STACK_GAP_PT = 1.0
+RULE_GAP_PT = 2.0
+STACK_SHARE = 0.9
+SLAB_RATIO = 4.0
 
 
 @dataclass
@@ -104,8 +108,13 @@ def read(pdf: Path) -> list[Drawing]:
                         if fill:
                             out.append(box)
                         out.extend(_edges(box, stroke_colour, _stroke_width(obj, box)))
-                    elif box.colour and box.weight >= MIN_WEIGHT:
-                        out.append(box)
+                    elif box.colour:
+                        if stroke_colour:
+                            # pdfium grows a stroked path's bounds by the whole stroke width on each side.
+                            half = _stroke_width(obj, box) / 2
+                            box.x0, box.y0, box.x1, box.y1 = box.x0 + half, box.y0 + half, box.x1 - half, box.y1 - half
+                        if box.weight >= MIN_WEIGHT:
+                            out.append(box)
                 out.extend(_underscore_rules(page, p, h))
         finally:
             doc.close()
@@ -238,6 +247,44 @@ def merge(ds: list[Drawing]) -> list[Drawing]:
             p.x1 = max(p.x1, d.x1)
             continue
         out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge))
+    return _stack(out)
+
+
+def _stack(ds: list[Drawing]) -> list[Drawing]:
+    """Word shades a box one paragraph or row at a time and draws its side
+    borders one line box at a time: same-colour vectors stacked edge to edge,
+    of one width class and mostly one span across, are one drawing; uprights
+    also across the 2 pt a crossing rule covers, as Word breaks a table's
+    column rules at each row. Only
+    slabs (much wider than tall) and thin uprights stack, so the pieces of a
+    logo or glyph stay apart."""
+
+    def piece(d: Drawing) -> bool:
+        return d.kind == "vector" and (d.w <= THIN_PT < d.h or (d.h > THIN_PT and d.w >= SLAB_RATIO * d.h))
+
+    ds = sorted(ds, key=lambda d: (d.page, d.kind, d.colour or (), d.y0, d.x0))
+    out: list[Drawing] = []
+    grown: set[int] = set()
+    for d in ds:
+        target = None
+        for p in reversed(out) if piece(d) else ():
+            if (p.page, p.kind, p.colour) != (d.page, d.kind, d.colour):
+                break
+            if (
+                (piece(p) or id(p) in grown)
+                and (p.w <= THIN_PT) == (d.w <= THIN_PT)
+                and (p.h <= THIN_PT) == (d.h <= THIN_PT)
+                and -0.5 <= d.y0 - p.y1 <= (STACK_GAP_PT if d.w > THIN_PT else RULE_GAP_PT)
+                and min(p.x1, d.x1) - max(p.x0, d.x0) >= STACK_SHARE * min(p.w, d.w)
+            ):
+                target = p
+                break
+        if target is None:
+            out.append(d)
+            continue
+        target.x0, target.x1, target.y1 = min(target.x0, d.x0), max(target.x1, d.x1), max(target.y1, d.y1)
+        target.edge = target.edge or d.edge
+        grown.add(id(target))
     return out
 
 

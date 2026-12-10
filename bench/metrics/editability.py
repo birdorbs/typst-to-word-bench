@@ -19,11 +19,13 @@ from __future__ import annotations
 
 import re
 import shutil
+import statistics
 import zipfile
 from pathlib import Path
 
 import pypdfium2 as pdfium
 import pypdfium2.raw as pdfium_c
+from lxml import etree
 
 from bench.extract import PDFIUM, Doc
 from bench.metrics.layout import align
@@ -35,6 +37,9 @@ POSITION_PT = 2.0
 SIZE_PT = 3.0
 SIZE_SHARE = 0.3
 TALL_SHARE = 0.8
+RULE_PT = 1.5
+FOOTNOTE_SHARE = 0.95
+REF_MATCH_PT = 6.0
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 
 
@@ -203,14 +208,26 @@ def _objects(pdf: Path) -> list[tuple[int, str, tuple[float, float, float, float
 TOUCH_PT = 0.5
 
 
-def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc) -> dict:
+def has_footnotes(docx: Path) -> bool:
+    """Whether the document has footnotes of its own, under whose separator
+    Word draws a rule of its own."""
+    try:
+        with zipfile.ZipFile(docx) as z:
+            root = etree.fromstring(z.read("word/footnotes.xml"))
+    except (KeyError, OSError, zipfile.BadZipFile):
+        return False
+    return any(f.get(f"{{{W}}}type") in (None, "normal") for f in root.iter(f"{{{W}}}footnote"))
+
+
+def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc, footnotes: bool = False,
+          placed=()) -> dict:
     inserted = {w for line in INSERTED for w in line.lower().replace(".", "").split()}
     pairs = {i: j for i, j in align(before, after) if before.words[i].token not in inserted}
     if not pairs:
         return {"follow": None, "drawings": 0}
     groups, da = _group(_objects(before_pdf)), _objects(after_pdf)
     db = [(p, k, b) for p, k, b, _ in groups]
-    furniture = _furniture(db, before)
+    furniture = _furniture(db, before, footnotes, placed)
     total = ok = 0
     for n, (page, kind, (x0, y0, x1, y1), members) in enumerate(groups):
         if page >= len(before.pages) or n in furniture:
@@ -242,29 +259,71 @@ def _close(a: float, b: float) -> bool:
     return abs(a - b) <= max(SIZE_PT, SIZE_SHARE * max(abs(a), abs(b)))
 
 
-def _furniture(db, doc: Doc) -> set[int]:
+def _around(words: list, box) -> list:
+    """The words not drawn inside `box`."""
+    x0, y0, x1, y1 = box
+    e = TOUCH_PT
+    return [w for w in words if not (w.x0 >= x0 - e and w.x1 <= x1 + e and w.y0 >= y0 - e and w.y1 <= y1 + e)]
+
+
+def _apart(words: list, box) -> bool:
+    """Whether `box` stands wholly beside, above or below all of `words`."""
+    x0, y0, x1, y1 = box
+    return bool(words) and (x1 <= min(w.x0 for w in words) or x0 >= max(w.x1 for w in words)
+                            or y1 <= min(w.y0 for w in words) or y0 >= max(w.y1 for w in words))
+
+
+def placed_apart(pdf: Path, doc: Doc) -> list[tuple[int, tuple]]:
+    """The reference's drawings that stand wholly apart from its page's text:
+    placed on the page, so the converted copy at the same place is furniture
+    even where the converted text has run up beside it."""
+    words: dict[int, list] = {}
+    for wd in doc.words:
+        words.setdefault(wd.page, []).append(wd)
+    return [(p, b) for p, _, b in drawings(pdf) if _apart(_around(words.get(p, []), b), b)]
+
+
+def _furniture(db, doc: Doc, footnotes: bool = False, placed=()) -> set[int]:
     """Drawings that belong to the page, not the text, and rightly stay put:
     ones repeated at the same place on two or more pages (header and footer
-    rules, running sidebars), ones running most of the page's height, and
-    ones wholly outside the page's text (corner ornaments, fold marks)."""
+    rules, running sidebars), ones running most of the page's height, ones
+    touching or bleeding off a page edge, ones wholly outside the page's text
+    other than words drawn inside them (corner ornaments, logos, fold marks),
+    or at the place of a reference drawing that stands so in the reference,
+    and the footnote separator: a thin rule with only smaller words below it,
+    in a document with footnotes."""
     seen: dict[tuple, set[int]] = {}
     for page, _, (x0, y0, x1, y1) in db:
         seen.setdefault((round(x0), round(y0), round(x1), round(y1)), set()).add(page)
-    text: dict[int, list[float]] = {}
+    words: dict[int, list] = {}
     for wd in doc.words:
-        t = text.setdefault(wd.page, [wd.x0, wd.y0, wd.x1, wd.y1])
-        t[0], t[1], t[2], t[3] = min(t[0], wd.x0), min(t[1], wd.y0), max(t[2], wd.x1), max(t[3], wd.y1)
+        words.setdefault(wd.page, []).append(wd)
     out = set()
     for n, (page, _, (x0, y0, x1, y1)) in enumerate(db):
         if len(seen[(round(x0), round(y0), round(x1), round(y1))]) >= 2:
             out.add(n)
             continue
-        if page < len(doc.pages) and y1 - y0 >= TALL_SHARE * doc.pages[page].height:
+        if page >= len(doc.pages):
+            continue
+        pw, ph = doc.pages[page].width, doc.pages[page].height
+        if y1 - y0 >= TALL_SHARE * ph:
             out.add(n)
             continue
-        t = text.get(page)
-        if t and (x1 <= t[0] or x0 >= t[2] or y1 <= t[1] or y0 >= t[3]):
+        e = TOUCH_PT
+        if x0 <= e or y0 <= e or x1 >= pw - e or y1 >= ph - e:
             out.add(n)
+            continue
+        ws = _around(words.get(page, []), (x0, y0, x1, y1))
+        if _apart(ws, (x0, y0, x1, y1)) or any(
+            rp == page and all(abs(a - b) <= REF_MATCH_PT for a, b in zip(rb, (x0, y0, x1, y1))) for rp, rb in placed
+        ):
+            out.add(n)
+            continue
+        if footnotes and y1 - y0 <= RULE_PT and ws:
+            below = [w.size for w in ws if w.y0 >= y1 and w.size]
+            body = statistics.median(w.size for w in ws if w.size) if any(w.size for w in ws) else 0
+            if below and max(below) < FOOTNOTE_SHARE * body:
+                out.add(n)
     return out
 
 
