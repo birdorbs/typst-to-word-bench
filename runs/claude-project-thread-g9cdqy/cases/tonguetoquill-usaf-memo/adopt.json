@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/README.md",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/assets/dow_seal.png",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/assets/starkindustries_seal.png",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/daf-template.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/starkindustries.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/usaf-template.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/ussf-template.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/Quill.yaml",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/LICENSE",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/LICENSE-MIT-0",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/README.md",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/backmatter.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/body.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/config.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/frontmatter.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/indorsement.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/lib.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/mainmatter.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/primitives.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/src/utils.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/template/README.md",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/template/assets/dow_seal.png",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/template/assets/starkindustries_seal.png",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/template/daf-template.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/template/starkindustries.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/template/usaf-template.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/template/ussf-template.typ",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/packages/tonguetoquill-usaf-memo-5.2.0/typst.toml",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/assets/fonts/texgyretermes-regular.otf",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/assets/fonts/texgyretermes-italic.otf",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/assets/fonts/texgyretermes-bold.otf",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/assets/fonts/texgyretermes-bolditalic.otf",
+    "work/cases/tonguetoquill-usaf-memo/5.2.0/quill/assets/fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: liberation mono",
+      "code": "typst::compile",
+      "file": "@preview/tonguetoquill-usaf-memo:5.2.0/src/frontmatter.typ",
+      "line": 105,
+      "col": 28,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: copperplate cc",
+      "code": "typst::compile",
+      "file": "@preview/tonguetoquill-usaf-memo:5.2.0/src/primitives.typ",
+      "line": 52,
+      "col": 33,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/tonguetoquill-usaf-memo/5.2.0/quill -f docx",
+  "quill": {
+    "name": "tonguetoquill_usaf_memo",
+    "version": "0.0.1",
+    "path": "work/cases/tonguetoquill-usaf-memo/5.2.0/quill",
+    "plate": "usaf-template.typ"
+  },
+  "source": "@preview/tonguetoquill-usaf-memo:5.2.0",
+  "packages": [
+    {
+      "spec": "@preview/tonguetoquill-usaf-memo:5.2.0",
+      "license": "Apache-2.0 AND MIT-0"
+    }
+  ],
+  "fonts": [
+    "TeX Gyre Termes"
+  ]
+}
