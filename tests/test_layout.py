@@ -49,3 +49,11 @@ def test_normalize_folds_case_dashes_and_ligatures():
 def test_first_line_offset():
     s = score(doc(TEXT), doc(TEXT, dy=4.5))
     assert s["first_line_offset_pt"] == 4.5
+
+
+def test_merge_joins_rule_pieces():
+    from bench.metrics.drawings import Drawing, merge
+
+    parts = [Drawing(0, "vector", (0, 0, 0), x, 100, x + 50, 101) for x in (10, 60, 110)]
+    merged = merge(parts)
+    assert len(merged) == 1 and merged[0].x0 == 10 and merged[0].x1 == 160

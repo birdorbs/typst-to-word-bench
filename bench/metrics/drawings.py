@@ -1,0 +1,152 @@
+"""Shapes: the reference PDF's vector drawings and pictures, found again in
+the converted PDF by kind, colour and size.
+
+Each drawing weighs its area, or its length for a rule. A reference drawing
+is found when the converted PDF has one of the same kind (vector or picture),
+of a colour within 24 levels on every channel, and of a size within 15% (2 pt
+at least), on the same page or the one before or after, since text reflows.
+Where it sits is left to the other layers. `shapes` is the found share of the
+reference's weight. A curve the converter rasterizes is a picture where the
+reference has a vector, and counts as lost."""
+
+from __future__ import annotations
+
+import ctypes
+from dataclasses import dataclass
+from pathlib import Path
+
+import pypdfium2 as pdfium
+import pypdfium2.raw as raw
+
+from bench.extract import PDFIUM
+
+COLOUR_TOLERANCE = 24
+SIZE_SHARE = 0.15
+SIZE_MIN_PT = 2.0
+MIN_WEIGHT = 2.0
+
+
+@dataclass
+class Drawing:
+    page: int
+    kind: str
+    colour: tuple[int, int, int] | None
+    x0: float
+    y0: float
+    x1: float
+    y1: float
+
+    @property
+    def w(self) -> float:
+        return self.x1 - self.x0
+
+    @property
+    def h(self) -> float:
+        return self.y1 - self.y0
+
+    @property
+    def weight(self) -> float:
+        if self.w > 1 and self.h > 1:
+            return self.w * self.h
+        return max(self.w, self.h)
+
+
+def read(pdf: Path) -> list[Drawing]:
+    out = []
+    r, g, b, a = (ctypes.c_uint() for _ in range(4))
+    fillmode, stroke = ctypes.c_int(), ctypes.c_int()
+    with PDFIUM:
+        doc = pdfium.PdfDocument(str(pdf))
+        try:
+            for p in range(len(doc)):
+                page = doc[p]
+                h = page.get_height()
+                for obj in page.get_objects(
+                    filter=[raw.FPDF_PAGEOBJ_PATH, raw.FPDF_PAGEOBJ_IMAGE], max_depth=4
+                ):
+                    left, bottom, right, top = obj.get_bounds()
+                    if obj.type == raw.FPDF_PAGEOBJ_IMAGE:
+                        out.append(Drawing(p, "picture", None, left, h - top, right, h - bottom))
+                        continue
+                    colour = None
+                    if raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke):
+                        if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
+                            colour = (r.value, g.value, b.value)
+                        elif stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
+                            colour = (r.value, g.value, b.value)
+                    if colour is None:
+                        continue
+                    d = Drawing(p, "vector", colour, left, h - top, right, h - bottom)
+                    if d.weight >= MIN_WEIGHT:
+                        out.append(d)
+        finally:
+            doc.close()
+    return out
+
+
+def merge(ds: list[Drawing]) -> list[Drawing]:
+    """Pieces of one rule a writer draws in segments, same colour on one
+    row or column and touching, are one drawing."""
+    ds = sorted(ds, key=lambda d: (d.page, d.kind, d.colour or (), round(d.y0, 0), round(d.y1, 0), d.x0))
+    out: list[Drawing] = []
+    for d in ds:
+        p = out[-1] if out else None
+        if (
+            p is not None
+            and d.kind == "vector"
+            and p.kind == "vector"
+            and (p.page, p.colour) == (d.page, d.colour)
+            and abs(p.y0 - d.y0) <= 0.5
+            and abs(p.y1 - d.y1) <= 0.5
+            and -0.5 <= d.x0 - p.x1 <= 1.0
+        ):
+            p.x1 = max(p.x1, d.x1)
+            continue
+        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1))
+    return out
+
+
+def _close(a: float, b: float) -> bool:
+    return abs(a - b) <= max(SIZE_MIN_PT, SIZE_SHARE * max(a, b))
+
+
+def _same(ref: Drawing, out: Drawing) -> bool:
+    if ref.kind != out.kind or abs(ref.page - out.page) > 1:
+        return False
+    if ref.colour and out.colour and any(abs(x - y) > COLOUR_TOLERANCE for x, y in zip(ref.colour, out.colour)):
+        return False
+    return _close(ref.w, out.w) and _close(ref.h, out.h)
+
+
+def score(ref_pdf: Path, out_pdf: Path) -> dict:
+    ref, out = merge(read(ref_pdf)), merge(read(out_pdf))
+    used: set[int] = set()
+    found = total = 0.0
+    lost: list[Drawing] = []
+    for d in sorted(ref, key=lambda d: -d.weight):
+        total += d.weight
+        best, dist = None, None
+        for k, o in enumerate(out):
+            if k in used or not _same(d, o):
+                continue
+            e = abs(o.page - d.page) * 10000 + abs(o.x0 - d.x0) + abs(o.y0 - d.y0)
+            if dist is None or e < dist:
+                best, dist = k, e
+        if best is None:
+            lost.append(d)
+        else:
+            used.add(best)
+            found += d.weight
+    extra = [o for k, o in enumerate(out) if k not in used]
+    return {
+        "shapes": None if total == 0 else round(100.0 * found / total, 2),
+        "drawings_ref": len(ref),
+        "drawings_out": len(out),
+        "lost": [_describe(d) for d in lost[:12]],
+        "extra": [_describe(d) for d in sorted(extra, key=lambda d: -d.weight)[:12]],
+    }
+
+
+def _describe(d: Drawing) -> str:
+    colour = "" if d.colour is None else "#%02x%02x%02x " % d.colour
+    return f"p{d.page + 1} {d.kind} {colour}{d.w:.0f}×{d.h:.0f} at ({d.x0:.0f}, {d.y0:.0f})"

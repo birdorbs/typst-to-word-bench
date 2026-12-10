@@ -44,7 +44,8 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
         "<b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. "
         "<b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). "
         "<b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. "
-        "<b>paint</b>: page fills and tints agree.</p>"
+        "<b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. "
+        "<b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>"
     )
     for split in ("tuning", "heldout"):
         s = summary(doc, split)
@@ -108,6 +109,12 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
             f"{lay.get('first_line_offset_pt')} pt · drift {lay.get('drift_pt')} · words {lay.get('words_matched')}/{lay.get('words_ref')} "
             f"matched, {lay.get('order')}% in order</p>"
         )
+        dr = c.get("drawings") or {}
+        if dr.get("lost") or dr.get("extra"):
+            out.append(
+                "<p class=muted>Drawings lost: " + html.escape("; ".join(dr.get("lost", [])) or "none")
+                + " · extra: " + html.escape("; ".join(dr.get("extra", [])) or "none") + "</p>"
+            )
         if c.get("editability"):
             out.append("<p class=muted>Edits: " + html.escape(json.dumps(c["editability"])) + "</p>")
         if c.get("warnings"):

@@ -11,10 +11,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from bench import corpus, extract, overlay, tools
-from bench.metrics import editability, layout, structure, visual
+from bench.metrics import drawings, editability, layout, structure, visual
 
-METRICS_VERSION = 3
-LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "paint", "follow", "gaps")
+METRICS_VERSION = 4
+LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "shapes", "paint", "follow", "gaps")
 EDITS = ("edited", "inline")
 
 
@@ -107,6 +107,7 @@ def run(
                 res["layout"] = layout.score(ref_doc, out_doc)
                 res["structure"] = structure.score(ref_pdf, d / "out.docx")
                 res["visual"] = visual.score(ref_pdf, out_pdf)
+                res["drawings"] = drawings.score(ref_pdf, out_pdf)
                 try:
                     ed = {}
                     if (d / "edited.pdf").exists():
@@ -194,7 +195,7 @@ def rescore(run_dir: Path, progress=print) -> dict:
         d = run_dir / "cases" / cid
         if not (d / "ref.pdf").exists() or not (d / "out.pdf").exists():
             continue
-        for k in ("layout", "structure", "visual", "editability", "edit_error"):
+        for k in ("layout", "structure", "visual", "drawings", "editability", "edit_error"):
             res.pop(k, None)
         if res.get("failed_at") in ("score", None):
             res["status"] = "ok"
@@ -206,6 +207,7 @@ def rescore(run_dir: Path, progress=print) -> dict:
             res["layout"] = layout.score(ref_doc, out_doc)
             res["structure"] = structure.score(ref_pdf, d / "out.docx")
             res["visual"] = visual.score(ref_pdf, out_pdf)
+            res["drawings"] = drawings.score(ref_pdf, out_pdf)
             ed = {}
             if (d / "edited.pdf").exists():
                 ed |= editability.score(out_pdf, d / "edited.pdf", out_doc, extract.read(d / "edited.pdf"))
@@ -236,6 +238,7 @@ def summarize(res: dict) -> dict:
         "strict": lay["strict"],
         "structure": res["structure"]["structure"],
         "paint": res["visual"]["paint"],
+        "shapes": (res.get("drawings") or {}).get("shapes"),
         "follow": (res.get("editability") or {}).get("follow"),
         "gaps": (res.get("editability") or {}).get("gaps"),
         "page_ratio": lay["page_ratio"],
