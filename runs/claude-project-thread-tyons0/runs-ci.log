@@ -7,12 +7,12 @@ fireside                         ok     content=92.87 placement=100.0 spacing=87
 ledger-rail                      ok     content=62.58 placement=100.0 spacing=89.15 breaks=98.71 strict=14.69 structure=100.0 shapes=52.98 paint=84.64 follow=75.0 gaps=100.0
 yagenda                          ok     content=96.17 placement=95.16 spacing=100.0 breaks=99.84 strict=34.81 structure=100.0 shapes=87.87 paint=100.0 follow=94.74 gaps=100.0
 classy-german-invoice            ok     content=99.01 placement=100.0 spacing=100.0 breaks=100.0 strict=99.01 structure=100.0 shapes=93.18 paint=99.88 follow=85.71 gaps=100.0
-dashing-dept-news                ok     content=98.85 placement=98.14 spacing=98.07 breaks=93.77 strict=46.86 structure=100.0 shapes=61.84 paint=92.14 follow=100.0 gaps=100.0
+dashing-dept-news                ok     content=98.85 placement=98.14 spacing=98.07 breaks=93.77 strict=46.86 structure=100.0 shapes=61.84 paint=92.26 follow=100.0 gaps=100.0
 tonguetoquill-usaf-memo          ok     content=98.67 placement=99.93 spacing=98.51 breaks=98.91 strict=77.69 structure=100.0 shapes=92.9 paint=100.0 follow=88.89 gaps=100.0
 charged-ieee                     ok     content=98.7 placement=99.66 spacing=97.28 breaks=93.35 strict=26.12 structure=100.0 shapes=93.59 paint=100.0 follow=100.0 gaps=100.0
 modern-cv                        ok     content=95.8 placement=99.74 spacing=83.28 breaks=99.2 strict=8.87 structure=95.83 shapes=90.75 paint=99.58 follow=25.0 gaps=100.0
 bubble                           ok     content=100.0 placement=99.53 spacing=96.88 breaks=97.7 strict=92.2 structure=83.33 shapes=42.81 paint=99.8 follow=100.0 gaps=100.0
-clean-math-thesis                ok     content=97.06 placement=99.45 spacing=96.89 breaks=99.44 strict=63.79 structure=77.66 shapes=53.42 paint=100.0 follow=100.0 gaps=100.0
+clean-math-thesis                ok     content=97.06 placement=99.45 spacing=96.89 breaks=99.44 strict=12.38 structure=77.66 shapes=56.96 paint=98.64 follow=100.0 gaps=100.0
 basic-resume                     ok     content=100.0 placement=100.0 spacing=100.0 breaks=99.56 strict=99.56 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 brilliant-cv                     ok     content=99.34 placement=97.67 spacing=96.5 breaks=99.13 strict=37.21 structure=100.0 shapes=74.81 paint=99.52 follow=78.57 gaps=49.82
 imprecv                          ok     content=100.0 placement=100.0 spacing=100.0 breaks=99.53 strict=99.77 structure=100.0 shapes=99.06 paint=100.0 follow=100.0 gaps=100.0
@@ -30,14 +30,14 @@ minimal-cv                       ok     content=85.52 placement=97.88 spacing=93
 smooth-tmlr                      ok     content=95.4 placement=99.3 spacing=93.92 breaks=98.38 strict=54.17 structure=100.0 shapes=97.78 paint=100.0 follow=85.71 gaps=100.0
 classic-jmlr                     ok     content=93.5 placement=96.63 spacing=97.14 breaks=96.77 strict=76.07 structure=100.0 shapes=93.98 paint=100.0 follow=100.0 gaps=75.0
 abiding-ifacconf                 ok     content=91.47 placement=94.94 spacing=83.5 breaks=90.32 strict=23.16 structure=98.57 shapes=91.52 paint=100.0 follow=55.56 gaps=50.0
-bookly                           ok     content=99.09 placement=99.87 spacing=97.6 breaks=91.0 strict=1.57 structure=71.43 shapes=20.03 paint=98.32 follow=100.0 gaps=100.0
+bookly                           ok     content=99.09 placement=99.87 spacing=97.6 breaks=91.0 strict=19.31 structure=71.43 shapes=44.78 paint=99.17 follow=100.0 gaps=100.0
 orange-book                      ok     content=7.22 placement=96.0 spacing=100.0 breaks=100.0 strict=0.48 structure=67.75 shapes=10.93 paint=92.06 follow=- gaps=100.0
 moderner-cv                      ok     content=98.7 placement=100.0 spacing=97.75 breaks=97.18 strict=92.86 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 pesha                            ok     content=98.64 placement=100.0 spacing=99.6 breaks=99.27 strict=97.63 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 red-agora                        ok     content=97.06 placement=100.0 spacing=100.0 breaks=100.0 strict=72.06 structure=100.0 shapes=64.42 paint=100.0 follow=100.0 gaps=100.0
-athena-tu-darmstadt-thesis       ok     content=95.24 placement=100.0 spacing=- breaks=100.0 strict=93.33 structure=70.37 shapes=64.49 paint=87.29 follow=100.0 gaps=100.0
+athena-tu-darmstadt-thesis       ok     content=95.24 placement=100.0 spacing=- breaks=100.0 strict=93.33 structure=70.37 shapes=61.1 paint=87.31 follow=100.0 gaps=100.0
 grape-suite                      ok     content=92.0 placement=100.0 spacing=97.75 breaks=91.6 strict=33.97 structure=66.67 shapes=76.38 paint=100.0 follow=100.0 gaps=99.93
-fh-joanneum-iit-thesis           ok     content=98.66 placement=98.31 spacing=97.75 breaks=96.52 strict=27.7 structure=95.39 shapes=59.27 paint=99.9 follow=100.0 gaps=100.0
+fh-joanneum-iit-thesis           ok     content=98.66 placement=98.31 spacing=97.75 breaks=96.52 strict=1.67 structure=95.39 shapes=59.05 paint=99.9 follow=100.0 gaps=100.0
 qm-numbered-letter               ok     content=100.0 placement=100.0 spacing=100.0 breaks=96.08 strict=98.18 structure=- shapes=- paint=100.0 follow=- gaps=100.0
 qm-roster-form                   ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 qm-sample-memo                   ok     content=100.0 placement=100.0 spacing=98.75 breaks=100.0 strict=78.85 structure=100.0 shapes=97.44 paint=100.0 follow=100.0 gaps=100.0
@@ -74,6 +74,11 @@ report: runs/ci/report.html
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **median** | 99.01 | 100 | 98.32 | 99.27 | 74.05 | 100 | 74.39 | 100 | 100 | 100 | |
+| athena-tu-darmstadt-thesis | 95.24 | 100 | – | 100 | 93.33 | 70.37 | 61.1 (-3.39) | 87.31 (+0.02) | 100 | 100 | 1.25 |
+| bookly ‡ | 99.09 | 99.87 | 97.6 | 91 | 19.31 (+17.74) | 71.43 | 44.78 (+24.75) | 99.17 (+0.85) | 100 | 100 | 1.026 |
+| clean-math-thesis ‡ | 97.06 | 99.45 | 96.89 | 99.44 | 12.38 (-51.41) | 77.66 | 56.96 (+3.54) | 98.64 (-1.36) | 100 | 100 | 1.077 |
+| dashing-dept-news | 98.85 | 98.14 | 98.07 | 93.77 | 46.86 | 100 | 61.84 | 92.26 (+0.12) | 100 | 100 | 1 |
+| fh-joanneum-iit-thesis ‡ | 98.66 | 98.31 | 97.75 | 96.52 | 1.67 (-26.03) | 95.39 | 59.05 (-0.22) | 99.9 | 100 | 100 | 1.043 |
 
 ‡ fonts substituted in the renderer (26 cases): widths and breaks there may differ for that reason, not the export.
 - abiding-ifacconf: substituted NewCMMath
@@ -105,4 +110,7 @@ report: runs/ci/report.html
 
 † limited by this renderer (see `renderer_limited` in corpus.toml); not gated.
 
-No case lost more than the threshold on any layer.
+**Regressions**
+- athena-tu-darmstadt-thesis: shapes 64.49 -> 61.1
+- clean-math-thesis: strict 63.79 -> 12.38
+- fh-joanneum-iit-thesis: strict 27.7 -> 1.67

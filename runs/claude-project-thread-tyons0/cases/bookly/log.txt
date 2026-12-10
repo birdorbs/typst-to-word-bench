@@ -79,23 +79,23 @@ runs/ci/cases/bookly/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/bookly/5.3.1/quill --today 2026-01-01 -o runs/ci/cases/bookly/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-2yqm75i9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-gh7283qw --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/out.docx
 [exit 0]
-convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/out.pdf using filter : writer_pdf_Export
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/out.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-2yqm75i9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-gh7283qw --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/edited.docx
 [exit 0]
-convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/edited.pdf using filter : writer_pdf_Export
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/edited.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-2yqm75i9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-gh7283qw --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/inline.docx
 [exit 0]
-convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/inline.pdf using filter : writer_pdf_Export
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/inline.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)

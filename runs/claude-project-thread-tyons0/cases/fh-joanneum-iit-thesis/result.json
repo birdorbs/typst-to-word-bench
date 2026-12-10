@@ -11,21 +11,21 @@
   "words_out": 4146,
   "words_matched": 4113,
   "pages_ref": 23,
-  "pages_out": 23,
+  "pages_out": 24,
   "content": 98.66,
   "order": 98.83,
   "recall": 98.12,
   "precision": 99.2,
-  "strict": 27.7,
+  "strict": 1.67,
   "placement": 98.31,
   "spacing": 97.75,
   "breaks": 96.52,
   "drift_pt": {
-   "median": 37.4,
-   "p90": 114.5
+   "median": 804.5,
+   "p90": 858.2
   },
-  "first_line_offset_pt": -43.5,
-  "page_ratio": 1.0
+  "first_line_offset_pt": -0.1,
+  "page_ratio": 1.043
  },
  "structure": {
   "reference": {
@@ -71,13 +71,14 @@
   "painted_cells_out": 9
  },
  "drawings": {
-  "shapes": 59.27,
-  "shapes_by_size": 69.08,
-  "shapes_by_count": 49.47,
+  "shapes": 59.05,
+  "shapes_by_size": 69.0,
+  "shapes_by_count": 49.1,
   "drawings_ref": 224,
   "drawings_out": 73,
   "lost": [
    "p1 vector #84bf41 1\u00d76 at (349, 149)",
+   "p10 vector #000000 136\u00d71 at (71, 748)",
    "p14 vector #1a1918 9\u00d712 at (277, 700)",
    "p14 vector #1a1918 6\u00d712 at (244, 701)",
    "p14 vector #1a1918 8\u00d712 at (252, 701)",
@@ -87,36 +88,34 @@
    "p14 vector #1a1918 7\u00d712 at (320, 701)",
    "p14 vector #1a1918 12\u00d712 at (339, 701)",
    "p14 vector #1a1918 9\u00d712 at (287, 701)",
-   "p14 vector #1a1918 8\u00d712 at (329, 701)",
-   "p14 vector #84bf41 2\u00d720 at (266, 701)"
+   "p14 vector #1a1918 8\u00d712 at (329, 701)"
   ],
   "changed": [
    "33 vectors p1 145\u00d729 at (225, 128) rasterized as one picture",
    "p11 vector #000000 136\u00d71 at (71, 747) resized to 113\u00d71",
-   "p10 vector #000000 136\u00d71 at (71, 748) resized to 113\u00d71",
+   "p11 vector #0d0d0d 2\u00d7358 at (523, 169) rasterized",
    "p15 vector #f0f0f0 452\u00d767 at (72, 353) resized to 457\u00d782, with square corners",
    "p15 vector #f0f0f0 452\u00d755 at (72, 564) resized to 459\u00d768, with square corners",
    "p15 vector #f0f0f0 452\u00d730 at (72, 470) resized to 457\u00d740, with square corners",
    "p14 vector #cacdc5 108\u00d722 at (244, 700) rasterized",
-   "p11 vector #0d0d0d 2\u00d7358 at (523, 169) rasterized",
    "p12 vector #000000 7\u00d71 at (306, 630) resized to 8\u00d71",
    "p18 vector #ffffff 199\u00d740 at (224, 173) resized to 117\u00d740",
-   "48 vectors rasterized as one picture, moved to p19 165\u00d7110 at (331, 322)",
-   "53 vectors rasterized as one picture, moved to p19 165\u00d7110 at (99, 322)"
+   "48 vectors rasterized as one picture, moved to p20 165\u00d7110 at (331, 322)",
+   "53 vectors rasterized as one picture, moved to p20 165\u00d7110 at (99, 322)"
   ],
   "extra": [
-   "p17 vector #e4e4e4 135\u00d740 at (173, 605)",
-   "p15 vector #f0f0f0 459\u00d70 at (71, 578)",
-   "p15 vector #f0f0f0 459\u00d70 at (71, 578)",
-   "p15 vector #f0f0f0 459\u00d70 at (71, 646)",
-   "p15 vector #f0f0f0 459\u00d70 at (71, 646)",
-   "p15 vector #f0f0f0 457\u00d70 at (71, 484)",
-   "p15 vector #f0f0f0 457\u00d70 at (71, 484)",
-   "p15 vector #f0f0f0 457\u00d70 at (71, 524)",
-   "p15 vector #f0f0f0 457\u00d70 at (71, 524)",
-   "p15 vector #f0f0f0 457\u00d70 at (71, 367)",
-   "p15 vector #f0f0f0 457\u00d70 at (71, 367)",
-   "p15 vector #f0f0f0 457\u00d70 at (71, 448)"
+   "p18 vector #e4e4e4 135\u00d740 at (173, 605)",
+   "p16 vector #f0f0f0 459\u00d70 at (71, 578)",
+   "p16 vector #f0f0f0 459\u00d70 at (71, 578)",
+   "p16 vector #f0f0f0 459\u00d70 at (71, 646)",
+   "p16 vector #f0f0f0 459\u00d70 at (71, 646)",
+   "p16 vector #f0f0f0 457\u00d70 at (71, 484)",
+   "p16 vector #f0f0f0 457\u00d70 at (71, 484)",
+   "p16 vector #f0f0f0 457\u00d70 at (71, 524)",
+   "p16 vector #f0f0f0 457\u00d70 at (71, 524)",
+   "p16 vector #f0f0f0 457\u00d70 at (71, 367)",
+   "p16 vector #f0f0f0 457\u00d70 at (71, 367)",
+   "p16 vector #f0f0f0 457\u00d70 at (71, 448)"
   ]
  },
  "fonts": {
@@ -153,12 +152,12 @@
   "placement": 98.31,
   "spacing": 97.75,
   "breaks": 96.52,
-  "strict": 27.7,
+  "strict": 1.67,
   "structure": 95.39,
   "paint": 99.9,
-  "shapes": 59.27,
+  "shapes": 59.05,
   "follow": 100.0,
   "gaps": 100.0,
-  "page_ratio": 1.0
+  "page_ratio": 1.043
  }
 }
