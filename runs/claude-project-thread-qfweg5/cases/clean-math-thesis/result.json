@@ -41,7 +41,7 @@
   },
   "converted": {
    "paragraphs": 144,
-   "headings": 15,
+   "headings": 10,
    "list_items": 7,
    "tables": 7,
    "equations": 18,
@@ -56,9 +56,9 @@
     "PAGE": 3
    }
   },
-  "structure": 78.83,
+  "structure": 74.83,
   "kinds": {
-   "headings": 60.0,
+   "headings": 40.0,
    "list_items": 87.5,
    "tables": 100.0,
    "equations": 60.0,
@@ -126,7 +126,7 @@
   "spacing": 65.38,
   "breaks": 99.44,
   "strict": 83.48,
-  "structure": 78.83,
+  "structure": 74.83,
   "paint": 99.83,
   "shapes": 67.37,
   "follow": 100.0,

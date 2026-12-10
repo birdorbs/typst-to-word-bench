@@ -42,7 +42,7 @@
   },
   "converted": {
    "paragraphs": 108,
-   "headings": 11,
+   "headings": 8,
    "tables": 26,
    "equations": 0,
    "links": 8,
@@ -57,9 +57,9 @@
     "SECTIONPAGES": 1
    }
   },
-  "structure": 58.34,
+  "structure": 51.52,
   "kinds": {
-   "headings": 50.0,
+   "headings": 36.36,
    "links": 66.67
   }
  },
@@ -98,7 +98,7 @@
   "spacing": 81.01,
   "breaks": 100.0,
   "strict": 85.14,
-  "structure": 58.34,
+  "structure": 51.52,
   "paint": 99.55,
   "shapes": 100.0,
   "follow": 93.33,
