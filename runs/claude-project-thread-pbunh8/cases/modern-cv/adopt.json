@@ -1,0 +1,144 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/modern-cv/0.10.0/quill/assets/logo.jpg",
+    "work/cases/modern-cv/0.10.0/quill/assets/profile.png",
+    "work/cases/modern-cv/0.10.0/quill/assets/signature.png",
+    "work/cases/modern-cv/0.10.0/quill/coverletter.typ",
+    "work/cases/modern-cv/0.10.0/quill/coverletter2.typ",
+    "work/cases/modern-cv/0.10.0/quill/resume.typ",
+    "work/cases/modern-cv/0.10.0/quill/resume2.typ",
+    "work/cases/modern-cv/0.10.0/quill/sections/education.typ",
+    "work/cases/modern-cv/0.10.0/quill/sections/experience.typ",
+    "work/cases/modern-cv/0.10.0/quill/sections/projects.typ",
+    "work/cases/modern-cv/0.10.0/quill/sections/skills.typ",
+    "work/cases/modern-cv/0.10.0/quill/Quill.yaml",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/LICENSE",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/README.md",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/assets/images/coverletter.png",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/assets/images/coverletter2.png",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/assets/images/header.png",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/assets/images/resume2.png",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/assets/images/resume_with_logo.png",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/assets/images/typst_web_editor.png",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/lang.toml",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/lib.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/assets/logo.jpg",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/assets/profile.png",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/assets/signature.png",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/coverletter.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/coverletter2.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/resume.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/resume2.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/sections/education.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/sections/experience.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/sections/projects.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/template/sections/skills.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/modern-cv-0.10.0/typst.toml",
+    "work/cases/modern-cv/0.10.0/quill/packages/fontawesome-0.6.0/LICENSE",
+    "work/cases/modern-cv/0.10.0/quill/packages/fontawesome-0.6.0/README.md",
+    "work/cases/modern-cv/0.10.0/quill/packages/fontawesome-0.6.0/lib-gen-func.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/fontawesome-0.6.0/lib-gen-map.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/fontawesome-0.6.0/lib-impl.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/fontawesome-0.6.0/lib.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/fontawesome-0.6.0/typst.toml",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/CHANGELOG.md",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/LICENSE",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/README.md",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/src/fluent.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/src/lib.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/src/linguify.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/src/linguify_fluent_rs.wasm",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/src/utils.typ",
+    "work/cases/modern-cv/0.10.0/quill/packages/linguify-0.5.0/typst.toml",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/NewCM10-Bold.ttf",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/NewCM10-BoldItalic.ttf",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/NewCM10-Italic.ttf",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/NewCM10-Regular.ttf",
+    "work/cases/modern-cv/0.10.0/quill/assets/fonts/Typst-LICENSES.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: source sans 3",
+      "code": "typst::compile",
+      "file": "@preview/modern-cv:0.10.0/lib.typ",
+      "line": 427,
+      "col": 11,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: source sans pro",
+      "code": "typst::compile",
+      "file": "@preview/modern-cv:0.10.0/lib.typ",
+      "line": 427,
+      "col": 11,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: roboto",
+      "code": "typst::compile",
+      "file": "@preview/modern-cv:0.10.0/lib.typ",
+      "line": 484,
+      "col": 56,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 free",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.0/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 brands",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.0/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "no loaded font has a glyph for `` (U+E63B), `` (U+E671), `` (U+F015), `` (U+F08C), `` (U+F098), `` (U+F099), `` (U+F09B), `` (U+F0E0), 3 more; the page draws an empty box in its place",
+      "code": "typst::missing_glyph",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ],
+  "next": "npx quillmark render work/cases/modern-cv/0.10.0/quill -f docx",
+  "quill": {
+    "name": "modern_cv",
+    "version": "0.0.1",
+    "path": "work/cases/modern-cv/0.10.0/quill",
+    "plate": "resume.typ"
+  },
+  "source": "@preview/modern-cv:0.10.0",
+  "packages": [
+    {
+      "spec": "@preview/modern-cv:0.10.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/fontawesome:0.6.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/linguify:0.5.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "New Computer Modern"
+  ]
+}
