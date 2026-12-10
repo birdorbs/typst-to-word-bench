@@ -239,6 +239,13 @@ def test_word_slabs_and_border_pieces_stack_into_one_box():
     assert boxes == [(113, 172, 114, 230), (113, 172, 509, 220), (300, 50, 320, 70), (300, 70, 325, 90)]
 
 
+def test_translucent_fill_reads_as_it_shows_on_paper():
+    from bench.metrics.drawings import _on_paper
+
+    assert _on_paper(0xFF, 0x41, 0x36, 0x33) == (0xFF, 0xD9, 0xD7)
+    assert _on_paper(10, 20, 30, 255) == (10, 20, 30)
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 
