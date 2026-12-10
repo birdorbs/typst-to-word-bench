@@ -290,7 +290,13 @@ def test_forced_break_lines_left_alone_are_not_newly_ragged():
         return d
 
     assert gaps(roster(200, 200), roster(400, 200))["gaps"] == 100.0
-    assert gaps(roster(200, 200), roster(200, 100))["gaps"] == 75.0
+    assert gaps(roster(200, 200), roster(200, 100))["gaps"] == 100.0
+    jumped = roster(200, 100)
+    role = next(w for w in jumped.words if w.token == "role2")
+    role.line, role.x0, role.x1, role.y0, role.y1 = 3, 72, 120, 114, 124
+    jumped.lines[2].x1 = 72 + 100 / 3
+    jumped.words.sort(key=lambda w: (w.line, w.x0))
+    assert gaps(roster(200, 200), jumped)["gaps"] == 75.0
 
 
 def test_font_face_names():

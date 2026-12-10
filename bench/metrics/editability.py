@@ -99,14 +99,19 @@ def gaps(before: Doc, after: Doc) -> dict:
     if gap_share is None:
         return {"gaps": None, "gap_pairs": 0, "ragged_before": rb, "ragged_after": ra}
     back = {j: i for i, j in pairs}
+    on_line: dict[int, list[int]] = {}
+    for j, w in enumerate(after.words):
+        if j in back:
+            on_line.setdefault(w.line, []).append(j)
     new_ragged = 0
     for la in ragged_a:
-        first = next((j for j, w in enumerate(after.words) if w.line == la and j in back), None)
-        if first is None:
+        here, below = on_line.get(la), on_line.get(la + 1)
+        if not here or not below:
             continue
-        lb = before.words[back[first]].line
+        lb = before.words[back[here[0]]].line
         wa, wb = after.lines[la].x1 - after.lines[la].x0, before.lines[lb].x1 - before.lines[lb].x0
-        if lb not in ragged_b and wa < wb - SHORTER_PT:
+        split = before.words[back[here[-1]]].line == before.words[back[below[0]]].line
+        if lb not in ragged_b and wa < wb - SHORTER_PT and split:
             new_ragged += 1
     score = gap_share * max(0.0, 1.0 - RAGGED_COST * new_ragged)
     return {"gaps": round(100.0 * score, 2), "gap_pairs": total, "ragged_before": rb, "ragged_after": ra}
@@ -131,9 +136,10 @@ SHORTER_PT = 2.0
 def _ragged(doc: Doc) -> set[int]:
     """Lines that stop well short of their block's width while another line
     of the block follows them: where a jumping tab or a forced gap breaks a
-    line early. Each line ragged after the edit that was not before, and
-    that the edit made shorter, costs a quarter of `gaps`: a forced-break
-    line left as it was turns no more ragged because a line above it grew."""
+    line early. Each line ragged after the edit that was not before, that
+    the edit made shorter, and that now breaks between two words one line
+    held before, costs a quarter of `gaps`: a forced-break line left as it
+    was, or one a rewrap shortened up to its forced break, is not a jump."""
     by_block: dict[int, list[int]] = {}
     for k, ln in enumerate(doc.lines):
         by_block.setdefault(ln.block, []).append(k)
