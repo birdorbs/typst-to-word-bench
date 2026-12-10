@@ -655,3 +655,10 @@ id = "half-point-column"
 source = "local"
 path = "cases/half-point-column"
 split = "probe"
+
+[[case]]
+id = "content-sized-cells"
+source = "local"
+path = "cases/content-sized-cells"
+split = "probe"
+issues = [2508]
