@@ -10,17 +10,17 @@
  "layout": {
   "words_ref": 4387,
   "words_out": 4380,
-  "words_matched": 4351,
+  "words_matched": 4336,
   "pages_ref": 38,
   "pages_out": 39,
-  "content": 99.26,
-  "order": 99.59,
-  "recall": 99.18,
-  "precision": 99.34,
-  "strict": 23.32,
-  "placement": 99.87,
-  "spacing": 98.89,
-  "breaks": 90.97,
+  "content": 98.92,
+  "order": 99.7,
+  "recall": 98.84,
+  "precision": 99.0,
+  "strict": 22.98,
+  "placement": 99.9,
+  "spacing": 98.87,
+  "breaks": 90.99,
   "drift_pt": {
    "median": 14.4,
    "p90": 61.0
@@ -72,8 +72,8 @@
   "painted_cells_out": 333
  },
  "drawings": {
-  "shapes": 96.36,
-  "shapes_by_size": 98.49,
+  "shapes": 96.4,
+  "shapes_by_size": 98.55,
   "shapes_by_count": 94.24,
   "drawings_ref": 632,
   "drawings_out": 688,
@@ -116,8 +116,8 @@
    "p27 vector #bcbcbc 455\u00d72 at (70, 299)",
    "p27 vector #bcbcbc 455\u00d72 at (70, 299)",
    "p34 vector #bcbcbc 455\u00d72 at (70, 93)",
-   "p1 vector #c1002a 604\u00d70 at (-0, 5)",
-   "p1 vector #c1002a 604\u00d70 at (-0, 25)"
+   "p1 vector #c1002a 604\u00d70 at (-0, 9)",
+   "p1 vector #c1002a 604\u00d70 at (-0, 31)"
   ]
  },
  "fonts": {
@@ -140,20 +140,20 @@
   "follow": 100.0,
   "drawings": 54,
   "gaps": 100.0,
-  "gap_pairs": 2329,
+  "gap_pairs": 2331,
   "ragged_before": 5,
   "ragged_after": 5
  },
  "status": "ok",
  "scores": {
-  "content": 99.26,
-  "placement": 99.87,
-  "spacing": 98.89,
-  "breaks": 90.97,
-  "strict": 23.32,
+  "content": 98.92,
+  "placement": 99.9,
+  "spacing": 98.87,
+  "breaks": 90.99,
+  "strict": 22.98,
   "structure": 86.29,
   "paint": 99.47,
-  "shapes": 96.36,
+  "shapes": 96.4,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.026
