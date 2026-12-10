@@ -57,6 +57,14 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 9,
+  "gaps": 100.0,
+  "gap_pairs": 9,
+  "ragged_before": 3,
+  "ragged_after": 3
+ },
  "status": "ok",
  "scores": {
   "content": 100.0,
@@ -66,7 +74,8 @@
   "strict": 100.0,
   "structure": 100.0,
   "paint": 100.0,
-  "follow": null,
+  "follow": 100.0,
+  "gaps": 100.0,
   "page_ratio": 1.0
  }
 }

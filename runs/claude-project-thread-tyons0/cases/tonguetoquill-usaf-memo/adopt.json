@@ -1,0 +1,11 @@
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "message": "Typst Universe has no tonguetoquill-usaf-memo:3.0.0; it has 0.0.1, 0.0.2, 0.1.0, 0.2.0, 1.0.0, 2.0.0, 5.2.0",
+      "code": "quillmark::failed"
+    }
+  ]
+}
