@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 24,
+  "metrics_version": 25,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T02:57:42+00:00",
   "finished": "2026-12-10T03:04:41+00:00",
-  "rescored": "2026-12-10T08:15:16+00:00"
+  "rescored": "2026-12-10T08:28:19+00:00"
  },
  "cases": {
   "appreciated-letter": {
