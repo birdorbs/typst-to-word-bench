@@ -128,6 +128,27 @@ A case can mark layers that judge the renderer rather than Quillmark, per render
 
 A Universe adopt that fails is retried twice; if it still fails the case is marked `failed_at: infra`, and `compare` lists it under Infrastructure failures, outside the medians and the gate, instead of as a drop to 0.
 
+## Fonts
+
+Typst draws the reference PDF with the fonts it bundles or finds, and the renderer draws Word's PDF with the fonts on its own machine. A face the renderer lacks is replaced, which moves widths, line breaks and pages for reasons that are not the export's. Quillmark embeds the regular, bold and italic of a text face Word lacks (`docx::font_not_embedded` when it cannot), so text faces usually survive; math is written as OMML, which Word draws in its own math face.
+
+Every case records, in `result.json` under `fonts`, the families in each PDF and which reference families the renderer `substituted` (absent from its PDF) or `synthesized` (drawn stroked, a fake bold); families with fewer than three text objects are ignored. compare.md marks those cases ‡ and lists them, report.html shows a red line, and `scripts/worst.py` opens their cause with FONTS.
+
+The corpus needs these families on a reference machine, Word or LibreOffice, so that every result measures the export:
+
+| Family | Cases | Source |
+|---|---|---|
+| Libertinus Serif (regular, bold, italic, bold italic) | 41 | Typst's default; github.com/alerque/libertinus, Debian `fonts-libertinus` |
+| New Computer Modern Math (NewCMMath) | 15 | Typst's default math face; CTAN `newcomputermodern` |
+| New Computer Modern 10 (NewCM10) | 9 | CTAN `newcomputermodern` |
+| DejaVu Sans Mono | 9 | Typst's default raw face; Debian `fonts-dejavu` |
+| TeX Gyre Termes | 5 | CTAN `tex-gyre`, Debian `fonts-texgyre` |
+| Roboto | 3 | Google Fonts, Debian `fonts-roboto` |
+| Figtree | 1 | Google Fonts |
+| Copperplate CC Bold | 1 | shipped in the tonguetoquill-usaf-memo package |
+
+A Word reference machine must have all of them installed (all styles) before its baseline counts; install them, then rescore the Word baseline at the current metrics version. The CI LibreOffice image has none of the non-Debian-default ones yet, so its ‡ cases carry the same caveat. Regenerate the table from a run with `jq -r '.cases[].fonts.ref[]' results.json | sort | uniq -c`.
+
 ## Limits
 
 - The reference PDF is Typst's own, from Quillmark's compile of the same
