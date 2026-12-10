@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 36,
+  "metrics_version": 37,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
-  "started": "2026-12-10T11:49:28+00:00",
-  "finished": "2026-12-10T11:51:55+00:00"
+  "started": "2026-12-10T11:56:07+00:00",
+  "finished": "2026-12-10T11:59:42+00:00"
  },
  "cases": {
   "appreciated-letter": {
