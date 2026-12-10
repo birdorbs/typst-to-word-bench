@@ -1,0 +1,161 @@
+{
+ "split": "tuning",
+ "spec": "@preview/bookly:5.3.1",
+ "issues": [],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::spacing_dropped": 1,
+  "typst::compile": 2
+ },
+ "layout": {
+  "words_ref": 4387,
+  "words_out": 4380,
+  "words_matched": 4351,
+  "pages_ref": 38,
+  "pages_out": 29,
+  "content": 99.26,
+  "order": 99.59,
+  "recall": 99.18,
+  "precision": 99.34,
+  "strict": 1.57,
+  "placement": 99.87,
+  "spacing": 98.89,
+  "breaks": 90.97,
+  "drift_pt": {
+   "median": 5051.2,
+   "p90": 7577.1
+  },
+  "first_line_offset_pt": 0.0,
+  "page_ratio": 0.763
+ },
+ "structure": {
+  "reference": {
+   "headings": 23,
+   "list_items": 2,
+   "tables": 2,
+   "equations": 13,
+   "links": 46,
+   "footnotes": 2,
+   "figures": 21
+  },
+  "converted": {
+   "paragraphs": 214,
+   "headings": 21,
+   "list_items": 2,
+   "tables": 13,
+   "equations": 4,
+   "links": 44,
+   "footnotes": 2,
+   "line_breaks": 1,
+   "pictures": 23,
+   "shapes": 63,
+   "text_boxes": 34,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "TOC": 5,
+    "PAGE": 15
+   }
+  },
+  "structure": 86.29,
+  "kinds": {
+   "headings": 91.3,
+   "list_items": 100.0,
+   "tables": 100.0,
+   "equations": 30.77,
+   "links": 95.65,
+   "footnotes": 100.0
+  }
+ },
+ "visual": {
+  "paint": 98.24,
+  "painted_cells_ref": 336,
+  "painted_cells_out": 334
+ },
+ "drawings": {
+  "shapes": 38.51,
+  "shapes_by_size": 42.74,
+  "shapes_by_count": 34.28,
+  "drawings_ref": 632,
+  "drawings_out": 688,
+  "lost": [
+   "p5 vector #bcbcbc 197\u00d72 at (329, 108)",
+   "p7 vector #bcbcbc 90\u00d72 at (435, 108)",
+   "p9 vector #bcbcbc 182\u00d72 at (344, 108)",
+   "p11 vector #bcbcbc 147\u00d72 at (378, 108)",
+   "p13 vector #bcbcbc 135\u00d72 at (390, 108)",
+   "p15 vector #c1002a 365\u00d72 at (115, 328)",
+   "p15 vector #c1002a 160\u00d72 at (217, 412)",
+   "p15 vector #c1002a 365\u00d72 at (115, 512)",
+   "p17 vector #bcbcbc 136\u00d72 at (390, 108)",
+   "p19 vector #bcbcbc 137\u00d71 at (70, 759)",
+   "p21 vector #bcbcbc 135\u00d72 at (390, 237)",
+   "p23 vector #00a651 57\u00d71 at (81, 504)"
+  ],
+  "changed": [
+   "p1 vector #c1002a 601\u00d731 at (0, 0) resized to 595\u00d720",
+   "p3 vector #ffffff 20\u00d728 at (292, 635) resized to 14\u00d724",
+   "p22 vector #1cc6b5 10\u00d715 at (395, 499) resized to 10\u00d710",
+   "p22 vector #ffffff 28\u00d732 at (387, 490) resized to 34\u00d741",
+   "p22 vector #ffffff 77\u00d745 at (351, 460) resized to 42\u00d748",
+   "p22 vector #1cc6b5 77\u00d745 at (346, 470) resized to 42\u00d748",
+   "p22 vector #269daf 38\u00d765 at (358, 504) resized to 46\u00d761",
+   "p22 vector #1cc6b5 13\u00d714 at (237, 527) resized to 19\u00d718",
+   "p22 vector #269daf 71\u00d794 at (182, 478) resized to 68\u00d768",
+   "p22 vector #ffffff 88\u00d7110 at (173, 469) resized to 80\u00d780",
+   "p22 vector #1cc6b5 88\u00d7110 at (168, 479) resized to 80\u00d780",
+   "p22 vector #1cc6b5 49\u00d758 at (239, 543) resized to 38\u00d756"
+  ],
+  "extra": [
+   "p17 vector #fff3e8 454\u00d740 at (71, 585)",
+   "p17 vector #e6f6ee 454\u00d740 at (71, 519)",
+   "p17 vector #e8f4fa 454\u00d740 at (71, 452)",
+   "p17 vector #e9f5f7 454\u00d740 at (71, 718)",
+   "p17 vector #feecec 454\u00d740 at (71, 652)",
+   "p18 vector #f5f0fa 454\u00d740 at (71, 121)",
+   "p18 vector #f7e7fa 454\u00d740 at (71, 107)",
+   "p26 vector #1cc6b5 123\u00d7123 at (240, 474)",
+   "p12 vector #ffffff 123\u00d7123 at (245, 424)",
+   "p26 vector #ffffff 123\u00d7123 at (245, 464)",
+   "p12 vector #1cc6b5 123\u00d7123 at (240, 434)",
+   "p12 vector #269daf 105\u00d7105 at (254, 433)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 61,
+  "gaps": 100.0,
+  "gap_pairs": 2329,
+  "ragged_before": 5,
+  "ragged_after": 5
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.26,
+  "placement": 99.87,
+  "spacing": 98.89,
+  "breaks": 90.97,
+  "strict": 1.57,
+  "structure": 86.29,
+  "paint": 98.24,
+  "shapes": 38.51,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 0.763
+ }
+}
