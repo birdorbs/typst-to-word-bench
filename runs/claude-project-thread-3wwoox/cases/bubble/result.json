@@ -6,7 +6,6 @@
  ],
  "warnings": {
   "docx::list_marker_replaced": 2,
-  "docx::rasterized": 1,
   "docx::spacing_dropped": 1,
   "typst::compile": 4
  },
@@ -22,7 +21,7 @@
   "precision": 100.0,
   "strict": 91.74,
   "placement": 99.53,
-  "spacing": 64.71,
+  "spacing": 75.06,
   "breaks": 97.24,
   "drift_pt": {
    "median": 0.9,
@@ -42,7 +41,7 @@
    "figures": 1
   },
   "converted": {
-   "paragraphs": 27,
+   "paragraphs": 24,
    "headings": 5,
    "list_items": 3,
    "tables": 0,
@@ -50,9 +49,9 @@
    "links": 1,
    "footnotes": 0,
    "line_breaks": 5,
-   "pictures": 4,
+   "pictures": 1,
    "shapes": 6,
-   "text_boxes": 6,
+   "text_boxes": 3,
    "fields": {
     "PAGE": 1,
     "NUMPAGES": 1
@@ -66,25 +65,37 @@
   }
  },
  "visual": {
-  "paint": 99.8,
+  "paint": 100.0,
   "painted_cells_ref": 96,
-  "painted_cells_out": 98
+  "painted_cells_out": 96
  },
  "drawings": {
-  "shapes": 28.23,
+  "shapes": 48.76,
   "drawings_ref": 5,
   "drawings_out": 5,
   "lost": [],
   "changed": [
-   "p1 vector #f4a4a2 300\u00d7300 at (406, 681) rasterized",
-   "p1 vector #e94845 300\u00d7300 at (-88, -125) rasterized",
-   "p1 vector #f4a4a2 150\u00d7150 at (26, 71) rasterized"
+   "p1 vector #f4a4a2 300\u00d7300 at (406, 681) resized to 189\u00d7161",
+   "p1 vector #e94845 300\u00d7300 at (-88, -125) resized to 212\u00d7175"
   ],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
-  "follow": 42.86,
-  "drawings": 7,
+  "follow": 100.0,
+  "drawings": 1,
   "gaps": 100.0,
   "gap_pairs": 48,
   "ragged_before": 6,
@@ -94,13 +105,13 @@
  "scores": {
   "content": 100.0,
   "placement": 99.53,
-  "spacing": 64.71,
+  "spacing": 75.06,
   "breaks": 97.24,
   "strict": 91.74,
   "structure": 83.33,
-  "paint": 99.8,
-  "shapes": 28.23,
-  "follow": 42.86,
+  "paint": 100.0,
+  "shapes": 48.76,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

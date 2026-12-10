@@ -17,13 +17,13 @@
   "precision": 94.87,
   "strict": 94.87,
   "placement": 100.0,
-  "spacing": 60.0,
+  "spacing": 60.71,
   "breaks": 96.55,
   "drift_pt": {
-   "median": 7.2,
-   "p90": 8.8
+   "median": 0.1,
+   "p90": 13.0
   },
-  "first_line_offset_pt": 4.3,
+  "first_line_offset_pt": 0.0,
   "page_ratio": 1.0
  },
  "structure": {
@@ -44,7 +44,7 @@
    "footnotes": 0,
    "line_breaks": 6,
    "pictures": 0,
-   "shapes": 0,
+   "shapes": 1,
    "text_boxes": 0,
    "fields": {}
   },
@@ -61,22 +61,25 @@
  "drawings": {
   "shapes": 100.0,
   "drawings_ref": 10,
-  "drawings_out": 17,
+  "drawings_out": 10,
   "lost": [],
   "changed": [],
-  "extra": [
-   "p1 vector #ebebeb 238\u00d773 at (57, 57)",
-   "p1 vector #ebebeb 239\u00d70 at (56, 57)",
-   "p1 vector #ebebeb 239\u00d70 at (56, 57)",
-   "p1 vector #ebebeb 239\u00d70 at (56, 129)",
-   "p1 vector #ebebeb 239\u00d70 at (56, 129)",
-   "p1 vector #ebebeb 0\u00d773 at (56, 56)",
-   "p1 vector #ebebeb 0\u00d773 at (295, 56)"
-  ]
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 17,
+  "drawings": 2,
   "gaps": 100.0,
   "gap_pairs": 15,
   "ragged_before": 2,
@@ -86,7 +89,7 @@
  "scores": {
   "content": 94.87,
   "placement": 100.0,
-  "spacing": 60.0,
+  "spacing": 60.71,
   "breaks": 96.55,
   "strict": 94.87,
   "structure": 100.0,

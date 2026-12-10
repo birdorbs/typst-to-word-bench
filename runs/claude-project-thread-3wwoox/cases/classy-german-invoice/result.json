@@ -56,19 +56,28 @@
   }
  },
  "visual": {
-  "paint": 99.88,
+  "paint": 100.0,
   "painted_cells_ref": 0,
-  "painted_cells_out": 1
+  "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 93.85,
+  "shapes": 100.0,
   "drawings_ref": 7,
   "drawings_out": 7,
   "lost": [],
-  "changed": [
-   "p1 vector #ffffff 44\u00d744 at (303, 521) rasterized"
-  ],
+  "changed": [],
   "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 85.71,
@@ -86,8 +95,8 @@
   "breaks": 100.0,
   "strict": 99.01,
   "structure": 100.0,
-  "paint": 99.88,
-  "shapes": 93.85,
+  "paint": 100.0,
+  "shapes": 100.0,
   "follow": 85.71,
   "gaps": 100.0,
   "page_ratio": 1.0

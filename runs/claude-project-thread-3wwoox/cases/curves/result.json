@@ -4,9 +4,7 @@
  "issues": [
   2660
  ],
- "warnings": {
-  "docx::rasterized": 1
- },
+ "warnings": {},
  "layout": {
   "words_ref": 22,
   "words_out": 22,
@@ -39,14 +37,14 @@
    "figures": 3
   },
   "converted": {
-   "paragraphs": 7,
+   "paragraphs": 4,
    "tables": 0,
    "equations": 0,
    "links": 0,
    "footnotes": 0,
    "line_breaks": 0,
-   "pictures": 3,
-   "shapes": 0,
+   "pictures": 0,
+   "shapes": 3,
    "text_boxes": 0,
    "fields": {}
   },
@@ -59,21 +57,26 @@
   "painted_cells_out": 7
  },
  "drawings": {
-  "shapes": 49.07,
-  "drawings_ref": 7,
-  "drawings_out": 3,
-  "lost": [
-   "p1 vector #000000 117\u00d71 at (240, 270)",
-   "p1 vector #000000 117\u00d71 at (240, 328)",
-   "p1 vector #000000 1\u00d760 at (240, 270)",
-   "p1 vector #000000 1\u00d760 at (356, 270)"
+  "shapes": 100.0,
+  "drawings_ref": 3,
+  "drawings_out": 5,
+  "lost": [],
+  "changed": [],
+  "extra": [
+   "p1 vector #000000 116\u00d759 at (240, 270)",
+   "p1 vector #000000 114\u00d758 at (240, 186)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
   ],
-  "changed": [
-   "p1 vector #dcdcdc 117\u00d760 at (240, 270) rasterized",
-   "p1 vector #cfe3f5 115\u00d759 at (240, 186) rasterized",
-   "p1 vector #000000 70\u00d770 at (263, 90) rasterized"
+  "out": [
+   "LibertinusSerif"
   ],
-  "extra": []
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
@@ -92,7 +95,7 @@
   "strict": 100.0,
   "structure": null,
   "paint": 100.0,
-  "shapes": 49.07,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

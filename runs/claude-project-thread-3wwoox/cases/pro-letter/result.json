@@ -20,7 +20,7 @@
   "precision": 100.0,
   "strict": 100.0,
   "placement": 100.0,
-  "spacing": 74.29,
+  "spacing": 76.92,
   "breaks": 100.0,
   "drift_pt": {
    "median": 2.8,
@@ -65,24 +65,33 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 97.86,
+  "shapes": 92.37,
   "drawings_ref": 11,
-  "drawings_out": 16,
-  "lost": [],
-  "changed": [
-   "p1 vector #000000 48\u00d71 at (165, 582) resized to 77\u00d71"
+  "drawings_out": 10,
+  "lost": [
+   "p2 vector #000000 22\u00d70 at (313, 79)"
   ],
-  "extra": [
-   "p1 vector #000000 141\u00d71 at (71, 586)",
-   "p2 vector #000000 103\u00d71 at (395, 100)",
-   "p2 vector #000000 63\u00d71 at (182, 100)",
-   "p2 vector #000000 34\u00d71 at (111, 100)",
-   "p2 vector #000000 20\u00d71 at (316, 100)"
-  ]
+  "changed": [
+   "p1 vector #000000 80\u00d70 at (120, 685) resized to 141\u00d71",
+   "p1 vector #000000 47\u00d71 at (166, 582) resized to 36\u00d70",
+   "p2 vector #000000 36\u00d70 at (109, 79) resized to 22\u00d70"
+  ],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 16,
+  "drawings": 10,
   "gaps": 100.0,
   "gap_pairs": 83,
   "ragged_before": 0,
@@ -92,12 +101,12 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 74.29,
+  "spacing": 76.92,
   "breaks": 100.0,
   "strict": 100.0,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 97.86,
+  "shapes": 92.37,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

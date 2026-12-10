@@ -62,6 +62,17 @@
   "changed": [],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "Figtree"
+  ],
+  "out": [
+   "Figtree"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": null,
   "drawings": 0,

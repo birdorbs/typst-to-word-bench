@@ -20,7 +20,7 @@
   "precision": 99.67,
   "strict": 92.62,
   "placement": 97.68,
-  "spacing": 64.58,
+  "spacing": 66.91,
   "breaks": 99.48,
   "drift_pt": {
    "median": 13.7,
@@ -32,10 +32,10 @@
  "structure": {
   "reference": {
    "headings": 0,
-   "list_items": 31,
+   "list_items": 28,
    "tables": 48,
    "equations": 0,
-   "links": 15,
+   "links": 12,
    "footnotes": 0,
    "figures": 6
   },
@@ -48,13 +48,13 @@
    "footnotes": 0,
    "line_breaks": 1,
    "pictures": 11,
-   "shapes": 1,
+   "shapes": 11,
    "text_boxes": 1,
    "fields": {}
   },
-  "structure": 96.77,
+  "structure": 100.0,
   "kinds": {
-   "list_items": 90.32,
+   "list_items": 100.0,
    "tables": 100.0,
    "links": 100.0
   }
@@ -65,7 +65,7 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 85.65,
+  "shapes": 89.14,
   "drawings_ref": 31,
   "drawings_out": 31,
   "lost": [
@@ -76,22 +76,33 @@
    "p2 vector #ededee 77\u00d716 at (299, 453) resized to 68\u00d711",
    "p2 vector #ededee 68\u00d716 at (137, 453) resized to 59\u00d711",
    "p2 vector #ededee 66\u00d716 at (384, 453) resized to 57\u00d711",
-   "p1 vector #ededee 64\u00d710 at (40, 303) rasterized",
-   "p1 vector #ededee 57\u00d710 at (40, 796) rasterized",
-   "p1 vector #ededee 48\u00d710 at (146, 796) resized to 34\u00d79",
-   "p2 vector #ededee 46\u00d710 at (40, 96) rasterized",
-   "p1 vector #ededee 39\u00d710 at (101, 796) resized to 32\u00d79",
-   "p1 vector #ededee 39\u00d710 at (75, 501) resized to 29\u00d79",
-   "p1 vector #ededee 37\u00d710 at (119, 501) rasterized",
-   "p2 vector #ededee 34\u00d710 at (40, 183) resized to 24\u00d79"
+   "p1 vector #ededee 57\u00d710 at (40, 796) resized to 39\u00d710",
+   "p1 vector #ededee 48\u00d710 at (146, 796) resized to 37\u00d710",
+   "p1 vector #ededee 39\u00d710 at (101, 796) resized to 30\u00d79",
+   "p2 vector #ededee 34\u00d710 at (40, 183) resized to 28\u00d710",
+   "p1 vector #ededee 30\u00d710 at (40, 501) rasterized",
+   "p2 vector #ededee 28\u00d710 at (91, 96) resized to 48\u00d710"
   ],
   "extra": [
-   "p2 picture 57\u00d710 at (40, 27)"
+   "p2 vector #ededee 56\u00d78 at (40, 28)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCM10"
+  ],
+  "out": [
+   "LibertinusSerif",
+   "NewCM10"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 36,
+  "drawings": 22,
   "gaps": 75.0,
   "gap_pairs": 294,
   "ragged_before": 5,
@@ -101,12 +112,12 @@
  "scores": {
   "content": 99.67,
   "placement": 97.68,
-  "spacing": 64.58,
+  "spacing": 66.91,
   "breaks": 99.48,
   "strict": 92.62,
-  "structure": 96.77,
+  "structure": 100.0,
   "paint": 99.76,
-  "shapes": 85.65,
+  "shapes": 89.14,
   "follow": 100.0,
   "gaps": 75.0,
   "page_ratio": 1.0
