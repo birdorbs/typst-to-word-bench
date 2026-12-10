@@ -67,3 +67,20 @@ def test_shape_credit():
     assert credit(ref, Drawing(0, "picture", None, 0, 0, 50, 10)) == 0.5
     assert credit(ref, Drawing(0, "vector", (0, 0, 0), 0, 0, 50, 10)) == 0.0
     assert 0.5 < credit(ref, Drawing(0, "vector", (230, 230, 230), 0, 0, 40, 8)) < 0.7
+
+
+def test_underscore_run_is_a_rule(tmp_path):
+    import shutil
+    import subprocess
+
+    import pytest
+
+    from bench.metrics.drawings import read
+
+    if not shutil.which("soffice"):
+        pytest.skip("needs LibreOffice")
+    (tmp_path / "u.txt").write_text("Name: ____________________ end\n")
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(tmp_path), str(tmp_path / "u.txt")],
+                   check=True, capture_output=True, timeout=120)
+    rules = read(tmp_path / "u.pdf")
+    assert len(rules) == 1 and rules[0].w > 100 and rules[0].h < 2

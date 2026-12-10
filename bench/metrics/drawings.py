@@ -83,9 +83,40 @@ def read(pdf: Path) -> list[Drawing]:
                     d = Drawing(p, "vector", colour, left, h - top, right, h - bottom)
                     if d.weight >= MIN_WEIGHT:
                         out.append(d)
+                out.extend(_underscore_rules(page, p, h))
         finally:
             doc.close()
     return out
+
+
+def _underscore_rules(page, p: int, h: float) -> list[Drawing]:
+    """A run of underscore glyphs, as a tab leader or a typed fill-in line,
+    shows as a rule and stands in for one."""
+    tp = page.get_textpage()
+    rules: list[Drawing] = []
+    l, r, b, t = (ctypes.c_double() for _ in range(4))
+    cr, cg, cb, ca = (ctypes.c_uint() for _ in range(4))
+    run: list[float] | None = None
+    try:
+        for i in range(tp.count_chars()):
+            if raw.FPDFText_GetUnicode(tp.raw, i) != ord("_") or not raw.FPDFText_GetCharBox(tp.raw, i, l, r, b, t):
+                if run:
+                    rules.append(Drawing(p, "vector", run[4], run[0], h - run[3], run[1], h - run[2]))
+                run = None
+                continue
+            colour = (cr.value, cg.value, cb.value) if raw.FPDFText_GetFillColor(tp.raw, i, cr, cg, cb, ca) else None
+            if run and abs(b.value - run[2]) < 1.0 and -1.0 <= l.value - run[1] <= 1.0:
+                run[1] = max(run[1], r.value)
+                run[3] = max(run[3], t.value)
+            else:
+                if run:
+                    rules.append(Drawing(p, "vector", run[4], run[0], h - run[3], run[1], h - run[2]))
+                run = [l.value, r.value, b.value, t.value, colour]
+        if run:
+            rules.append(Drawing(p, "vector", run[4], run[0], h - run[3], run[1], h - run[2]))
+    finally:
+        tp.close()
+    return [d for d in rules if d.w >= 4 * max(d.h, 0.5) and d.weight >= MIN_WEIGHT]
 
 
 def merge(ds: list[Drawing]) -> list[Drawing]:
