@@ -3,8 +3,6 @@
  "spec": "cases/tiled-background",
  "issues": [],
  "warnings": {
-  "docx::probes_disabled": 1,
-  "docx::margins_assumed": 1,
   "docx::rasterized": 1
  },
  "layout": {
@@ -17,15 +15,15 @@
   "order": 100.0,
   "recall": 100.0,
   "precision": 100.0,
-  "strict": 23.65,
+  "strict": 50.23,
   "placement": 100.0,
-  "spacing": 34.48,
-  "breaks": 88.26,
+  "spacing": 58.53,
+  "breaks": 91.42,
   "drift_pt": {
-   "median": 12.6,
-   "p90": 21.1
+   "median": 4.6,
+   "p90": 13.4
   },
-  "first_line_offset_pt": 12.9,
+  "first_line_offset_pt": 4.9,
   "page_ratio": 1.0
  },
  "structure": {
@@ -102,17 +100,17 @@
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 133,
-  "ragged_before": 2,
-  "ragged_after": 1
+  "gap_pairs": 108,
+  "ragged_before": 0,
+  "ragged_after": 0
  },
  "status": "ok",
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 34.48,
-  "breaks": 88.26,
-  "strict": 23.65,
+  "spacing": 58.53,
+  "breaks": 91.42,
+  "strict": 50.23,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 50.0,
