@@ -1,0 +1,110 @@
+{
+ "split": "heldout",
+ "spec": "@preview/starter-journal-article:0.5.1",
+ "issues": [],
+ "warnings": {},
+ "layout": {
+  "words_ref": 352,
+  "words_out": 354,
+  "words_matched": 350,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 99.15,
+  "order": 99.71,
+  "recall": 99.43,
+  "precision": 98.87,
+  "strict": 99.15,
+  "placement": 100.0,
+  "spacing": 100.0,
+  "breaks": 99.42,
+  "drift_pt": {
+   "median": 1.2,
+   "p90": 1.7
+  },
+  "first_line_offset_pt": 3.2,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 5,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 1,
+   "footnotes": 2,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 14,
+   "headings": 5,
+   "tables": 0,
+   "equations": 0,
+   "links": 1,
+   "footnotes": 2,
+   "line_breaks": 1,
+   "pictures": 0,
+   "shapes": 0,
+   "text_boxes": 0,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "NOTEREF": 1
+   }
+  },
+  "structure": 100.0,
+  "kinds": {
+   "headings": 100.0,
+   "links": 100.0,
+   "footnotes": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 83.08,
+  "shapes_by_size": 83.08,
+  "shapes_by_count": 83.08,
+  "drawings_ref": 1,
+  "drawings_out": 1,
+  "lost": [],
+  "changed": [
+   "p1 vector #000000 137\u00d71 at (71, 737) resized to 114\u00d71"
+  ],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
+ "editability": {
+  "follow": null,
+  "drawings": 0,
+  "gaps": 100.0,
+  "gap_pairs": 225,
+  "ragged_before": 1,
+  "ragged_after": 2
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.15,
+  "placement": 100.0,
+  "spacing": 100.0,
+  "breaks": 99.42,
+  "strict": 99.15,
+  "structure": 100.0,
+  "paint": 100.0,
+  "shapes": 83.08,
+  "follow": null,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}

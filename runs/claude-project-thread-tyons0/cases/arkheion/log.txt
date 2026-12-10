@@ -1,0 +1,31 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/arkheion/0.1.3/quill --today 2026-01-01 -o runs/ci/cases/arkheion/ref.pdf
+[exit 0]
+runs/ci/cases/arkheion/ref.pdf
+
+[WARN] not PDF/UA-1: heading title is empty (typst::pdf_ua)
+  --> main.typ:132:1
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/arkheion/0.1.3/quill --today 2026-01-01 -o runs/ci/cases/arkheion/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-vd7vw6ll --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/arkheion/lo runs/ci/cases/arkheion/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/arkheion/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/arkheion/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-vd7vw6ll --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/arkheion/lo runs/ci/cases/arkheion/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/arkheion/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/arkheion/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-vd7vw6ll --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/arkheion/lo runs/ci/cases/arkheion/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/arkheion/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/arkheion/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+

@@ -1,0 +1,162 @@
+{
+ "split": "heldout",
+ "spec": "@preview/scholarly-epfl-thesis:0.2.0",
+ "issues": [],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::spacing_dropped": 1,
+  "typst::compile": 4
+ },
+ "layout": {
+  "words_ref": 3467,
+  "words_out": 3431,
+  "words_matched": 3345,
+  "pages_ref": 30,
+  "pages_out": 31,
+  "content": 96.98,
+  "order": 96.62,
+  "recall": 96.48,
+  "precision": 97.49,
+  "strict": 5.86,
+  "placement": 99.12,
+  "spacing": 97.1,
+  "breaks": 92.94,
+  "drift_pt": {
+   "median": 724.5,
+   "p90": 1628.8
+  },
+  "first_line_offset_pt": -0.1,
+  "page_ratio": 1.033
+ },
+ "structure": {
+  "reference": {
+   "headings": 20,
+   "list_items": 3,
+   "tables": 1,
+   "equations": 3,
+   "links": 38,
+   "footnotes": 2,
+   "figures": 8
+  },
+  "converted": {
+   "paragraphs": 187,
+   "headings": 14,
+   "list_items": 3,
+   "tables": 4,
+   "equations": 3,
+   "links": 14,
+   "footnotes": 2,
+   "line_breaks": 16,
+   "pictures": 15,
+   "shapes": 56,
+   "text_boxes": 29,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "TOC": 3,
+    "PAGE": 11
+   }
+  },
+  "structure": 84.47,
+  "kinds": {
+   "headings": 70.0,
+   "list_items": 100.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 36.84,
+   "footnotes": 100.0
+  }
+ },
+ "visual": {
+  "paint": 98.35,
+  "painted_cells_ref": 288,
+  "painted_cells_out": 291
+ },
+ "drawings": {
+  "shapes": 44.33,
+  "shapes_by_size": 68.78,
+  "shapes_by_count": 19.87,
+  "drawings_ref": 173,
+  "drawings_out": 52,
+  "lost": [
+   "p1 vector #ff0000 29\u00d736 at (128, 520)",
+   "p1 vector #ff0000 26\u00d715 at (162, 520)",
+   "p1 vector #ff0000 26\u00d736 at (194, 520)",
+   "p1 vector #ff0000 17\u00d77 at (170, 535)",
+   "p1 vector #ff0000 8\u00d715 at (162, 542)",
+   "p9 vector #000000 100\u00d744 at (-31, 185)",
+   "p16 vector #000000 417\u00d70 at (105, 79)",
+   "p17 vector #000000 417\u00d70 at (74, 79)",
+   "p18 picture 203\u00d7152 at (105, 500)",
+   "p18 picture 203\u00d7152 at (318, 500)",
+   "p18 vector #000000 417\u00d70 at (105, 79)",
+   "p18 vector #000000 2\u00d75 at (259, 115)"
+  ],
+  "changed": [
+   "p13 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
+   "p23 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
+   "p14 vector #000000 417\u00d70 at (105, 79) stroked 1 pt, not 0.5 pt",
+   "p26 vector #000000 417\u00d70 at (105, 79) stroked 1 pt, not 0.5 pt",
+   "p6 vector #000000 100\u00d744 at (0, 185) resized to 69\u00d744",
+   "p8 vector #000000 100\u00d744 at (0, 185) resized to 69\u00d744",
+   "p11 vector #000000 100\u00d744 at (-31, 185) resized to 69\u00d744",
+   "p15 vector #000000 100\u00d744 at (-31, 185) resized to 69\u00d744",
+   "p17 vector #993333 3\u00d73 at (199, 350) rasterized",
+   "p18 vector #000000 118\u00d7118 at (264, 116) rasterized",
+   "p16 vector #993333 3\u00d73 at (229, 612) rasterized",
+   "p27 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt"
+  ],
+  "extra": [
+   "p20 picture 203\u00d7152 at (105, 266)",
+   "p20 picture 203\u00d7152 at (318, 266)",
+   "p4 vector #000000 69\u00d744 at (0, 185)",
+   "p27 vector #000000 69\u00d744 at (0, 185)",
+   "p23 vector #000000 133\u00d71 at (210, 263)",
+   "p27 vector #000000 104\u00d71 at (74, 674)",
+   "p27 vector #000080 77\u00d70 at (94, 688)",
+   "p23 vector #000000 70\u00d71 at (354, 263)",
+   "p23 vector #000000 40\u00d71 at (293, 243)",
+   "p23 vector #000000 40\u00d71 at (264, 284)",
+   "p22 vector #000000 12\u00d71 at (257, 587)",
+   "p27 picture 3\u00d73 at (290, 302)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 23,
+  "gaps": 100.0,
+  "gap_pairs": 664,
+  "ragged_before": 23,
+  "ragged_after": 24
+ },
+ "status": "ok",
+ "scores": {
+  "content": 96.98,
+  "placement": 99.12,
+  "spacing": 97.1,
+  "breaks": 92.94,
+  "strict": 5.86,
+  "structure": 84.47,
+  "paint": 98.35,
+  "shapes": 44.33,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.033
+ }
+}
