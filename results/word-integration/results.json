@@ -7,7 +7,8 @@
   "renderer_version": "Word 16.115.3 (16.115.26112915)",
   "quillmark_commit": "b3fd3cddb160084c4dca7eae2176700d7bb7ac8c",
   "started": "2026-12-10T11:17:12+00:00",
-  "finished": "2026-12-10T11:22:22+00:00"
+  "finished": "2026-12-10T11:22:22+00:00",
+  "session_contaminated": true
  },
  "cases": {
   "appreciated-letter": {
