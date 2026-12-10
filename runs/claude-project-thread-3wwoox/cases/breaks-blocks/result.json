@@ -13,13 +13,13 @@
   "order": 96.57,
   "recall": 100.0,
   "precision": 100.0,
-  "strict": 91.76,
-  "placement": 99.3,
-  "spacing": 91.06,
+  "strict": 93.14,
+  "placement": 99.53,
+  "spacing": 97.18,
   "breaks": 98.15,
   "drift_pt": {
-   "median": 4.3,
-   "p90": 22.5
+   "median": 0.4,
+   "p90": 4.3
   },
   "first_line_offset_pt": 4.3,
   "page_ratio": 1.0
@@ -36,7 +36,7 @@
   },
   "converted": {
    "list_items": 5,
-   "paragraphs": 12,
+   "paragraphs": 13,
    "tables": 1,
    "equations": 0,
    "links": 0,
@@ -91,10 +91,10 @@
  "status": "ok",
  "scores": {
   "content": 100.0,
-  "placement": 99.3,
-  "spacing": 91.06,
+  "placement": 99.53,
+  "spacing": 97.18,
   "breaks": 98.15,
-  "strict": 91.76,
+  "strict": 93.14,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
