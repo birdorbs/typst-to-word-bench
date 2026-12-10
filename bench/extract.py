@@ -50,6 +50,7 @@ class Line:
     y0: float
     x1: float
     y1: float
+    block: int = -1
 
 
 @dataclass
@@ -83,10 +84,11 @@ def read(pdf: Path) -> Doc:
     doc = Doc()
     for p, page in enumerate(root.iterfind(".//x:page", NS)):
         doc.pages.append(Page(float(page.get("width")), float(page.get("height"))))
-        for li, line in enumerate(page.iterfind(".//x:line", NS)):
+        lines = [(b, line) for b, block in enumerate(page.iterfind(".//x:block", NS)) for line in block.iterfind("x:line", NS)]
+        for li, (b, line) in enumerate(lines):
             line_no = len(doc.lines)
             doc.lines.append(
-                Line(p, li, *(float(line.get(k)) for k in ("xMin", "yMin", "xMax", "yMax")))
+                Line(p, li, *(float(line.get(k)) for k in ("xMin", "yMin", "xMax", "yMax")), block=p * 100000 + b)
             )
             for w in line.iterfind("x:word", NS):
                 box = [float(w.get(k)) for k in ("xMin", "yMin", "xMax", "yMax")]

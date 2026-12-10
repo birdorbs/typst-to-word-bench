@@ -471,3 +471,23 @@ path = "cases/article-two-column"
 split = "probe"
 issues = [2731]
 
+[[case]]
+id = "page-anchored-shapes"
+source = "local"
+path = "cases/page-anchored-shapes"
+split = "probe"
+issues = [2610]
+
+[[case]]
+id = "inline-gap-tabs"
+source = "local"
+path = "cases/inline-gap-tabs"
+split = "probe"
+issues = [2710]
+
+[[case]]
+id = "repeat-leaders"
+source = "local"
+path = "cases/repeat-leaders"
+split = "probe"
+

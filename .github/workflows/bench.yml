@@ -7,7 +7,7 @@ name: bench
 on:
   push:
     branches-ignore: [ci-results]
-    paths-ignore: ["**.md"]
+    paths-ignore: ["**.md", "results/**"]
   workflow_dispatch:
     inputs:
       quillmark_ref:

@@ -14,7 +14,8 @@ from bench import corpus, extract, overlay, tools
 from bench.metrics import editability, layout, structure, visual
 
 METRICS_VERSION = 1
-LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "paint", "follow")
+LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "paint", "follow", "gaps")
+EDITS = ("edited", "inline")
 
 
 def git_head(repo: Path | None) -> str | None:
@@ -74,6 +75,7 @@ def run(
             conv.convert(quill, d / "out.docx", log)
             if edit:
                 editability.insert_paragraphs(d / "out.docx", d / "edited.docx")
+                editability.insert_inline(d / "out.docx", d / "inline.docx")
             res["warnings"] = _warning_codes(d / "render.json")
             res["_fonts"] = tools.fontconfig_for(quill, d)
         except Exception as e:  # noqa: BLE001
@@ -87,10 +89,11 @@ def run(
         try:
             rend().render(case.id, d / "out.docx", d / "out.pdf", d / "log.txt", res.get("_fonts"))
             if edit:
-                try:
-                    rend().render(case.id + "~edited", d / "edited.docx", d / "edited.pdf", d / "log.txt", res.get("_fonts"))
-                except Exception as e:  # noqa: BLE001
-                    res["edit_error"] = str(e)
+                for kind in EDITS:
+                    try:
+                        rend().render(f"{case.id}~{kind}", d / f"{kind}.docx", d / f"{kind}.pdf", d / "log.txt", res.get("_fonts"))
+                    except Exception as e:  # noqa: BLE001
+                        res["edit_error"] = str(e)
         except Exception as e:  # noqa: BLE001
             _fail(res, e, d / "log.txt", "render")
 
@@ -104,13 +107,16 @@ def run(
                 res["layout"] = layout.score(ref_doc, out_doc)
                 res["structure"] = structure.score(ref_pdf, d / "out.docx")
                 res["visual"] = visual.score(ref_pdf, out_pdf)
-                if (d / "edited.pdf").exists():
-                    try:
-                        res["editability"] = editability.score(
-                            out_pdf, d / "edited.pdf", out_doc, extract.read(d / "edited.pdf")
-                        )
-                    except Exception as e:  # noqa: BLE001
-                        res["edit_error"] = str(e)
+                try:
+                    ed = {}
+                    if (d / "edited.pdf").exists():
+                        ed |= editability.score(out_pdf, d / "edited.pdf", out_doc, extract.read(d / "edited.pdf"))
+                    if (d / "inline.pdf").exists():
+                        ed |= editability.gaps(out_doc, extract.read(d / "inline.pdf"))
+                    if ed:
+                        res["editability"] = ed
+                except Exception as e:  # noqa: BLE001
+                    res["edit_error"] = str(e)
                 png = d / "pages"
                 png.mkdir(exist_ok=True)
                 overlay.draw(ref_pdf, out_pdf, ref_doc, out_doc, png)
@@ -128,17 +134,22 @@ def run(
         if batch:
             items = [(c.id, out_dir / "cases" / c.id / "out.docx") for c in cases if converted[c.id].get("status") != "failed"]
             if edit:
-                items += [(c.id + "~edited", out_dir / "cases" / c.id / "edited.docx") for c in cases if converted[c.id].get("status") != "failed"]
+                items += [
+                    (f"{c.id}~{kind}", out_dir / "cases" / c.id / f"{kind}.docx")
+                    for c in cases
+                    if converted[c.id].get("status") != "failed"
+                    for kind in EDITS
+                ]
             status = rend().render_batch(items, out_dir / "render", out_dir / "render.log") if items else {}
             for cid, err in status.items():
-                if cid.endswith("~edited"):
-                    base = cid[: -len("~edited")]
+                if "~" in cid:
+                    base, kind = cid.split("~", 1)
                     if err:
                         converted[base]["edit_error"] = err
                     else:
                         import shutil
 
-                        shutil.copyfile(out_dir / "render" / "pdf" / f"{cid}.pdf", out_dir / "cases" / base / "edited.pdf")
+                        shutil.copyfile(out_dir / "render" / "pdf" / f"{cid}.pdf", out_dir / "cases" / base / f"{kind}.pdf")
                     continue
                 res = converted[cid]
                 if err:
@@ -176,7 +187,7 @@ def _fail(res: dict, e: Exception, log: Path, stage: str) -> None:
 
 def summarize(res: dict) -> dict:
     if res.get("status") != "ok":
-        return {k: 0.0 for k in LAYERS} | {"page_ratio": None, "follow": None}
+        return {k: 0.0 for k in LAYERS} | {"page_ratio": None, "follow": None, "gaps": None}
     lay = res["layout"]
     return {
         "content": lay["content"],
@@ -187,6 +198,7 @@ def summarize(res: dict) -> dict:
         "structure": res["structure"]["structure"],
         "paint": res["visual"]["paint"],
         "follow": (res.get("editability") or {}).get("follow"),
+        "gaps": (res.get("editability") or {}).get("gaps"),
         "page_ratio": lay["page_ratio"],
     }
 

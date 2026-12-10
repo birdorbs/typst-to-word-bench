@@ -30,6 +30,81 @@ BAND = 0.08
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 
 
+INLINE = "Words typed here push the rest of this paragraph along. "
+LONG_PARAGRAPH = 120
+
+
+def insert_inline(src: Path, dst: Path) -> None:
+    """Copies `src` to `dst` with INLINE typed at the start of the first body
+    paragraph that holds a long run of text, so Word rewraps it."""
+    with zipfile.ZipFile(src) as zin, zipfile.ZipFile(dst, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            if item.filename == "word/document.xml":
+                text = data.decode("utf-8")
+                for m in re.finditer(r"<(\w+):p\b[^>]*>(.*?)</\1:p>", text, re.S):
+                    ns, body = m.group(1), m.group(2)
+                    words = "".join(re.findall(rf"<{ns}:t\b[^>]*>([^<]*)</{ns}:t>", body))
+                    if len(words) < LONG_PARAGRAPH or f"<{ns}:txbxContent" in body:
+                        continue
+                    run = re.search(rf"<{ns}:r\b", body)
+                    if not run:
+                        continue
+                    at = m.start(2) + run.start()
+                    new = f"<{ns}:r><{ns}:t xml:space=\"preserve\">{INLINE}</{ns}:t></{ns}:r>"
+                    text = text[:at] + new + text[at:]
+                    break
+                data = text.encode("utf-8")
+            zout.writestr(item, data)
+
+
+def gaps(before: Doc, after: Doc) -> dict:
+    """`gaps`: after the inline edit, of the word pairs next to each other on
+    one line in both prints, the share whose gap kept its width within half
+    an em. A tab to a fixed stop jumps when its line rewraps; a space does
+    not."""
+    typed = {w.casefold().strip(".") for w in INLINE.split()}
+    pairs = [(i, j) for i, j in align(before, after) if before.words[i].token not in typed]
+    index = dict(pairs)
+    ok = total = 0
+    for i, j in pairs:
+        if index.get(i - 1) != j - 1:
+            continue
+        b0, b1, a0, a1 = before.words[i - 1], before.words[i], after.words[j - 1], after.words[j]
+        if b0.line != b1.line or a0.line != a1.line:
+            continue
+        total += 1
+        if abs((b1.x0 - b0.x1) - (a1.x0 - a0.x1)) <= 0.5 * max(b1.height, 1.0):
+            ok += 1
+    rb, ra = _ragged(before), _ragged(after)
+    gap_share = None if total == 0 else ok / total
+    if gap_share is None:
+        return {"gaps": None, "gap_pairs": 0, "ragged_before": rb, "ragged_after": ra}
+    new_ragged = max(0, ra - rb)
+    score = gap_share * max(0.0, 1.0 - RAGGED_COST * new_ragged)
+    return {"gaps": round(100.0 * score, 2), "gap_pairs": total, "ragged_before": rb, "ragged_after": ra}
+
+
+RAGGED_COST = 0.25
+RAGGED_SHARE = 0.6
+
+
+def _ragged(doc: Doc) -> int:
+    """Lines that stop well short of their block's width while another line
+    of the block follows them: where a jumping tab or a forced gap breaks a
+    line early. Each newly ragged line costs a quarter of `gaps`."""
+    by_block: dict[int, list] = {}
+    for ln in doc.lines:
+        by_block.setdefault(ln.block, []).append(ln)
+    n = 0
+    for lines in by_block.values():
+        if len(lines) < 2:
+            continue
+        width = max(ln.x1 - ln.x0 for ln in lines)
+        n += sum(1 for ln in lines[:-1] if ln.x1 - ln.x0 < RAGGED_SHARE * width)
+    return n
+
+
 def insert_paragraphs(src: Path, dst: Path) -> None:
     """Copies `src` to `dst` with INSERTED as plain paragraphs at the start of
     the body."""
