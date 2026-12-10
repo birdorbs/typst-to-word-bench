@@ -22,9 +22,10 @@
   "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 4.5,
-   "p90": 4.6
+   "median": 0.0,
+   "p90": 4.2
   },
+  "first_line_offset_pt": 4.2,
   "page_ratio": 1.0
  },
  "structure": {

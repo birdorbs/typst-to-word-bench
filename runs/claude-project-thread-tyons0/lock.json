@@ -29,10 +29,5 @@
   "unequivocal-ams": "0.1.2",
   "wonderous-book": "0.1.2"
  },
- "failed": {
-  "tufte-memo": "ssage\": \"@preview/tufte-memo:0.1.2 does not render as a quill, and nothing was written\\n[ERROR] can only be used when context is known (typst::compile)\\n  --> @preview/tufte-memo:0.1.2/lib.typ:283:30\\n  hint: try wrapping this in a `context` expression\",\n      \"code\": \"quillmark::failed\"\n    }\n  ]\n}",
-  "springer-spaniel": "ostics\": [\n    {\n      \"severity\": \"error\",\n      \"message\": \"@preview/springer-spaniel:0.1.0 does not render as a quill, and nothing was written\\n[ERROR] type state has no method `display` (typst::compile)\\n  --> @preview/ctheorems:1.1.2/lib.typ:167:3\",\n      \"code\": \"quillmark::failed\"\n    }\n  ]\n}",
-  "lapreprint": "{\n  \"ok\": false,\n  \"files\": [],\n  \"diagnostics\": [\n    {\n      \"severity\": \"error\",\n      \"message\": \"Typst Universe has no package named lapreprint\",\n      \"code\": \"quillmark::failed\"\n    }\n  ]\n}",
-  "modern-technique-report": "   {\n      \"severity\": \"error\",\n      \"message\": \"@preview/modern-technique-report:0.1.0 does not render as a quill, and nothing was written\\n[ERROR] unexpected argument: fill (typst::compile)\\n  --> @preview/modern-technique-report:0.1.0/lib.typ:120:5\",\n      \"code\": \"quillmark::failed\"\n    }\n  ]\n}"
- }
+ "failed": {}
 }

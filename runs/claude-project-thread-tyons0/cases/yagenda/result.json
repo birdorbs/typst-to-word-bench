@@ -17,14 +17,15 @@
   "order": 84.51,
   "recall": 96.17,
   "precision": 96.17,
-  "strict": 35.55,
+  "strict": 38.35,
   "placement": 95.16,
-  "spacing": 98.63,
+  "spacing": 73.97,
   "breaks": 99.84,
   "drift_pt": {
-   "median": 36.2,
-   "p90": 594.3
+   "median": 40.3,
+   "p90": 595.3
   },
+  "first_line_offset_pt": 2.7,
   "page_ratio": 1.333
  },
  "structure": {
@@ -67,7 +68,7 @@
   "painted_cells_out": 0
  },
  "editability": {
-  "follow": 83.33,
+  "follow": 81.94,
   "drawings": 72,
   "gaps": 100.0,
   "gap_pairs": 477,
@@ -78,12 +79,12 @@
  "scores": {
   "content": 96.17,
   "placement": 95.16,
-  "spacing": 98.63,
+  "spacing": 73.97,
   "breaks": 99.84,
-  "strict": 35.55,
+  "strict": 38.35,
   "structure": 100.0,
   "paint": 100.0,
-  "follow": 83.33,
+  "follow": 81.94,
   "gaps": 100.0,
   "page_ratio": 1.333
  }
