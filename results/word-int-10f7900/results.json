@@ -8,7 +8,8 @@
   "quillmark_commit": "10f79003326fe3348e078fa4e7b59809c541ba40",
   "started": "2026-12-10T07:57:46+00:00",
   "finished": "2026-12-10T07:59:25+00:00",
-  "rescored": "2026-12-10T10:29:34+00:00"
+  "rescored": "2026-12-10T10:29:34+00:00",
+  "session_contaminated": true
  },
  "cases": {
   "brilliant-cv": {

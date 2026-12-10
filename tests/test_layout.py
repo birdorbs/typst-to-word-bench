@@ -412,3 +412,43 @@ def test_font_face_names():
     assert _face("AQIPOK+LibertinusSerif-BoldItalic") == ("libertinusserif", True, True)
     assert _face("TimesNewRomanPSMT") == ("timesnewroman", False, False)
     assert _face("NewCMMath-Book") == ("newcmmath", False, False)
+
+
+def test_a_heading_wrapped_in_a_heading_counts_once(tmp_path):
+    import pikepdf
+
+    from bench.metrics.structure import reference
+
+    pdf = pikepdf.new()
+    pdf.add_blank_page(page_size=(595, 842))
+    inner = pdf.make_indirect(pikepdf.Dictionary(Type=pikepdf.Name.StructElem, S=pikepdf.Name.H1))
+    outer = pdf.make_indirect(pikepdf.Dictionary(Type=pikepdf.Name.StructElem, S=pikepdf.Name.H1, K=inner))
+    other = pdf.make_indirect(pikepdf.Dictionary(Type=pikepdf.Name.StructElem, S=pikepdf.Name.H2))
+    pdf.Root.StructTreeRoot = pdf.make_indirect(pikepdf.Dictionary(Type=pikepdf.Name.StructTreeRoot,
+                                                                   K=pikepdf.Array([outer, other])))
+    pdf.save(tmp_path / "ref.pdf")
+    assert reference(tmp_path / "ref.pdf")["headings"] == 2
+
+
+def test_moved_outlined_word_and_faint_fill(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, name: str):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pdf.pages[0].Resources = pikepdf.Dictionary(ExtGState=pikepdf.Dictionary(
+            Faint=pikepdf.Dictionary(Type=pikepdf.Name.ExtGState, ca=0.05)))
+        pdf.pages[0].Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    letters = [(100, 18), (125, 14), (145, 18)]
+    def tri(x, w, y):
+        return f"{x} {y} m {x + w} {y} l {x + w / 2} {y + 20} l h"
+
+    page(" ".join(f"0 0.5 0 RG 1 w {tri(x, w, 700)} S" for x, w in letters), "ref.pdf")
+    page("0 0.5 0 RG 1 w " + " ".join(tri(x, w, 708) for x, w in letters) + " S"
+         " q /Faint gs 1 0 0 rg 100 708 63 20 re f Q", "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["lost"] == [] and r["extra"] == []
