@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 27,
+  "metrics_version": 28,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T02:57:42+00:00",
   "finished": "2026-12-10T03:04:41+00:00",
-  "rescored": "2026-12-10T08:36:24+00:00"
+  "rescored": "2026-12-10T09:01:36+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -1486,7 +1486,7 @@
     "drawings_out": 7,
     "lost": [],
     "changed": [
-     "p1 vector #ffffff 44\u00d744 at (303, 521) rasterized"
+     "p1 vector #363636 44\u00d744 at (303, 521) rasterized"
     ],
     "extra": []
    },
@@ -5333,11 +5333,11 @@
     "drawings_ref": 22,
     "drawings_out": 16,
     "lost": [
-     "p2 vector #ffffff 595\u00d7842 at (0, 0)",
+     "p2 vector #f4ebdd 595\u00d7842 at (0, 0)",
      "p3 vector #bfbfbf 595\u00d7842 at (0, 0)",
      "p3 vector #bfbfbf 595\u00d7842 at (0, 0)",
+     "p3 vector #e4dbcd 595\u00d7842 at (0, 0)",
      "p3 vector #f4ebdd 595\u00d7842 at (0, 0)",
-     "p3 vector #ffffff 595\u00d7842 at (0, 0)",
      "p1 vector #231f1a 199\u00d70 at (183, 137)"
     ],
     "changed": [
@@ -5345,11 +5345,11 @@
      "6 vectors p3 451\u00d7842 at (0, 0) rasterized as one picture",
      "p1 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
      "p1 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
+     "p1 vector #e3dacc 595\u00d7842 at (0, 0) rasterized",
      "p1 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized",
-     "p1 vector #ffffff 595\u00d7842 at (0, 0) rasterized",
      "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
      "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-     "p2 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized"
+     "p2 vector #e7decf 595\u00d7842 at (0, 0) rasterized"
     ],
     "extra": [
      "p2 vector #000000 422\u00d70 at (76, 508)",
