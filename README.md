@@ -212,3 +212,8 @@ When a push changes `bench/`, CI rescores its own run twice from the same PDFs, 
   a moved block, not a moved word.
 - LibreOffice is not Word. Treat a LibreOffice score as a regression guard and
   the Word score as the measure.
+- LibreOffice exports with `IsSkipEmptyPages` off, so the blank page an odd-
+  or even-page section break inserts is printed, as Word prints it. Its
+  `renderer_version` ends in "blank pages kept"; LibreOffice runs without it
+  (before 2026-12-10) lose those pages and are not compared with runs that
+  have it (bookly 29 pages of 38 before, 39 after).
