@@ -1,0 +1,36 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/tonguetoquill-usaf-memo/5.2.0/quill --today 2026-01-01 -o runs/ci/cases/tonguetoquill-usaf-memo/ref.pdf
+[exit 0]
+runs/ci/cases/tonguetoquill-usaf-memo/ref.pdf
+
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> usaf-template.typ:6:20
+  hint: make sure your images and equations have alt text
+[WARN] unknown font family: liberation mono (typst::compile)
+  --> @preview/tonguetoquill-usaf-memo:5.2.0/src/frontmatter.typ:105:28
+[WARN] unknown font family: copperplate cc (typst::compile)
+  --> @preview/tonguetoquill-usaf-memo:5.2.0/src/primitives.typ:52:33
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/tonguetoquill-usaf-memo/5.2.0/quill --today 2026-01-01 -o runs/ci/cases/tonguetoquill-usaf-memo/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-w2fh71ek --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/tonguetoquill-usaf-memo/lo runs/ci/cases/tonguetoquill-usaf-memo/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/tonguetoquill-usaf-memo/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/tonguetoquill-usaf-memo/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-w2fh71ek --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/tonguetoquill-usaf-memo/lo runs/ci/cases/tonguetoquill-usaf-memo/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/tonguetoquill-usaf-memo/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/tonguetoquill-usaf-memo/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-w2fh71ek --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/tonguetoquill-usaf-memo/lo runs/ci/cases/tonguetoquill-usaf-memo/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/tonguetoquill-usaf-memo/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/tonguetoquill-usaf-memo/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
