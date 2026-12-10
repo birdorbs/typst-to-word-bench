@@ -4,19 +4,86 @@
  "issues": [
   2660
  ],
- "status": "failed",
- "failed_at": "convert",
- "error": "charged-ieee: adopt failed: nal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)\n    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {\n  code: 'ERR_MODULE_NOT_FOUND',\n  url: 'file:///home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/quillmark/dist/adopt.js'\n}\n\nNode.js v22.23.5",
+ "warnings": {
+  "docx::rasterized": 1
+ },
+ "layout": {
+  "words_ref": 1275,
+  "words_out": 1274,
+  "words_matched": 1258,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 98.7,
+  "order": 97.06,
+  "recall": 98.67,
+  "precision": 98.74,
+  "strict": 26.12,
+  "placement": 99.66,
+  "spacing": 95.97,
+  "breaks": 93.35,
+  "drift_pt": {
+   "median": 34.9,
+   "p90": 48.1
+  },
+  "first_line_offset_pt": 4.3,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 4,
+   "list_items": 2,
+   "tables": 1,
+   "equations": 1,
+   "links": 10,
+   "footnotes": 0,
+   "figures": 1
+  },
+  "converted": {
+   "paragraphs": 46,
+   "headings": 4,
+   "tables": 2,
+   "equations": 1,
+   "links": 8,
+   "footnotes": 0,
+   "line_breaks": 9,
+   "pictures": 1,
+   "shapes": 0,
+   "text_boxes": 0,
+   "fields": {}
+  },
+  "structure": 76.0,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 0.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 80.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 19,
+  "gaps": 0.0,
+  "gap_pairs": 1014,
+  "ragged_before": 10,
+  "ragged_after": 14
+ },
+ "status": "ok",
  "scores": {
-  "content": 0.0,
-  "placement": 0.0,
-  "spacing": 0.0,
-  "breaks": 0.0,
-  "strict": 0.0,
-  "structure": 0.0,
-  "paint": 0.0,
-  "follow": null,
-  "gaps": null,
-  "page_ratio": null
+  "content": 98.7,
+  "placement": 99.66,
+  "spacing": 95.97,
+  "breaks": 93.35,
+  "strict": 26.12,
+  "structure": 76.0,
+  "paint": 100.0,
+  "follow": 100.0,
+  "gaps": 0.0,
+  "page_ratio": 1.0
  }
 }

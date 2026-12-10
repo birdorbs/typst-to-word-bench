@@ -1,15 +1,29 @@
-Traceback (most recent call last):
-  File "/home/runner/work/typst-to-word-bench/typst-to-word-bench/bench/run.py", line 71, in convert
-    quill = corpus.prepare(case, work, quillmark_repo)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/typst-to-word-bench/typst-to-word-bench/bench/corpus.py", line 109, in prepare
-    raise RuntimeError(f"{case.id}: adopt failed: {proc.stderr.strip()[-400:]}")
-RuntimeError: right-column-dates: adopt failed: nal/modules/esm/loader:747:20)
-    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)
-    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)
-    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {
-  code: 'ERR_MODULE_NOT_FOUND',
-  url: 'file:///home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/quillmark/dist/adopt.js'
-}
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/right-column-dates/fixture/quill --today 2026-01-01 -o runs/ci/cases/right-column-dates/ref.pdf
+[exit 0]
+runs/ci/cases/right-column-dates/ref.pdf
 
-Node.js v22.23.5
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/right-column-dates/fixture/quill --today 2026-01-01 -o runs/ci/cases/right-column-dates/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-belwg3li --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/right-column-dates/lo runs/ci/cases/right-column-dates/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-belwg3li --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/right-column-dates/lo runs/ci/cases/right-column-dates/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-belwg3li --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/right-column-dates/lo runs/ci/cases/right-column-dates/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
