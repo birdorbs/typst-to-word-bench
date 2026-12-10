@@ -59,18 +59,17 @@
   }
  },
  "visual": {
-  "paint": 93.04,
+  "paint": 93.15,
   "painted_cells_ref": 715,
   "painted_cells_out": 716
  },
  "drawings": {
-  "shapes": 62.9,
-  "shapes_by_size": 86.97,
-  "shapes_by_count": 38.84,
+  "shapes": 65.86,
+  "shapes_by_size": 86.99,
+  "shapes_by_count": 44.72,
   "drawings_ref": 17,
   "drawings_out": 27,
   "lost": [
-   "p1 vector #ffffff 3\u00d747 at (482, 386)",
    "p1 vector #ffffff 159\u00d72 at (391, 522)",
    "p1 vector #ffffff 143\u00d72 at (391, 541)",
    "p2 vector #000000 287\u00d71 at (70, 224)",
@@ -87,7 +86,6 @@
   ],
   "extra": [
    "p1 vector #ffffff 16\u00d717 at (478, 148)",
-   "p1 vector #ffffff 6\u00d747 at (481, 386)",
    "p1 vector #ffffff 18\u00d712 at (478, 203)",
    "p1 vector #ffffff 11\u00d718 at (478, 163)",
    "p1 vector #ffffff 11\u00d718 at (478, 224)",
@@ -97,7 +95,8 @@
    "p1 vector #ffffff 11\u00d713 at (478, 250)",
    "p1 vector #ffffff 11\u00d710 at (478, 183)",
    "p1 vector #ffffff 11\u00d79 at (478, 330)",
-   "p1 vector #ffffff 11\u00d79 at (478, 365)"
+   "p1 vector #ffffff 11\u00d79 at (478, 365)",
+   "p1 vector #ffffff 11\u00d79 at (478, 312)"
   ]
  },
  "fonts": {
@@ -127,8 +126,8 @@
   "breaks": 93.77,
   "strict": 48.29,
   "structure": 100.0,
-  "paint": 93.04,
-  "shapes": 62.9,
+  "paint": 93.15,
+  "shapes": 65.86,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
