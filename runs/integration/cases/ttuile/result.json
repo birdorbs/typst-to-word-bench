@@ -19,7 +19,7 @@
   "precision": 99.44,
   "strict": 97.47,
   "placement": 98.99,
-  "spacing": 69.76,
+  "spacing": 70.04,
   "breaks": 99.57,
   "drift_pt": {
    "median": 8.3,
@@ -78,19 +78,19 @@
   "drawings_ref": 113,
   "drawings_out": 115,
   "lost": [
-   "p3 vector #000000 483\u00d71 at (56, 70)",
-   "p3 vector #000000 483\u00d71 at (56, 99)",
    "p2 vector #00a933 74\u00d71 at (401, 81)",
+   "p2 vector #3465a4 3\u00d71 at (401, 104)",
+   "p3 vector #000000 483\u00d71 at (56, 70)",
    "p3 vector #000000 1\u00d730 at (56, 70)",
    "p3 vector #000000 1\u00d730 at (539, 70)",
-   "p2 vector #3465a4 3\u00d71 at (401, 104)"
+   "p3 vector #000000 483\u00d71 at (56, 99)"
   ],
   "changed": [
-   "p2 vector #00a933 317\u00d71 at (76, 81) resized to 399\u00d71",
    "p1 vector #000000 145\u00d71 at (56, 748) resized to 121\u00d71",
-   "p3 vector #000000 30\u00d71 at (225, 315) resized to 52\u00d71",
+   "p2 vector #00a933 317\u00d71 at (76, 81) resized to 399\u00d71",
+   "p3 vector #000000 30\u00d71 at (318, 315) resized to 52\u00d71",
    "p3 vector #000000 30\u00d71 at (272, 315) resized to 52\u00d71",
-   "p3 vector #000000 30\u00d71 at (318, 315) resized to 52\u00d71"
+   "p3 vector #000000 30\u00d71 at (225, 315) resized to 52\u00d71"
   ],
   "extra": [
    "p1 vector #000000 482\u00d71 at (57, 71)",
@@ -134,7 +134,7 @@
  "scores": {
   "content": 99.44,
   "placement": 98.99,
-  "spacing": 69.76,
+  "spacing": 70.04,
   "breaks": 99.57,
   "strict": 97.47,
   "structure": 88.0,
