@@ -49,3 +49,49 @@ def test_normalize_folds_case_dashes_and_ligatures():
 def test_first_line_offset():
     s = score(doc(TEXT), doc(TEXT, dy=4.5))
     assert s["first_line_offset_pt"] == 4.5
+
+
+def test_merge_joins_rule_pieces():
+    from bench.metrics.drawings import Drawing, merge
+
+    parts = [Drawing(0, "vector", (0, 0, 0), x, 100, x + 50, 101) for x in (10, 60, 110)]
+    merged = merge(parts)
+    assert len(merged) == 1 and merged[0].x0 == 10 and merged[0].x1 == 160
+
+
+def test_shape_credit():
+    from bench.metrics.drawings import Drawing, credit
+
+    ref = Drawing(0, "vector", (230, 230, 230), 0, 0, 50, 10)
+    assert credit(ref, Drawing(0, "vector", (230, 230, 230), 5, 0, 54, 10)) == 1.0
+    assert credit(ref, Drawing(0, "picture", None, 0, 0, 50, 10)) == 0.5
+    assert credit(ref, Drawing(0, "vector", (0, 0, 0), 0, 0, 50, 10)) == 0.0
+    assert 0.5 < credit(ref, Drawing(0, "vector", (230, 230, 230), 0, 0, 40, 8)) < 0.7
+
+
+def test_underscore_run_is_a_rule(tmp_path):
+    import shutil
+    import subprocess
+
+    import pytest
+
+    from bench.metrics.drawings import read
+
+    if not shutil.which("soffice"):
+        pytest.skip("needs LibreOffice")
+    (tmp_path / "u.txt").write_text("Name: ____________________ end\n")
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(tmp_path), str(tmp_path / "u.txt")],
+                   check=True, capture_output=True, timeout=120)
+    rules = read(tmp_path / "u.pdf")
+    assert len(rules) == 1 and rules[0].w > 100 and rules[0].h < 2
+
+
+def test_compare_leaves_out_infra_failures():
+    from bench import compare
+
+    ok = {"split": "t", "status": "ok", "scores": {"content": 100.0}}
+    base = {"meta": {}, "cases": {"a": ok, "b": ok}}
+    new = {"meta": {}, "cases": {"a": {"split": "t", "status": "failed", "failed_at": "infra", "error": "npm",
+                                       "scores": {"content": 0.0}}, "b": ok}}
+    r = compare.compare(base, new)
+    assert r["regressions"] == [] and list(r["infra"]) == ["a"] and r["summary_new"]["cases"] == 1
