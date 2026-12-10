@@ -1,8 +1,0 @@
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/qm-taro/fixture/quill --today 2026-01-01 -o runs/ci/cases/qm-taro/ref.pdf
-[exit 0]
-runs/ci/cases/qm-taro/ref.pdf
-
-
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/qm-taro/fixture/quill --today 2026-01-01 -o runs/ci/cases/qm-taro/out.docx --json
-[exit 0]
-

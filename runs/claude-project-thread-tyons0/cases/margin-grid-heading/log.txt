@@ -1,8 +1,0 @@
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/margin-grid-heading/fixture/quill --today 2026-01-01 -o runs/ci/cases/margin-grid-heading/ref.pdf
-[exit 0]
-runs/ci/cases/margin-grid-heading/ref.pdf
-
-
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/margin-grid-heading/fixture/quill --today 2026-01-01 -o runs/ci/cases/margin-grid-heading/out.docx --json
-[exit 0]
-
