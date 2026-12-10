@@ -1,7 +1,7 @@
 # Worst templates
 
 Ranked by the lowest layer under Word 16.115.3 (16.115.26112915) (metrics v10, Quillmark ae26c90), then mean, over 53 cases. Layers below 80 are listed.
-The last column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metrics v12).
+The last column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metrics v13).
 
 | # | Template | Weak layers | Likely cause | Issues | Quillmark warnings | libreoffice weak layers |
 |---|---|---|---|---|---|---|
