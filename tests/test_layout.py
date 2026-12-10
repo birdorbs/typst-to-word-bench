@@ -108,3 +108,12 @@ def test_frame_edges_match_border_lines():
     ])
     assert len(borders) == 4
     assert all(max(credit(e, b) for b in borders) == 1.0 for e in frame)
+
+
+def test_underline_pieces_join_but_frames_do_not():
+    from bench.metrics.drawings import Drawing, merge
+
+    words = [Drawing(0, "vector", (0, 169, 51), x, 80, x + 50, 81) for x in (75, 129, 183)]
+    assert len(merge(words)) == 1
+    edges = [Drawing(0, "vector", (0, 0, 0), x, 80, x + 47, 81, True) for x in (60, 113)]
+    assert len(merge(edges)) == 2
