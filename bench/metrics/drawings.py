@@ -127,8 +127,11 @@ def read(pdf: Path) -> list[Drawing]:
                         fill = _on_paper(r.value, g.value, b.value, a.value * alpha)
                     if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
                         stroke_colour = _on_paper(r.value, g.value, b.value, a.value * alpha)
-                    box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom)
-                    if fill == (255, 255, 255) and min(box.w, box.h) >= PATTERN_MIN_PT and _is_rect(obj):
+                    tile = _pattern_colour(doc, obj) if fillmode.value else None
+                    if tile:
+                        fill = _on_paper(*tile[:3], tile[3] * alpha)
+                    box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom, graded=bool(tile))
+                    if not tile and fill == (255, 255, 255) and min(box.w, box.h) >= PATTERN_MIN_PT and _is_rect(obj):
                         seen = shown.colour(box)
                         if any(abs(x - y) > COLOUR_TOLERANCE for x, y in zip(seen, fill)):
                             box.colour, box.graded = seen, True
@@ -149,6 +152,30 @@ def read(pdf: Path) -> list[Drawing]:
     return out
 
 
+def _pattern_colour(doc, obj) -> tuple[int, int, int, float] | None:
+    """The mean colour of a tiling pattern's tile, when the path is filled
+    with one: pdfium reports such a fill as a flat grey."""
+    import numpy as np
+
+    bitmap = raw.FPDFPageObj_GetRenderedFillPattern(doc.raw, obj.raw)
+    if not bitmap:
+        return None
+    try:
+        w, h = raw.FPDFBitmap_GetWidth(bitmap), raw.FPDFBitmap_GetHeight(bitmap)
+        stride = raw.FPDFBitmap_GetStride(bitmap)
+        if w <= 0 or h <= 0 or raw.FPDFBitmap_GetFormat(bitmap) != raw.FPDFBitmap_BGRA:
+            return None
+        buf = ctypes.string_at(raw.FPDFBitmap_GetBuffer(bitmap), stride * h)
+        px = np.frombuffer(buf, dtype=np.uint8).reshape(h, stride)[:, : w * 4].reshape(-1, 4).astype(float)
+    finally:
+        raw.FPDFBitmap_Destroy(bitmap)
+    a = px[:, 3] / 255
+    if not a.any():
+        return None
+    b, g, r = ((px[:, c] * a).sum() / a.sum() for c in range(3))
+    return round(r), round(g), round(b), 255 * float(a.mean())
+
+
 def _is_rect(obj) -> bool:
     """A path of axis-aligned straight sides only."""
     n = raw.FPDFPath_CountSegments(obj.raw)
@@ -161,7 +188,7 @@ def _is_rect(obj) -> bool:
 
 class _Shown:
     """The page as printed, rendered once on first use, to read the colour a
-    gradient shows: pdfium reports a pattern fill as white and a shading
+    gradient shows: pdfium reports a shading pattern fill as white and a shading
     without a colour of its own."""
 
     def __init__(self, page):
@@ -597,7 +624,6 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     ref, out = merge(read(ref_pdf)), merge(read(out_pdf))
     used: set[int] = set()
     found = total = 0.0
-    lost: list[Drawing] = []
     changed: list[str] = []
     rasterized: set[int] = set()
     ref_ink, out_ink = _Ink(ref_pdf), _Ink(out_pdf)
@@ -617,15 +643,19 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
         found += ref[i].weight * RASTERIZED_CREDIT
         got_of[i] = RASTERIZED_CREDIT
     exact: dict[int, int] = {}
-    for i, d in sorted(enumerate(ref), key=lambda kv: -kv[1].weight):
-        if i in rasterized:
-            continue
-        near = [(abs(o.x0 - d.x0) + abs(o.y0 - d.y0), k) for k, o in enumerate(out)
-                if k not in used and k not in exact.values() and o.page == d.page and credit(d, o) >= 1
-                and abs(o.x0 - d.x0) + abs(o.y0 - d.y0) <= NEAR_PT]
-        if near:
-            exact[i] = min(near)[1]
-    for i, d in sorted(enumerate(ref), key=lambda kv: -kv[1].weight):
+    candidates = sorted(
+        (abs(o.x0 - d.x0) + abs(o.y0 - d.y0), i, k)
+        for i, d in enumerate(ref) if i not in rasterized
+        for k, o in enumerate(out)
+        if k not in used and o.page == d.page and abs(o.x0 - d.x0) + abs(o.y0 - d.y0) <= NEAR_PT and credit(d, o) >= 1
+    )
+    taken: set[int] = set()
+    for _, i, k in candidates:
+        if i not in exact and k not in taken:
+            exact[i] = k
+            taken.add(k)
+    near: list[tuple[float, int, int, float]] = []
+    for i, d in enumerate(ref):
         if i in rasterized:
             continue
         total += d.weight
@@ -634,26 +664,27 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
             found += d.weight
             got_of[i] = 1.0
             continue
-        best, key, got = None, None, 0.0
         for k, o in enumerate(out):
-            if k in used or k in exact.values():
+            if k in taken:
                 continue
             c = credit(d, o)
-            if c <= 0:
-                continue
-            e = -c + abs(o.page - d.page) + (abs(o.x0 - d.x0) + abs(o.y0 - d.y0)) / NEAR_PT
-            if key is None or e < key:
-                best, key, got = k, e, c
-        if best is None:
-            lost.append(i)
+            if c > 0:
+                near.append((-c + abs(o.page - d.page) + (abs(o.x0 - d.x0) + abs(o.y0 - d.y0)) / NEAR_PT, i, k, c))
+    near.sort(key=lambda t: (t[3] < 1, t[0], -ref[t[1]].weight))
+    paired: set[int] = set(exact)
+    for _, i, k, got in near:
+        if i in paired or k in used:
             continue
-        used.add(best)
+        paired.add(i)
+        used.add(k)
+        d = ref[i]
         found += d.weight * got
         got_of[i] = got
         if got < 1:
-            o = out[best]
+            o = out[k]
             how = "rasterized" if o.kind != d.kind else f"resized to {o.w:.0f}×{o.h:.0f}"
             changed.append(f"{_describe(d)} {how}")
+    lost = [i for i in range(len(ref)) if i not in rasterized and i not in paired]
     moved = _moved_rasters(ref, out, set(range(len(ref))) - set(lost), used)
     for k, group in moved:
         used.add(k)

@@ -21,6 +21,8 @@ GAP_TOLERANCE_EM = 0.5
 SPACING_TOLERANCE_PT = 2.0
 SPACING_TOLERANCE_SHARE = 0.15
 SPACING_MIN_PAIRS = 3
+TOP_GAPS = 3
+FIRST_LINE_MAX_PT = 10.0
 
 
 def _lcs(a: list[int], b: list[int]) -> list[tuple[int, int]]:
@@ -176,13 +178,17 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
     of the converted document too, the distance between them agrees within
     2 pt or 15%, with credit falling linearly to none at twice that, so one
     pair just over the line moves the score a little, not a whole pair.
-    The gap below a page's first converted line is left out, since
-    `first_line_offset_pt` already reports where that line sits. Fewer than
-    three such pairs score nothing."""
+    The first gaps of each converted page are judged together, as one span
+    whose miss is forgiven up to `first_line_offset_pt` (at most 10 pt): a
+    word processor sets the first line low and takes the deficit from
+    whichever gaps follow, which that offset already reports. Fewer than
+    three pairs score nothing."""
     index = dict(pairs)
     heads = _line_heads(ref)
     order = sorted(heads)
-    ok = total = 0
+    slack = min(abs(_first_line_offset(ref, out, pairs) or 0.0), FIRST_LINE_MAX_PT)
+    ok = total = 0.0
+    top: dict[int, list[float]] = {}
     for a, b in zip(order, order[1:]):
         la, lb = ref.lines[a], ref.lines[b]
         if la.page != lb.page or lb.index != la.index + 1:
@@ -194,14 +200,26 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
         if oa.page != ob.page:
             continue
         loa, lob = out.lines[oa.line], out.lines[ob.line]
-        if lob.index != loa.index + 1 or loa.index == 0:
+        if lob.index != loa.index + 1:
             continue
-        total += 1
         gap_r = ref.words[heads[b]].base - ref.words[heads[a]].base
         gap_o = ob.base - oa.base
-        tol = max(SPACING_TOLERANCE_PT, SPACING_TOLERANCE_SHARE * abs(gap_r))
-        ok += min(1.0, max(0.0, 2.0 - abs(gap_r - gap_o) / tol))
+        if loa.index < TOP_GAPS:
+            t = top.setdefault(oa.page, [0.0, 0.0, 0])
+            t[0], t[1], t[2] = t[0] + gap_r, t[1] + gap_o, t[2] + 1
+            continue
+        total += 1
+        ok += _gap_credit(gap_r, gap_o)
+    for gap_r, gap_o, n in top.values():
+        total += n
+        miss = max(0.0, abs(gap_o - gap_r) - slack)
+        ok += n * _gap_credit(gap_r, gap_r + miss)
     return None if total < SPACING_MIN_PAIRS else pct(ok, total)
+
+
+def _gap_credit(gap_r: float, gap_o: float) -> float:
+    tol = max(SPACING_TOLERANCE_PT, SPACING_TOLERANCE_SHARE * abs(gap_r))
+    return min(1.0, max(0.0, 2.0 - abs(gap_r - gap_o) / tol))
 
 
 def _breaks(ref: Doc, out: Doc, pairs) -> float | None:
