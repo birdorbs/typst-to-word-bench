@@ -1,0 +1,99 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/rubber-article/0.5.2/quill/main.typ",
+    "work/cases/rubber-article/0.5.2/quill/Quill.yaml",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/CHANGELOG.md",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/LICENSE",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/README.md",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/src/constructors.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/src/dependencies.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/src/lib.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/src/styles.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/src/utils.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/template/main.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/rubber-article-0.5.2/typst.toml",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/CHANGELOG.md",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/LICENSE",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/README.md",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/src/_pkgs.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/src/core.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/src/lib.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/src/selectors.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/src/util/assert.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/src/util/core.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/src/util.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/hydra-0.6.2/typst.toml",
+    "work/cases/rubber-article/0.5.2/quill/packages/pillar-0.3.3/LICENSE",
+    "work/cases/rubber-article/0.5.2/quill/packages/pillar-0.3.3/README.md",
+    "work/cases/rubber-article/0.5.2/quill/packages/pillar-0.3.3/src/impl.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/pillar-0.3.3/src/pillar.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/pillar-0.3.3/typst.toml",
+    "work/cases/rubber-article/0.5.2/quill/packages/oxifmt-1.0.0/LICENSE",
+    "work/cases/rubber-article/0.5.2/quill/packages/oxifmt-1.0.0/LICENSE-APACHE",
+    "work/cases/rubber-article/0.5.2/quill/packages/oxifmt-1.0.0/LICENSE-MIT",
+    "work/cases/rubber-article/0.5.2/quill/packages/oxifmt-1.0.0/README.md",
+    "work/cases/rubber-article/0.5.2/quill/packages/oxifmt-1.0.0/lib.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/oxifmt-1.0.0/oxifmt.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/oxifmt-1.0.0/typst.toml",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/LICENSE",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/README.md",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/align-column.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/assertations.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/formatting.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/impl.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/num.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/parsing.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/rounding.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/state.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/units.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/utility.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/zero.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/zi.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/src/ztable.typ",
+    "work/cases/rubber-article/0.5.2/quill/packages/zero-0.4.0/typst.toml",
+    "work/cases/rubber-article/0.5.2/quill/assets/fonts/NewCM10-Bold.ttf",
+    "work/cases/rubber-article/0.5.2/quill/assets/fonts/NewCM10-BoldItalic.ttf",
+    "work/cases/rubber-article/0.5.2/quill/assets/fonts/NewCM10-Italic.ttf",
+    "work/cases/rubber-article/0.5.2/quill/assets/fonts/NewCM10-Regular.ttf",
+    "work/cases/rubber-article/0.5.2/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/rubber-article/0.5.2/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/rubber-article/0.5.2/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/rubber-article/0.5.2/quill/assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render work/cases/rubber-article/0.5.2/quill -f docx",
+  "quill": {
+    "name": "rubber_article",
+    "version": "0.0.1",
+    "path": "work/cases/rubber-article/0.5.2/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/rubber-article:0.5.2",
+  "packages": [
+    {
+      "spec": "@preview/rubber-article:0.5.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/hydra:0.6.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/pillar:0.3.3",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/oxifmt:1.0.0",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "spec": "@preview/zero:0.4.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "New Computer Modern",
+    "NewComputerModern Math"
+  ]
+}
