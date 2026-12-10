@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 22,
+  "metrics_version": 24,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T02:57:42+00:00",
   "finished": "2026-12-10T03:04:41+00:00",
-  "rescored": "2026-12-10T06:43:32+00:00"
+  "rescored": "2026-12-10T08:15:16+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -902,9 +902,9 @@
     "drawings_out": 5,
     "lost": [],
     "changed": [
-     "p1 vector #f4a4a2 300\u00d7300 at (406, 681) rasterized",
+     "p1 vector #f6b6b5 300\u00d7300 at (406, 681) rasterized",
      "p1 vector #e94845 300\u00d7300 at (-88, -125) rasterized",
-     "p1 vector #f4a4a2 150\u00d7150 at (26, 71) rasterized",
+     "p1 vector #f6b6b5 150\u00d7150 at (26, 71) rasterized",
      "p2 vector #fdedec 62\u00d711 at (255, 182) resized to 57\u00d716"
     ],
     "extra": []
@@ -1666,7 +1666,7 @@
     "strict": 64.19,
     "structure": 67.26,
     "paint": 99.98,
-    "shapes": 54.62,
+    "shapes": 56.56,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1734,22 +1734,22 @@
     "painted_cells_out": 76
    },
    "drawings": {
-    "shapes": 54.62,
+    "shapes": 56.56,
     "drawings_ref": 131,
     "drawings_out": 64,
     "lost": [
-     "p9 vector #008002 60\u00d760 at (169, 79)",
-     "p9 vector #008002 60\u00d760 at (106, 132)",
-     "p9 vector #008002 60\u00d760 at (138, 105)",
-     "p9 vector #008002 51\u00d754 at (84, 159)",
-     "p9 vector #800080 45\u00d747 at (202, 132)",
-     "p9 vector #800080 40\u00d741 at (166, 174)",
-     "p9 vector #800080 32\u00d733 at (129, 219)",
-     "p9 vector #800080 31\u00d733 at (199, 153)",
-     "p9 vector #800080 31\u00d733 at (115, 226)",
-     "p9 vector #800080 31\u00d731 at (190, 168)",
-     "p9 vector #800080 29\u00d730 at (231, 135)",
-     "p9 vector #800080 29\u00d730 at (159, 197)"
+     "p9 vector #008002 48\u00d742 at (313, 169)",
+     "p9 vector #008002 44\u00d745 at (377, 112)",
+     "p9 vector #008002 42\u00d743 at (407, 87)",
+     "p9 vector #008002 42\u00d743 at (345, 140)",
+     "p9 vector #800080 37\u00d729 at (167, 185)",
+     "p9 vector #800080 37\u00d729 at (397, 185)",
+     "p9 vector #800080 29\u00d732 at (329, 239)",
+     "p9 vector #800080 27\u00d732 at (217, 141)",
+     "p9 vector #800080 27\u00d732 at (447, 141)",
+     "p9 vector #800080 28\u00d729 at (201, 156)",
+     "p9 vector #800080 28\u00d729 at (117, 229)",
+     "p9 vector #800080 28\u00d729 at (431, 156)"
     ],
     "changed": [
      "11 vectors p1 88\u00d788 at (115, 71) rasterized as one picture",
@@ -1762,7 +1762,7 @@
      "p8 vector #000000 159\u00d72 at (218, 454) resized to 96\u00d70",
      "p9 vector #000000 96\u00d71 at (249, 387) resized to 155\u00d72",
      "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d733",
-     "15 vectors rasterized as one picture, moved to p9 202\u00d7201 at (306, 245)"
+     "4 vectors rasterized as one picture, moved to p9 202\u00d7201 at (306, 245)"
     ],
     "extra": [
      "p7 vector #fff2f2 454\u00d781 at (71, 283)",
@@ -1891,8 +1891,8 @@
     "drawings_out": 3,
     "lost": [],
     "changed": [
-     "p1 vector #dcdcdc 116\u00d759 at (240, 270) rasterized",
      "p1 vector #cfe3f5 114\u00d758 at (240, 186) rasterized",
+     "p1 vector #dcdcdc 114\u00d758 at (240, 271) rasterized",
      "p1 vector #000000 69\u00d769 at (263, 91) rasterized"
     ],
     "extra": []
@@ -2011,9 +2011,9 @@
      "p1 picture 23\u00d7227 at (472, 148)",
      "p1 vector #ffffff 159\u00d74 at (391, 527)",
      "p1 vector #ffffff 143\u00d74 at (391, 546)",
-     "p2 vector #ffffff 86\u00d74 at (417, 260)",
+     "p2 vector #ffffff 85\u00d74 at (417, 260)",
      "p1 vector #ffffff 6\u00d747 at (481, 386)",
-     "p1 vector #ffffff 48\u00d74 at (438, 752)",
+     "p1 vector #ffffff 47\u00d74 at (438, 752)",
      "p1 vector #ffffff 44\u00d74 at (391, 752)",
      "p2 vector #ffffff 20\u00d74 at (391, 260)"
     ]
@@ -3294,7 +3294,7 @@
     ],
     "changed": [
      "19 vectors p1 177\u00d7842 at (0, 0) rasterized as one picture",
-     "p1 vector #d9b45c 1\u00d767 at (384, 555) rasterized",
+     "p1 vector #f4e8ce 1\u00d767 at (384, 555) rasterized",
      "p1 vector #d3d9e1 1\u00d761 at (326, 661) rasterized",
      "p1 vector #d3d9e1 1\u00d749 at (444, 661) rasterized"
     ],
