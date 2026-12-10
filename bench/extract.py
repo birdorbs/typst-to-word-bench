@@ -127,8 +127,9 @@ def _drop_line_numbers(doc: Doc) -> None:
     edit, so counting them would score the numbering, not the text. A margin
     number is a word of digits alone that starts or ends its line, outside the
     page's text column, in a column of at least five such numbers that runs
-    beside most of the page's lines (row numbers beside a few table rows are
-    content and stay)."""
+    beside most of the page's lines and counts up by a fixed step (row
+    numbers beside a few table rows, or a column of figures, are content
+    and stay)."""
     from collections import defaultdict
     by_page = defaultdict(list)
     for k, w in enumerate(doc.words):
@@ -154,7 +155,11 @@ def _drop_line_numbers(doc: Doc) -> None:
             merged[key].extend(col)
         text_lines = len({w.line for w in others})
         for col in merged.values():
-            if len(col) >= max(LINE_NUMBER_MIN, LINE_NUMBER_DENSITY * text_lines):
+            if len(col) < max(LINE_NUMBER_MIN, LINE_NUMBER_DENSITY * text_lines):
+                continue
+            values = [int(doc.words[k].token) for k in sorted(col, key=lambda k: doc.words[k].y0)]
+            steps = {b - a for a, b in zip(values, values[1:])}
+            if len(steps) == 1 and steps.pop() > 0:
                 drop.update(col)
     if not drop:
         return
