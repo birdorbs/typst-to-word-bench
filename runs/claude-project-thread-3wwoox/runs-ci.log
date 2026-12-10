@@ -1,7 +1,7 @@
 quick-minutes                    ok     content=100.0 placement=98.08 spacing=86.91 breaks=100.0 strict=83.25 structure=51.52 shapes=93.26 paint=99.38 follow=100.0 gaps=100.0
 fine-lncs                        ok     content=96.93 placement=99.44 spacing=97.37 breaks=95.19 strict=11.45 structure=98.46 shapes=99.83 paint=100.0 follow=100.0 gaps=100.0
 check-six                        ok     content=100.0 placement=97.93 spacing=52.59 breaks=100.0 strict=65.03 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
-pro-letter                       ok     content=100.0 placement=100.0 spacing=76.92 breaks=100.0 strict=100.0 structure=100.0 shapes=92.37 paint=100.0 follow=100.0 gaps=100.0
+pro-letter                       ok     content=100.0 placement=100.0 spacing=76.92 breaks=100.0 strict=100.0 structure=100.0 shapes=98.34 paint=100.0 follow=100.0 gaps=100.0
 sepia-memo                       ok     content=92.31 placement=99.28 spacing=60.79 breaks=96.78 strict=40.31 structure=87.5 shapes=50.0 paint=100.0 follow=- gaps=100.0
 fireside                         ok     content=92.87 placement=100.0 spacing=60.37 breaks=94.58 strict=25.32 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
 ledger-rail                      ok     content=73.09 placement=99.69 spacing=91.42 breaks=98.89 strict=34.79 structure=100.0 shapes=86.96 paint=85.95 follow=- gaps=100.0
@@ -85,7 +85,7 @@ report: runs/ci/report.html
 | page-anchored-shapes | 100 | 100 | 75 | 100 | 100 | – | 100 | 100 | 100 (+100) | 100 | 1 |
 | page-tint | 100 | 100 | 66.67 | 100 | 100 | 100 | 100 (+100) | 100 (+100) | – | 100 | 1 |
 | paragraphs-in-cell | 100 | 100 | 37.1 (-5.76) | 100 | 100 | – | 100 (+100) | 100 (+100) | – | 100 | 1 |
-| pro-letter | 100 | 100 (+0.53) | 76.92 (+2.58) | 100 (+1.6) | 100 (+19.37) | 100 | 92.37 (-0.06) | 100 | 100 (+90) | 100 | 1 |
+| pro-letter | 100 | 100 (+0.53) | 76.92 (+2.58) | 100 (+1.6) | 100 (+19.37) | 100 | 98.34 (+5.91) | 100 | 100 (+90) | 100 | 1 |
 | qm-sample-memo ‡ | 100 | 100 | 98.83 | 100 | 78.85 | 100 | 99.93 (+0.02) | 100 | 100 | 100 | 1 |
 | qm-status-report | 100 | 100 (+2.13) | 100 | 100 | 100 (+4.26) | 100 | 100 (+50) | 100 | – | 100 | 1 |
 | quick-minutes | 100 (+42.27) | 98.08 (-0.45) | 86.91 (+13.61) | 100 | 83.25 (+65.8) | 51.52 (+33.34) | 93.26 (+90.35) | 99.38 (+0.12) | 100 | 100 | 1 |

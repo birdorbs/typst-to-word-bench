@@ -60,11 +60,13 @@
  "drawings": {
   "shapes": 100.0,
   "drawings_ref": 3,
-  "drawings_out": 4,
+  "drawings_out": 6,
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 171\u00d70 at (72, 267)"
+   "p1 vector #000000 171\u00d70 at (72, 267)",
+   "p1 vector #000000 110\u00d70 at (123, 212)",
+   "p1 vector #000000 110\u00d70 at (112, 198)"
   ]
  },
  "fonts": {

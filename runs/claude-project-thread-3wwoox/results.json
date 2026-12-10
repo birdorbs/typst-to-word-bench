@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "ab2a0d18c8a0ebfb32ef792f3d5b0e8db8bcb4fc",
-  "started": "2026-12-10T08:31:30+00:00",
-  "finished": "2026-12-10T08:33:46+00:00"
+  "quillmark_commit": "d607b124a65a1cf1b88a8e78c554d0452a4b9f14",
+  "started": "2026-12-10T08:38:36+00:00",
+  "finished": "2026-12-10T08:40:38+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -2415,11 +2415,13 @@
    "drawings": {
     "shapes": 100.0,
     "drawings_ref": 3,
-    "drawings_out": 4,
+    "drawings_out": 6,
     "lost": [],
     "changed": [],
     "extra": [
-     "p1 vector #000000 171\u00d70 at (72, 267)"
+     "p1 vector #000000 171\u00d70 at (72, 267)",
+     "p1 vector #000000 110\u00d70 at (123, 212)",
+     "p1 vector #000000 110\u00d70 at (112, 198)"
     ]
    },
    "fonts": {
@@ -4096,18 +4098,22 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 92.37,
+    "shapes": 98.34,
     "drawings_ref": 11,
-    "drawings_out": 10,
-    "lost": [
-     "p2 vector #000000 22\u00d70 at (313, 79)"
-    ],
+    "drawings_out": 18,
+    "lost": [],
     "changed": [
-     "p1 vector #000000 80\u00d70 at (120, 685) resized to 141\u00d71",
-     "p1 vector #000000 47\u00d71 at (166, 582) resized to 36\u00d70",
-     "p2 vector #000000 36\u00d70 at (109, 79) resized to 22\u00d70"
+     "p1 vector #000000 47\u00d71 at (166, 582) resized to 76\u00d70"
     ],
-    "extra": []
+    "extra": [
+     "p2 vector #000000 173\u00d70 at (203, 135)",
+     "p2 vector #000000 166\u00d70 at (229, 240)",
+     "p1 vector #000000 141\u00d71 at (72, 587)",
+     "p2 vector #000000 101\u00d70 at (396, 101)",
+     "p2 vector #000000 62\u00d70 at (182, 101)",
+     "p2 vector #000000 33\u00d70 at (112, 101)",
+     "p2 vector #000000 18\u00d70 at (317, 101)"
+    ]
    },
    "fonts": {
     "ref": [
@@ -4137,7 +4143,7 @@
     "strict": 100.0,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 92.37,
+    "shapes": 98.34,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
