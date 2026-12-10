@@ -17,8 +17,8 @@
   "order": 97.67,
   "recall": 98.29,
   "precision": 98.57,
-  "strict": 46.0,
-  "placement": 97.52,
+  "strict": 48.29,
+  "placement": 98.14,
   "spacing": 55.77,
   "breaks": 93.75,
   "drift_pt": {
@@ -89,8 +89,8 @@
   ]
  },
  "editability": {
-  "follow": 66.67,
-  "drawings": 9,
+  "follow": 100.0,
+  "drawings": 2,
   "gaps": 100.0,
   "gap_pairs": 60,
   "ragged_before": 6,
@@ -99,14 +99,14 @@
  "status": "ok",
  "scores": {
   "content": 98.43,
-  "placement": 97.52,
+  "placement": 98.14,
   "spacing": 55.77,
   "breaks": 93.75,
-  "strict": 46.0,
+  "strict": 48.29,
   "structure": 100.0,
   "paint": 92.62,
   "shapes": 86.82,
-  "follow": 66.67,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

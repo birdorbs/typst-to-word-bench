@@ -72,8 +72,8 @@
   "extra": []
  },
  "editability": {
-  "follow": 90.0,
-  "drawings": 10,
+  "follow": 75.0,
+  "drawings": 4,
   "gaps": 100.0,
   "gap_pairs": 107,
   "ragged_before": 20,
@@ -89,7 +89,7 @@
   "structure": 94.44,
   "paint": 100.0,
   "shapes": 100.0,
-  "follow": 90.0,
+  "follow": 75.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

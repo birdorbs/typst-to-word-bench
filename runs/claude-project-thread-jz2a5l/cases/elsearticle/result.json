@@ -100,8 +100,8 @@
   ]
  },
  "editability": {
-  "follow": 96.55,
-  "drawings": 29,
+  "follow": 90.91,
+  "drawings": 11,
   "gaps": 100.0,
   "gap_pairs": 146,
   "ragged_before": 7,
@@ -117,7 +117,7 @@
   "structure": 64.28,
   "paint": 99.88,
   "shapes": 45.82,
-  "follow": 96.55,
+  "follow": 90.91,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

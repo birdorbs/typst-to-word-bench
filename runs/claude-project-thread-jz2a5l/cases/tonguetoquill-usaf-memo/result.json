@@ -17,7 +17,7 @@
   "recall": 98.67,
   "precision": 98.54,
   "strict": 77.62,
-  "placement": 99.25,
+  "placement": 99.38,
   "spacing": 98.44,
   "breaks": 98.7,
   "drift_pt": {
@@ -86,28 +86,28 @@
    "p4 vector #000000 2\u00d753 at (540, 71)",
    "p4 vector #000000 2\u00d751 at (228, 72)",
    "p4 vector #000000 2\u00d751 at (384, 72)",
-   "p4 picture 72\u00d71 at (511, 432)"
+   "p4 picture 72\u00d71 at (482, 432)"
   ]
  },
  "editability": {
-  "follow": 56.0,
-  "drawings": 25,
+  "follow": 88.89,
+  "drawings": 9,
   "gaps": 100.0,
-  "gap_pairs": 668,
-  "ragged_before": 25,
-  "ragged_after": 20
+  "gap_pairs": 667,
+  "ragged_before": 27,
+  "ragged_after": 22
  },
  "status": "ok",
  "scores": {
   "content": 98.6,
-  "placement": 99.25,
+  "placement": 99.38,
   "spacing": 98.44,
   "breaks": 98.7,
   "strict": 77.62,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 97.63,
-  "follow": 56.0,
+  "follow": 88.89,
   "gaps": 100.0,
   "page_ratio": 0.833
  }

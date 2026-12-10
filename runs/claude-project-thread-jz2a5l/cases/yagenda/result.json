@@ -17,12 +17,12 @@
   "order": 100.0,
   "recall": 98.38,
   "precision": 100.0,
-  "strict": 60.47,
-  "placement": 85.47,
-  "spacing": 63.27,
-  "breaks": 99.69,
+  "strict": 98.38,
+  "placement": 85.98,
+  "spacing": 63.0,
+  "breaks": 100.0,
   "drift_pt": {
-   "median": 3.0,
+   "median": 2.8,
    "p90": 13.9
   },
   "first_line_offset_pt": 3.8,
@@ -82,33 +82,33 @@
   "changed": [],
   "extra": [
    "p2 vector #000000 2\u00d7469 at (74, 56)",
-   "p2 vector #000000 2\u00d7469 at (227, 56)",
-   "p2 vector #000000 2\u00d7469 at (486, 56)",
+   "p2 vector #000000 2\u00d7469 at (218, 56)",
+   "p2 vector #000000 2\u00d7469 at (459, 56)",
    "p1 vector #000000 716\u00d71 at (70, 510)",
    "p1 vector #000000 2\u00d7401 at (74, 111)",
-   "p1 vector #000000 2\u00d7401 at (227, 111)",
-   "p1 vector #000000 2\u00d7401 at (486, 111)"
+   "p1 vector #000000 2\u00d7401 at (218, 111)",
+   "p1 vector #000000 2\u00d7401 at (459, 111)"
   ]
  },
  "editability": {
-  "follow": 89.39,
-  "drawings": 66,
+  "follow": 100.0,
+  "drawings": 36,
   "gaps": 100.0,
-  "gap_pairs": 368,
+  "gap_pairs": 360,
   "ragged_before": 18,
   "ragged_after": 18
  },
  "status": "ok",
  "scores": {
   "content": 99.18,
-  "placement": 85.47,
-  "spacing": 63.27,
-  "breaks": 99.69,
-  "strict": 60.47,
+  "placement": 85.98,
+  "spacing": 63.0,
+  "breaks": 100.0,
+  "strict": 98.38,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 89.25,
-  "follow": 89.39,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

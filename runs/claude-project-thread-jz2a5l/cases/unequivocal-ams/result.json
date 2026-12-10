@@ -16,7 +16,7 @@
   "recall": 96.07,
   "precision": 94.64,
   "strict": 61.78,
-  "placement": 97.49,
+  "placement": 97.99,
   "spacing": 91.84,
   "breaks": 96.39,
   "drift_pt": {
@@ -83,7 +83,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 20,
+  "drawings": 13,
   "gaps": 75.0,
   "gap_pairs": 206,
   "ragged_before": 5,
@@ -92,7 +92,7 @@
  "status": "ok",
  "scores": {
   "content": 95.35,
-  "placement": 97.49,
+  "placement": 97.99,
   "spacing": 91.84,
   "breaks": 96.39,
   "strict": 61.78,
