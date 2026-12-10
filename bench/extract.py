@@ -187,7 +187,9 @@ def _drop_line_numbers(doc: Doc) -> None:
 
 def _baselines(pdf: Path, doc: Doc) -> None:
     """Each word's baseline and font size, from pdfium's character origins:
-    the median over the characters whose boxes centre inside the word's. The
+    the median over the characters whose boxes centre inside the word's, on
+    the baseline nearest the foot of the word's box, since a tall box also
+    holds characters of the line above. The
     size is the font size scaled by the text matrix, since Word sets every
     font at size 1 and scales it there."""
     import ctypes
@@ -227,6 +229,9 @@ def _baselines(pdf: Path, doc: Doc) -> None:
                     hi = bisect.bisect_right(ys, w.y1 + 1)
                     hits = [c for c in chars[lo:hi] if w.x0 - 0.5 <= c[0] <= w.x1 + 0.5]
                     if hits:
+                        expected = w.y1 - 0.2 * (w.y1 - w.y0)
+                        near = min((c[2] for c in hits), key=lambda b: abs(b - expected))
+                        hits = [c for c in hits if abs(c[2] - near) <= 1.0]
                         bases = sorted(c[2] for c in hits)
                         sizes = sorted(c[3] for c in hits)
                         w.base = bases[len(bases) // 2]

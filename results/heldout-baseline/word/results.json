@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 37,
+  "metrics_version": 38,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T11:58:59+00:00",
   "finished": "2026-12-10T12:00:25+00:00",
-  "rescored": "2026-12-10T12:01:12+00:00",
+  "rescored": "2026-12-10T12:45:21+00:00",
   "restart_per_case": true,
   "session_contaminated": false
  },
@@ -661,7 +661,7 @@
     "strict": 7.18,
     "structure": 84.47,
     "paint": 98.37,
-    "shapes": 45.87,
+    "shapes": 45.04,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.033
@@ -731,9 +731,9 @@
     "painted_cells_out": 288
    },
    "drawings": {
-    "shapes": 45.87,
-    "shapes_by_size": 67.88,
-    "shapes_by_count": 23.86,
+    "shapes": 45.04,
+    "shapes_by_size": 67.57,
+    "shapes_by_count": 22.5,
     "drawings_ref": 176,
     "drawings_out": 65,
     "lost": [
@@ -751,14 +751,18 @@
      "p18 vector #000000 1\u00d7118 at (264, 116)"
     ],
     "changed": [
+     "p13 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
+     "p17 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
+     "p19 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
+     "p21 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
+     "p23 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
+     "p14 vector #000000 417\u00d70 at (105, 79) stroked 1 pt, not 0.5 pt",
+     "p18 vector #000000 417\u00d70 at (105, 79) stroked 1 pt, not 0.5 pt",
+     "p26 vector #000000 417\u00d70 at (105, 79) stroked 1 pt, not 0.5 pt",
+     "p16 vector #000000 417\u00d70 at (105, 79) stroked 1 pt, not 0.5 pt",
      "p17 vector #993333 3\u00d73 at (199, 350) rasterized",
      "p18 vector #000000 118\u00d7118 at (264, 116) rasterized",
-     "p10 vector #993333 3\u00d73 at (277, 271) rasterized",
-     "p16 vector #993333 3\u00d73 at (229, 612) rasterized",
-     "p25 vector #993333 3\u00d73 at (291, 379) rasterized",
-     "p30 vector #993333 3\u00d73 at (236, 425) rasterized",
-     "p30 vector #993333 3\u00d73 at (227, 373) rasterized",
-     "3 vectors rasterized as one picture, moved to p1 125\u00d736 at (74, 278)"
+     "p27 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt"
     ],
     "extra": [
      "p20 picture 203\u00d7152 at (105, 266)",
@@ -822,7 +826,7 @@
     "strict": 100.0,
     "structure": null,
     "paint": 99.88,
-    "shapes": 100.0,
+    "shapes": 96.66,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -882,13 +886,15 @@
     "painted_cells_out": 58
    },
    "drawings": {
-    "shapes": 100.0,
-    "shapes_by_size": 100.0,
-    "shapes_by_count": 100.0,
+    "shapes": 96.66,
+    "shapes_by_size": 99.98,
+    "shapes_by_count": 93.33,
     "drawings_ref": 3,
     "drawings_out": 3,
     "lost": [],
-    "changed": [],
+    "changed": [
+     "p2 vector #000000 497\u00d71 at (49, 49) stroked 2 pt, not 1 pt"
+    ],
     "extra": []
    },
    "fonts": {

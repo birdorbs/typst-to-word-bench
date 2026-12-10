@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 37,
+  "metrics_version": 38,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T11:49:51+00:00",
   "finished": "2026-12-10T11:58:58+00:00",
-  "rescored": "2026-12-10T12:01:05+00:00",
+  "rescored": "2026-12-10T12:45:14+00:00",
   "restart_per_case": true,
   "session_contaminated": false
  },
@@ -364,7 +364,7 @@
     "strict": 29.17,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 100.0,
+    "shapes": 80.0,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -427,13 +427,16 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 100.0,
-    "shapes_by_size": 100.0,
-    "shapes_by_count": 100.0,
+    "shapes": 80.0,
+    "shapes_by_size": 80.0,
+    "shapes_by_count": 80.0,
     "drawings_ref": 2,
     "drawings_out": 2,
     "lost": [],
-    "changed": [],
+    "changed": [
+     "p2 vector #000000 383\u00d70 at (127, 85) stroked 1 pt, not 0.5 pt",
+     "p3 vector #000000 383\u00d70 at (127, 85) stroked 1 pt, not 0.5 pt"
+    ],
     "extra": []
    },
    "fonts": {
@@ -713,7 +716,7 @@
     "strict": 20.82,
     "structure": 100.0,
     "paint": 99.52,
-    "shapes": 84.13,
+    "shapes": 71.56,
     "follow": 93.55,
     "gaps": 75.0,
     "page_ratio": 1.0
@@ -776,26 +779,27 @@
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 84.13,
-    "shapes_by_size": 86.72,
-    "shapes_by_count": 81.54,
+    "shapes": 71.56,
+    "shapes_by_size": 76.63,
+    "shapes_by_count": 66.49,
     "drawings_ref": 31,
     "drawings_out": 30,
     "lost": [
-     "p1 vector #ededee 48\u00d710 at (146, 796)"
+     "p1 vector #ededee 57\u00d710 at (40, 796)"
     ],
     "changed": [
+     "p1 vector #000000 439\u00d71 at (117, 152) stroked 1.8 pt, not 0.9 pt",
+     "p2 vector #000000 422\u00d71 at (134, 299) stroked 1.8 pt, not 0.9 pt",
+     "p1 vector #000000 338\u00d71 at (218, 400) stroked 1.8 pt, not 0.9 pt",
+     "p2 vector #000000 355\u00d71 at (201, 212) stroked 1.8 pt, not 0.9 pt",
+     "p2 vector #000000 472\u00d71 at (84, 383) stroked 1.8 pt, not 0.9 pt",
+     "p1 vector #ededee 37\u00d710 at (119, 501) with square corners",
      "p1 vector #ededee 64\u00d710 at (40, 303) rasterized",
-     "p2 vector #ededee 46\u00d710 at (40, 96) rasterized",
-     "p2 vector #ededee 44\u00d710 at (124, 96) resized to 80\u00d711",
-     "p1 vector #ededee 39\u00d710 at (75, 501) rasterized",
-     "p2 vector #ededee 79\u00d716 at (212, 453) resized to 70\u00d713",
-     "p2 vector #ededee 77\u00d716 at (299, 453) resized to 68\u00d713",
-     "p2 vector #ededee 68\u00d716 at (137, 453) resized to 59\u00d713",
-     "p2 vector #ededee 66\u00d716 at (384, 453) resized to 57\u00d713",
-     "p2 vector #ededee 28\u00d710 at (91, 96) resized to 24\u00d711",
-     "p1 vector #ededee 57\u00d710 at (40, 796) rasterized",
-     "p1 vector #ededee 39\u00d710 at (101, 796) rasterized"
+     "p2 vector #ededee 43\u00d710 at (136, 183) with square corners",
+     "p1 vector #ededee 64\u00d710 at (109, 303) with square corners",
+     "p1 vector #ededee 30\u00d710 at (40, 501) rasterized",
+     "p1 vector #ededee 34\u00d710 at (178, 303) with square corners",
+     "p2 vector #ededee 46\u00d710 at (40, 96) rasterized"
     ],
     "extra": []
    },
@@ -969,7 +973,7 @@
     "strict": 100.0,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 100.0,
+    "shapes": 88.11,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1029,13 +1033,15 @@
     "painted_cells_out": 18
    },
    "drawings": {
-    "shapes": 100.0,
-    "shapes_by_size": 100.0,
-    "shapes_by_count": 100.0,
+    "shapes": 88.11,
+    "shapes_by_size": 78.71,
+    "shapes_by_count": 97.5,
     "drawings_ref": 10,
     "drawings_out": 12,
     "lost": [],
-    "changed": [],
+    "changed": [
+     "p1 vector #ebebeb 235\u00d766 at (57, 57) with square corners"
+    ],
     "extra": [
      "p1 vector #ebebeb 240\u00d70 at (56, 63)",
      "p1 vector #ebebeb 240\u00d70 at (56, 135)"
@@ -1559,7 +1565,7 @@
     "strict": 56.51,
     "structure": 82.61,
     "paint": 99.97,
-    "shapes": 83.02,
+    "shapes": 70.46,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1628,18 +1634,25 @@
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 83.02,
-    "shapes_by_size": 86.35,
-    "shapes_by_count": 79.69,
+    "shapes": 70.46,
+    "shapes_by_size": 68.88,
+    "shapes_by_count": 72.03,
     "drawings_ref": 32,
     "drawings_out": 24,
     "lost": [],
     "changed": [
      "5 vectors p1 115\u00d748 at (254, 65) rasterized as one picture",
      "2 vectors p5 113\u00d7113 at (255, 267) rasterized as one picture",
-     "p10 vector #000000 159\u00d71 at (113, 337) rasterized",
-     "p12 vector #000000 159\u00d71 at (113, 369) rasterized",
-     "4 vectors rasterized as one picture, moved to p6 397\u00d7148 at (113, 176)"
+     "p2 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p3 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p4 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p5 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p6 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p7 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p8 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p9 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p10 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt",
+     "p11 vector #000000 397\u00d70 at (113, 97) stroked 1 pt, not 0.5 pt"
     ],
     "extra": []
    },
@@ -1694,7 +1707,7 @@
     "strict": 64.19,
     "structure": 77.66,
     "paint": 99.98,
-    "shapes": 66.57,
+    "shapes": 56.5,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1763,9 +1776,9 @@
     "painted_cells_out": 76
    },
    "drawings": {
-    "shapes": 66.57,
-    "shapes_by_size": 82.94,
-    "shapes_by_count": 50.2,
+    "shapes": 56.5,
+    "shapes_by_size": 65.59,
+    "shapes_by_count": 47.41,
     "drawings_ref": 131,
     "drawings_out": 64,
     "lost": [
@@ -1783,16 +1796,18 @@
      "p1 vector #800080 16\u00d713 at (429, 144)"
     ],
     "changed": [
-     "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d733",
-     "4 vectors rasterized as one picture, moved to p9 201\u00d7201 at (82, 245)",
-     "4 vectors rasterized as one picture, moved to p9 202\u00d7201 at (306, 245)",
-     "4 vectors rasterized as one picture, moved to p1 88\u00d788 at (392, 71)",
-     "4 vectors rasterized as one picture, moved to p1 88\u00d788 at (115, 71)",
-     "4 vectors rasterized as one picture, moved to p7 454\u00d782 at (71, 283)",
-     "4 vectors rasterized as one picture, moved to p7 454\u00d768 at (71, 422)",
-     "4 vectors rasterized as one picture, moved to p7 454\u00d755 at (71, 588)",
-     "4 vectors rasterized as one picture, moved to p7 454\u00d726 at (71, 534)",
-     "4 vectors rasterized as one picture, moved to p7 454\u00d726 at (71, 686)"
+     "p3 vector #000000 228\u00d71 at (289, 197) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 328\u00d71 at (189, 182) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 349\u00d71 at (168, 269) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 306\u00d71 at (211, 218) stroked 2 pt, not 1 pt",
+     "p4 vector #000000 288\u00d71 at (229, 132) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 394\u00d71 at (122, 240) stroked 2 pt, not 1 pt",
+     "p5 vector #000000 275\u00d71 at (241, 132) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 378\u00d71 at (138, 291) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 345\u00d71 at (171, 153) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 369\u00d71 at (148, 132) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 223\u00d71 at (294, 168) stroked 2 pt, not 1 pt",
+     "p3 vector #000000 373\u00d71 at (144, 255) stroked 2 pt, not 1 pt"
     ],
     "extra": [
      "p8 picture 288\u00d759 at (71, 368)",
@@ -3042,7 +3057,7 @@
     "strict": 83.54,
     "structure": 100.0,
     "paint": 97.74,
-    "shapes": 64.33,
+    "shapes": 62.89,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -3103,13 +3118,14 @@
     "painted_cells_out": 242
    },
    "drawings": {
-    "shapes": 64.33,
-    "shapes_by_size": 50.08,
-    "shapes_by_count": 78.57,
+    "shapes": 62.89,
+    "shapes_by_size": 50.06,
+    "shapes_by_count": 75.71,
     "drawings_ref": 7,
     "drawings_out": 7,
     "lost": [],
     "changed": [
+     "p1 vector #d9b45c 121\u00d71 at (24, 156) stroked 1.2 pt, not 0.6 pt",
      "p1 vector #23385a 170\u00d7842 at (0, 0) rasterized",
      "p1 vector #d9b45c 6\u00d76 at (24, 178) rasterized",
      "p1 vector #b8892b 40\u00d740 at (24, 48) rasterized"
@@ -3261,7 +3277,7 @@
     "strict": 99.77,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 100.0,
+    "shapes": 99.06,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -3328,13 +3344,15 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 100.0,
-    "shapes_by_size": 100.0,
-    "shapes_by_count": 100.0,
+    "shapes": 99.06,
+    "shapes_by_size": 99.94,
+    "shapes_by_count": 98.18,
     "drawings_ref": 11,
     "drawings_out": 11,
     "lost": [],
-    "changed": [],
+    "changed": [
+     "p2 vector #dddddd 14\u00d71 at (549, 755) stroked 0.24 pt, not 1 pt"
+    ],
     "extra": []
    },
    "fonts": {
@@ -3600,7 +3618,7 @@
     "strict": 43.04,
     "structure": 100.0,
     "paint": 82.74,
-    "shapes": 51.85,
+    "shapes": 51.58,
     "follow": 85.71,
     "gaps": 100.0,
     "page_ratio": 2.0
@@ -3662,9 +3680,9 @@
     "painted_cells_out": 312
    },
    "drawings": {
-    "shapes": 51.85,
-    "shapes_by_size": 24.15,
-    "shapes_by_count": 79.56,
+    "shapes": 51.58,
+    "shapes_by_size": 24.11,
+    "shapes_by_count": 79.06,
     "drawings_ref": 50,
     "drawings_out": 87,
     "lost": [
@@ -3673,6 +3691,7 @@
      "p1 vector #f4f5f7 595\u00d7842 at (0, 0)"
     ],
     "changed": [
+     "p1 vector #15233b 72\u00d718 at (492, 31) with square corners",
      "p1 vector #162133 177\u00d7842 at (0, 0) rasterized",
      "p1 vector #b8892b 2\u00d755 at (206, 146) rasterized",
      "p1 vector #b8892b 38\u00d738 at (22, 30) resized to 47\u00d724",
@@ -3683,8 +3702,7 @@
      "p1 vector #d3d9e1 1\u00d761 at (326, 661) rasterized",
      "p1 vector #e3c785 5\u00d75 at (22, 342) rasterized",
      "p1 vector #e3c785 5\u00d75 at (22, 317) rasterized",
-     "p1 vector #f4e8ce 1\u00d767 at (384, 555) rasterized",
-     "p1 vector #d3d9e1 1\u00d749 at (444, 661) rasterized"
+     "p1 vector #f4e8ce 1\u00d767 at (384, 555) rasterized"
     ],
     "extra": [
      "p2 picture 177\u00d7842 at (0, 0)",
@@ -4027,7 +4045,7 @@
     "strict": 8.87,
     "structure": 95.83,
     "paint": 99.58,
-    "shapes": 100.0,
+    "shapes": 90.75,
     "follow": 25.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -4091,13 +4109,18 @@
     "painted_cells_out": 16
    },
    "drawings": {
-    "shapes": 100.0,
-    "shapes_by_size": 100.0,
-    "shapes_by_count": 100.0,
+    "shapes": 90.75,
+    "shapes_by_size": 97.49,
+    "shapes_by_count": 84.0,
     "drawings_ref": 5,
     "drawings_out": 5,
     "lost": [],
-    "changed": [],
+    "changed": [
+     "p2 vector #000000 451\u00d71 at (119, 38) stroked 2 pt, not 1 pt",
+     "p1 vector #000000 484\u00d71 at (86, 629) stroked 2 pt, not 1 pt",
+     "p1 vector #000000 466\u00d71 at (104, 158) stroked 2 pt, not 1 pt",
+     "p1 vector #000000 443\u00d71 at (127, 311) stroked 2 pt, not 1 pt"
+    ],
     "extra": []
    },
    "fonts": {
@@ -4572,7 +4595,7 @@
     "strict": 80.63,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 90.25,
+    "shapes": 74.72,
     "follow": 10.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -4635,16 +4658,24 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 90.25,
-    "shapes_by_size": 92.87,
-    "shapes_by_count": 87.64,
+    "shapes": 74.72,
+    "shapes_by_size": 76.66,
+    "shapes_by_count": 72.78,
     "drawings_ref": 11,
     "drawings_out": 10,
     "lost": [
      "p1 vector #000000 47\u00d71 at (166, 582)"
     ],
     "changed": [
-     "p1 vector #000000 84\u00d71 at (72, 582) resized to 132\u00d71"
+     "p1 vector #000000 216\u00d70 at (72, 511) stroked 1 pt, not 0.5 pt",
+     "p1 vector #000000 80\u00d70 at (120, 685) stroked 1 pt, not 0.5 pt",
+     "p1 vector #000000 80\u00d70 at (108, 616) resized to 132\u00d71",
+     "p2 vector #000000 170\u00d70 at (72, 392) stroked 1 pt, not 0.5 pt",
+     "p2 vector #000000 65\u00d70 at (179, 79) stroked 1 pt, not 0.5 pt",
+     "p2 vector #000000 22\u00d70 at (313, 79) stroked 1 pt, not 0.5 pt",
+     "p2 vector #000000 177\u00d70 at (200, 114) stroked 1 pt, not 0.5 pt",
+     "p2 vector #000000 105\u00d70 at (393, 79) stroked 1 pt, not 0.5 pt",
+     "p2 vector #000000 36\u00d70 at (109, 79) stroked 1 pt, not 0.5 pt"
     ],
     "extra": []
    },
@@ -5458,7 +5489,7 @@
     "strict": 32.32,
     "structure": null,
     "paint": 100.0,
-    "shapes": 87.15,
+    "shapes": 68.81,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -5516,13 +5547,18 @@
     "painted_cells_out": 76
    },
    "drawings": {
-    "shapes": 87.15,
-    "shapes_by_size": 98.44,
-    "shapes_by_count": 75.86,
+    "shapes": 68.81,
+    "shapes_by_size": 74.26,
+    "shapes_by_count": 63.36,
     "drawings_ref": 10,
     "drawings_out": 7,
     "lost": [],
     "changed": [
+     "p1 vector #fff6e6 467\u00d7103 at (64, 140) with square corners",
+     "p1 vector #1565c0 55\u00d71 at (224, 64) with square corners",
+     "p1 vector #1565c0 1\u00d713 at (224, 64) with square corners",
+     "p1 vector #1565c0 55\u00d71 at (224, 76) with square corners",
+     "p1 vector #1565c0 1\u00d713 at (279, 64) with square corners",
      "p1 vector #2e7d32 38\u00d713 at (97, 64) resized to 25\u00d714",
      "4 vectors rasterized as one picture, moved to p1 468\u00d7104 at (64, 232)"
     ],
@@ -6267,7 +6303,7 @@
     "strict": 77.62,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 89.88,
+    "shapes": 89.27,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 0.833
@@ -6332,9 +6368,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 89.88,
-    "shapes_by_size": 97.27,
-    "shapes_by_count": 82.5,
+    "shapes": 89.27,
+    "shapes_by_size": 97.08,
+    "shapes_by_count": 81.45,
     "drawings_ref": 19,
     "drawings_out": 25,
     "lost": [
@@ -6342,6 +6378,7 @@
      "p6 vector #000000 42\u00d71 at (72, 164)"
     ],
     "changed": [
+     "p1 vector #0563c1 91\u00d71 at (302, 428) stroked 1.2 pt, not 0.6 pt",
      "p5 vector #000000 72\u00d70 at (468, 112) rasterized",
      "p4 vector #000000 1\u00d7170 at (72, 71) resized to 1\u00d7136",
      "p4 vector #000000 1\u00d7170 at (540, 71) resized to 1\u00d7136",
@@ -6398,7 +6435,7 @@
     "strict": 56.96,
     "structure": null,
     "paint": 100.0,
-    "shapes": 78.25,
+    "shapes": 64.13,
     "follow": 66.67,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -6456,13 +6493,15 @@
     "painted_cells_out": 9
    },
    "drawings": {
-    "shapes": 78.25,
-    "shapes_by_size": 96.5,
-    "shapes_by_count": 60.0,
+    "shapes": 64.13,
+    "shapes_by_size": 73.25,
+    "shapes_by_count": 55.0,
     "drawings_ref": 10,
     "drawings_out": 4,
     "lost": [],
     "changed": [
+     "p1 vector #ffd9d7 216\u00d738 at (189, 213) with square corners",
+     "p1 vector #ffd9d7 164\u00d723 at (216, 128) with square corners",
      "4 vectors rasterized as one picture, moved to p1 217\u00d739 at (89, 261)",
      "4 vectors rasterized as one picture, moved to p1 165\u00d724 at (141, 140)"
     ],
