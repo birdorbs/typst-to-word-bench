@@ -4,7 +4,7 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 
 | Layer | Cases moved | Mean change |
 |---|---|---|
-| spacing | 36 | +22.44 |
+| spacing | 36 | +22.49 |
 | strict | 7 | +0.05 |
 | shapes | 1 | +0.06 |
 | follow | 1 | +0.88 |
@@ -25,9 +25,9 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 | basic-report | spacing | 59.76 | 100.00 |
 | page-tint | spacing | 60.00 | 100.00 |
 | graceful-genetics | spacing | 60.61 | 100.00 |
+| article-two-column | spacing | 54.55 | 93.18 |
 | right-column-dates | spacing | 58.41 | 96.75 |
 | modern-cv | spacing | 58.47 | 95.04 |
-| article-two-column | spacing | 57.14 | 92.86 |
 | appreciated-letter | spacing | 64.71 | 100.00 |
 | sepia-memo | spacing | 61.15 | 95.31 |
 | paragraphs-in-cell | spacing | 66.67 | 100.00 |
