@@ -14,7 +14,8 @@ def doc(lines, dy=0.0, page_h=792.0):
     return d
 
 
-TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]]
+TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"],
+        ["nu", "xi", "omicron"]]
 
 
 def test_identical_scores_full():
@@ -36,7 +37,8 @@ def test_drift_costs_strict_not_placement_or_spacing():
 
 
 def test_moved_block_is_found_out_of_order():
-    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]])
+    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"],
+               ["nu", "xi", "omicron"]])
     s = score(doc(TEXT), out)
     assert s["content"] == 100.0 and s["order"] < 100
 
@@ -338,6 +340,70 @@ def test_a_picture_stands_for_the_vectors_it_shows_only(tmp_path):
     page("q 177 0 0 842 0 0 cm /Im0 Do Q", image=True).save(tmp_path / "out.pdf")
     r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
     assert len(r["lost"]) == 5 and r["changed"] == ["p1 vector #15233b 177×842 at (0, 0) rasterized"]
+
+
+def test_rules_pair_with_their_own_length_before_a_resize(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, name: str):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pdf.pages[0].Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    page("0 g 221 742 171 1 re f 221 658 122 1 re f", "ref.pdf")
+    page("0 g 221 742 122 1 re f 221 600 171 1 re f", "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["changed"] == [] and r["lost"] == []
+
+
+def test_tiling_pattern_fill_takes_its_tile_colour_and_grain_is_left_out(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, name: str, pattern: bool = False, speck: float = 8):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pg = pdf.pages[0]
+        if pattern:
+            tile = pdf.make_stream(f"0.8 0.7 0.5 rg 0 0 {speck} {speck} re f".encode())
+            for k, v in dict(Type=pikepdf.Name.Pattern, PatternType=1, PaintType=1, TilingType=1,
+                             BBox=[0, 0, 8, 8], XStep=8, YStep=8, Resources=pikepdf.Dictionary()).items():
+                tile[f"/{k}"] = v
+            pg.Resources = pikepdf.Dictionary(Pattern=pikepdf.Dictionary(P0=tile))
+        pg.Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    page("0.8 0.7 0.5 rg 0 0 595 842 re f", "ref.pdf")
+    page("/Pattern cs /P0 scn 0 0 595 842 re f", "out.pdf", pattern=True)
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["lost"] == [] and r["extra"] == []
+    page("", "ref.pdf")
+    page("/Pattern cs /P0 scn 0 0 595 842 re f", "out.pdf", pattern=True, speck=0.5)
+    assert score(tmp_path / "ref.pdf", tmp_path / "out.pdf")["extra"] == []
+
+
+def test_border_segments_in_one_path_are_separate_rules(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+    from bench.metrics.editability import _objects
+
+    def page(ops: str, name: str):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pdf.pages[0].Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    rules = [(111.8, 252.0), (255.8, 396.0), (399.8, 540.0)]
+    page(" ".join(f"0 G 1 w {a} 100 m {b} 100 l S" for a, b in rules), "ref.pdf")
+    page("0 G 1 w " + " ".join(f"{a} 100 m {b} 100 l" for a, b in rules) + " S", "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["changed"] == [] and r["lost"] == [] and r["extra"] == []
+    assert [round(b[2] - b[0]) for _, _, b in _objects(tmp_path / "out.pdf")] == [141, 141, 141]
 
 
 def test_font_face_names():
