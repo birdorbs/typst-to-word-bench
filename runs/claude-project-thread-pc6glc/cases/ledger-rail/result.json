@@ -5,7 +5,6 @@
   2655
  ],
  "warnings": {
-  "docx::rasterized": 1,
   "typst::compile": 7
  },
  "layout": {
@@ -18,9 +17,9 @@
   "order": 75.75,
   "recall": 86.08,
   "precision": 63.5,
-  "strict": 35.05,
-  "placement": 100.0,
-  "spacing": 89.8,
+  "strict": 34.79,
+  "placement": 99.69,
+  "spacing": 91.42,
   "breaks": 98.89,
   "drift_pt": {
    "median": 36.8,
@@ -46,9 +45,9 @@
    "links": 0,
    "footnotes": 0,
    "line_breaks": 9,
-   "pictures": 1,
-   "shapes": 28,
-   "text_boxes": 4,
+   "pictures": 0,
+   "shapes": 29,
+   "text_boxes": 3,
    "fields": {
     "PAGE": 2
    }
@@ -59,28 +58,32 @@
   }
  },
  "visual": {
-  "paint": 85.71,
+  "paint": 85.95,
   "painted_cells_ref": 357,
   "painted_cells_out": 357
  },
  "drawings": {
-  "shapes": 86.99,
+  "shapes": 94.66,
+  "shapes_by_size": 97.02,
+  "shapes_by_count": 92.31,
   "drawings_ref": 50,
-  "drawings_out": 109,
+  "drawings_out": 102,
   "lost": [
    "p1 vector #15233b 357\u00d71 at (207, 652)"
   ],
   "changed": [
-   "19 vectors p1 177\u00d7842 at (0, 0) rasterized as one picture",
-   "p1 vector #e9edf2 357\u00d735 at (207, 338) resized to 235\u00d737",
-   "p1 vector #e9edf2 357\u00d735 at (207, 476) resized to 235\u00d737",
-   "p1 vector #e9edf2 357\u00d735 at (207, 269) resized to 235\u00d737",
-   "p1 vector #e9edf2 357\u00d735 at (207, 407) resized to 202\u00d737",
-   "p1 vector #15233b 357\u00d718 at (207, 216) resized to 235\u00d718"
+   "p1 vector #f2f4f7 357\u00d735 at (207, 338) resized to 235\u00d737",
+   "p1 vector #f2f4f7 357\u00d735 at (207, 476) resized to 235\u00d737",
+   "p1 vector #f2f4f7 357\u00d735 at (207, 269) resized to 235\u00d737",
+   "p1 vector #f2f4f7 357\u00d735 at (207, 407) resized to 202\u00d737",
+   "p1 vector #15233b 357\u00d718 at (207, 216) resized to 235\u00d718",
+   "p1 vector #b8892b 2\u00d755 at (206, 146) resized to 2\u00d766",
+   "p1 vector #e3c785 5\u00d75 at (22, 317) resized to 4\u00d74",
+   "p1 vector #e3c785 5\u00d75 at (22, 342) resized to 4\u00d74"
   ],
   "extra": [
    "p2 vector #f4f5f7 595\u00d7842 at (0, 0)",
-   "p2 picture 177\u00d7842 at (0, 0)",
+   "p2 vector #111d31 177\u00d7842 at (0, 0)",
    "p1 vector #e9edf2 269\u00d764 at (208, 167)",
    "p1 vector #15233b 180\u00d772 at (384, 606)",
    "p1 vector #15233b 177\u00d772 at (207, 606)",
@@ -93,6 +96,17 @@
    "p1 vector #e9edf2 121\u00d737 at (442, 449)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": null,
   "drawings": 0,
@@ -104,13 +118,13 @@
  "status": "ok",
  "scores": {
   "content": 73.09,
-  "placement": 100.0,
-  "spacing": 89.8,
+  "placement": 99.69,
+  "spacing": 91.42,
   "breaks": 98.89,
-  "strict": 35.05,
+  "strict": 34.79,
   "structure": 100.0,
-  "paint": 85.71,
-  "shapes": 86.99,
+  "paint": 85.95,
+  "shapes": 94.66,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 2.0

@@ -65,11 +65,29 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 13,
   "drawings_out": 13,
   "lost": [],
   "changed": [],
   "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "NewCM10",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "NewCM10",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": 75.0,

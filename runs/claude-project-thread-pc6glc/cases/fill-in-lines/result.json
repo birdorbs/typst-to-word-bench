@@ -5,9 +5,7 @@
   2677,
   2610
  ],
- "warnings": {
-  "docx::rasterized": 1
- },
+ "warnings": {},
  "layout": {
   "words_ref": 36,
   "words_out": 36,
@@ -20,13 +18,13 @@
   "precision": 100.0,
   "strict": 100.0,
   "placement": 100.0,
-  "spacing": 80.0,
+  "spacing": 74.63,
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.0,
-   "p90": 2.5
+   "p90": 4.3
   },
-  "first_line_offset_pt": 2.5,
+  "first_line_offset_pt": 4.3,
   "page_ratio": 1.0
  },
  "structure": {
@@ -46,7 +44,7 @@
    "links": 0,
    "footnotes": 0,
    "line_breaks": 1,
-   "pictures": 2,
+   "pictures": 0,
    "shapes": 0,
    "text_boxes": 0,
    "fields": {}
@@ -61,13 +59,28 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 3,
-  "drawings_out": 4,
+  "drawings_out": 6,
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 171\u00d71 at (72, 262)"
+   "p1 vector #000000 171\u00d70 at (72, 267)",
+   "p1 vector #000000 110\u00d70 at (123, 213)",
+   "p1 vector #000000 110\u00d70 at (112, 198)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
@@ -81,7 +94,7 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 80.0,
+  "spacing": 74.63,
   "breaks": 100.0,
   "strict": 100.0,
   "structure": null,

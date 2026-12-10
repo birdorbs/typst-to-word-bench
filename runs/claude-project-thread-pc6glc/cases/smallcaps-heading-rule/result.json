@@ -61,14 +61,27 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 2,
   "drawings_out": 4,
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 499\u00d72 at (57, 103)",
-   "p1 vector #000000 499\u00d72 at (57, 167)"
+   "p1 vector #000000 498\u00d71 at (57, 104)",
+   "p1 vector #000000 498\u00d71 at (57, 167)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,

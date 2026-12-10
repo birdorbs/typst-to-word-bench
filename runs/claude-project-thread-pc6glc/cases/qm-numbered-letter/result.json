@@ -57,11 +57,26 @@
  },
  "drawings": {
   "shapes": null,
+  "shapes_by_size": null,
+  "shapes_by_count": null,
   "drawings_ref": 0,
   "drawings_out": 0,
   "lost": [],
   "changed": [],
   "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "Roboto"
+  ],
+  "out": [
+   "LiberationSans"
+  ],
+  "substituted": [
+   "Roboto"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": null,

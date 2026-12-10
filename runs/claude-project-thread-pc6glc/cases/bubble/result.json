@@ -21,7 +21,7 @@
   "precision": 100.0,
   "strict": 91.74,
   "placement": 99.53,
-  "spacing": 64.71,
+  "spacing": 75.06,
   "breaks": 97.24,
   "drift_pt": {
    "median": 0.9,
@@ -70,19 +70,34 @@
   "painted_cells_out": 96
  },
  "drawings": {
-  "shapes": 48.76,
+  "shapes": 61.88,
+  "shapes_by_size": 48.76,
+  "shapes_by_count": 75.01,
   "drawings_ref": 5,
   "drawings_out": 5,
   "lost": [],
   "changed": [
-   "p1 vector #f4a4a2 300\u00d7300 at (406, 681) resized to 189\u00d7161",
+   "p1 vector #f6b6b5 300\u00d7300 at (406, 681) resized to 189\u00d7161",
    "p1 vector #e94845 300\u00d7300 at (-88, -125) resized to 212\u00d7175"
   ],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
-  "follow": 33.33,
-  "drawings": 3,
+  "follow": 100.0,
+  "drawings": 1,
   "gaps": 100.0,
   "gap_pairs": 48,
   "ragged_before": 6,
@@ -92,13 +107,13 @@
  "scores": {
   "content": 100.0,
   "placement": 99.53,
-  "spacing": 64.71,
+  "spacing": 75.06,
   "breaks": 97.24,
   "strict": 91.74,
   "structure": 83.33,
   "paint": 100.0,
-  "shapes": 48.76,
-  "follow": 33.33,
+  "shapes": 61.88,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }
