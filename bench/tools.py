@@ -16,10 +16,12 @@ contract (see `BatchCommand`); `cmd:<command>` with `{docx}`, `{pdf}` and
 from __future__ import annotations
 
 import os
+import re
 import shlex
 import shutil
 import subprocess
 import tempfile
+import zipfile
 from pathlib import Path
 
 TODAY = "2026-01-01"
@@ -96,7 +98,16 @@ def converter(spec: str, qmcli: Path | None):
 
 
 class LibreOffice:
+    """LibreOffice's PDF export drops the blank pages an odd- or even-page
+    section break inserts unless told not to; Word prints them. Told not to,
+    it also prints a blank page where a section restarts numbering at an odd
+    number on an even page, which Word does not, so blank pages are kept
+    only for a document with an odd- or even-page section break."""
+
     name = "libreoffice"
+    FILTER = "pdf:writer_pdf_Export"
+    KEEP_BLANKS = 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}'
+    PARITY_BREAK = re.compile(rb'<w:type w:val="(odd|even)Page"')
 
     def __init__(self):
         self.binary = shutil.which("soffice") or shutil.which("libreoffice")
@@ -105,7 +116,8 @@ class LibreOffice:
         self.profile = Path(tempfile.mkdtemp(prefix="bench-lo-"))
 
     def version(self) -> str:
-        return subprocess.run([self.binary, "--version"], capture_output=True, text=True).stdout.strip()
+        out = subprocess.run([self.binary, "--version"], capture_output=True, text=True).stdout.strip()
+        return f"{out}, blank pages kept after odd/even-page breaks"
 
     def render(self, case_id: str, docx: Path, pdf: Path, log: Path, fonts: Path | None) -> None:
         outdir = pdf.parent / "lo"
@@ -119,7 +131,7 @@ class LibreOffice:
                 "--headless",
                 f"-env:UserInstallation=file://{self.profile}",
                 "--convert-to",
-                "pdf:writer_pdf_Export",
+                self.KEEP_BLANKS if self._parity_breaks(docx) else self.FILTER,
                 "--outdir",
                 str(outdir),
                 str(docx),
@@ -131,6 +143,13 @@ class LibreOffice:
         if not produced.exists() or produced.stat().st_size == 0:
             raise ToolError("LibreOffice did not convert the Word file")
         produced.replace(pdf)
+
+    def _parity_breaks(self, docx: Path) -> bool:
+        try:
+            with zipfile.ZipFile(docx) as z:
+                return bool(self.PARITY_BREAK.search(z.read("word/document.xml")))
+        except (zipfile.BadZipFile, KeyError):
+            return False
 
 
 class CommandRenderer:
