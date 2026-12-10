@@ -44,7 +44,7 @@
    "headings": 8,
    "tables": 26,
    "equations": 0,
-   "links": 0,
+   "links": 8,
    "footnotes": 0,
    "line_breaks": 6,
    "pictures": 0,
@@ -56,10 +56,10 @@
     "SECTIONPAGES": 1
    }
   },
-  "structure": 18.18,
+  "structure": 51.52,
   "kinds": {
    "headings": 36.36,
-   "links": 0.0
+   "links": 66.67
   }
  },
  "visual": {
@@ -97,7 +97,7 @@
   "spacing": 77.05,
   "breaks": 100.0,
   "strict": 82.55,
-  "structure": 18.18,
+  "structure": 51.52,
   "paint": 99.35,
   "shapes": 100.0,
   "follow": 90.0,

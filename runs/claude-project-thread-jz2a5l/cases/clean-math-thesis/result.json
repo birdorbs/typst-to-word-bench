@@ -45,7 +45,7 @@
    "list_items": 7,
    "tables": 7,
    "equations": 18,
-   "links": 14,
+   "links": 26,
    "footnotes": 0,
    "line_breaks": 2,
    "pictures": 8,
@@ -56,13 +56,13 @@
     "PAGE": 3
    }
   },
-  "structure": 66.83,
+  "structure": 74.83,
   "kinds": {
    "headings": 40.0,
    "list_items": 87.5,
    "tables": 100.0,
    "equations": 60.0,
-   "links": 46.67
+   "links": 86.67
   }
  },
  "visual": {
@@ -126,7 +126,7 @@
   "spacing": 65.38,
   "breaks": 99.44,
   "strict": 83.48,
-  "structure": 66.83,
+  "structure": 74.83,
   "paint": 99.83,
   "shapes": 67.37,
   "follow": 100.0,

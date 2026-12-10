@@ -44,7 +44,7 @@
    "list_items": 28,
    "tables": 48,
    "equations": 0,
-   "links": 21,
+   "links": 12,
    "footnotes": 0,
    "line_breaks": 1,
    "pictures": 11,
@@ -52,11 +52,11 @@
    "text_boxes": 1,
    "fields": {}
   },
-  "structure": 96.77,
+  "structure": 90.11,
   "kinds": {
    "list_items": 90.32,
    "tables": 100.0,
-   "links": 100.0
+   "links": 80.0
   }
  },
  "visual": {
@@ -104,7 +104,7 @@
   "spacing": 63.83,
   "breaks": 99.47,
   "strict": 91.48,
-  "structure": 96.77,
+  "structure": 90.11,
   "paint": 99.76,
   "shapes": 85.65,
   "follow": 100.0,

@@ -39,7 +39,7 @@
    "headings": 7,
    "tables": 2,
    "equations": 2,
-   "links": 0,
+   "links": 2,
    "footnotes": 0,
    "line_breaks": 0,
    "pictures": 0,
@@ -50,12 +50,12 @@
     "PAGE": 2
    }
   },
-  "structure": 69.44,
+  "structure": 94.44,
   "kinds": {
    "headings": 77.78,
    "tables": 100.0,
    "equations": 100.0,
-   "links": 0.0
+   "links": 100.0
   }
  },
  "visual": {
@@ -86,7 +86,7 @@
   "spacing": 100.0,
   "breaks": 92.13,
   "strict": 65.58,
-  "structure": 69.44,
+  "structure": 94.44,
   "paint": 100.0,
   "shapes": 100.0,
   "follow": 90.0,
