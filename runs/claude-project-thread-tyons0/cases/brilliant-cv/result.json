@@ -20,7 +20,7 @@
   "precision": 99.34,
   "strict": 41.8,
   "placement": 97.67,
-  "spacing": 70.28,
+  "spacing": 69.65,
   "breaks": 99.13,
   "drift_pt": {
    "median": 32.0,
@@ -66,14 +66,12 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 80.73,
-  "shapes_by_size": 84.56,
-  "shapes_by_count": 76.89,
+  "shapes": 84.52,
+  "shapes_by_size": 86.42,
+  "shapes_by_count": 82.61,
   "drawings_ref": 31,
   "drawings_out": 31,
-  "lost": [
-   "p1 picture 16\u00d716 at (40, 568)"
-  ],
+  "lost": [],
   "changed": [
    "p2 vector #ededee 79\u00d716 at (212, 453) resized to 70\u00d711",
    "p2 vector #ededee 77\u00d716 at (299, 453) resized to 68\u00d711",
@@ -81,16 +79,13 @@
    "p2 vector #ededee 66\u00d716 at (384, 453) resized to 57\u00d711",
    "p1 vector #ededee 64\u00d710 at (40, 303) rasterized",
    "p1 vector #ededee 57\u00d710 at (40, 796) rasterized",
-   "p1 vector #ededee 48\u00d710 at (146, 796) resized to 34\u00d79",
+   "p1 vector #ededee 48\u00d710 at (146, 796) rasterized",
    "p2 vector #ededee 46\u00d710 at (40, 96) rasterized",
-   "p1 vector #ededee 39\u00d710 at (101, 796) resized to 32\u00d79",
-   "p1 vector #ededee 39\u00d710 at (75, 501) resized to 29\u00d79",
-   "p1 vector #ededee 37\u00d710 at (119, 501) rasterized",
-   "p2 vector #ededee 34\u00d710 at (40, 183) resized to 24\u00d79"
+   "p1 vector #ededee 39\u00d710 at (101, 796) resized to 24\u00d79",
+   "p2 vector #ededee 34\u00d710 at (40, 183) rasterized",
+   "p2 vector #ededee 28\u00d710 at (91, 96) resized to 44\u00d79"
   ],
-  "extra": [
-   "p2 picture 57\u00d710 at (40, 44)"
-  ]
+  "extra": []
  },
  "fonts": {
   "ref": [
@@ -117,12 +112,12 @@
  "scores": {
   "content": 99.34,
   "placement": 97.67,
-  "spacing": 70.28,
+  "spacing": 69.65,
   "breaks": 99.13,
   "strict": 41.8,
   "structure": 100.0,
   "paint": 99.52,
-  "shapes": 80.73,
+  "shapes": 84.52,
   "follow": 78.57,
   "gaps": 49.82,
   "page_ratio": 1.0

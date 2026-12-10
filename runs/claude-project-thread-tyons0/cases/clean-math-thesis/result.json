@@ -20,7 +20,7 @@
   "precision": 99.4,
   "strict": 63.79,
   "placement": 99.45,
-  "spacing": 62.7,
+  "spacing": 61.12,
   "breaks": 99.44,
   "drift_pt": {
    "median": 13.9,
@@ -72,9 +72,9 @@
   "painted_cells_out": 73
  },
  "drawings": {
-  "shapes": 60.0,
-  "shapes_by_size": 71.87,
-  "shapes_by_count": 48.12,
+  "shapes": 60.69,
+  "shapes_by_size": 71.97,
+  "shapes_by_count": 49.4,
   "drawings_ref": 131,
   "drawings_out": 82,
   "lost": [
@@ -93,17 +93,15 @@
   ],
   "changed": [
    "4 vectors p7 454\u00d782 at (71, 283) rasterized as one picture",
-   "p8 vector #000000 159\u00d72 at (218, 454) resized to 97\u00d71",
-   "p9 vector #000000 96\u00d71 at (249, 387) resized to 157\u00d72",
    "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d735",
-   "p7 vector #000000 12\u00d71 at (312, 420) resized to 7\u00d70",
-   "p7 vector #000000 9\u00d71 at (310, 340) resized to 7\u00d70",
-   "p8 vector #000000 8\u00d71 at (228, 386) resized to 10\u00d71",
    "4 vectors rasterized as one picture, moved to p9 202\u00d7201 at (82, 245)",
    "4 vectors rasterized as one picture, moved to p9 201\u00d7201 at (306, 245)",
    "4 vectors rasterized as one picture, moved to p1 88\u00d788 at (392, 71)",
    "4 vectors rasterized as one picture, moved to p1 88\u00d788 at (115, 71)",
-   "4 vectors rasterized as one picture, moved to p7 454\u00d768 at (71, 422)"
+   "4 vectors rasterized as one picture, moved to p7 454\u00d768 at (71, 422)",
+   "4 vectors rasterized as one picture, moved to p7 454\u00d754 at (71, 588)",
+   "4 vectors rasterized as one picture, moved to p7 454\u00d726 at (71, 534)",
+   "4 vectors rasterized as one picture, moved to p7 454\u00d726 at (71, 686)"
   ],
   "extra": [
    "p7 vector #fff2f2 454\u00d781 at (71, 283)",
@@ -152,12 +150,12 @@
  "scores": {
   "content": 97.06,
   "placement": 99.45,
-  "spacing": 62.7,
+  "spacing": 61.12,
   "breaks": 99.44,
   "strict": 63.79,
   "structure": 67.26,
   "paint": 100.0,
-  "shapes": 60.0,
+  "shapes": 60.69,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

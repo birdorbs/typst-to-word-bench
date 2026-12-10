@@ -19,7 +19,7 @@
   "precision": 96.17,
   "strict": 38.35,
   "placement": 95.16,
-  "spacing": 73.97,
+  "spacing": 74.29,
   "breaks": 99.84,
   "drift_pt": {
    "median": 40.3,
@@ -69,9 +69,9 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 86.44,
-  "shapes_by_size": 84.02,
-  "shapes_by_count": 88.87,
+  "shapes": 87.18,
+  "shapes_by_size": 84.46,
+  "shapes_by_count": 89.91,
   "drawings_ref": 68,
   "drawings_out": 76,
   "lost": [
@@ -83,12 +83,10 @@
    "p1 vector #aaaaaa 0\u00d7427 at (71, 112)"
   ],
   "changed": [
-   "p2 vector #f0f0f0 128\u00d71 at (70, 266) resized to 88\u00d71",
-   "p2 vector #f0f0f0 128\u00d71 at (70, 281) resized to 88\u00d71",
+   "p2 vector #f0f0f0 124\u00d71 at (70, 147) resized to 99\u00d71",
+   "p1 vector #f0f0f0 109\u00d71 at (70, 499) resized to 131\u00d71",
    "p2 vector #f0f0f0 99\u00d71 at (70, 474) resized to 131\u00d71",
-   "p2 vector #f0f0f0 99\u00d71 at (70, 489) resized to 131\u00d71",
-   "p2 vector #f0f0f0 99\u00d71 at (70, 503) resized to 131\u00d71",
-   "p2 vector #f0f0f0 87\u00d71 at (70, 177) resized to 109\u00d71"
+   "p2 vector #f0f0f0 99\u00d71 at (70, 489) resized to 131\u00d71"
   ],
   "extra": [
    "p1 vector #000000 716\u00d71 at (71, 528)",
@@ -128,12 +126,12 @@
  "scores": {
   "content": 96.17,
   "placement": 95.16,
-  "spacing": 73.97,
+  "spacing": 74.29,
   "breaks": 99.84,
   "strict": 38.35,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 86.44,
+  "shapes": 87.18,
   "follow": 92.11,
   "gaps": 100.0,
   "page_ratio": 1.333
