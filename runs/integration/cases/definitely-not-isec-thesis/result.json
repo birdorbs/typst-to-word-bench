@@ -11,21 +11,21 @@
   "words_out": 303,
   "words_matched": 302,
   "pages_ref": 18,
-  "pages_out": 19,
+  "pages_out": 18,
   "content": 99.67,
   "order": 100.0,
   "recall": 99.67,
   "precision": 99.67,
-  "strict": 38.28,
+  "strict": 41.25,
   "placement": 100.0,
   "spacing": 100.0,
   "breaks": 99.33,
   "drift_pt": {
    "median": 43.7,
-   "p90": 798.1
+   "p90": 43.7
   },
   "first_line_offset_pt": -43.7,
-  "page_ratio": 1.056
+  "page_ratio": 1.0
  },
  "structure": {
   "reference": {
@@ -105,12 +105,12 @@
   "placement": 100.0,
   "spacing": 100.0,
   "breaks": 99.33,
-  "strict": 38.28,
+  "strict": 41.25,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
-  "page_ratio": 1.056
+  "page_ratio": 1.0
  }
 }
