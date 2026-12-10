@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 22,
+  "metrics_version": 32,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
   "quillmark_commit": "7cac790252799c3bcc578619583558bd983bd92c",
-  "started": "2026-12-10T09:12:29+00:00",
-  "finished": "2026-12-10T09:14:41+00:00"
+  "started": "2026-12-10T09:38:32+00:00",
+  "finished": "2026-12-10T09:41:25+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -58,6 +58,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -70,6 +71,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -160,6 +163,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
      }
@@ -180,6 +184,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 9,
     "drawings_out": 10,
     "lost": [],
@@ -275,6 +281,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -289,6 +296,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 9,
     "drawings_out": 9,
     "lost": [],
@@ -380,6 +389,7 @@
      "pictures": 0,
      "shapes": 4,
      "text_boxes": 2,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 2
      }
@@ -396,6 +406,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 2,
     "drawings_out": 2,
     "lost": [],
@@ -484,6 +496,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -500,6 +513,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 12,
     "drawings_out": 17,
     "lost": [],
@@ -599,6 +614,7 @@
      "pictures": 0,
      "shapes": 516,
      "text_boxes": 515,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
      }
@@ -619,7 +635,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 98.61,
+    "shapes": 98.26,
+    "shapes_by_size": 98.61,
+    "shapes_by_count": 97.91,
     "drawings_ref": 15,
     "drawings_out": 17,
     "lost": [],
@@ -667,7 +685,7 @@
     "strict": 7.38,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 98.61,
+    "shapes": 98.26,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.692
@@ -725,6 +743,7 @@
      "pictures": 11,
      "shapes": 11,
      "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -740,7 +759,9 @@
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 89.14,
+    "shapes": 86.95,
+    "shapes_by_size": 89.14,
+    "shapes_by_count": 84.75,
     "drawings_ref": 31,
     "drawings_out": 31,
     "lost": [
@@ -778,7 +799,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 22,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "gap_pairs": 294,
     "ragged_before": 5,
     "ragged_after": 6
@@ -792,9 +813,9 @@
     "strict": 92.62,
     "structure": 100.0,
     "paint": 99.76,
-    "shapes": 89.14,
+    "shapes": 86.95,
     "follow": 100.0,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -852,6 +873,7 @@
      "pictures": 1,
      "shapes": 6,
      "text_boxes": 3,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1,
       "NUMPAGES": 1
@@ -870,12 +892,14 @@
     "painted_cells_out": 96
    },
    "drawings": {
-    "shapes": 48.76,
+    "shapes": 61.88,
+    "shapes_by_size": 48.76,
+    "shapes_by_count": 75.01,
     "drawings_ref": 5,
     "drawings_out": 5,
     "lost": [],
     "changed": [
-     "p1 vector #f4a4a2 300\u00d7300 at (406, 681) resized to 189\u00d7161",
+     "p1 vector #f6b6b5 300\u00d7300 at (406, 681) resized to 189\u00d7161",
      "p1 vector #e94845 300\u00d7300 at (-88, -125) resized to 212\u00d7175"
     ],
     "extra": []
@@ -910,7 +934,7 @@
     "strict": 91.74,
     "structure": 83.33,
     "paint": 100.0,
-    "shapes": 48.76,
+    "shapes": 61.88,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -964,6 +988,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -978,6 +1003,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 10,
     "drawings_out": 10,
     "lost": [],
@@ -1067,6 +1094,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 1
      }
@@ -1084,6 +1112,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -1173,6 +1203,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -1190,6 +1221,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 7,
     "drawings_out": 15,
     "lost": [],
@@ -1224,7 +1257,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 7,
-    "gaps": 0.0,
+    "gaps": 100.0,
     "gap_pairs": 94,
     "ragged_before": 10,
     "ragged_after": 14
@@ -1240,7 +1273,7 @@
     "paint": 100.0,
     "shapes": 100.0,
     "follow": 100.0,
-    "gaps": 0.0,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -1295,6 +1328,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -1307,6 +1341,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 18,
     "drawings_out": 48,
     "lost": [],
@@ -1409,6 +1445,7 @@
      "pictures": 2,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -1424,6 +1461,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 7,
     "drawings_out": 7,
     "lost": [],
@@ -1515,6 +1554,7 @@
      "pictures": 2,
      "shapes": 26,
      "text_boxes": 15,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 1,
       "PAGE": 8
@@ -1536,6 +1576,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 32,
     "drawings_out": 51,
     "lost": [],
@@ -1649,6 +1691,7 @@
      "pictures": 8,
      "shapes": 8,
      "text_boxes": 4,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 3,
       "PAGE": 3
@@ -1669,50 +1712,41 @@
     "painted_cells_out": 76
    },
    "drawings": {
-    "shapes": 83.28,
+    "shapes": 93.79,
+    "shapes_by_size": 97.72,
+    "shapes_by_count": 89.86,
     "drawings_ref": 131,
-    "drawings_out": 252,
+    "drawings_out": 264,
     "lost": [
-     "p7 vector #0000cc 456\u00d71 at (70, 376)",
-     "p7 vector #0000cc 456\u00d71 at (70, 444)",
-     "p7 vector #cc0000 456\u00d71 at (70, 282)",
-     "p7 vector #cc0000 456\u00d71 at (70, 364)",
-     "p7 vector #cc8400 456\u00d71 at (70, 582)",
-     "p7 vector #cc8400 456\u00d71 at (70, 609)",
      "p3 vector #000000 394\u00d71 at (122, 240)",
      "p3 vector #000000 378\u00d71 at (138, 291)",
      "p3 vector #000000 373\u00d71 at (144, 255)",
      "p3 vector #000000 369\u00d71 at (148, 132)",
      "p3 vector #000000 349\u00d71 at (168, 269)",
-     "p3 vector #000000 345\u00d71 at (171, 153)"
+     "p3 vector #000000 345\u00d71 at (171, 153)",
+     "p3 vector #000000 328\u00d71 at (189, 182)",
+     "p3 vector #000000 306\u00d71 at (211, 218)",
+     "p4 vector #000000 288\u00d71 at (229, 132)",
+     "p5 vector #000000 275\u00d71 at (241, 132)",
+     "p3 vector #000000 228\u00d71 at (289, 197)",
+     "p3 vector #000000 223\u00d71 at (294, 168)"
     ],
     "changed": [
-     "p9 vector #008002 60\u00d760 at (398, 79) resized to 37\u00d744",
-     "p9 vector #008002 60\u00d760 at (336, 132) resized to 40\u00d744",
-     "p9 vector #008002 60\u00d760 at (169, 79) resized to 37\u00d744",
-     "p9 vector #008002 60\u00d760 at (106, 132) resized to 40\u00d744",
-     "p9 vector #008002 60\u00d760 at (367, 105) resized to 44\u00d746",
-     "p9 vector #008002 60\u00d760 at (138, 105) resized to 44\u00d746",
-     "p9 vector #008002 51\u00d754 at (313, 159) resized to 49\u00d742",
-     "p9 vector #008002 51\u00d754 at (84, 159) resized to 49\u00d742",
-     "p9 vector #800080 45\u00d747 at (202, 132) resized to 28\u00d732",
-     "p9 vector #800080 45\u00d747 at (432, 132) resized to 28\u00d732",
-     "p9 vector #800080 40\u00d741 at (395, 174) resized to 38\u00d729",
-     "p9 vector #800080 40\u00d741 at (166, 174) resized to 38\u00d729"
+     "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d735"
     ],
     "extra": [
-     "p7 vector #cc8400 455\u00d7609 at (70, 1)",
-     "p7 vector #cc0000 455\u00d7559 at (70, 283)",
-     "p7 vector #0000cc 455\u00d7445 at (70, 1)",
-     "p7 vector #660066 455\u00d7384 at (70, 457)",
      "p7 vector #f2e6f2 454\u00d754 at (71, 516)",
-     "p9 vector #fd0202 133\u00d7120 at (85, 89)",
-     "p9 vector #fd0202 133\u00d7120 at (309, 89)",
-     "p1 vector #fd0202 58\u00d753 at (393, 79)",
-     "p1 vector #fd0202 58\u00d753 at (116, 79)",
-     "p9 vector #008002 36\u00d736 at (118, 144)",
-     "p9 vector #008002 36\u00d736 at (342, 144)",
-     "p9 vector #2ecc40 71\u00d718 at (275, 422)"
+     "p9 vector #fff2f2 133\u00d7120 at (85, 89)",
+     "p9 vector #fff2f2 133\u00d7120 at (309, 89)",
+     "p1 vector #fff2f2 58\u00d753 at (393, 79)",
+     "p1 vector #fff2f2 58\u00d753 at (116, 79)",
+     "p9 vector #2ecc40 71\u00d718 at (275, 422)",
+     "p9 vector #008002 35\u00d735 at (119, 144)",
+     "p9 vector #008002 35\u00d735 at (343, 144)",
+     "p9 vector #008002 34\u00d735 at (405, 91)",
+     "p9 vector #008002 34\u00d735 at (181, 91)",
+     "p7 vector #660066 455\u00d71 at (70, 516)",
+     "p7 vector #660066 455\u00d71 at (70, 570)"
     ]
    },
    "fonts": {
@@ -1752,7 +1786,7 @@
     "strict": 83.48,
     "structure": 77.93,
     "paint": 100.0,
-    "shapes": 83.28,
+    "shapes": 93.79,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1806,6 +1840,7 @@
      "pictures": 0,
      "shapes": 3,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -1818,13 +1853,15 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 3,
     "drawings_out": 5,
     "lost": [],
     "changed": [],
     "extra": [
-     "p1 vector #000000 116\u00d759 at (240, 270)",
-     "p1 vector #000000 114\u00d758 at (240, 186)"
+     "p1 vector #000000 114\u00d758 at (240, 186)",
+     "p1 vector #000000 114\u00d758 at (240, 271)"
     ]
    },
    "fonts": {
@@ -1912,6 +1949,7 @@
      "pictures": 2,
      "shapes": 10,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -1926,7 +1964,9 @@
     "painted_cells_out": 716
    },
    "drawings": {
-    "shapes": 86.97,
+    "shapes": 62.3,
+    "shapes_by_size": 86.97,
+    "shapes_by_count": 37.63,
     "drawings_ref": 17,
     "drawings_out": 27,
     "lost": [
@@ -1947,8 +1987,8 @@
      "p2 vector #000000 287\u00d71 at (70, 305) resized to 228\u00d70"
     ],
     "extra": [
-     "p1 vector #ffffff 6\u00d747 at (480, 386)",
      "p1 vector #ffffff 16\u00d717 at (478, 148)",
+     "p1 vector #ffffff 6\u00d747 at (481, 386)",
      "p1 vector #ffffff 18\u00d712 at (478, 203)",
      "p1 vector #ffffff 11\u00d718 at (478, 163)",
      "p1 vector #ffffff 11\u00d718 at (478, 224)",
@@ -1989,7 +2029,7 @@
     "strict": 48.29,
     "structure": 100.0,
     "paint": 93.04,
-    "shapes": 86.97,
+    "shapes": 62.3,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2045,6 +2085,7 @@
      "pictures": 1,
      "shapes": 8,
      "text_boxes": 8,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 1,
       "PAGE": 1
@@ -2062,7 +2103,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 68.96,
+    "shapes": 67.81,
+    "shapes_by_size": 68.96,
+    "shapes_by_count": 66.67,
     "drawings_ref": 3,
     "drawings_out": 3,
     "lost": [],
@@ -2103,7 +2146,7 @@
     "strict": 15.18,
     "structure": 78.12,
     "paint": 100.0,
-    "shapes": 68.96,
+    "shapes": 67.81,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.167
@@ -2159,6 +2202,7 @@
      "pictures": 8,
      "shapes": 4,
      "text_boxes": 3,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
      }
@@ -2177,7 +2221,9 @@
     "painted_cells_out": 1
    },
    "drawings": {
-    "shapes": 99.32,
+    "shapes": 99.17,
+    "shapes_by_size": 99.32,
+    "shapes_by_count": 99.03,
     "drawings_ref": 241,
     "drawings_out": 292,
     "lost": [],
@@ -2237,7 +2283,7 @@
     "strict": 35.27,
     "structure": 81.82,
     "paint": 99.92,
-    "shapes": 99.32,
+    "shapes": 99.17,
     "follow": 98.33,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2291,6 +2337,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -2304,7 +2351,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 78.33,
+    "shapes": 78.83,
+    "shapes_by_size": 78.33,
+    "shapes_by_count": 79.34,
     "drawings_ref": 2,
     "drawings_out": 2,
     "lost": [],
@@ -2347,7 +2396,7 @@
     "strict": 47.22,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 78.33,
+    "shapes": 78.83,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2404,6 +2453,7 @@
      "pictures": 2,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -2416,6 +2466,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 3,
     "drawings_out": 4,
     "lost": [],
@@ -2511,6 +2563,7 @@
      "pictures": 1,
      "shapes": 2,
      "text_boxes": 2,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 2
      }
@@ -2530,7 +2583,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 99.83,
+    "shapes": 97.62,
+    "shapes_by_size": 99.83,
+    "shapes_by_count": 95.41,
     "drawings_ref": 37,
     "drawings_out": 36,
     "lost": [
@@ -2580,7 +2635,7 @@
     "strict": 11.45,
     "structure": 98.46,
     "paint": 100.0,
-    "shapes": 99.83,
+    "shapes": 97.62,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2637,6 +2692,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -2649,6 +2705,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 1,
     "drawings_out": 1,
     "lost": [],
@@ -2739,6 +2797,7 @@
      "pictures": 1,
      "shapes": 3,
      "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -2756,6 +2815,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 3,
     "drawings_out": 4,
     "lost": [],
@@ -2855,6 +2916,7 @@
      "pictures": 0,
      "shapes": 2,
      "text_boxes": 2,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1,
       "NUMPAGES": 1
@@ -2874,6 +2936,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 11,
     "drawings_out": 20,
     "lost": [],
@@ -2978,6 +3042,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -2989,7 +3054,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 65.42,
+    "shapes": 64.82,
+    "shapes_by_size": 65.42,
+    "shapes_by_count": 64.22,
     "drawings_ref": 6,
     "drawings_out": 6,
     "lost": [],
@@ -3033,7 +3100,7 @@
     "strict": 83.33,
     "structure": null,
     "paint": 100.0,
-    "shapes": 65.42,
+    "shapes": 64.82,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -3087,6 +3154,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -3099,6 +3167,8 @@
    },
    "drawings": {
     "shapes": 56.27,
+    "shapes_by_size": 56.27,
+    "shapes_by_count": 56.27,
     "drawings_ref": 1,
     "drawings_out": 1,
     "lost": [],
@@ -3193,6 +3263,7 @@
      "pictures": 0,
      "shapes": 29,
      "text_boxes": 3,
+     "anchors_in_text_boxes": 10,
      "fields": {
       "PAGE": 2
      }
@@ -3208,36 +3279,37 @@
     "painted_cells_out": 371
    },
    "drawings": {
-    "shapes": 77.5,
+    "shapes": 94.76,
+    "shapes_by_size": 97.1,
+    "shapes_by_count": 92.41,
     "drawings_ref": 50,
-    "drawings_out": 122,
+    "drawings_out": 102,
     "lost": [
-     "p1 vector #ffffff 177\u00d7842 at (0, 0)",
      "p1 vector #15233b 357\u00d71 at (207, 652)"
     ],
     "changed": [
-     "p1 vector #e9edf2 357\u00d735 at (207, 338) resized to 235\u00d736",
-     "p1 vector #e9edf2 357\u00d735 at (207, 476) resized to 235\u00d736",
-     "p1 vector #e9edf2 357\u00d735 at (207, 269) resized to 235\u00d736",
-     "p1 vector #e9edf2 357\u00d735 at (207, 407) resized to 202\u00d736",
+     "p1 vector #f2f4f7 357\u00d735 at (207, 338) resized to 235\u00d736",
+     "p1 vector #f2f4f7 357\u00d735 at (207, 476) resized to 235\u00d736",
+     "p1 vector #f2f4f7 357\u00d735 at (207, 269) resized to 235\u00d736",
+     "p1 vector #f2f4f7 357\u00d735 at (207, 407) resized to 202\u00d736",
      "p1 vector #15233b 357\u00d718 at (207, 216) resized to 235\u00d718",
      "p1 vector #b8892b 2\u00d755 at (206, 146) resized to 2\u00d766",
-     "p1 vector #d9b45c 5\u00d75 at (22, 317) resized to 4\u00d74",
-     "p1 vector #d9b45c 5\u00d75 at (22, 342) resized to 4\u00d74"
+     "p1 vector #e3c785 5\u00d75 at (22, 317) resized to 4\u00d74",
+     "p1 vector #e3c785 5\u00d75 at (22, 342) resized to 4\u00d74"
     ],
     "extra": [
      "p2 vector #f4f5f7 595\u00d7842 at (0, 0)",
-     "p1 vector #15233b 177\u00d7842 at (0, 0)",
-     "p2 vector #15233b 177\u00d7842 at (0, 0)",
-     "p1 vector #142239 177\u00d7759 at (0, 83)",
-     "p2 vector #142239 177\u00d7759 at (0, 83)",
-     "p1 vector #132037 177\u00d7675 at (0, 167)",
-     "p2 vector #132037 177\u00d7675 at (0, 167)",
-     "p1 vector #121f35 177\u00d7590 at (0, 251)",
-     "p2 vector #121f35 177\u00d7590 at (0, 251)",
-     "p1 vector #111e32 177\u00d7548 at (0, 294)",
-     "p2 vector #111e32 177\u00d7548 at (0, 294)",
-     "p1 vector #111e32 177\u00d7506 at (0, 336)"
+     "p2 vector #111d31 177\u00d7842 at (0, 0)",
+     "p1 vector #e9edf2 269\u00d764 at (208, 167)",
+     "p1 vector #15233b 180\u00d772 at (384, 600)",
+     "p1 vector #15233b 177\u00d772 at (207, 600)",
+     "p1 vector #e9edf2 235\u00d736 at (207, 518)",
+     "p1 vector #e9edf2 202\u00d736 at (207, 301)",
+     "p1 vector #e9edf2 202\u00d736 at (207, 446)",
+     "p1 vector #e9edf2 202\u00d736 at (207, 518)",
+     "p1 vector #e9edf2 88\u00d764 at (477, 167)",
+     "p1 vector #e9edf2 121\u00d736 at (442, 301)",
+     "p1 vector #e9edf2 121\u00d736 at (442, 373)"
     ]
    },
    "fonts": {
@@ -3268,7 +3340,7 @@
     "strict": 35.82,
     "structure": 100.0,
     "paint": 86.67,
-    "shapes": 77.5,
+    "shapes": 94.76,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 2.0
@@ -3323,6 +3395,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -3337,6 +3410,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -3426,6 +3501,7 @@
      "pictures": 0,
      "shapes": 5,
      "text_boxes": 5,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -3441,6 +3517,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -3532,6 +3610,7 @@
      "pictures": 0,
      "shapes": 25,
      "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -3547,7 +3626,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 76.84,
+    "shapes": 82.65,
+    "shapes_by_size": 76.84,
+    "shapes_by_count": 88.46,
     "drawings_ref": 36,
     "drawings_out": 38,
     "lost": [
@@ -3601,7 +3682,7 @@
     "strict": 17.14,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 76.84,
+    "shapes": 82.65,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 4.0
@@ -3660,6 +3741,7 @@
      "pictures": 1,
      "shapes": 12,
      "text_boxes": 11,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -3676,6 +3758,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 5,
     "drawings_out": 5,
     "lost": [],
@@ -3766,6 +3850,7 @@
      "pictures": 0,
      "shapes": 2,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -3778,6 +3863,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 5,
     "drawings_out": 5,
     "lost": [],
@@ -3868,6 +3955,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -3882,6 +3970,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 1,
     "drawings_out": 1,
     "lost": [],
@@ -3970,6 +4060,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -3982,6 +4073,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 1,
     "drawings_out": 1,
     "lost": [],
@@ -4073,6 +4166,7 @@
      "pictures": 0,
      "shapes": 2,
      "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1,
       "NUMPAGES": 1
@@ -4089,7 +4183,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 98.34,
+    "shapes": 97.43,
+    "shapes_by_size": 98.34,
+    "shapes_by_count": 96.52,
     "drawings_ref": 11,
     "drawings_out": 16,
     "lost": [],
@@ -4132,7 +4228,7 @@
     "strict": 100.0,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 98.34,
+    "shapes": 97.43,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -4185,6 +4281,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -4197,6 +4294,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -4285,6 +4384,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -4297,6 +4397,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 1,
     "drawings_out": 1,
     "lost": [],
@@ -4317,7 +4419,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 1,
-    "gaps": 25.0,
+    "gaps": 100.0,
     "gap_pairs": 14,
     "ragged_before": 2,
     "ragged_after": 5
@@ -4333,7 +4435,7 @@
     "paint": 100.0,
     "shapes": 100.0,
     "follow": 100.0,
-    "gaps": 25.0,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -4387,6 +4489,7 @@
      "pictures": 1,
      "shapes": 8,
      "text_boxes": 8,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
      }
@@ -4402,7 +4505,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 99.93,
+    "shapes": 97.44,
+    "shapes_by_size": 99.93,
+    "shapes_by_count": 94.96,
     "drawings_ref": 6,
     "drawings_out": 6,
     "lost": [],
@@ -4444,7 +4549,7 @@
     "strict": 78.85,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 99.93,
+    "shapes": 97.44,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -4497,6 +4602,7 @@
      "pictures": 0,
      "shapes": 1,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -4511,6 +4617,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 1,
     "drawings_out": 1,
     "lost": [],
@@ -4597,6 +4705,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -4609,6 +4718,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -4702,6 +4813,7 @@
      "pictures": 0,
      "shapes": 15,
      "text_boxes": 10,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 1,
       "PAGE": 1,
@@ -4720,37 +4832,20 @@
     "painted_cells_out": 32
    },
    "drawings": {
-    "shapes": 93.26,
-    "drawings_ref": 23,
-    "drawings_out": 22,
-    "lost": [
-     "p4 vector #ff4136 240\u00d71 at (178, 74)",
-     "p4 vector #ff4136 240\u00d71 at (178, 118)",
-     "p2 vector #ff4136 208\u00d71 at (222, 375)",
-     "p2 vector #ff4136 208\u00d71 at (222, 402)",
-     "p2 vector #ff4136 192\u00d71 at (230, 161)",
-     "p2 vector #ff4136 192\u00d71 at (230, 189)",
-     "p4 vector #ff4136 1\u00d745 at (178, 74)",
-     "p4 vector #ff4136 1\u00d745 at (417, 74)",
-     "p2 vector #ff4136 1\u00d729 at (230, 161)",
-     "p2 vector #ff4136 1\u00d729 at (421, 161)",
-     "p2 vector #ff4136 1\u00d729 at (222, 375)",
-     "p2 vector #ff4136 1\u00d729 at (429, 375)"
-    ],
-    "changed": [
-     "p3 vector #000000 426\u00d70 at (113, 217) resized to 313\u00d70"
-    ],
+    "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
+    "drawings_ref": 24,
+    "drawings_out": 31,
+    "lost": [],
+    "changed": [],
     "extra": [
-     "p4 vector #ff4136 239\u00d7767 at (178, 75)",
-     "p2 vector #ff4136 192\u00d7461 at (230, 1)",
-     "p2 vector #ff4136 208\u00d728 at (222, 354)",
      "p1 vector #000000 328\u00d70 at (210, 238)",
      "p1 vector #000000 301\u00d70 at (238, 385)",
      "p3 vector #000000 137\u00d70 at (257, 136)",
      "p3 vector #000000 137\u00d70 at (257, 136)",
      "p3 vector #000000 137\u00d70 at (401, 136)",
      "p3 vector #000000 137\u00d70 at (401, 136)",
-     "p3 vector #000000 137\u00d70 at (114, 136)",
      "p3 vector #000000 137\u00d70 at (114, 136)"
     ]
    },
@@ -4782,7 +4877,7 @@
     "strict": 87.03,
     "structure": 51.52,
     "paint": 99.38,
-    "shapes": 93.26,
+    "shapes": 100.0,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -4834,6 +4929,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": null,
@@ -4846,6 +4942,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 1,
     "drawings_out": 1,
     "lost": [],
@@ -4935,6 +5033,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -4949,6 +5048,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -5036,6 +5137,7 @@
      "pictures": 0,
      "shapes": 6,
      "text_boxes": 5,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 2,
       "PAGE": 2
@@ -5056,6 +5158,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 13,
     "drawings_out": 13,
     "lost": [],
@@ -5151,6 +5255,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -5166,6 +5271,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 3,
     "drawings_out": 6,
     "lost": [],
@@ -5259,6 +5366,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -5273,6 +5381,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -5368,6 +5478,7 @@
      "pictures": 5,
      "shapes": 24,
      "text_boxes": 9,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 87.5,
@@ -5385,13 +5496,18 @@
    },
    "drawings": {
     "shapes": 50.0,
+    "shapes_by_size": 50.01,
+    "shapes_by_count": 50.0,
     "drawings_ref": 22,
     "drawings_out": 1309,
-    "lost": [],
+    "lost": [
+     "p1 vector #231f1a 199\u00d70 at (183, 137)",
+     "p3 vector #231f1a 7\u00d71 at (245, 85)"
+    ],
     "changed": [
-     "5 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
-     "7 vectors p2 595\u00d7842 at (0, 0) rasterized as one picture",
-     "10 vectors p3 595\u00d7842 at (0, 0) rasterized as one picture"
+     "4 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
+     "5 vectors p2 595\u00d7842 at (0, 0) rasterized as one picture",
+     "9 vectors p3 595\u00d7842 at (0, 0) rasterized as one picture"
     ],
     "extra": [
      "p1 vector #f4ebdd 595\u00d7842 at (0, 0)",
@@ -5496,6 +5612,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -5510,6 +5627,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 2,
     "drawings_out": 4,
     "lost": [],
@@ -5603,6 +5722,7 @@
      "pictures": 2,
      "shapes": 3,
      "text_boxes": 3,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
      }
@@ -5620,7 +5740,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 97.98,
+    "shapes": 93.14,
+    "shapes_by_size": 97.98,
+    "shapes_by_count": 88.3,
     "drawings_ref": 19,
     "drawings_out": 25,
     "lost": [
@@ -5674,7 +5796,7 @@
     "strict": 77.69,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 97.98,
+    "shapes": 93.14,
     "follow": 88.89,
     "gaps": 100.0,
     "page_ratio": 0.833
@@ -5732,6 +5854,7 @@
      "pictures": 1,
      "shapes": 20,
      "text_boxes": 2,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 2,
       "PAGE": 1,
@@ -5753,7 +5876,9 @@
     "painted_cells_out": 31
    },
    "drawings": {
-    "shapes": 97.64,
+    "shapes": 95.27,
+    "shapes_by_size": 97.64,
+    "shapes_by_count": 92.9,
     "drawings_ref": 113,
     "drawings_out": 115,
     "lost": [
@@ -5819,7 +5944,7 @@
     "strict": 97.47,
     "structure": 88.0,
     "paint": 97.7,
-    "shapes": 97.64,
+    "shapes": 95.27,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -5874,6 +5999,7 @@
      "pictures": 0,
      "shapes": 2,
      "text_boxes": 2,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 2
      }
@@ -5892,7 +6018,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 94.07,
+    "shapes": 89.57,
+    "shapes_by_size": 94.07,
+    "shapes_by_count": 85.06,
     "drawings_ref": 20,
     "drawings_out": 20,
     "lost": [],
@@ -5931,7 +6059,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 13,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "gap_pairs": 206,
     "ragged_before": 5,
     "ragged_after": 6
@@ -5945,9 +6073,9 @@
     "strict": 61.78,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 94.07,
+    "shapes": 89.57,
     "follow": 100.0,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -6003,6 +6131,7 @@
      "pictures": 0,
      "shapes": 4,
      "text_boxes": 2,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 2,
       "NUMPAGES": 2
@@ -6022,6 +6151,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 68,
     "drawings_out": 69,
     "lost": [],

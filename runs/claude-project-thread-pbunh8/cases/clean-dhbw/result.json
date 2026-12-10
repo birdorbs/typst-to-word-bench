@@ -49,6 +49,7 @@
    "pictures": 2,
    "shapes": 26,
    "text_boxes": 15,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "TOC": 1,
     "PAGE": 8
@@ -70,6 +71,8 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 32,
   "drawings_out": 51,
   "lost": [],

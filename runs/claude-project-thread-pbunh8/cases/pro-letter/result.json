@@ -49,6 +49,7 @@
    "pictures": 0,
    "shapes": 2,
    "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 1,
     "NUMPAGES": 1
@@ -65,7 +66,9 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 98.34,
+  "shapes": 97.43,
+  "shapes_by_size": 98.34,
+  "shapes_by_count": 96.52,
   "drawings_ref": 11,
   "drawings_out": 16,
   "lost": [],
@@ -108,7 +111,7 @@
   "strict": 100.0,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 98.34,
+  "shapes": 97.43,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
