@@ -58,16 +58,19 @@
   "painted_cells_out": 76
  },
  "drawings": {
-  "shapes": 82.74,
-  "shapes_by_size": 98.4,
-  "shapes_by_count": 67.09,
+  "shapes": 65.6,
+  "shapes_by_size": 74.25,
+  "shapes_by_count": 56.95,
   "drawings_ref": 10,
   "drawings_out": 13,
   "lost": [],
   "changed": [
+   "p1 vector #fff6e6 467\u00d7103 at (64, 140) with square corners",
+   "p1 vector #1565c0 1\u00d713 at (224, 64) with square corners",
+   "p1 vector #1565c0 1\u00d713 at (279, 64) with square corners",
    "p1 vector #2e7d32 38\u00d713 at (97, 64) resized to 26\u00d712",
-   "p1 vector #1565c0 55\u00d71 at (224, 64) resized to 29\u00d71",
-   "p1 vector #1565c0 55\u00d71 at (224, 76) resized to 29\u00d71",
+   "p1 vector #1565c0 55\u00d71 at (224, 64) resized to 29\u00d71, with square corners",
+   "p1 vector #1565c0 55\u00d71 at (224, 76) resized to 29\u00d71, with square corners",
    "4 vectors rasterized as one picture, moved to p1 468\u00d7104 at (64, 232)"
   ],
   "extra": [
@@ -107,7 +110,7 @@
   "strict": 32.32,
   "structure": null,
   "paint": 100.0,
-  "shapes": 82.74,
+  "shapes": 65.6,
   "follow": 66.67,
   "gaps": 100.0,
   "page_ratio": 1.0

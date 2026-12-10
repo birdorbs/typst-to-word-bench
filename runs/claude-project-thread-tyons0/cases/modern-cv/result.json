@@ -68,13 +68,18 @@
   "painted_cells_out": 16
  },
  "drawings": {
-  "shapes": 100.0,
-  "shapes_by_size": 100.0,
-  "shapes_by_count": 100.0,
+  "shapes": 90.75,
+  "shapes_by_size": 97.49,
+  "shapes_by_count": 84.0,
   "drawings_ref": 5,
   "drawings_out": 5,
   "lost": [],
-  "changed": [],
+  "changed": [
+   "p2 vector #000000 451\u00d71 at (119, 38) stroked 2 pt, not 1 pt",
+   "p1 vector #000000 443\u00d71 at (127, 311) stroked 2 pt, not 1 pt",
+   "p1 vector #000000 484\u00d71 at (86, 629) stroked 2 pt, not 1 pt",
+   "p1 vector #000000 466\u00d71 at (104, 158) stroked 2 pt, not 1 pt"
+  ],
   "extra": []
  },
  "fonts": {
@@ -107,7 +112,7 @@
   "strict": 12.23,
   "structure": 95.83,
   "paint": 99.58,
-  "shapes": 100.0,
+  "shapes": 90.75,
   "follow": 25.0,
   "gaps": 100.0,
   "page_ratio": 1.0
