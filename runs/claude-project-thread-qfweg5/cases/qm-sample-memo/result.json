@@ -18,7 +18,7 @@
   "precision": 100.0,
   "strict": 78.85,
   "placement": 100.0,
-  "spacing": 96.77,
+  "spacing": 98.83,
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.9,
@@ -63,23 +63,34 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 89.79,
-  "drawings_ref": 3,
+  "shapes": 99.93,
+  "drawings_ref": 6,
   "drawings_out": 6,
-  "lost": [
-   "p2 vector #000000 46\u00d713 at (72, 169)"
+  "lost": [],
+  "changed": [
+   "p2 vector #000000 0\u00d713 at (72, 169) resized to 0\u00d715",
+   "p2 vector #000000 0\u00d713 at (117, 169) resized to 0\u00d715"
   ],
-  "changed": [],
-  "extra": [
-   "p2 vector #000000 44\u00d71 at (74, 71)",
-   "p2 vector #000000 44\u00d71 at (74, 86)",
-   "p2 vector #000000 1\u00d716 at (74, 71)",
-   "p2 vector #000000 1\u00d716 at (116, 71)"
-  ]
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "CopperplateCCBold",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "DejaVuSans",
+   "LiberationSerif"
+  ],
+  "substituted": [
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 6,
+  "drawings": 3,
   "gaps": 100.0,
   "gap_pairs": 95,
   "ragged_before": 2,
@@ -89,12 +100,12 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 96.77,
+  "spacing": 98.83,
   "breaks": 100.0,
   "strict": 78.85,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 89.79,
+  "shapes": 99.93,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

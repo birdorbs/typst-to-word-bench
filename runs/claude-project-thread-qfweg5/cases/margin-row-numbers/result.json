@@ -17,7 +17,7 @@
   "precision": 96.51,
   "strict": 96.51,
   "placement": 100.0,
-  "spacing": 80.0,
+  "spacing": 91.84,
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.3,
@@ -68,6 +68,17 @@
   "changed": [],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": null,
   "drawings": 0,
@@ -80,7 +91,7 @@
  "scores": {
   "content": 96.51,
   "placement": 100.0,
-  "spacing": 80.0,
+  "spacing": 91.84,
   "breaks": 100.0,
   "strict": 96.51,
   "structure": 100.0,

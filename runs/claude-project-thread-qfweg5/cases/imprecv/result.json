@@ -73,20 +73,37 @@
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 543\u00d72 at (34, 120)",
-   "p1 vector #000000 543\u00d72 at (34, 410)",
-   "p1 vector #000000 543\u00d72 at (34, 512)",
-   "p1 vector #000000 543\u00d72 at (34, 683)",
-   "p2 vector #000000 543\u00d72 at (34, 51)",
-   "p2 vector #000000 543\u00d72 at (34, 184)",
-   "p2 vector #000000 543\u00d72 at (34, 236)",
-   "p2 vector #000000 543\u00d72 at (34, 287)",
-   "p2 vector #000000 543\u00d72 at (34, 402)"
+   "p1 vector #000000 542\u00d71 at (35, 120)",
+   "p1 vector #000000 542\u00d71 at (35, 410)",
+   "p1 vector #000000 542\u00d71 at (35, 512)",
+   "p1 vector #000000 542\u00d71 at (35, 683)",
+   "p2 vector #000000 542\u00d71 at (35, 51)",
+   "p2 vector #000000 542\u00d71 at (35, 184)",
+   "p2 vector #000000 542\u00d71 at (35, 236)",
+   "p2 vector #000000 542\u00d71 at (35, 288)",
+   "p2 vector #000000 542\u00d71 at (35, 402)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSans",
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 16,
+  "drawings": 8,
   "gaps": 100.0,
   "gap_pairs": 438,
   "ragged_before": 37,

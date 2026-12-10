@@ -66,13 +66,26 @@
   ],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 1,
-  "gaps": 75.0,
-  "gap_pairs": 18,
+  "gaps": 100.0,
+  "gap_pairs": 13,
   "ragged_before": 0,
-  "ragged_after": 1
+  "ragged_after": 0
  },
  "status": "ok",
  "scores": {
@@ -85,7 +98,7 @@
   "paint": 100.0,
   "shapes": 56.27,
   "follow": 100.0,
-  "gaps": 75.0,
+  "gaps": 100.0,
   "page_ratio": 1.0
  }
 }

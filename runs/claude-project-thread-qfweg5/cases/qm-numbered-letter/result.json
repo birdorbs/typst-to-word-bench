@@ -63,6 +63,19 @@
   "changed": [],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "Roboto"
+  ],
+  "out": [
+   "LiberationSans"
+  ],
+  "substituted": [
+   "Roboto"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": null,
   "drawings": 0,
