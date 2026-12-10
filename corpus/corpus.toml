@@ -338,6 +338,118 @@ package = "scholarly-epfl-thesis"
 version = ""
 split = "heldout"
 
+# Added to the tuning pool on 2026-12-10, once the first tuning set was partly spent: chosen for
+# variety of document type (conference papers, books, CVs, reports, teaching, letters), not difficulty.
+
+[[case]]
+id = "lucky-icml"
+source = "universe"
+package = "lucky-icml"
+version = ""
+split = "tuning"
+excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not lay out)"
+
+[[case]]
+id = "clear-iclr"
+source = "universe"
+package = "clear-iclr"
+version = ""
+split = "tuning"
+excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not lay out)"
+
+[[case]]
+id = "smooth-tmlr"
+source = "universe"
+package = "smooth-tmlr"
+version = "0.7.0"
+split = "tuning"
+
+[[case]]
+id = "classic-jmlr"
+source = "universe"
+package = "classic-jmlr"
+version = "0.7.0"
+split = "tuning"
+
+[[case]]
+id = "abiding-ifacconf"
+source = "universe"
+package = "abiding-ifacconf"
+version = "0.2.1"
+split = "tuning"
+
+[[case]]
+id = "bookly"
+source = "universe"
+package = "bookly"
+version = "5.3.1"
+split = "tuning"
+
+[[case]]
+id = "orange-book"
+source = "universe"
+package = "orange-book"
+version = "0.7.1"
+split = "tuning"
+
+[[case]]
+id = "vantage-cv"
+source = "universe"
+package = "vantage-cv"
+version = ""
+split = "tuning"
+excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not lay out)"
+
+[[case]]
+id = "moderner-cv"
+source = "universe"
+package = "moderner-cv"
+version = "0.2.2"
+split = "tuning"
+
+[[case]]
+id = "pesha"
+source = "universe"
+package = "pesha"
+version = "0.5.0"
+split = "tuning"
+
+[[case]]
+id = "red-agora"
+source = "universe"
+package = "red-agora"
+version = "0.2.0"
+split = "tuning"
+
+[[case]]
+id = "athena-tu-darmstadt-thesis"
+source = "universe"
+package = "athena-tu-darmstadt-thesis"
+version = "0.1.2"
+split = "tuning"
+
+[[case]]
+id = "grape-suite"
+source = "universe"
+package = "grape-suite"
+version = "4.0.0"
+split = "tuning"
+
+[[case]]
+id = "fh-joanneum-iit-thesis"
+source = "universe"
+package = "fh-joanneum-iit-thesis"
+version = "2.4.0"
+split = "tuning"
+
+[[case]]
+id = "dear-letter"
+source = "universe"
+package = "dear-letter"
+version = ""
+split = "tuning"
+excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not lay out)"
+
 [[case]]
 id = "qm-numbered-letter"
 source = "quillmark-fixture"
