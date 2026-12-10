@@ -19,7 +19,7 @@ imprecv                          ok     content=100.0 placement=100.0 spacing=10
 bloated-neurips                  ok     content=99.12 placement=99.86 spacing=99.27 breaks=97.79 strict=51.51 structure=100.0 shapes=98.26 paint=100.0 follow=100.0 gaps=100.0
 clean-dhbw                       ok     content=98.16 placement=99.82 spacing=98.1 breaks=95.45 strict=5.43 structure=97.27 shapes=89.65 paint=99.82 follow=100.0 gaps=100.0
 unequivocal-ams                  ok     content=94.9 placement=98.32 spacing=94.91 breaks=96.36 strict=61.78 structure=100.0 shapes=93.28 paint=100.0 follow=100.0 gaps=100.0
-ttuile                           ok     content=99.44 placement=98.99 spacing=100.0 breaks=99.57 strict=97.47 structure=90.0 shapes=95.02 paint=99.01 follow=100.0 gaps=100.0
+ttuile                           ok     content=99.44 placement=98.99 spacing=100.0 breaks=99.57 strict=97.47 structure=90.0 shapes=97.78 paint=99.01 follow=100.0 gaps=100.0
 rubber-article                   ok     content=99.16 placement=99.13 spacing=99.18 breaks=98.17 strict=57.66 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 definitely-not-isec-thesis       ok     content=99.67 placement=100.0 spacing=100.0 breaks=99.33 strict=41.25 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 graceful-genetics                ok     content=99.32 placement=98.71 spacing=100.0 breaks=94.79 strict=93.64 structure=100.0 shapes=100.0 paint=99.23 follow=100.0 gaps=100.0
@@ -110,7 +110,7 @@ report: runs/ci/report.html
 | tiled-background | 100 | 100 | 98.4 (+1.74) | 100 (+11.74) | 100 (+76.8) | 100 | 50 | 100 | – | 100 | 1 |
 | tonguetoquill-usaf-memo ‡ | 98.67 | 99.93 | 97.73 (-0.78) | 98.84 (-0.07) | 77.69 | 100 | 94.4 (+1.5) | 100 | 88.89 | 100 | 0.833 |
 | translucent-rounded-box | 100 | 100 (+1.27) | 100 (+16.67) | 100 | 100 (+43.04) | – | 89.13 (+10.88) | 100 | – | 100 | 1 |
-| ttuile ‡ | 99.44 | 98.99 | 100 | 99.57 | 97.47 | 90 (+17.5) | 95.02 (-3.17) | 99.01 | 100 (+3.45) | 100 | 1 |
+| ttuile ‡ | 99.44 | 98.99 | 100 | 99.57 | 97.47 | 90 (+17.5) | 97.78 (-0.41) | 99.01 | 100 (+3.45) | 100 | 1 |
 | unequivocal-ams ‡ | 94.9 (-0.15) | 98.32 | 94.91 (+0.58) | 96.36 (+0.15) | 61.78 | 100 | 93.28 (+3.97) | 100 | 100 | 100 | 1 |
 | yagenda | 100 (+3.83) | 100 (+4.84) | 100 | 100 (+0.16) | 100 (+65.19) | 100 | 100 (+12.13) | 100 | 100 (+5.26) | 100 | 1 |
 
@@ -144,4 +144,3 @@ report: runs/ci/report.html
 - minimal-cv: follow 100.0 -> 94.74
 - qm-sample-memo: spacing 98.75 -> 96.67
 - rubber-article: strict 65.58 -> 57.66
-- ttuile: shapes 98.19 -> 95.02
