@@ -4,19 +4,80 @@
  "issues": [
   2653
  ],
- "status": "failed",
- "failed_at": "convert",
- "error": "fireside: adopt failed: nal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)\n    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {\n  code: 'ERR_MODULE_NOT_FOUND',\n  url: 'file:///home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/quillmark/dist/adopt.js'\n}\n\nNode.js v22.23.5",
- "scores": {
-  "content": 0.0,
-  "placement": 0.0,
-  "spacing": 0.0,
-  "breaks": 0.0,
-  "strict": 0.0,
-  "structure": 0.0,
-  "paint": 0.0,
+ "warnings": {
+  "docx::spacing_dropped": 1,
+  "typst::compile": 3
+ },
+ "layout": {
+  "words_ref": 308,
+  "words_out": 323,
+  "words_matched": 293,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 92.87,
+  "order": 100.0,
+  "recall": 95.13,
+  "precision": 90.71,
+  "strict": 25.32,
+  "placement": 100.0,
+  "spacing": 60.0,
+  "breaks": 94.58,
+  "drift_pt": {
+   "median": 26.2,
+   "p90": 40.6
+  },
+  "first_line_offset_pt": 8.4,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 5,
+   "tables": 2,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 14,
+   "pictures": 0,
+   "shapes": 1,
+   "text_boxes": 0,
+   "fields": {}
+  },
+  "structure": null,
+  "kinds": {}
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 840,
+  "painted_cells_out": 840
+ },
+ "editability": {
   "follow": null,
-  "gaps": null,
-  "page_ratio": null
+  "drawings": 0,
+  "gaps": 100.0,
+  "gap_pairs": 288,
+  "ragged_before": 10,
+  "ragged_after": 9
+ },
+ "status": "ok",
+ "scores": {
+  "content": 92.87,
+  "placement": 100.0,
+  "spacing": 60.0,
+  "breaks": 94.58,
+  "strict": 25.32,
+  "structure": null,
+  "paint": 100.0,
+  "follow": null,
+  "gaps": 100.0,
+  "page_ratio": 1.0
  }
 }
