@@ -16,15 +16,15 @@
   "order": 98.46,
   "recall": 97.83,
   "precision": 98.65,
-  "strict": 5.26,
+  "strict": 5.43,
   "placement": 99.73,
-  "spacing": 69.53,
+  "spacing": 98.16,
   "breaks": 95.27,
   "drift_pt": {
    "median": 173.2,
-   "p90": 189.2
+   "p90": 173.2
   },
-  "first_line_offset_pt": 0.0,
+  "first_line_offset_pt": 14.2,
   "page_ratio": 1.0
  },
  "structure": {
@@ -70,13 +70,19 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 100.0,
-  "shapes_by_size": 100.0,
-  "shapes_by_count": 100.0,
+  "shapes": 89.65,
+  "shapes_by_size": 83.21,
+  "shapes_by_count": 96.09,
   "drawings_ref": 32,
   "drawings_out": 53,
   "lost": [],
-  "changed": [],
+  "changed": [
+   "p6 vector #c8c8c8 398\u00d71 at (113, 320) with square corners",
+   "p6 vector #c8c8c8 398\u00d71 at (113, 172) with square corners",
+   "p6 vector #c8c8c8 1\u00d7149 at (510, 172) with square corners",
+   "p6 vector #c8c8c8 1\u00d7149 at (113, 172) with square corners",
+   "p6 vector #fafafa 397\u00d7148 at (113, 172) with square corners"
+  ],
   "extra": [
    "p6 vector #fafafa 389\u00d7153 at (122, 113)",
    "p6 vector #fafafa 18\u00d721 at (114, 113)",
@@ -122,12 +128,12 @@
  "scores": {
   "content": 98.24,
   "placement": 99.73,
-  "spacing": 69.53,
+  "spacing": 98.16,
   "breaks": 95.27,
-  "strict": 5.26,
+  "strict": 5.43,
   "structure": 97.27,
   "paint": 99.82,
-  "shapes": 100.0,
+  "shapes": 89.65,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
