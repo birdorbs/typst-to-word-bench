@@ -212,8 +212,16 @@ When a push changes `bench/`, CI rescores its own run twice from the same PDFs, 
   a moved block, not a moved word.
 - LibreOffice is not Word. Treat a LibreOffice score as a regression guard and
   the Word score as the measure.
-- LibreOffice exports with `IsSkipEmptyPages` off, so the blank page an odd-
-  or even-page section break inserts is printed, as Word prints it. Its
-  `renderer_version` ends in "blank pages kept"; LibreOffice runs without it
-  (before 2026-12-10) lose those pages and are not compared with runs that
-  have it (bookly 29 pages of 38 before, 39 after).
+- LibreOffice drops the blank page an odd- or even-page section break
+  inserts, which Word prints, unless `IsSkipEmptyPages` is off; with it off
+  it also prints a blank page where a section restarts numbering at an odd
+  number on an even page, which Word does not. The renderer turns it off
+  only for a document with an odd- or even-page break (`renderer_version`
+  ends in "blank pages kept after odd/even-page breaks"; runs before
+  2026-12-10 lack it). Bookly prints 39 pages (Word 38), not 29;
+  a document with both kinds of break can still gain a page.
+- In compatibility mode 15 LibreOffice drops the space before the first
+  paragraph of every page after the first, whatever started the page, while
+  Word keeps it after `pageBreakBefore`. A page whose text sits exactly that
+  space too high under LibreOffice alone is this, not the export
+  (fh-joanneum-iit-thesis, 42.5 and 87 pt).
