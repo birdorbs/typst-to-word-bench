@@ -131,7 +131,8 @@ def _placement(ref: Doc, out: Doc, pairs) -> float | None:
     is placed right when the line's left edge, right edge or centre is within
     6 pt of the reference's; a word after the same matched word on the same
     line in both is placed right when the gap before it is within half an em
-    of the reference's."""
+    of the reference's. A gap filled by a leader (dots, underscores) is the
+    writer's tab, not a placement, and is not scored."""
     r_first, o_first = _first_in_line(ref), _first_in_line(out)
     index = dict(pairs)
     ok = total = 0
@@ -149,6 +150,7 @@ def _placement(ref: Doc, out: Doc, pairs) -> float | None:
         elif (
             i not in r_first
             and j not in o_first
+            and not (r.after_leader or o.after_leader)
             and index.get(i - 1) == j - 1
             and ref.words[i - 1].line == r.line
             and out.words[j - 1].line == o.line

@@ -75,7 +75,7 @@ Every score is a percentage, per case, and they are never added together.
 | layer | what it measures |
 |---|---|
 | content | the reference's words found in the Word PDF (F1). A block read in another order still counts, through a second alignment pass; `order` reports the share found in order |
-| placement | line edges and the gaps between words where the reference sets them, on lines both documents set alike, so reflow costs nothing here |
+| placement | line edges and the gaps between words where the reference sets them, on lines both documents set alike, so reflow costs nothing here; a gap filled by a leader (dots, underscores) is the writer's tab and is not scored |
 | spacing | the distance between two neighbouring lines, where both documents set them as neighbours; none below three such pairs |
 | breaks | line breaks in the same places |
 | strict | the #2733 metric: words on the same page within 3% of the page diagonal of their reference place |
