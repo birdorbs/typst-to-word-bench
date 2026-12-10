@@ -42,6 +42,7 @@ def main(argv=None):
     r.add_argument("--baseline", default=None, help="results.json or run dir to compare and gate against")
     r.add_argument("--threshold", type=float, default=2.0)
     r.add_argument("--no-gate", action="store_true", help="report regressions without failing")
+    r.add_argument("--edit", action="store_true", help="also print the Word file after a typed edit and score `follow`")
 
     c = sub.add_parser("compare", help="compare two runs and gate")
     c.add_argument("base")
@@ -80,7 +81,7 @@ def main(argv=None):
         qmcli, repo = _paths(a)
         cases = corpus.load(a.cases)
         out = Path(a.out) if a.out else ROOT / "runs" / f"{a.renderer.split(':')[0]}-latest"
-        doc = run.run(out, cases, a.converter, a.renderer, qmcli, repo, Path(a.work), a.jobs)
+        doc = run.run(out, cases, a.converter, a.renderer, qmcli, repo, Path(a.work), a.jobs, edit=a.edit)
         base = _baseline(a.baseline, a.renderer)
         page = report.write(out, doc, base, out / "report.html")
         print(f"\nreport: {page}")

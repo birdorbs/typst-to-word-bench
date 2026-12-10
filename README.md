@@ -58,6 +58,7 @@ Every score is a percentage, per case, and they are never added together.
 | strict | the #2733 metric: words on the same page within 3% of the page diagonal of their reference place |
 | structure | of the headings, list items, tables, equations, links and footnotes the reference PDF's tags hold, the share the `.docx` holds as Word's own |
 | paint | page cells whose paper colour (tints, fills, shading, pictures) agrees |
+| follow | with `--edit`: after three paragraphs are typed at the top of the Word file, the share of drawings that move with the text beside them (margin bands and page-sized fills left out) |
 
 Also reported: page counts, line drift in points, the converter's warnings, and
 the Word file's pictures, shapes, text boxes, line breaks and fields.
@@ -86,6 +87,7 @@ so no converter's reading of the page decides them.
   may write `DIR/word-manifest.json` (`word_version`, and `files` mapping each
   input name to `{status, pages, seconds, error, dialogs}`). Exit 0 is all
   printed, 1 is some printed, anything else is none.
+  With `--edit`, each case's edited copy is in the same batch as `<case>~edited.docx`.
 - `cmd:<command>`: one file per call, `{docx}`, `{pdf}` and `{case}` replaced.
 - `pdfdir:<dir>`: reads `<dir>/<case>.pdf` printed elsewhere, so `.docx`
   files made in one place can be printed on a machine that has Word.

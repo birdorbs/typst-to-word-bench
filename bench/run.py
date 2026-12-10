@@ -11,10 +11,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from bench import corpus, extract, overlay, tools
-from bench.metrics import layout, structure, visual
+from bench.metrics import editability, layout, structure, visual
 
 METRICS_VERSION = 1
-LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "paint")
+LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "paint", "follow")
 
 
 def git_head(repo: Path | None) -> str | None:
@@ -38,6 +38,7 @@ def run(
     work: Path,
     jobs: int,
     progress=print,
+    edit: bool = False,
 ) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     conv = tools.converter(converter_spec, qmcli)
@@ -71,6 +72,8 @@ def run(
                 raise tools.ToolError("the reference PDF needs --qmcli")
             reference.reference(quill, d / "ref.pdf", log)
             conv.convert(quill, d / "out.docx", log)
+            if edit:
+                editability.insert_paragraphs(d / "out.docx", d / "edited.docx")
             res["warnings"] = _warning_codes(d / "render.json")
             res["_fonts"] = tools.fontconfig_for(quill, d)
         except Exception as e:  # noqa: BLE001
@@ -83,6 +86,11 @@ def run(
         d = out_dir / "cases" / case.id
         try:
             rend().render(case.id, d / "out.docx", d / "out.pdf", d / "log.txt", res.get("_fonts"))
+            if edit:
+                try:
+                    rend().render(case.id + "~edited", d / "edited.docx", d / "edited.pdf", d / "log.txt", res.get("_fonts"))
+                except Exception as e:  # noqa: BLE001
+                    res["edit_error"] = str(e)
         except Exception as e:  # noqa: BLE001
             _fail(res, e, d / "log.txt", "render")
 
@@ -96,6 +104,13 @@ def run(
                 res["layout"] = layout.score(ref_doc, out_doc)
                 res["structure"] = structure.score(ref_pdf, d / "out.docx")
                 res["visual"] = visual.score(ref_pdf, out_pdf)
+                if (d / "edited.pdf").exists():
+                    try:
+                        res["editability"] = editability.score(
+                            out_pdf, d / "edited.pdf", out_doc, extract.read(d / "edited.pdf")
+                        )
+                    except Exception as e:  # noqa: BLE001
+                        res["edit_error"] = str(e)
                 png = d / "pages"
                 png.mkdir(exist_ok=True)
                 overlay.draw(ref_pdf, out_pdf, ref_doc, out_doc, png)
@@ -112,8 +127,19 @@ def run(
         converted = dict(zip([c.id for c in cases], pool.map(convert, cases)))
         if batch:
             items = [(c.id, out_dir / "cases" / c.id / "out.docx") for c in cases if converted[c.id].get("status") != "failed"]
+            if edit:
+                items += [(c.id + "~edited", out_dir / "cases" / c.id / "edited.docx") for c in cases if converted[c.id].get("status") != "failed"]
             status = rend().render_batch(items, out_dir / "render", out_dir / "render.log") if items else {}
             for cid, err in status.items():
+                if cid.endswith("~edited"):
+                    base = cid[: -len("~edited")]
+                    if err:
+                        converted[base]["edit_error"] = err
+                    else:
+                        import shutil
+
+                        shutil.copyfile(out_dir / "render" / "pdf" / f"{cid}.pdf", out_dir / "cases" / base / "edited.pdf")
+                    continue
                 res = converted[cid]
                 if err:
                     res["status"], res["error"], res["failed_at"] = "failed", err, "render"
@@ -150,7 +176,7 @@ def _fail(res: dict, e: Exception, log: Path, stage: str) -> None:
 
 def summarize(res: dict) -> dict:
     if res.get("status") != "ok":
-        return {k: 0.0 for k in LAYERS} | {"page_ratio": None}
+        return {k: 0.0 for k in LAYERS} | {"page_ratio": None, "follow": None}
     lay = res["layout"]
     return {
         "content": lay["content"],
@@ -160,6 +186,7 @@ def summarize(res: dict) -> dict:
         "strict": lay["strict"],
         "structure": res["structure"]["structure"],
         "paint": res["visual"]["paint"],
+        "follow": (res.get("editability") or {}).get("follow"),
         "page_ratio": lay["page_ratio"],
     }
 
