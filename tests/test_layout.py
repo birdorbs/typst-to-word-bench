@@ -195,6 +195,23 @@ def test_follow_leaves_out_page_furniture():
     assert _furniture(db, d) == {0, 1, 2, 3}
 
 
+def test_follow_furniture_edges_logos_and_footnote_separator():
+    from bench.extract import Doc, Page, Word
+    from bench.metrics.editability import _furniture
+
+    d = Doc(pages=[Page(595.0, 842.0)])
+    d.words += [Word("title", "title", 0, 0, 160, 280, 430, 300, size=24),
+                Word("body", "body", 0, 1, 72, 320, 520, 590, size=11),
+                Word("rows", "rows", 0, 2, 72, 610, 520, 700, size=11),
+                Word("logo", "logo", 0, 2, 380, 80, 500, 100, size=9),
+                Word("note", "note", 0, 3, 72, 730, 300, 740, size=8)]
+    db = [(0, "path", (-88, -125, 212, 221)), (0, "path", (45, 0, 148, 71)),
+          (0, "image", (354, 71, 524, 166)), (0, "path", (72, 720, 216, 720.5)),
+          (0, "path", (72, 500, 300, 560)), (0, "path", (72, 600, 520, 600.5))]
+    assert _furniture(db, d, footnotes=True) == {0, 1, 2, 3}
+    assert _furniture(db, d) == {0, 1, 2}
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 
