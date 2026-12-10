@@ -34,7 +34,8 @@ bench run --cases probe,#2658 --quillmark-repo ../quillmark
 
 Where packages.typst.org is out of reach, CI fetches the corpus instead:
 push a branch of this repository whose `QUILLMARK_REF` file names the
-Quillmark branch or commit, and the `bench` workflow builds qmcli from it, runs
+Quillmark branch, tag or commit (a short sha is resolved to the full one
+through the GitHub API; one that does not resolve fails the run at once), and the `bench` workflow builds qmcli from it, runs
 the tuning, probe and fixture cases with `--edit` on LibreOffice, gates
 against `results/baseline/libreoffice/results.json`, and commits its results to
 the `ci-results` branch under `runs/<branch with / as ->/`:
@@ -82,7 +83,7 @@ Every score is a percentage, per case, and they are never added together.
 | structure | of the headings, list items, tables, equations, links and footnotes the reference PDF's tags hold, the share the `.docx` holds as Word's own |
 | shapes | the reference's vector drawings and pictures, weighted by area (or length for a rule), found again in the Word PDF by kind, colour and size on the same or a neighbouring page. A smaller or larger one gives partial credit, a vector rasterized to a picture half. A run of underscore glyphs, as a tab leader or a typed fill-in line, counts as a rule, and a stroked rectangle counts as its four edges, so a frame drawn as one rectangle matches one drawn as four paragraph borders. Thin rules on one row join across a word space, since Typst underlines word by word where Word draws one line. A stroked rectangle with rounded corners counts as its edges too; a drawing's box is cut to its clip path; and two or more reference vectors inside one picture of the export (a logo or chart rasterized whole) count as rasterized, at half credit, and so does a group of touching reference vectors left unmatched that fits one unmatched picture on the same or a neighbouring page, since reflow moves figures. Lost, changed and extra drawings are listed per case |
 | paint | page cells whose paper colour (tints, fills, shading, pictures) agrees |
-| follow | with `--edit`: after three paragraphs are typed at the top of the Word file, the share of drawings that move with the text beside them (margin bands and page-sized fills left out) |
+| follow | with `--edit`: after three paragraphs are typed at the top of the Word file, the share of drawings that move with the text beside them, found again at the same left edge with their size within 30%. Page furniture is left out: margin bands, page-sized fills, drawings repeated at one place on several pages, ones most of the page tall, and ones wholly outside the page's text. Paths and pictures that touch or overlap count as one drawing, which follows when at least half its pieces are found moved with the text, so a figure printed as many paths counts once |
 | gaps | with `--edit`: after a sentence is typed at the start of the first long paragraph, so it rewraps, the share of gaps between neighbouring words that keep their width; a tab to a fixed stop jumps |
 
 Also reported: page counts, line drift in points, the first-line offset (how
@@ -118,6 +119,10 @@ so no converter's reading of the page decides them.
 - `cmd:<command>`: one file per call, `{docx}`, `{pdf}` and `{case}` replaced.
 - `pdfdir:<dir>`: reads `<dir>/<case>.pdf` printed elsewhere, so `.docx`
   files made in one place can be printed on a machine that has Word.
+
+Margin line numbers (Typst's line numbering or Word's own) leave every layer, in both documents: a column of at least five digit-only words outside the page's text, beside at least 60% of its lines, counting up by a fixed step. Row numbers beside a few table rows, or a column of figures, stay as content.
+
+`bench rescore RUN --edits libreoffice` makes the edit pass again from each case's out.docx and prints it before scoring, so a hand-changed out.docx rescores `follow` and `gaps` too.
 
 A case can mark layers that judge the renderer rather than Quillmark, per renderer, with `renderer_limited` in corpus.toml (equations on LibreOffice, whose math renderer draws its own fraction bars); compare.md marks them † and the gate skips them.
 

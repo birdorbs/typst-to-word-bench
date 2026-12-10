@@ -64,6 +64,8 @@ def main(argv=None):
 
     rs = sub.add_parser("rescore", help="score a finished run again under the current metrics")
     rs.add_argument("run_dir")
+    rs.add_argument("--edits", metavar="RENDERER", default=None,
+                    help="make the edit pass again from each out.docx and print it with RENDERER (e.g. libreoffice)")
 
     ls = sub.add_parser("list", help="list the selected cases")
     ls.add_argument("--cases", default="all")
@@ -113,7 +115,7 @@ def main(argv=None):
 
     if a.cmd == "rescore":
         d = Path(a.run_dir)
-        doc = run.rescore(d)
+        doc = run.rescore(d, edits_renderer=a.edits)
         report.write(d, doc, None, d / "report.html")
         return 0
 

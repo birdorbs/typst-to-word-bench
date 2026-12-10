@@ -157,3 +157,39 @@ def test_leader_words_mark_the_next_word(tmp_path):
                    check=True, capture_output=True, timeout=120)
     words = {w.token: w for w in read(tmp_path / "l.pdf").words}
     assert words["rich"].after_leader and words["open"].after_leader and not words["mixture"].after_leader
+
+
+def test_margin_line_numbers_leave_the_words(tmp_path):
+    from bench.extract import Doc, Line, Page, Word, _drop_line_numbers
+
+    d = Doc(pages=[Page(612.0, 792.0)])
+    for li in range(6):
+        y = 72 + 14 * li
+        d.lines.append(Line(0, li, 40, y, 300, y + 10))
+        d.words.append(Word(str(li + 1), str(li + 1), 0, li, 40, y, 48, y + 10))
+        d.words.append(Word("text", "text", 0, li, 72, y, 300, y + 10))
+    d.words.append(Word("12", "12", 0, 5, 280, 160, 300, 170))
+    _drop_line_numbers(d)
+    assert [w.token for w in d.words].count("text") == 6 and "1" not in [w.token for w in d.words]
+    assert "12" in [w.token for w in d.words] and d.lines[0].x0 == 72
+
+
+def test_follow_groups_touching_paths():
+    from bench.metrics.editability import _group
+
+    items = [(0, "path", (10, 10, 20, 20)), (0, "path", (20, 10, 30, 20)), (0, "image", (25, 15, 40, 30)),
+             (0, "path", (100, 100, 110, 110)), (1, "path", (10, 10, 20, 20))]
+    got = sorted((p, k, b) for p, k, b, _ in _group(items))
+    assert len(got) == 3 and (0, "image", (10, 10, 40, 30)) in got
+
+
+def test_follow_leaves_out_page_furniture():
+    from bench.extract import Doc, Page, Word
+    from bench.metrics.editability import _furniture
+
+    d = Doc(pages=[Page(612.0, 792.0), Page(612.0, 792.0)])
+    for p in (0, 1):
+        d.words.append(Word("body", "body", p, 0, 72, 100, 540, 700))
+    db = [(0, "path", (72, 85, 540, 86)), (1, "path", (72, 85, 540, 86)),
+          (0, "path", (10, 10, 40, 40)), (0, "path", (0, 0, 221, 792)), (0, "path", (100, 300, 300, 301))]
+    assert _furniture(db, d) == {0, 1, 2, 3}

@@ -13,7 +13,7 @@ from pathlib import Path
 from bench import corpus, extract, overlay, tools
 from bench.metrics import drawings, editability, layout, structure, visual
 
-METRICS_VERSION = 12
+METRICS_VERSION = 17
 LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "shapes", "paint", "follow", "gaps")
 EDITS = ("edited", "inline")
 
@@ -187,15 +187,34 @@ def _fail(res: dict, e: Exception, log: Path, stage: str) -> None:
         f.write(traceback.format_exc())
 
 
-def rescore(run_dir: Path, progress=print) -> dict:
+def redo_edits(d: Path, case_id: str, renderer) -> str | None:
+    """Makes the edited and inline copies of the case's out.docx again and has
+    `renderer` print them, so a changed out.docx rescores whole."""
+    fonts = d / "fonts.conf"
+    try:
+        editability.insert_paragraphs(d / "out.docx", d / "edited.docx")
+        editability.insert_inline(d / "out.docx", d / "inline.docx")
+        for kind in EDITS:
+            (d / f"{kind}.pdf").unlink(missing_ok=True)
+            renderer.render(f"{case_id}~{kind}", d / f"{kind}.docx", d / f"{kind}.pdf", d / "log.txt",
+                            fonts if fonts.exists() else None)
+    except Exception as e:  # noqa: BLE001
+        return str(e)
+    return None
+
+
+def rescore(run_dir: Path, progress=print, edits_renderer: str | None = None) -> dict:
     """Scores a finished run again from the PDFs and Word files it kept, under
-    the current metrics, so runs scored under an older version compare."""
+    the current metrics, so runs scored under an older version compare. With
+    `edits_renderer`, the edit pass is made and printed again first."""
     path = run_dir / "results.json"
     doc = json.loads(path.read_text())
+    renderer = tools.renderer(edits_renderer) if edits_renderer else None
     for cid, res in doc["cases"].items():
         d = run_dir / "cases" / cid
         if not (d / "ref.pdf").exists() or not (d / "out.pdf").exists():
             continue
+        edit_error = redo_edits(d, cid, renderer) if renderer and (d / "out.docx").exists() else None
         for k in ("layout", "structure", "visual", "drawings", "editability", "edit_error"):
             res.pop(k, None)
         if res.get("failed_at") in ("score", None):
@@ -216,6 +235,8 @@ def rescore(run_dir: Path, progress=print) -> dict:
                 ed |= editability.gaps(out_doc, extract.read(d / "inline.pdf"))
             if ed:
                 res["editability"] = ed
+            if edit_error:
+                res["edit_error"] = edit_error
             (d / "pages").mkdir(exist_ok=True)
             overlay.draw(ref_pdf, out_pdf, ref_doc, out_doc, d / "pages")
         except Exception as e:  # noqa: BLE001
