@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 33,
+  "metrics_version": 34,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "10f79003326fe3348e078fa4e7b59809c541ba40",
   "started": "2026-12-10T07:57:46+00:00",
   "finished": "2026-12-10T07:59:25+00:00",
-  "rescored": "2026-12-10T09:51:11+00:00"
+  "rescored": "2026-12-10T10:29:34+00:00"
  },
  "cases": {
   "brilliant-cv": {
@@ -104,8 +104,8 @@
      "p2 vector #ededee 77\u00d716 at (299, 453) resized to 68\u00d713",
      "p2 vector #ededee 68\u00d716 at (137, 453) resized to 59\u00d713",
      "p2 vector #ededee 66\u00d716 at (384, 453) resized to 57\u00d713",
-     "p1 vector #ededee 39\u00d710 at (101, 796) resized to 57\u00d79",
-     "p2 vector #000000 355\u00d71 at (201, 212) resized to 472\u00d70"
+     "p2 vector #000000 355\u00d71 at (201, 212) resized to 472\u00d70",
+     "p1 vector #ededee 39\u00d710 at (101, 796) resized to 57\u00d79"
     ],
     "extra": []
    },
@@ -231,18 +231,18 @@
     "drawings_ref": 131,
     "drawings_out": 156,
     "lost": [
-     "p3 vector #000000 394\u00d71 at (122, 240)",
-     "p1 vector #008002 21\u00d718 at (392, 137)",
-     "p1 vector #008002 21\u00d718 at (116, 137)",
-     "p3 vector #000000 378\u00d71 at (138, 291)",
-     "p3 vector #000000 373\u00d71 at (144, 255)",
-     "p3 vector #000000 369\u00d71 at (148, 132)",
-     "p3 vector #000000 349\u00d71 at (168, 269)",
-     "p1 vector #008002 18\u00d719 at (406, 124)",
      "p1 vector #008002 18\u00d719 at (129, 124)",
-     "p3 vector #000000 345\u00d71 at (171, 153)",
-     "p3 vector #000000 328\u00d71 at (189, 182)",
-     "p3 vector #000000 306\u00d71 at (211, 218)"
+     "p1 vector #008002 18\u00d719 at (406, 124)",
+     "p1 vector #008002 21\u00d718 at (116, 137)",
+     "p1 vector #008002 21\u00d718 at (392, 137)",
+     "p1 vector #800080 9\u00d79 at (145, 156)",
+     "p1 vector #800080 9\u00d79 at (422, 156)",
+     "p1 vector #800080 11\u00d710 at (138, 162)",
+     "p1 vector #800080 11\u00d710 at (415, 162)",
+     "p1 vector #800080 12\u00d713 at (130, 163)",
+     "p1 vector #800080 12\u00d713 at (407, 163)",
+     "p1 vector #800080 13\u00d714 at (123, 168)",
+     "p1 vector #800080 13\u00d714 at (399, 168)"
     ],
     "changed": [
      "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d733"
@@ -309,7 +309,7 @@
    "scores": {
     "content": 85.52,
     "placement": 97.71,
-    "spacing": 97.17,
+    "spacing": 97.68,
     "breaks": 100.0,
     "strict": 77.12,
     "structure": 51.52,
@@ -331,7 +331,7 @@
     "precision": 81.58,
     "strict": 77.12,
     "placement": 97.71,
-    "spacing": 97.17,
+    "spacing": 97.68,
     "breaks": 100.0,
     "drift_pt": {
      "median": 10.1,
@@ -540,7 +540,7 @@
    "scores": {
     "content": 99.51,
     "placement": 99.1,
-    "spacing": 99.33,
+    "spacing": 99.64,
     "breaks": 95.18,
     "strict": 97.47,
     "structure": 88.0,
@@ -562,7 +562,7 @@
     "precision": 99.3,
     "strict": 97.47,
     "placement": 99.1,
-    "spacing": 99.33,
+    "spacing": 99.64,
     "breaks": 95.18,
     "drift_pt": {
      "median": 1.1,
@@ -621,17 +621,17 @@
     "drawings_ref": 113,
     "drawings_out": 118,
     "lost": [
-     "p3 vector #000000 483\u00d71 at (56, 70)",
-     "p3 vector #000000 483\u00d71 at (56, 99)",
      "p2 vector #00a933 74\u00d71 at (401, 81)",
+     "p2 vector #3465a4 3\u00d71 at (401, 104)",
+     "p3 vector #000000 483\u00d71 at (56, 70)",
      "p3 vector #000000 1\u00d730 at (56, 70)",
      "p3 vector #000000 1\u00d730 at (539, 70)",
-     "p3 vector #000000 30\u00d71 at (318, 315)",
-     "p2 vector #3465a4 3\u00d71 at (401, 104)"
+     "p3 vector #000000 483\u00d71 at (56, 99)",
+     "p3 vector #000000 30\u00d71 at (225, 315)"
     ],
     "changed": [
      "p2 vector #00a933 317\u00d71 at (76, 81) resized to 375\u00d70",
-     "p3 vector #000000 30\u00d71 at (225, 315) resized to 46\u00d71",
+     "p3 vector #000000 30\u00d71 at (318, 315) resized to 46\u00d71",
      "p3 vector #000000 30\u00d71 at (272, 315) resized to 46\u00d71"
     ],
     "extra": [
