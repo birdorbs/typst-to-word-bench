@@ -16,9 +16,9 @@
   "order": 98.46,
   "recall": 97.83,
   "precision": 98.65,
-  "strict": 5.43,
+  "strict": 5.26,
   "placement": 99.73,
-  "spacing": 67.97,
+  "spacing": 67.19,
   "breaks": 95.27,
   "drift_pt": {
    "median": 173.2,
@@ -38,7 +38,7 @@
    "figures": 13
   },
   "converted": {
-   "paragraphs": 135,
+   "paragraphs": 133,
    "headings": 12,
    "list_items": 14,
    "tables": 4,
@@ -46,7 +46,7 @@
    "links": 19,
    "footnotes": 0,
    "line_breaks": 3,
-   "pictures": 4,
+   "pictures": 2,
    "shapes": 26,
    "text_boxes": 15,
    "fields": {
@@ -69,12 +69,27 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 100.0,
+  "shapes": 34.09,
   "drawings_ref": 32,
-  "drawings_out": 32,
-  "lost": [],
+  "drawings_out": 67,
+  "lost": [
+   "p6 vector #fafafa 397\u00d7148 at (113, 172)"
+  ],
   "changed": [],
-  "extra": []
+  "extra": [
+   "p6 vector #fafafa 389\u00d721 at (122, 113)",
+   "p6 vector #fafafa 379\u00d721 at (132, 113)",
+   "p6 vector #fafafa 389\u00d721 at (122, 246)",
+   "p6 vector #fafafa 379\u00d721 at (132, 246)",
+   "p6 vector #fafafa 389\u00d716 at (122, 135)",
+   "p6 vector #fafafa 389\u00d716 at (122, 151)",
+   "p6 vector #fafafa 389\u00d716 at (122, 167)",
+   "p6 vector #fafafa 389\u00d716 at (122, 183)",
+   "p6 vector #fafafa 389\u00d716 at (122, 199)",
+   "p6 vector #fafafa 389\u00d716 at (122, 215)",
+   "p6 vector #fafafa 379\u00d716 at (132, 135)",
+   "p6 vector #fafafa 379\u00d716 at (132, 151)"
+  ]
  },
  "editability": {
   "follow": 100.0,
@@ -88,12 +103,12 @@
  "scores": {
   "content": 98.24,
   "placement": 99.73,
-  "spacing": 67.97,
+  "spacing": 67.19,
   "breaks": 95.27,
-  "strict": 5.43,
+  "strict": 5.26,
   "structure": 90.19,
   "paint": 99.81,
-  "shapes": 100.0,
+  "shapes": 34.09,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
