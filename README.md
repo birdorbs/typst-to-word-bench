@@ -47,7 +47,8 @@ Where packages.typst.org is out of reach, CI fetches the corpus instead:
 push a branch of this repository whose `QUILLMARK_REF` file names the
 Quillmark branch, tag or commit (a short sha is resolved to the full one
 through the GitHub API; one that does not resolve fails the run at once), and the `bench` workflow builds qmcli from it, runs
-the tuning, probe and fixture cases with `--edit` on LibreOffice, gates
+the tuning, probe and fixture cases (or those a `BENCH_CASES` file names, such
+as `heldout`) with `--edit` on LibreOffice, gates
 against `results/baseline/libreoffice/results.json`, and commits its results to
 the `ci-results` branch under `runs/<branch with / as ->/`:
 
