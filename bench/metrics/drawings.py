@@ -41,7 +41,7 @@ STACK_GAP_PT = 1.0
 RULE_GAP_PT = 2.0
 RULE_MAX_PT = 3.0
 RULE_MIN_PT = 10.0
-FAINT_ALPHA = 0.05
+FAINT_ALPHA = 0.06
 STACK_SHARE = 0.9
 SLAB_RATIO = 4.0
 PATTERN_MIN_PT = 20.0
@@ -66,6 +66,7 @@ class Drawing:
     y1: float
     edge: bool = False
     graded: bool = False
+    dashed: bool = False
 
     @property
     def w(self) -> float:
@@ -126,7 +127,8 @@ def read(pdf: Path) -> list[Drawing]:
                     if stroke.value and obj.level == 0:
                         left, bottom, right, top = _stroked_bounds(obj, (left, bottom, right, top))
                     fill = stroke_colour = None
-                    if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
+                    if (fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a)
+                            and a.value * alpha >= FAINT_ALPHA * 255):
                         fill = _on_paper(r.value, g.value, b.value, a.value * alpha)
                     if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
                         stroke_colour = _on_paper(r.value, g.value, b.value, a.value * alpha)
@@ -136,6 +138,7 @@ def read(pdf: Path) -> list[Drawing]:
                             continue
                         fill = _on_paper(*tile[:3], tile[3] * alpha)
                     box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom, graded=bool(tile))
+                    box.dashed = bool(stroke_colour and not fill and raw.FPDFPageObj_GetDashCount(obj.raw) > 0)
                     rules = subpaths(obj, (left, bottom, right, top)) if box.colour else []
                     if len(rules) > 1:
                         out.extend(Drawing(p, "vector", box.colour, r[0], h - r[3], r[2], h - r[1]) for r in rules
@@ -361,6 +364,67 @@ def _edges(box: Drawing, colour: tuple, sw: float) -> list[Drawing]:
     ]
 
 
+LEADER_CHARS = {ord("."), ord("\u00b7"), ord("\u2026")}
+LEADER_MIN_CHARS = 5
+LEADER_GAP_PT = 4.0
+
+
+def _leaders(pdf: Path) -> list[Drawing]:
+    """Runs of leader dots in the text, as Word sets a dot-leader tab."""
+    out: list[Drawing] = []
+    l, r, b, t = (ctypes.c_double() for _ in range(4))
+    with PDFIUM:
+        doc = pdfium.PdfDocument(str(pdf))
+        try:
+            for p in range(len(doc)):
+                page = doc[p]
+                h = page.get_height()
+                tp = page.get_textpage()
+                run: list | None = None
+                try:
+                    for i in range(tp.count_chars() + 1):
+                        dot = (i < tp.count_chars() and raw.FPDFText_GetUnicode(tp.raw, i) in LEADER_CHARS
+                               and raw.FPDFText_GetCharBox(tp.raw, i, l, r, b, t))
+                        if dot and run and abs(b.value - run[2]) < 1.0 and -1.0 <= l.value - run[1] <= LEADER_GAP_PT:
+                            run[1], run[4] = max(run[1], r.value), run[4] + 1
+                            continue
+                        if run and run[4] >= LEADER_MIN_CHARS:
+                            out.append(Drawing(p, "vector", None, run[0], h - run[3], run[1], h - run[2]))
+                        run = [l.value, r.value, b.value, t.value, 1] if dot else None
+                finally:
+                    tp.close()
+        finally:
+            doc.close()
+    return out
+
+
+def _dotted_as_leaders(ref: list[Drawing], lost: list[int], out_pdf: Path):
+    """Lost dotted rules of the reference that the export sets as leader
+    dots of about their length nearby, as a dot-leader tab stands for a
+    template's dotted fill line. Solid rules are never excused this way."""
+    dotted = [i for i in lost if ref[i].dashed and ref[i].h <= RULE_MAX_PT and ref[i].w >= RULE_MIN_PT]
+    if not dotted:
+        return []
+    leaders, taken, found = _leaders(out_pdf), set(), []
+    for i in sorted(dotted, key=lambda i: -ref[i].w):
+        d = ref[i]
+        best = None
+        for k, o in enumerate(leaders):
+            if k in taken or abs(o.page - d.page) > 1:
+                continue
+            ratio = _ratio(d.w, o.w)
+            if ratio < MIN_SIZE_RATIO:
+                continue
+            got = 1.0 if ratio >= 1 - SIZE_SHARE else ratio
+            dist = abs(o.page - d.page) * NEAR_PT + abs(o.x1 - d.x1) + abs(_cy(o) - _cy(d))
+            if dist <= NEAR_PT and (best is None or (-got, dist) < best[0]):
+                best = ((-got, dist), k, got)
+        if best:
+            taken.add(best[1])
+            found.append((i, best[2]))
+    return found
+
+
 def _underscore_rules(page, p: int, h: float) -> list[Drawing]:
     """A run of underscore glyphs, as a tab leader or a typed fill-in line,
     shows as a rule and stands in for one."""
@@ -410,7 +474,7 @@ def merge(ds: list[Drawing]) -> list[Drawing]:
         ):
             p.x1 = max(p.x1, d.x1)
             continue
-        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge, d.graded))
+        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge, d.graded, d.dashed))
     return _gradients(_stack(out))
 
 
@@ -661,18 +725,36 @@ def _hue_gap(d: Drawing, o: Drawing) -> int:
     return max(abs(x - y) for x, y in zip(d.colour, o.colour))
 
 
+def _cx(d: Drawing) -> float:
+    return (d.x0 + d.x1) / 2
+
+
+def _cy(d: Drawing) -> float:
+    return (d.y0 + d.y1) / 2
+
+
+def _union(ref: list[Drawing], group: list[int]) -> Drawing:
+    return Drawing(ref[group[0]].page, "vector", ref[group[0]].colour, min(ref[i].x0 for i in group),
+                   min(ref[i].y0 for i in group), max(ref[i].x1 for i in group), max(ref[i].y1 for i in group))
+
+
 def _pieces_of(ref, out, lost: list[int], used: set[int]):
     """Reference vectors drawn as one path apiece that the export draws as
     one path of many subpaths, as Word draws a word of outlined letters:
-    two or more lost ones of one colour inside one unmatched drawing."""
+    two or more lost ones of one colour inside one unmatched drawing, or
+    near it and together its size, when the export moved the word."""
     taken: set[int] = set()
     found = []
     for k, o in sorted(enumerate(out), key=lambda kv: -kv[1].weight):
         if k in used or o.kind != "vector":
             continue
-        group = [i for i in lost if i not in taken and ref[i].kind == "vector" and _inside(ref[i], o)
+        alike = [i for i in lost if i not in taken and ref[i].kind == "vector" and ref[i].page == o.page
                  and ref[i].colour and o.colour
                  and all(abs(x - y) <= COLOUR_TOLERANCE for x, y in zip(ref[i].colour, o.colour))]
+        group = [i for i in alike if _inside(ref[i], o)]
+        near = [i for i in alike if abs(_cx(ref[i]) - _cx(o)) <= o.w and abs(_cy(ref[i]) - _cy(o)) <= o.h]
+        if len(near) > len(group) and credit(_union(ref, near), o) >= 1:
+            group = near
         if len(group) >= 2:
             taken.update(group)
             found.append((k, group))
@@ -758,11 +840,14 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     for k, group in _pieces_of(ref, out, lost, used):
         used.add(k)
         o = out[k]
-        union = Drawing(o.page, "vector", ref[group[0]].colour, min(ref[i].x0 for i in group),
-                        min(ref[i].y0 for i in group), max(ref[i].x1 for i in group), max(ref[i].y1 for i in group))
+        union = _union(ref, group)
         found += sum(ref[i].weight for i in group) * credit(union, o)
         got_of.update((i, credit(union, o)) for i in group)
         lost = [i for i in lost if i not in group]
+    for i, got in _dotted_as_leaders(ref, lost, out_pdf):
+        found += ref[i].weight * got
+        got_of[i] = got
+        lost.remove(i)
     lost = [ref[i] for i in lost]
     extra = [o for k, o in enumerate(out) if k not in used]
     return {
