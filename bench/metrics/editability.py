@@ -93,11 +93,21 @@ def gaps(before: Doc, after: Doc) -> dict:
         total += 1
         if abs((b1.x0 - b0.x1) - (a1.x0 - a0.x1)) <= 0.5 * max(b1.height, 1.0):
             ok += 1
-    rb, ra = _ragged(before), _ragged(after)
+    ragged_b, ragged_a = _ragged(before), _ragged(after)
+    rb, ra = len(ragged_b), len(ragged_a)
     gap_share = None if total == 0 else ok / total
     if gap_share is None:
         return {"gaps": None, "gap_pairs": 0, "ragged_before": rb, "ragged_after": ra}
-    new_ragged = max(0, ra - rb)
+    back = {j: i for i, j in pairs}
+    new_ragged = 0
+    for la in ragged_a:
+        first = next((j for j, w in enumerate(after.words) if w.line == la and j in back), None)
+        if first is None:
+            continue
+        lb = before.words[back[first]].line
+        wa, wb = after.lines[la].x1 - after.lines[la].x0, before.lines[lb].x1 - before.lines[lb].x0
+        if lb not in ragged_b and wa < wb - SHORTER_PT:
+            new_ragged += 1
     score = gap_share * max(0.0, 1.0 - RAGGED_COST * new_ragged)
     return {"gaps": round(100.0 * score, 2), "gap_pairs": total, "ragged_before": rb, "ragged_after": ra}
 
@@ -115,22 +125,25 @@ def _full_lines(doc: Doc) -> set[int]:
 
 RAGGED_COST = 0.25
 RAGGED_SHARE = 0.6
+SHORTER_PT = 2.0
 
 
-def _ragged(doc: Doc) -> int:
+def _ragged(doc: Doc) -> set[int]:
     """Lines that stop well short of their block's width while another line
     of the block follows them: where a jumping tab or a forced gap breaks a
-    line early. Each newly ragged line costs a quarter of `gaps`."""
-    by_block: dict[int, list] = {}
-    for ln in doc.lines:
-        by_block.setdefault(ln.block, []).append(ln)
-    n = 0
-    for lines in by_block.values():
-        if len(lines) < 2:
+    line early. Each line ragged after the edit that was not before, and
+    that the edit made shorter, costs a quarter of `gaps`: a forced-break
+    line left as it was turns no more ragged because a line above it grew."""
+    by_block: dict[int, list[int]] = {}
+    for k, ln in enumerate(doc.lines):
+        by_block.setdefault(ln.block, []).append(k)
+    out: set[int] = set()
+    for ks in by_block.values():
+        if len(ks) < 2:
             continue
-        width = max(ln.x1 - ln.x0 for ln in lines)
-        n += sum(1 for ln in lines[:-1] if ln.x1 - ln.x0 < RAGGED_SHARE * width)
-    return n
+        width = max(doc.lines[k].x1 - doc.lines[k].x0 for k in ks)
+        out.update(k for k in ks[:-1] if doc.lines[k].x1 - doc.lines[k].x0 < RAGGED_SHARE * width)
+    return out
 
 
 def insert_paragraphs(src: Path, dst: Path) -> None:
