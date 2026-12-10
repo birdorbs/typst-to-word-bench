@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/red-agora/0.2.0/quill/main.typ",
+    "work/cases/red-agora/0.2.0/quill/Quill.yaml",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/LICENSE",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/README.md",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/images/ENSIAS.svg",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/lib.typ",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/resources/i18n/ar.json",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/resources/i18n/en.json",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/resources/i18n/fr.json",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/template/main.typ",
+    "work/cases/red-agora/0.2.0/quill/packages/red-agora-0.2.0/typst.toml",
+    "work/cases/red-agora/0.2.0/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/red-agora/0.2.0/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/red-agora/0.2.0/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/red-agora/0.2.0/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/red-agora/0.2.0/quill/assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render work/cases/red-agora/0.2.0/quill -f docx",
+  "quill": {
+    "name": "red_agora",
+    "version": "0.0.1",
+    "path": "work/cases/red-agora/0.2.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/red-agora:0.2.0",
+  "packages": [
+    {
+      "spec": "@preview/red-agora:0.2.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}

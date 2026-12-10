@@ -1,0 +1,132 @@
+{
+ "split": "tuning",
+ "spec": "@preview/clean-dhbw:0.6.0",
+ "issues": [],
+ "warnings": {
+  "docx::rasterized": 1,
+  "typst::compile": 9
+ },
+ "layout": {
+  "words_ref": 1198,
+  "words_out": 1188,
+  "words_matched": 1171,
+  "pages_ref": 12,
+  "pages_out": 12,
+  "content": 98.16,
+  "order": 98.55,
+  "recall": 97.75,
+  "precision": 98.57,
+  "strict": 5.43,
+  "placement": 99.82,
+  "spacing": 98.1,
+  "breaks": 95.45,
+  "drift_pt": {
+   "median": 174.0,
+   "p90": 174.0
+  },
+  "first_line_offset_pt": 14.2,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 16,
+   "list_items": 14,
+   "tables": 2,
+   "equations": 6,
+   "links": 22,
+   "footnotes": 0,
+   "figures": 13
+  },
+  "converted": {
+   "paragraphs": 137,
+   "headings": 16,
+   "list_items": 15,
+   "tables": 4,
+   "equations": 6,
+   "links": 19,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 2,
+   "shapes": 23,
+   "text_boxes": 14,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "TOC": 1,
+    "PAGE": 8
+   }
+  },
+  "structure": 97.27,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 100.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 86.36
+  }
+ },
+ "visual": {
+  "paint": 99.82,
+  "painted_cells_ref": 10,
+  "painted_cells_out": 10
+ },
+ "drawings": {
+  "shapes": 89.65,
+  "shapes_by_size": 83.21,
+  "shapes_by_count": 96.09,
+  "drawings_ref": 32,
+  "drawings_out": 35,
+  "lost": [],
+  "changed": [
+   "p6 vector #c8c8c8 398\u00d71 at (113, 172) with square corners",
+   "p6 vector #c8c8c8 398\u00d71 at (113, 320) with square corners",
+   "p6 vector #c8c8c8 1\u00d7149 at (510, 172) with square corners",
+   "p6 vector #fafafa 397\u00d7148 at (113, 172) with square corners",
+   "p6 vector #c8c8c8 1\u00d7149 at (113, 172) with square corners"
+  ],
+  "extra": [
+   "p6 vector #fafafa 8\u00d7127 at (114, 135)",
+   "p10 vector #000000 160\u00d71 at (113, 301)",
+   "p12 vector #000000 160\u00d71 at (113, 328)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 11,
+  "gaps": 100.0,
+  "gap_pairs": 963,
+  "ragged_before": 2,
+  "ragged_after": 2
+ },
+ "status": "ok",
+ "scores": {
+  "content": 98.16,
+  "placement": 99.82,
+  "spacing": 98.1,
+  "breaks": 95.45,
+  "strict": 5.43,
+  "structure": 97.27,
+  "paint": 99.82,
+  "shapes": 89.65,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}

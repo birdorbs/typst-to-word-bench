@@ -1,0 +1,117 @@
+{
+ "split": "tuning",
+ "spec": "@preview/pesha:0.5.0",
+ "issues": [],
+ "warnings": {
+  "typst::compile": 3
+ },
+ "layout": {
+  "words_ref": 295,
+  "words_out": 293,
+  "words_matched": 287,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 97.62,
+  "order": 96.86,
+  "recall": 97.29,
+  "precision": 97.95,
+  "strict": 96.95,
+  "placement": 100.0,
+  "spacing": 100.0,
+  "breaks": 99.27,
+  "drift_pt": {
+   "median": 1.1,
+   "p90": 2.2
+  },
+  "first_line_offset_pt": 3.6,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 4,
+   "list_items": 14,
+   "tables": 0,
+   "equations": 0,
+   "links": 1,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 47,
+   "headings": 4,
+   "list_items": 14,
+   "tables": 6,
+   "equations": 0,
+   "links": 1,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 1,
+   "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "PAGE": 1,
+    "NUMPAGES": 1
+   }
+  },
+  "structure": 100.0,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 100.0,
+   "links": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
+  "drawings_ref": 4,
+  "drawings_out": 8,
+  "lost": [],
+  "changed": [],
+  "extra": [
+   "p1 vector #000000 429\u00d70 at (83, 171)",
+   "p1 vector #000000 429\u00d70 at (83, 329)",
+   "p1 vector #000000 429\u00d70 at (83, 501)",
+   "p2 vector #000000 429\u00d70 at (83, 109)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 3,
+  "gaps": 100.0,
+  "gap_pairs": 140,
+  "ragged_before": 2,
+  "ragged_after": 2
+ },
+ "status": "ok",
+ "scores": {
+  "content": 97.62,
+  "placement": 100.0,
+  "spacing": 100.0,
+  "breaks": 99.27,
+  "strict": 96.95,
+  "structure": 100.0,
+  "paint": 100.0,
+  "shapes": 100.0,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "split": "tuning",
+ "spec": "@preview/orange-book:0.7.1",
+ "issues": [],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::link_internal": 1,
+  "docx::toc_frozen": 1,
+  "docx::font_not_embedded": 1
+ },
+ "layout": {
+  "words_ref": 2690,
+  "words_out": 2665,
+  "words_matched": 2535,
+  "pages_ref": 31,
+  "pages_out": 23,
+  "content": 94.68,
+  "order": 91.95,
+  "recall": 94.24,
+  "precision": 95.12,
+  "strict": 2.38,
+  "placement": 97.09,
+  "spacing": 82.4,
+  "breaks": 96.67,
+  "drift_pt": {
+   "median": 512.5,
+   "p90": 3796.0
+  },
+  "first_line_offset_pt": -0.0,
+  "page_ratio": 0.742
+ },
+ "structure": {
+  "reference": {
+   "headings": 47,
+   "list_items": 18,
+   "tables": 2,
+   "equations": 38,
+   "links": 184,
+   "footnotes": 1,
+   "figures": 14
+  },
+  "converted": {
+   "paragraphs": 325,
+   "headings": 47,
+   "list_items": 15,
+   "tables": 3,
+   "equations": 35,
+   "links": 145,
+   "footnotes": 1,
+   "line_breaks": 3,
+   "pictures": 14,
+   "shapes": 103,
+   "text_boxes": 56,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "TOC": 5,
+    "PAGE": 10
+   }
+  },
+  "structure": 92.37,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 83.33,
+   "tables": 100.0,
+   "equations": 92.11,
+   "links": 78.8,
+   "footnotes": 100.0
+  }
+ },
+ "visual": {
+  "paint": 82.23,
+  "painted_cells_ref": 3940,
+  "painted_cells_out": 4263
+ },
+ "drawings": {
+  "shapes": 43.01,
+  "shapes_by_size": 56.13,
+  "shapes_by_count": 29.88,
+  "drawings_ref": 100,
+  "drawings_out": 148,
+  "lost": [
+   "p3 vector #f36619 513\u00d748 at (82, 185)",
+   "p3 vector #fac2a3 391\u00d720 at (119, 323)",
+   "p3 vector #fac2a3 391\u00d720 at (119, 577)",
+   "p5 picture 595\u00d7266 at (0, 0)",
+   "p5 vector #f36619 513\u00d748 at (82, 185)",
+   "p5 vector #ffffff 512\u00d746 at (83, 186)",
+   "p7 vector #f36619 513\u00d748 at (82, 185)",
+   "p11 vector #f36619 513\u00d748 at (82, 185)",
+   "p15 vector #f36619 513\u00d748 at (82, 185)",
+   "p16 vector #000000 425\u00d70 at (85, 59)",
+   "p17 vector #fbd1ba 595\u00d7842 at (0, 0)",
+   "p19 picture 595\u00d7266 at (0, 0)"
+  ],
+  "changed": [
+   "2 vectors p19 595\u00d7266 at (0, 0) rasterized as one picture",
+   "2 vectors p23 595\u00d7266 at (0, 0) rasterized as one picture",
+   "p11 vector #000000 128\u00d70 at (85, 750) resized to 106\u00d71",
+   "p21 vector #fef0e8 425\u00d731 at (85, 110) resized to 441\u00d756",
+   "p21 vector #f36619 4\u00d731 at (83, 110) resized to 2\u00d758",
+   "p19 vector #f36619 426\u00d70 at (85, 386) resized to 514\u00d72, stroked 2 pt, not 0.5 pt",
+   "p20 vector #f2f2f2 425\u00d743 at (85, 274) resized to 441\u00d756",
+   "p19 vector #f36619 0\u00d785 at (85, 386) resized to 2\u00d764, stroked 2 pt, not 0.5 pt",
+   "p19 vector #f2f2f2 426\u00d721 at (85, 527) resized to 426\u00d732",
+   "p19 vector #f36619 426\u00d70 at (85, 470) resized to 514\u00d72, stroked 2 pt, not 0.5 pt",
+   "p19 vector #f36619 0\u00d721 at (85, 527) resized to 4\u00d736",
+   "p19 vector #f2f2f2 426\u00d785 at (85, 386) rasterized"
+  ],
+  "extra": [
+   "p15 vector #fbd1ba 595\u00d7842 at (0, 0)",
+   "p8 picture 595\u00d7266 at (0, 0)",
+   "p17 picture 595\u00d7266 at (0, 0)",
+   "p17 vector #f2f2f2 426\u00d784 at (85, 140)",
+   "p19 vector #e5ddd9 512\u00d762 at (83, 171)",
+   "p8 vector #ffffff 512\u00d746 at (83, 186)",
+   "p17 vector #ffffff 512\u00d746 at (83, 186)",
+   "p22 vector #ffffff 512\u00d746 at (83, 186)",
+   "p17 vector #f2f2f2 425\u00d743 at (85, 712)",
+   "p19 picture 212\u00d743 at (192, 433)",
+   "p22 picture 212\u00d743 at (192, 155)",
+   "p17 vector #f2f2f2 426\u00d720 at (85, 303)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "DejaVuMathTeXGyre",
+   "DejaVuSans",
+   "DejaVuSerif",
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 23,
+  "gaps": 100.0,
+  "gap_pairs": 1091,
+  "ragged_before": 35,
+  "ragged_after": 35
+ },
+ "status": "ok",
+ "scores": {
+  "content": 94.68,
+  "placement": 97.09,
+  "spacing": 82.4,
+  "breaks": 96.67,
+  "strict": 2.38,
+  "structure": 92.37,
+  "paint": 82.23,
+  "shapes": 43.01,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 0.742
+ }
+}

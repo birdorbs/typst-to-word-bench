@@ -1,0 +1,135 @@
+{
+ "split": "tuning",
+ "spec": "@preview/quick-minutes:1.2.5",
+ "issues": [
+  2656
+ ],
+ "warnings": {
+  "docx::link_internal": 1,
+  "typst::compile": 1
+ },
+ "layout": {
+  "words_ref": 424,
+  "words_out": 426,
+  "words_matched": 423,
+  "pages_ref": 4,
+  "pages_out": 4,
+  "content": 99.53,
+  "order": 96.22,
+  "recall": 99.76,
+  "precision": 99.3,
+  "strict": 88.44,
+  "placement": 98.07,
+  "spacing": 97.41,
+  "breaks": 100.0,
+  "drift_pt": {
+   "median": 10.0,
+   "p90": 21.0
+  },
+  "first_line_offset_pt": 10.0,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 11,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 12,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 99,
+   "headings": 11,
+   "tables": 26,
+   "equations": 0,
+   "links": 8,
+   "footnotes": 0,
+   "line_breaks": 6,
+   "pictures": 0,
+   "shapes": 7,
+   "text_boxes": 2,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "TOC": 1,
+    "PAGE": 1,
+    "SECTIONPAGES": 1
+   }
+  },
+  "structure": 83.34,
+  "kinds": {
+   "headings": 100.0,
+   "links": 66.67
+  }
+ },
+ "visual": {
+  "paint": 99.35,
+  "painted_cells_ref": 25,
+  "painted_cells_out": 33
+ },
+ "drawings": {
+  "shapes": 92.97,
+  "shapes_by_size": 98.43,
+  "shapes_by_count": 87.5,
+  "drawings_ref": 24,
+  "drawings_out": 31,
+  "lost": [],
+  "changed": [
+   "p4 vector #ff4136 1\u00d745 at (417, 74) with square corners",
+   "p4 vector #ff4136 240\u00d71 at (178, 118) with square corners",
+   "p4 vector #ff4136 240\u00d71 at (178, 74) with square corners",
+   "p4 vector #ff4136 1\u00d745 at (178, 74) with square corners",
+   "p2 vector #ff4136 208\u00d71 at (222, 375) with square corners",
+   "p2 vector #ff4136 192\u00d71 at (230, 161) with square corners",
+   "p2 vector #ff4136 1\u00d729 at (421, 161) with square corners",
+   "p2 vector #ff4136 1\u00d729 at (230, 161) with square corners",
+   "p2 vector #ff4136 1\u00d729 at (222, 375) with square corners",
+   "p2 vector #ff4136 1\u00d729 at (429, 375) with square corners",
+   "p2 vector #ff4136 192\u00d71 at (230, 189) with square corners",
+   "p2 vector #ff4136 208\u00d71 at (222, 402) with square corners"
+  ],
+  "extra": [
+   "p1 vector #000000 328\u00d70 at (210, 243)",
+   "p1 vector #000000 301\u00d70 at (238, 390)",
+   "p3 vector #000000 137\u00d70 at (257, 136)",
+   "p3 vector #000000 137\u00d70 at (257, 136)",
+   "p3 vector #000000 137\u00d70 at (401, 136)",
+   "p3 vector #000000 137\u00d70 at (401, 136)",
+   "p3 vector #000000 137\u00d70 at (114, 136)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 12,
+  "gaps": 100.0,
+  "gap_pairs": 240,
+  "ragged_before": 8,
+  "ragged_after": 8
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.53,
+  "placement": 98.07,
+  "spacing": 97.41,
+  "breaks": 100.0,
+  "strict": 88.44,
+  "structure": 83.34,
+  "paint": 99.35,
+  "shapes": 92.97,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
