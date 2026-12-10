@@ -14,19 +14,19 @@
  "layout": {
   "words_ref": 1099,
   "words_out": 1098,
-  "words_matched": 1014,
+  "words_matched": 1015,
   "pages_ref": 3,
   "pages_out": 3,
-  "content": 92.31,
-  "order": 90.14,
-  "recall": 92.27,
-  "precision": 92.35,
-  "strict": 40.31,
+  "content": 92.4,
+  "order": 90.05,
+  "recall": 92.36,
+  "precision": 92.44,
+  "strict": 40.4,
   "placement": 99.28,
   "spacing": 62.1,
   "breaks": 96.78,
   "drift_pt": {
-   "median": 36.4,
+   "median": 36.0,
    "p90": 65.1
   },
   "first_line_offset_pt": -0.1,
@@ -54,7 +54,9 @@
    "shapes": 19,
    "text_boxes": 4,
    "anchors_in_text_boxes": 0,
-   "fields": {}
+   "fields": {
+    "PAGE": 3
+   }
   },
   "structure": 87.5,
   "kinds": {
@@ -125,11 +127,11 @@
  },
  "status": "ok",
  "scores": {
-  "content": 92.31,
+  "content": 92.4,
   "placement": 99.28,
   "spacing": 62.1,
   "breaks": 96.78,
-  "strict": 40.31,
+  "strict": 40.4,
   "structure": 87.5,
   "paint": 100.0,
   "shapes": 50.0,

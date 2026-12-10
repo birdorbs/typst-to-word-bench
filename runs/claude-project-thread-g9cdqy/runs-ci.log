@@ -2,7 +2,7 @@ quick-minutes                    ok     content=100.0 placement=98.08 spacing=85
 fine-lncs                        ok     content=96.93 placement=99.44 spacing=97.37 breaks=95.19 strict=11.45 structure=98.46 shapes=99.21 paint=100.0 follow=100.0 gaps=100.0
 check-six                        ok     content=100.0 placement=97.93 spacing=52.59 breaks=100.0 strict=65.03 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 pro-letter                       ok     content=100.0 placement=100.0 spacing=81.58 breaks=100.0 strict=100.0 structure=100.0 shapes=97.43 paint=100.0 follow=100.0 gaps=100.0
-sepia-memo                       ok     content=92.31 placement=99.28 spacing=62.1 breaks=96.78 strict=40.31 structure=87.5 shapes=50.0 paint=100.0 follow=- gaps=100.0
+sepia-memo                       ok     content=92.4 placement=99.28 spacing=62.1 breaks=96.78 strict=40.4 structure=87.5 shapes=50.0 paint=100.0 follow=- gaps=100.0
 fireside                         ok     content=92.87 placement=100.0 spacing=58.71 breaks=94.58 strict=25.32 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
 ledger-rail                      ok     content=73.74 placement=100.0 spacing=93.46 breaks=98.89 strict=36.08 structure=100.0 shapes=94.76 paint=86.67 follow=- gaps=100.0
 yagenda                          ok     content=99.18 placement=94.97 spacing=67.01 breaks=100.0 strict=98.38 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
@@ -95,7 +95,7 @@ report: runs/ci/report.html
 | rubber-article ‡ | 99.16 | 97.11 | 100 | 92.13 | 65.58 | 94.44 (+25) | 100 | 100 | 75 (+25) | 100 | 1 |
 | rule-under-heading | 100 | 100 | 70 | 100 | 100 | 100 | 100 (+100) | 100 | 100 | 100 | 1 |
 | runin-heading | 100 | 100 | 44.44 (+30.15) | 94.74 (-1.75) | 69.57 (+0.87) | 100 | – | 100 | – | 100 | 1 |
-| sepia-memo ‡ | 92.31 | 99.28 | 62.1 (+1.08) | 96.78 | 40.31 | 87.5 | 50 | 100 (+100) | – | 100 | 1 |
+| sepia-memo ‡ | 92.4 (+0.09) | 99.28 | 62.1 (+1.08) | 96.78 | 40.4 (+0.09) | 87.5 | 50 | 100 (+100) | – | 100 | 1 |
 | tonguetoquill-usaf-memo ‡ | 98.67 | 99.93 | 98.51 | 98.91 | 77.69 | 100 | 94.4 (+4.06) | 100 | 88.89 | 100 | 0.833 |
 | ttuile ‡ | 99.44 | 98.99 | 70.04 (-0.53) | 99.57 | 97.47 | 88 (+17.5) | 95.44 (-2.75) | 97.7 (-1.31) | 100 (+3.45) | 100 | 1 |
 | unequivocal-ams ‡ | 95.05 | 98.32 | 95.24 (+0.91) | 96.21 | 61.78 | 100 | 89.86 (+0.84) | 100 | 100 | 100 | 1 |

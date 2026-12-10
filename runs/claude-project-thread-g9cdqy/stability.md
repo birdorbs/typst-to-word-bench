@@ -4,7 +4,7 @@ The same PDFs scored by metrics v32 (base) and v34 (this commit).
 
 | Layer | Cases moved | Mean change |
 |---|---|---|
-| spacing | 30 | +1.98 |
+| spacing | 30 | +1.97 |
 | shapes | 6 | +0.50 |
 
 | Template | Layer | Base | This commit |
@@ -32,7 +32,6 @@ The same PDFs scored by metrics v32 (base) and v34 (this commit).
 | ledger-rail | spacing | 91.59 | 93.46 |
 | fireside | spacing | 60.37 | 58.71 |
 | fine-lncs | shapes | 97.62 | 99.21 |
-| sepia-memo | spacing | 60.79 | 62.10 |
 | clean-dhbw | spacing | 68.26 | 69.53 |
 | tonguetoquill-usaf-memo | shapes | 93.14 | 94.40 |
 | definitely-not-isec-thesis | spacing | 97.12 | 95.87 |
@@ -40,6 +39,7 @@ The same PDFs scored by metrics v32 (base) and v34 (this commit).
 | article-two-column | spacing | 55.32 | 54.35 |
 | ttuile | spacing | 70.99 | 70.04 |
 | graceful-genetics | spacing | 59.70 | 60.61 |
+| sepia-memo | spacing | 61.20 | 62.10 |
 | bubble | spacing | 75.06 | 74.19 |
 | dashing-dept-news | spacing | 54.72 | 53.85 |
 | right-column-dates | spacing | 77.37 | 76.59 |
