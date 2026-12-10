@@ -24,6 +24,7 @@ NS = {
     "wps": "http://schemas.microsoft.com/office/word/2010/wordprocessingShape",
     "mc": "http://schemas.openxmlformats.org/markup-compatibility/2006",
     "v": "urn:schemas-microsoft-com:vml",
+    "wp": "http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing",
 }
 KINDS = ("headings", "list_items", "tables", "equations", "links", "footnotes")
 FIELD = re.compile(r"^\s*([A-Z]+)")
@@ -176,6 +177,10 @@ def converted(docx: Path) -> dict:
         shapes += sum(1 for e in root.iter(f"{{{NS['wps']}}}wsp") if not _in_fallback(e))
         textboxes += sum(1 for e in root.iter(f"{{{W}}}txbxContent") if not _in_fallback(e))
     out["pictures"], out["shapes"], out["text_boxes"] = pictures, shapes, textboxes
+    out["anchors_in_text_boxes"] = sum(
+        1 for root in trees.values() for box in root.iter(f"{{{W}}}txbxContent") if not _in_fallback(box)
+        for _ in box.iter(f"{{{NS['wp']}}}anchor")
+    )
     out["fields"] = dict(fields)
     return dict(out)
 

@@ -99,6 +99,20 @@ jobs:
           .venv/bin/bench run --cases "${{ steps.ref.outputs.cases }}" \
             --quillmark-repo quillmark --out runs/ci --jobs 4 --edit --no-gate | tee runs-ci.log
 
+      - name: Metric stability
+        if: always()
+        continue-on-error: true
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          base="$BEFORE"
+          case "$base" in ""|0000000000000000000000000000000000000000) base="" ;; esac
+          if [ -n "$base" ]; then git fetch -q --depth 1 origin "$base" || base=""; fi
+          if [ -z "$base" ]; then git fetch -q --deepen 1 origin && base="$(git rev-parse HEAD^)" || exit 0; fi
+          git worktree add -q /tmp/base "$base"
+          if diff -rq bench /tmp/base/bench >/dev/null; then echo "The metrics did not change since $base."; exit 0; fi
+          .venv/bin/python scripts/stability.py /tmp/base runs/ci | tee runs/ci/stability.md >> "$GITHUB_STEP_SUMMARY"
+
       - name: Gate
         id: gate
         continue-on-error: true
@@ -124,6 +138,7 @@ jobs:
           mkdir -p /tmp/pub/"$dest"
           cp runs/ci/results.json runs/ci/report.html corpus/corpus.lock.toml runs-ci.log lock.json /tmp/pub/"$dest"/ 2>/dev/null || true
           [ -f runs/ci/compare.md ] && cp runs/ci/compare.md /tmp/pub/"$dest"/ || true
+          [ -f runs/ci/stability.md ] && cp runs/ci/stability.md /tmp/pub/"$dest"/ || true
           for d in runs/ci/cases/*/; do
             id="$(basename "$d")"
             mkdir -p /tmp/pub/"$dest"/cases/"$id"
