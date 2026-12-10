@@ -1,0 +1,93 @@
+{
+ "split": "probe",
+ "spec": "cases/equations",
+ "issues": [
+  2713
+ ],
+ "warnings": {},
+ "layout": {
+  "words_ref": 36,
+  "words_out": 43,
+  "words_matched": 24,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 60.76,
+  "order": 100.0,
+  "recall": 66.67,
+  "precision": 55.81,
+  "strict": 47.22,
+  "placement": 68.42,
+  "spacing": 50.0,
+  "breaks": 100.0,
+  "drift_pt": {
+   "median": 19.0,
+   "p90": 42.7
+  },
+  "first_line_offset_pt": 4.2,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 5,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 6,
+   "tables": 0,
+   "equations": 5,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 0,
+   "text_boxes": 0,
+   "fields": {}
+  },
+  "structure": 100.0,
+  "kinds": {
+   "equations": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 83.15,
+  "drawings_ref": 2,
+  "drawings_out": 2,
+  "lost": [],
+  "changed": [
+   "p1 vector #000000 28\u00d71 at (207, 138) resized to 36\u00d71"
+  ],
+  "extra": []
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 2,
+  "gaps": 100.0,
+  "gap_pairs": 18,
+  "ragged_before": 1,
+  "ragged_after": 1
+ },
+ "status": "ok",
+ "scores": {
+  "content": 60.76,
+  "placement": 68.42,
+  "spacing": 50.0,
+  "breaks": 100.0,
+  "strict": 47.22,
+  "structure": 100.0,
+  "paint": 100.0,
+  "shapes": 83.15,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
