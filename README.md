@@ -64,7 +64,9 @@ run. A new push to the same branch cancels its running job.
 
 The held-out split stays out of routine runs: it was scored once on
 Quillmark ae26c90, before any fix, in `results/heldout-baseline/`, and is
-scored again only at the end of the sprint.
+scored again only at the end of the sprint. Only its summary by layer is
+shared with the threads that change Quillmark; its per-case detail is not, so
+no fix is shaped to one of its templates.
 
 `--cases` takes ids, splits (`tuning`, `heldout`, `probe`), sources
 (`universe`, `local`, `quillmark-fixture`), issue numbers (`#2658`) or `all`.
@@ -77,6 +79,8 @@ scored again only at the end of the sprint.
   `npx quillmark adopt @preview/<name>:<version>`, at pinned versions.
   Split into **tuning** and **heldout**. The held-out ten were drawn by hash
   before any fix was measured, and no converter is tuned on them.
+  Fifteen tuning templates were added once the first set was partly spent,
+  chosen for variety of document type rather than difficulty.
 - **probe**: projects in [`cases/`](cases), written for this benchmark, each
   isolating a pattern a Word export issue names. They run with no network.
 - **quillmark-fixture**: Quillmark's own fixture quills.

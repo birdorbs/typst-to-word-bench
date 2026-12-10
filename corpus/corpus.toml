@@ -338,6 +338,114 @@ package = "scholarly-epfl-thesis"
 version = ""
 split = "heldout"
 
+# Added to the tuning pool on 2026-12-10, once the first tuning set was partly spent: chosen for
+# variety of document type (conference papers, books, CVs, reports, teaching, letters), not difficulty.
+
+[[case]]
+id = "lucky-icml"
+source = "universe"
+package = "lucky-icml"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "clear-iclr"
+source = "universe"
+package = "clear-iclr"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "smooth-tmlr"
+source = "universe"
+package = "smooth-tmlr"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "classic-jmlr"
+source = "universe"
+package = "classic-jmlr"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "abiding-ifacconf"
+source = "universe"
+package = "abiding-ifacconf"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "bookly"
+source = "universe"
+package = "bookly"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "orange-book"
+source = "universe"
+package = "orange-book"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "vantage-cv"
+source = "universe"
+package = "vantage-cv"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "moderner-cv"
+source = "universe"
+package = "moderner-cv"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "pesha"
+source = "universe"
+package = "pesha"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "red-agora"
+source = "universe"
+package = "red-agora"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "athena-tu-darmstadt-thesis"
+source = "universe"
+package = "athena-tu-darmstadt-thesis"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "grape-suite"
+source = "universe"
+package = "grape-suite"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "fh-joanneum-iit-thesis"
+source = "universe"
+package = "fh-joanneum-iit-thesis"
+version = ""
+split = "tuning"
+
+[[case]]
+id = "dear-letter"
+source = "universe"
+package = "dear-letter"
+version = ""
+split = "tuning"
+
 [[case]]
 id = "qm-numbered-letter"
 source = "quillmark-fixture"
