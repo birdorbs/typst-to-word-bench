@@ -21,7 +21,7 @@
   "breaks": 100.0,
   "drift_pt": {
    "median": 2.6,
-   "p90": 8.8
+   "p90": 4.4
   },
   "first_line_offset_pt": 4.4,
   "page_ratio": 1.0

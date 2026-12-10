@@ -22,7 +22,7 @@ runs/ci/cases/pro-letter/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/pro-letter/0.1.1/quill --today 2026-01-01 -o runs/ci/cases/pro-letter/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-k9vd3jeh --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-c0n58i64 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/lo/out.pdf using filter : writer_pdf_Export
 
@@ -31,14 +31,14 @@ Fontconfig error: Cannot load default config file: No such file: (null)
 Fontconfig error: No writable cache directories
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-k9vd3jeh --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-c0n58i64 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-k9vd3jeh --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-c0n58i64 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/lo/inline.pdf using filter : writer_pdf_Export
 
