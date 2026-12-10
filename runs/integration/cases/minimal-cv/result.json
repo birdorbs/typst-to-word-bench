@@ -65,9 +65,9 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 95.66,
-  "drawings_ref": 24,
-  "drawings_out": 24,
+  "shapes": 73.89,
+  "drawings_ref": 36,
+  "drawings_out": 36,
   "lost": [
    "p1 vector #99b9d6 188\u00d72 at (366, 567)",
    "p1 vector #99b9d6 188\u00d72 at (366, 708)",
@@ -116,7 +116,7 @@
   "strict": 17.14,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 95.66,
+  "shapes": 73.89,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 4.0

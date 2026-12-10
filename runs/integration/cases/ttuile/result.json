@@ -71,43 +71,36 @@
   "painted_cells_out": 35
  },
  "drawings": {
-  "shapes": 53.75,
-  "drawings_ref": 45,
-  "drawings_out": 61,
+  "shapes": 97.56,
+  "drawings_ref": 113,
+  "drawings_out": 115,
   "lost": [
-   "p1 vector #000000 483\u00d748 at (56, 70)",
-   "p3 vector #000000 483\u00d730 at (56, 70)",
-   "p2 vector #00a933 124\u00d71 at (129, 80)",
-   "p2 vector #a64d79 115\u00d71 at (153, 244)",
-   "p2 vector #00a933 101\u00d71 at (255, 80)",
-   "p2 vector #3465a4 94\u00d71 at (265, 104)",
-   "p2 vector #a64d79 75\u00d71 at (269, 244)",
-   "p2 vector #00a933 48\u00d71 at (428, 80)",
+   "p3 vector #000000 483\u00d71 at (56, 70)",
+   "p3 vector #000000 483\u00d71 at (56, 99)",
    "p1 vector #00a933 46\u00d71 at (70, 245)",
-   "p2 vector #3465a4 47\u00d71 at (99, 104)",
-   "p2 vector #3465a4 47\u00d71 at (99, 185)",
-   "p2 vector #a64d79 47\u00d71 at (103, 244)"
+   "p3 vector #000000 1\u00d730 at (56, 70)",
+   "p3 vector #000000 1\u00d730 at (539, 70)",
+   "p2 vector #3465a4 3\u00d71 at (401, 104)"
   ],
   "changed": [
+   "p2 vector #00a933 317\u00d71 at (75, 80) resized to 400\u00d71",
    "p1 vector #000000 146\u00d71 at (56, 748) resized to 121\u00d71",
-   "p2 vector #3465a4 115\u00d71 at (148, 104) resized to 83\u00d71",
+   "p2 vector #00a933 75\u00d71 at (401, 80) resized to 46\u00d71",
+   "p1 vector #000000 1\u00d748 at (56, 70) resized to 2\u00d759",
+   "p1 vector #000000 1\u00d748 at (539, 70) resized to 2\u00d759",
    "p3 vector #000000 30\u00d71 at (225, 314) resized to 52\u00d71",
    "p3 vector #000000 30\u00d71 at (271, 314) resized to 52\u00d71",
    "p3 vector #000000 30\u00d71 at (318, 314) resized to 52\u00d71"
   ],
   "extra": [
-   "p1 vector #000000 49\u00d749 at (327, 526)",
-   "p1 vector #000000 49\u00d749 at (434, 526)",
-   "p1 vector #000000 49\u00d749 at (488, 526)",
-   "p1 vector #dddddd 49\u00d749 at (273, 526)",
-   "p1 vector #000000 49\u00d749 at (220, 526)",
-   "p1 vector #000000 49\u00d749 at (273, 583)",
-   "p1 vector #000000 49\u00d749 at (327, 583)",
-   "p1 vector #000000 49\u00d749 at (434, 583)",
-   "p1 vector #000000 49\u00d749 at (488, 583)",
-   "p1 vector #000000 49\u00d749 at (220, 583)",
-   "p1 vector #000000 49\u00d749 at (380, 526)",
-   "p1 vector #000000 49\u00d749 at (113, 526)"
+   "p1 vector #000000 488\u00d72 at (56, 70)",
+   "p1 vector #000000 488\u00d72 at (56, 156)",
+   "p1 vector #000000 2\u00d759 at (57, 99)",
+   "p1 vector #000000 2\u00d759 at (542, 99)",
+   "p1 vector #000000 2\u00d730 at (57, 70)",
+   "p1 vector #000000 2\u00d730 at (57, 70)",
+   "p1 vector #000000 2\u00d730 at (542, 70)",
+   "p1 vector #000000 2\u00d730 at (542, 70)"
   ]
  },
  "editability": {
@@ -127,7 +120,7 @@
   "strict": 97.47,
   "structure": 70.0,
   "paint": 97.7,
-  "shapes": 53.75,
+  "shapes": 97.56,
   "follow": 93.1,
   "gaps": 100.0,
   "page_ratio": 1.0

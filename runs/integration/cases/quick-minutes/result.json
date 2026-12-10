@@ -69,16 +69,28 @@
   "painted_cells_out": 26
  },
  "drawings": {
-  "shapes": 100.0,
-  "drawings_ref": 16,
-  "drawings_out": 22,
-  "lost": [],
-  "changed": [],
+  "shapes": 52.92,
+  "drawings_ref": 14,
+  "drawings_out": 29,
+  "lost": [
+   "p4 vector #ff4136 238\u00d743 at (179, 75)",
+   "p2 vector #ff4136 206\u00d727 at (223, 376)",
+   "p2 vector #ff4136 190\u00d727 at (231, 162)"
+  ],
+  "changed": [
+   "p3 vector #000000 426\u00d71 at (113, 217) resized to 282\u00d71"
+  ],
   "extra": [
    "p1 vector #000000 329\u00d70 at (210, 238)",
    "p2 vector #000000 314\u00d70 at (225, 535)",
    "p1 vector #000000 301\u00d70 at (237, 385)",
-   "p3 vector #000000 138\u00d71 at (257, 136)",
+   "p3 vector #000000 282\u00d71 at (257, 136)",
+   "p4 vector #ff4136 241\u00d71 at (177, 74)",
+   "p4 vector #ff4136 241\u00d71 at (177, 119)",
+   "p2 vector #ff4136 209\u00d71 at (221, 363)",
+   "p2 vector #ff4136 209\u00d71 at (221, 392)",
+   "p2 vector #ff4136 193\u00d71 at (229, 150)",
+   "p2 vector #ff4136 193\u00d71 at (229, 178)",
    "p3 vector #000000 138\u00d71 at (113, 136)",
    "p3 vector #000000 138\u00d71 at (401, 136)"
   ]
@@ -100,7 +112,7 @@
   "strict": 85.14,
   "structure": 18.18,
   "paint": 99.55,
-  "shapes": 100.0,
+  "shapes": 52.92,
   "follow": 93.33,
   "gaps": 100.0,
   "page_ratio": 1.0
