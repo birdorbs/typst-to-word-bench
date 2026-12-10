@@ -7,7 +7,7 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark ae26c90d94 · metrics v5 · 2026-12-10T03:15:39+00:00</p>
+<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark ae26c90d94 · metrics v6 · 2026-12-10T03:21:53+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 34 cases, 0 failed · medians content 98.78, placement 99.5, spacing 70.67, breaks 98.81, strict 55.03, structure 95.77, shapes 90.9, paint 100.0, follow 97.65, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
@@ -18,6 +18,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#page-anchored-shapes'>page-anchored-shapes</a></td><td class=>100</td><td class=>100</td><td class=mid>75</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#page-tint'>page-tint</a></td><td class=>100</td><td class=>100</td><td class=mid>66.67</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#paragraphs-in-cell'>paragraphs-in-cell</a></td><td class=>100</td><td class=>100</td><td class=bad>42.86</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#repeat-leaders'>repeat-leaders</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>–</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#rule-under-heading'>rule-under-heading</a></td><td class=>100</td><td class=>100</td><td class=mid>63.64</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#sepia-memo'>sepia-memo</a></td><td class=>92.31</td><td class=>99.29</td><td class=mid>60</td><td class=>96.78</td><td class=bad>40.31</td><td class=>87.5</td><td class=bad>36.74</td><td class=bad>0</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#definitely-not-isec-thesis'>definitely-not-isec-thesis</a></td><td class=>89.54</td><td class=>100</td><td class=>89.55</td><td class=>99.32</td><td class=bad>14.74</td><td class=bad>9.38</td><td class=bad>0.17</td><td class=>100</td><td class=>100</td><td class=>100</td><td>21/18</td><td>tuning</td></tr>
@@ -62,7 +63,6 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#basic-resume'>basic-resume</a></td><td class=>100</td><td class=>100</td><td class=>98.08</td><td class=>99.56</td><td class=>99.56</td><td class=>100</td><td class=>96.93</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#auto-columns'>auto-columns</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#qm-taro'>qm-taro</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
-<tr><td><a href='#repeat-leaders'>repeat-leaders</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>–</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#smallcaps-heading-rule'>smallcaps-heading-rule</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 </table>
 <h2 id='brilliant-cv'>brilliant-cv <span class=muted>@preview/brilliant-cv:4.1.1</span></h2>
@@ -117,6 +117,12 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p class=muted>Drawings lost: p1 vector #fbf4e6 612×792 at (0, 0) · changed: none · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 17, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/paragraphs-in-cell/pages/ref-1.png' loading=lazy><img src='cases/paragraphs-in-cell/pages/out-1.png' loading=lazy></div>
+<h2 id='repeat-leaders'>repeat-leaders <span class=muted>cases/repeat-leaders</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 4.2 pt · drift {'median': 4.2, 'p90': 4.2} · words 5/5 matched, 80.0% in order</p>
+<p class=muted>Drawings lost: p1 vector #000000 113×0 at (108, 79) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/repeat-leaders/pages/ref-1.png' loading=lazy><img src='cases/repeat-leaders/pages/out-1.png' loading=lazy></div>
 <h2 id='rule-under-heading'>rule-under-heading <span class=muted>cases/rule-under-heading</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2678'>#2678</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 4→4, list_items 8→8, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
@@ -481,11 +487,6 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p class=muted>Pages 1/1 · first line offset 4.1 pt · drift {'median': 0.1, 'p90': 0.1} · words 5/5 matched, 100.0% in order</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 3, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/qm-taro/pages/ref-1.png' loading=lazy><img src='cases/qm-taro/pages/out-1.png' loading=lazy></div>
-<h2 id='repeat-leaders'>repeat-leaders <span class=muted>cases/repeat-leaders</span></h2>
-<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
-<p class=muted>Pages 1/1 · first line offset 4.2 pt · drift {'median': 4.2, 'p90': 4.2} · words 5/5 matched, 80.0% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
-<div class=pair><img src='cases/repeat-leaders/pages/ref-1.png' loading=lazy><img src='cases/repeat-leaders/pages/out-1.png' loading=lazy></div>
 <h2 id='smallcaps-heading-rule'>smallcaps-heading-rule <span class=muted>cases/smallcaps-heading-rule</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2711'>#2711</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 2→2, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 2</p>

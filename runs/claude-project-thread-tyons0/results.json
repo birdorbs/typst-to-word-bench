@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 5,
+  "metrics_version": 6,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
-  "started": "2026-12-10T03:15:39+00:00",
-  "finished": "2026-12-10T03:17:53+00:00"
+  "started": "2026-12-10T03:21:53+00:00",
+  "finished": "2026-12-10T03:24:07+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -569,8 +569,8 @@
    },
    "drawings": {
     "shapes": 99.77,
-    "drawings_ref": 8,
-    "drawings_out": 10,
+    "drawings_ref": 12,
+    "drawings_out": 14,
     "lost": [],
     "changed": [
      "p3 vector #000000 145\u00d71 at (108, 698) resized to 99\u00d71"
@@ -4387,10 +4387,12 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": null,
-    "drawings_ref": 0,
+    "shapes": 0.0,
+    "drawings_ref": 1,
     "drawings_out": 0,
-    "lost": [],
+    "lost": [
+     "p1 vector #000000 113\u00d70 at (108, 79)"
+    ],
     "changed": [],
     "extra": []
    },
@@ -4411,7 +4413,7 @@
     "strict": 100.0,
     "structure": null,
     "paint": 100.0,
-    "shapes": null,
+    "shapes": 0.0,
     "follow": null,
     "gaps": null,
     "page_ratio": 1.0

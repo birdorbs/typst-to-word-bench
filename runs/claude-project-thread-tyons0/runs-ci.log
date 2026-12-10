@@ -50,11 +50,11 @@ auto-columns                     ok     content=100.0 placement=100.0 spacing=10
 article-two-column               ok     content=98.91 placement=96.21 spacing=55.32 breaks=91.03 strict=55.14 structure=87.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 page-anchored-shapes             ok     content=100.0 placement=100.0 spacing=75.0 breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=0.0 gaps=100.0
 inline-gap-tabs                  ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=56.27 paint=100.0 follow=100.0 gaps=75.0
-repeat-leaders                   ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=- paint=100.0 follow=- gaps=-
+repeat-leaders                   ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=0.0 paint=100.0 follow=- gaps=-
 
 report: runs/ci/report.html
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **median** | 99.34 | 99.94 | 69.71 | 99.44 | 80.3 | 100 | 88.84 | 100 | 100 | 100 | |
+| **median** | 99.34 | 99.94 | 69.71 | 99.44 | 80.3 | 100 | 87.88 | 100 | 100 | 100 | |
 
 No case lost more than the threshold on any layer.
