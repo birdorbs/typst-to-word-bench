@@ -17,7 +17,7 @@ runs/ci/cases/bubble/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/bubble/0.2.2/quill --today 2026-01-01 -o runs/ci/cases/bubble/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dj6p0b1x --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bubble/lo runs/ci/cases/bubble/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3oe6h32 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bubble/lo runs/ci/cases/bubble/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bubble/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bubble/lo/out.pdf using filter : writer_pdf_Export
 
@@ -25,7 +25,7 @@ Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 libpng warning: iCCP: profile 'Laptop Internal LCD Monitor': 0h: PCS illuminant is not D50
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dj6p0b1x --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bubble/lo runs/ci/cases/bubble/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3oe6h32 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bubble/lo runs/ci/cases/bubble/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bubble/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bubble/lo/edited.pdf using filter : writer_pdf_Export
 
@@ -33,7 +33,7 @@ Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 libpng warning: iCCP: profile 'Laptop Internal LCD Monitor': 0h: PCS illuminant is not D50
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dj6p0b1x --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bubble/lo runs/ci/cases/bubble/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3oe6h32 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/bubble/lo runs/ci/cases/bubble/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bubble/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bubble/lo/inline.pdf using filter : writer_pdf_Export
 
