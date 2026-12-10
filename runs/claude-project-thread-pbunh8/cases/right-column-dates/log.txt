@@ -1,8 +1,0 @@
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/right-column-dates/fixture/quill --today 2026-01-01 -o runs/ci/cases/right-column-dates/ref.pdf
-[exit 0]
-runs/ci/cases/right-column-dates/ref.pdf
-
-
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/right-column-dates/fixture/quill --today 2026-01-01 -o runs/ci/cases/right-column-dates/out.docx --json
-[exit 0]
-
