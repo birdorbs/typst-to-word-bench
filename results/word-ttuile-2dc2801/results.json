@@ -8,7 +8,8 @@
   "quillmark_commit": "2dc28010f5beb4af2c0e46c9da212eb862ccfb36",
   "started": "2026-12-10T03:59:22+00:00",
   "finished": "2026-12-10T03:59:34+00:00",
-  "rescored": "2026-12-10T04:02:51+00:00"
+  "rescored": "2026-12-10T04:02:51+00:00",
+  "session_contaminated": true
  },
  "cases": {
   "ttuile": {

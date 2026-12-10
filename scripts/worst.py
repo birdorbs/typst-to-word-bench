@@ -127,6 +127,11 @@ def main() -> None:
         om = o.get("meta", {})
         print(f"The {lab} column is the same case under {om.get('renderer_version') or om.get('renderer')} "
               f"(metrics v{om.get('metrics_version')}, Quillmark {str(om.get('quillmark_commit', ''))[:7]}).")
+    tainted = ["ranked run"] * bool(meta.get("session_contaminated")) + [
+        lab for lab, o in zip(labels, others) if o.get("meta", {}).get("session_contaminated")]
+    if tainted:
+        print(f"**Session-contaminated:** {', '.join(tainted)}. Word for Mac carried embedded fonts from earlier "
+              "documents in that run, so cases sharing an embedded family may show wrong glyphs and widths.")
     if any("predates the font check" in c for r in rows for c in r["causes"]):
         print("A FONTS cause read from another column means this run predates the font check: "
               "the faces that column's renderer lacked, which this one likely lacks too.")
