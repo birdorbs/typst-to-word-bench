@@ -1,0 +1,90 @@
+"""Two runs side by side, and the regression gate: no case may lose more
+than `threshold` points on any layer, nor stop converting."""
+
+from __future__ import annotations
+
+import json
+import statistics
+from pathlib import Path
+
+from bench.run import LAYERS
+
+
+def load(path: Path) -> dict:
+    p = path / "results.json" if path.is_dir() else path
+    return json.loads(p.read_text())
+
+
+def median(values):
+    v = [x for x in values if x is not None]
+    return round(statistics.median(v), 2) if v else None
+
+
+def summary(doc: dict, split: str | None = None) -> dict:
+    cases = [c for c in doc["cases"].values() if split is None or c["split"] == split]
+    return {
+        "cases": len(cases),
+        "failed": sum(c["status"] != "ok" for c in cases),
+        **{k: median(c["scores"].get(k) for c in cases) for k in LAYERS},
+    }
+
+
+def compare(base: dict, new: dict, threshold: float = 2.0) -> dict:
+    rows, regressions = [], []
+    for cid in sorted(set(base["cases"]) | set(new["cases"])):
+        b, n = base["cases"].get(cid), new["cases"].get(cid)
+        if b is None or n is None:
+            continue
+        deltas = {}
+        for k in LAYERS:
+            vb, vn = b["scores"].get(k), n["scores"].get(k)
+            if vb is None or vn is None:
+                deltas[k] = None
+                continue
+            deltas[k] = round(vn - vb, 2)
+            if vn - vb < -threshold:
+                regressions.append(f"{cid}: {k} {vb} -> {vn}")
+        if b["status"] == "ok" and n["status"] != "ok":
+            regressions.append(f"{cid}: stopped converting ({n.get('error', '')})")
+        rows.append({"id": cid, "split": n["split"], "scores": n["scores"], "delta": deltas})
+    return {
+        "base": base["meta"],
+        "new": new["meta"],
+        "summary_base": summary(base),
+        "summary_new": summary(new),
+        "rows": rows,
+        "regressions": regressions,
+    }
+
+
+def markdown(cmp: dict) -> str:
+    def fmt(v):
+        return "–" if v is None else f"{v:g}"
+
+    def dfmt(v):
+        if v is None or v == 0:
+            return ""
+        return f" ({'+' if v > 0 else ''}{v:g})"
+
+    lines = ["| case | " + " | ".join(LAYERS) + " | pages |", "|---" * (len(LAYERS) + 2) + "|"]
+    sb, sn = cmp["summary_base"], cmp["summary_new"]
+    lines.append(
+        "| **median** | "
+        + " | ".join(
+            fmt(sn[k]) + dfmt(None if sn[k] is None or sb[k] is None else round(sn[k] - sb[k], 2)) for k in LAYERS
+        )
+        + " | |"
+    )
+    for r in cmp["rows"]:
+        if not any(r["delta"].get(k) for k in LAYERS):
+            continue
+        lines.append(
+            f"| {r['id']} | "
+            + " | ".join(fmt(r["scores"].get(k)) + dfmt(r["delta"].get(k)) for k in LAYERS)
+            + f" | {fmt(r['scores'].get('page_ratio'))} |"
+        )
+    if cmp["regressions"]:
+        lines += ["", "**Regressions**", *(f"- {x}" for x in cmp["regressions"])]
+    else:
+        lines += ["", "No case lost more than the threshold on any layer."]
+    return "\n".join(lines)

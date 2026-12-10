@@ -1,0 +1,92 @@
+# typst-to-word-bench
+
+A benchmark of how faithfully a Typst to Word converter keeps a document: each
+case is a Typst project, converted to `.docx`, printed back to PDF by a word
+processor, and compared with Typst's own PDF.
+
+The headline renderer is Microsoft Word, since what a Word user ends up with
+is the PDF Word saves. LibreOffice is the stand-in that runs anywhere, and
+the one CI gates on.
+
+## Quick start
+
+```sh
+uv venv && . .venv/bin/activate && uv pip install -e .
+# needs: poppler (pdftotext), LibreOffice with its Math module, Node 22 (npx), a built qmcli
+cargo build -p quillmark-cli --release --manifest-path ../quillmark/Cargo.toml
+
+bench run --cases probe --quillmark-repo ../quillmark          # the offline probes
+bench run --cases tuning --quillmark-repo ../quillmark         # Typst Universe (needs packages.typst.org)
+open runs/libreoffice-latest/report.html
+```
+
+`bench run` compares against `results/baseline/<renderer>/results.json` when it
+exists, prints the change per case, and exits 1 when any case loses more than
+2 points on any layer (`--threshold`, `--no-gate`).
+
+The dev loop for a Quillmark fix: build qmcli on your branch, then
+
+```sh
+bench run --cases probe,#2658 --quillmark-repo ../quillmark
+```
+
+`--cases` takes ids, splits (`tuning`, `heldout`, `probe`), sources
+(`universe`, `local`, `quillmark-fixture`), issue numbers (`#2658`) or `all`.
+
+## Corpus
+
+[`corpus/corpus.toml`](corpus/corpus.toml) lists the cases:
+
+- **universe**: Typst Universe templates' own examples, laid out by
+  `npx quillmark adopt @preview/<name>:<version>`, at pinned versions.
+  Split into **tuning** and **heldout**. The held-out ten were drawn by hash
+  before any fix was measured, and no converter is tuned on them.
+- **probe**: projects in [`cases/`](cases), written for this benchmark, each
+  isolating a pattern a Word export issue names. They run with no network.
+- **quillmark-fixture**: Quillmark's own fixture quills.
+
+## Layers
+
+Every score is a percentage, per case, and they are never added together.
+
+| layer | what it measures |
+|---|---|
+| content | the reference's words found in the Word PDF (F1). A block read in another order still counts, through a second alignment pass; `order` reports the share found in order |
+| placement | line edges and the gaps between words where the reference sets them, on lines both documents set alike, so reflow costs nothing here |
+| spacing | the distance between two neighbouring lines, where both documents set them as neighbours |
+| breaks | line breaks in the same places |
+| strict | the #2733 metric: words on the same page within 3% of the page diagonal of their reference place |
+| structure | of the headings, list items, tables, equations, links and footnotes the reference PDF's tags hold, the share the `.docx` holds as Word's own |
+| paint | page cells whose paper colour (tints, fills, shading, pictures) agrees |
+
+Also reported: page counts, line drift in points, the converter's warnings, and
+the Word file's pictures, shapes, text boxes, line breaks and fields.
+
+The reference counts for **structure** come from the tagged PDF Typst writes,
+so no converter's reading of the page decides them.
+
+## Renderers
+
+`--renderer` picks how a `.docx` becomes a PDF:
+
+- `libreoffice`: `soffice --convert-to pdf`, with the case's own fonts added
+  through fontconfig.
+- `word`: `renderers/word_mac.py`, Word for Mac, run in one batch.
+- `batch:<command>`: any command with the batch contract:
+  `<command> CASE.docx... --out DIR` writes `DIR/CASE.pdf` for each input and
+  may write `DIR/word-manifest.json` (`word_version`, and `files` mapping each
+  input name to `{status, pages, seconds, error, dialogs}`). Exit 0 is all
+  printed, 1 is some printed, anything else is none.
+- `cmd:<command>`: one file per call, `{docx}`, `{pdf}` and `{case}` replaced.
+- `pdfdir:<dir>`: reads `<dir>/<case>.pdf` printed elsewhere, so `.docx`
+  files made in one place can be printed on a machine that has Word.
+
+## Limits
+
+- The reference PDF is Typst's own, from Quillmark's compile of the same
+  project. A converter with its own compile is compared with that.
+- Text order comes from poppler's reading of each PDF, which differs between
+  writers for headers, footers and floats; the second alignment pass forgives
+  a moved block, not a moved word.
+- LibreOffice is not Word. Treat a LibreOffice score as a regression guard and
+  the Word score as the measure.

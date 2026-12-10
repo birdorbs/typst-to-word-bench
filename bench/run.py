@@ -1,0 +1,182 @@
+"""One run: every selected case through a converter and a renderer, scored."""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import subprocess
+import threading
+import traceback
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from bench import corpus, extract, overlay, tools
+from bench.metrics import layout, structure, visual
+
+METRICS_VERSION = 1
+LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "paint")
+
+
+def git_head(repo: Path | None) -> str | None:
+    if repo is None:
+        return None
+    try:
+        return subprocess.run(
+            ["git", "-C", str(repo), "rev-parse", "HEAD"], capture_output=True, text=True, check=True
+        ).stdout.strip()
+    except (subprocess.CalledProcessError, OSError):
+        return None
+
+
+def run(
+    out_dir: Path,
+    cases: list[corpus.Case],
+    converter_spec: str,
+    renderer_spec: str,
+    qmcli: Path | None,
+    quillmark_repo: Path | None,
+    work: Path,
+    jobs: int,
+    progress=print,
+) -> dict:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    conv = tools.converter(converter_spec, qmcli)
+    reference = tools.Quillmark(qmcli) if qmcli else None
+    local = threading.local()
+
+    def rend():
+        if not hasattr(local, "r"):
+            local.r = tools.renderer(renderer_spec)
+        return local.r
+
+    meta = {
+        "metrics_version": METRICS_VERSION,
+        "converter": converter_spec,
+        "converter_version": conv.version(),
+        "renderer": renderer_spec,
+        "renderer_version": rend().version(),
+        "quillmark_commit": git_head(quillmark_repo),
+        "started": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+    }
+
+    def convert(case: corpus.Case) -> dict:
+        d = out_dir / "cases" / case.id
+        d.mkdir(parents=True, exist_ok=True)
+        log = d / "log.txt"
+        log.write_text("")
+        res: dict = {"split": case.split, "spec": case.spec, "issues": case.issues}
+        try:
+            quill = corpus.prepare(case, work, quillmark_repo)
+            if reference is None:
+                raise tools.ToolError("the reference PDF needs --qmcli")
+            reference.reference(quill, d / "ref.pdf", log)
+            conv.convert(quill, d / "out.docx", log)
+            res["warnings"] = _warning_codes(d / "render.json")
+            res["_fonts"] = tools.fontconfig_for(quill, d)
+        except Exception as e:  # noqa: BLE001
+            _fail(res, e, log)
+        return res
+
+    def render(case: corpus.Case, res: dict) -> None:
+        if res.get("status") == "failed":
+            return
+        d = out_dir / "cases" / case.id
+        try:
+            rend().render(case.id, d / "out.docx", d / "out.pdf", d / "log.txt", res.get("_fonts"))
+        except Exception as e:  # noqa: BLE001
+            _fail(res, e, d / "log.txt")
+
+    def score(case: corpus.Case, res: dict) -> dict:
+        res.pop("_fonts", None)
+        d = out_dir / "cases" / case.id
+        if res.get("status") != "failed":
+            try:
+                ref_pdf, out_pdf = d / "ref.pdf", d / "out.pdf"
+                ref_doc, out_doc = extract.read(ref_pdf), extract.read(out_pdf)
+                res["layout"] = layout.score(ref_doc, out_doc)
+                res["structure"] = structure.score(ref_pdf, d / "out.docx")
+                res["visual"] = visual.score(ref_pdf, out_pdf)
+                png = d / "pages"
+                png.mkdir(exist_ok=True)
+                overlay.draw(ref_pdf, out_pdf, ref_doc, out_doc, png)
+                res["status"] = "ok"
+            except Exception as e:  # noqa: BLE001
+                _fail(res, e, d / "log.txt")
+        res["scores"] = summarize(res)
+        (d / "result.json").write_text(json.dumps(res, indent=1, default=str))
+        return res
+
+    results = {}
+    batch = getattr(rend(), "batch", False)
+    with ThreadPoolExecutor(max_workers=max(1, jobs)) as pool:
+        converted = dict(zip([c.id for c in cases], pool.map(convert, cases)))
+        if batch:
+            items = [(c.id, out_dir / "cases" / c.id / "out.docx") for c in cases if converted[c.id].get("status") != "failed"]
+            status = rend().render_batch(items, out_dir / "render", out_dir / "render.log") if items else {}
+            for cid, err in status.items():
+                res = converted[cid]
+                if err:
+                    res["status"], res["error"] = "failed", err
+                else:
+                    import shutil
+
+                    shutil.copyfile(out_dir / "render" / "pdf" / f"{cid}.pdf", out_dir / "cases" / cid / "out.pdf")
+        else:
+            list(pool.map(lambda c: render(c, converted[c.id]), cases))
+        for c, res in zip(cases, pool.map(lambda c: score(c, converted[c.id]), cases)):
+            results[c.id] = res
+            s = res["scores"]
+            progress(
+                f"{c.id:32} {res['status']:6} "
+                + " ".join(f"{k}={'-' if s.get(k) is None else s[k]}" for k in LAYERS)
+            )
+    meta["renderer_version"] = rend().version()
+    meta["finished"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    doc = {"meta": meta, "cases": {k: results[k] for k in sorted(results)}}
+    (out_dir / "results.json").write_text(json.dumps(doc, indent=1))
+    return doc
+
+
+def _fail(res: dict, e: Exception, log: Path) -> None:
+    res["status"] = "failed"
+    res["error"] = str(e)
+    with log.open("a") as f:
+        f.write(traceback.format_exc())
+
+
+def summarize(res: dict) -> dict:
+    if res.get("status") != "ok":
+        return {k: 0.0 for k in LAYERS} | {"page_ratio": None}
+    lay = res["layout"]
+    return {
+        "content": lay["content"],
+        "placement": lay["placement"],
+        "spacing": lay["spacing"],
+        "breaks": lay["breaks"],
+        "strict": lay["strict"],
+        "structure": res["structure"]["structure"],
+        "paint": res["visual"]["paint"],
+        "page_ratio": lay["page_ratio"],
+    }
+
+
+def _warning_codes(report: Path) -> dict:
+    try:
+        data = json.loads(report.read_text())
+    except (OSError, json.JSONDecodeError):
+        return {}
+    codes: dict[str, int] = {}
+
+    def walk(x):
+        if isinstance(x, dict):
+            c = x.get("code")
+            if isinstance(c, str) and x.get("severity", "warning").lower().startswith("warn"):
+                codes[c] = codes.get(c, 0) + 1
+            for v in x.values():
+                walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+
+    walk(data)
+    return codes
