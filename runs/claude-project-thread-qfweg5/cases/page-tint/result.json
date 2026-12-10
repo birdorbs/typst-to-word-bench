@@ -22,7 +22,7 @@
   "breaks": 100.0,
   "drift_pt": {
    "median": 4.6,
-   "p90": 13.5
+   "p90": 14.3
   },
   "first_line_offset_pt": 4.9,
   "page_ratio": 1.0
@@ -88,7 +88,7 @@
   "gaps": 100.0,
   "gap_pairs": 21,
   "ragged_before": 0,
-  "ragged_after": 0
+  "ragged_after": 1
  },
  "status": "ok",
  "scores": {

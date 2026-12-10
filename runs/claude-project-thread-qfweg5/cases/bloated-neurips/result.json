@@ -3,29 +3,28 @@
  "spec": "@preview/bloated-neurips:0.8.0",
  "issues": [],
  "warnings": {
-  "docx::unstructured_text": 1,
   "typst::compile": 2
  },
  "layout": {
   "words_ref": 5215,
-  "words_out": 5503,
-  "words_matched": 5172,
+  "words_out": 5213,
+  "words_matched": 5168,
   "pages_ref": 13,
-  "pages_out": 22,
-  "content": 96.52,
-  "order": 98.38,
-  "recall": 99.18,
-  "precision": 93.99,
-  "strict": 7.38,
-  "placement": 99.92,
-  "spacing": 100.0,
-  "breaks": 97.41,
+  "pages_out": 13,
+  "content": 99.12,
+  "order": 98.99,
+  "recall": 99.1,
+  "precision": 99.14,
+  "strict": 51.51,
+  "placement": 99.86,
+  "spacing": 99.27,
+  "breaks": 97.79,
   "drift_pt": {
-   "median": 1585.6,
-   "p90": 1637.7
+   "median": 27.6,
+   "p90": 239.3
   },
-  "first_line_offset_pt": 1.9,
-  "page_ratio": 1.692
+  "first_line_offset_pt": 2.5,
+  "page_ratio": 1.0
  },
  "structure": {
   "reference": {
@@ -38,7 +37,7 @@
    "figures": 0
   },
   "converted": {
-   "paragraphs": 813,
+   "paragraphs": 289,
    "headings": 19,
    "list_items": 114,
    "tables": 1,
@@ -47,8 +46,8 @@
    "footnotes": 2,
    "line_breaks": 2,
    "pictures": 0,
-   "shapes": 516,
-   "text_boxes": 515,
+   "shapes": 3,
+   "text_boxes": 2,
    "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 1
@@ -70,14 +69,18 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 98.26,
-  "shapes_by_size": 98.61,
-  "shapes_by_count": 97.91,
+  "shapes": 91.67,
+  "shapes_by_size": 93.36,
+  "shapes_by_count": 89.99,
   "drawings_ref": 15,
   "drawings_out": 17,
   "lost": [],
   "changed": [
-   "p3 vector #000000 144\u00d70 at (108, 698) resized to 99\u00d71"
+   "p4 vector #000000 171\u00d71 at (221, 99) resized to 122\u00d70",
+   "p4 vector #000000 171\u00d71 at (221, 183) resized to 122\u00d70",
+   "p3 vector #000000 144\u00d70 at (108, 698) resized to 99\u00d71",
+   "p3 vector #000000 121\u00d70 at (245, 192) resized to 174\u00d70",
+   "p4 vector #000000 120\u00d70 at (221, 116) resized to 174\u00d71"
   ],
   "extra": [
    "p1 vector #000000 400\u00d74 at (106, 80)",
@@ -107,22 +110,22 @@
   "follow": 100.0,
   "drawings": 6,
   "gaps": 100.0,
-  "gap_pairs": 1345,
-  "ragged_before": 20,
-  "ragged_after": 20
+  "gap_pairs": 1348,
+  "ragged_before": 29,
+  "ragged_after": 30
  },
  "status": "ok",
  "scores": {
-  "content": 96.52,
-  "placement": 99.92,
-  "spacing": 100.0,
-  "breaks": 97.41,
-  "strict": 7.38,
+  "content": 99.12,
+  "placement": 99.86,
+  "spacing": 99.27,
+  "breaks": 97.79,
+  "strict": 51.51,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 98.26,
+  "shapes": 91.67,
   "follow": 100.0,
   "gaps": 100.0,
-  "page_ratio": 1.692
+  "page_ratio": 1.0
  }
 }
