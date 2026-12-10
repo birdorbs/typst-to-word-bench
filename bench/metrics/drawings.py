@@ -32,6 +32,8 @@ RASTER_FILL = 0.5
 RASTER_SLACK_SHARE = 0.05
 FRAME_MIN_PT = 6.0
 FRAME_STRAIGHT = 0.5
+FRAME_MAX_SEGMENTS = 64
+FRAME_SLOPE = 0.01
 THIN_PT = 2.0
 UNDERLINE_GAP_PT = 6.0
 MIN_WEIGHT = 2.0
@@ -101,6 +103,8 @@ def read(pdf: Path) -> list[Drawing]:
                         continue
                     if not raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke):
                         continue
+                    if stroke.value and obj.level == 0:
+                        left, bottom, right, top = _stroked_bounds(obj, (left, bottom, right, top))
                     fill = stroke_colour = None
                     if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
                         fill = _on_paper(r.value, g.value, b.value, a.value * alpha)
@@ -122,6 +126,23 @@ def read(pdf: Path) -> list[Drawing]:
         finally:
             doc.close()
     return out
+
+
+def _stroked_bounds(obj, bounds: tuple) -> tuple:
+    """A stroked path's bounds from its points, grown by the stroke width:
+    pdfium's own reach out along the miter of a near-zero segment, as
+    LibreOffice writes where a rounded corner meets a side."""
+    n = raw.FPDFPath_CountSegments(obj.raw)
+    pts = _points(raw.FPDFPath_GetPathSegment(obj.raw, i) for i in range(n))
+    if not pts:
+        return bounds
+    a, b, c, d, e, f = obj.get_matrix().get()
+    xs = [a * x + c * y + e for _, x, y in pts]
+    ys = [b * x + d * y + f for _, x, y in pts]
+    w = ctypes.c_float()
+    sw = w.value * abs(a * d - b * c) ** 0.5 if raw.FPDFPageObj_GetStrokeWidth(obj.raw, w) else 0.0
+    return (max(bounds[0], min(xs) - sw), max(bounds[1], min(ys) - sw),
+            min(bounds[2], max(xs) + sw), min(bounds[3], max(ys) + sw))
 
 
 def _on_paper(r: int, g: int, b: int, a: float) -> tuple[int, int, int]:
@@ -171,14 +192,15 @@ def _is_frame(obj, box: Drawing) -> bool:
     if box.w < FRAME_MIN_PT or box.h < FRAME_MIN_PT:
         return False
     n = raw.FPDFPath_CountSegments(obj.raw)
-    if not 4 <= n <= 24:
+    if not 4 <= n <= FRAME_MAX_SEGMENTS:
         return False
     pts = _points(raw.FPDFPath_GetPathSegment(obj.raw, i) for i in range(n))
     xs, ys = [p[1] for p in pts], [p[2] for p in pts]
     perimeter = 2 * ((max(xs) - min(xs)) + (max(ys) - min(ys)))
     straight, lines = 0.0, 0
     for (_, x0, y0), (kind, x1, y1) in zip(pts, pts[1:]):
-        if kind == raw.FPDF_SEGMENT_LINETO and (abs(x1 - x0) < 1e-3 or abs(y1 - y0) < 1e-3):
+        dx, dy = abs(x1 - x0), abs(y1 - y0)
+        if kind == raw.FPDF_SEGMENT_LINETO and min(dx, dy) <= max(1e-3, FRAME_SLOPE * max(dx, dy)):
             straight += abs(x1 - x0) + abs(y1 - y0)
             lines += 1
     return lines >= 3 and perimeter > 0 and straight >= FRAME_STRAIGHT * perimeter
