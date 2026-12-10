@@ -41,6 +41,10 @@ STACK_GAP_PT = 1.0
 RULE_GAP_PT = 2.0
 STACK_SHARE = 0.9
 SLAB_RATIO = 4.0
+PATTERN_MIN_PT = 20.0
+SHOWN_SCALE = 0.5
+GRADIENT_STEP = 12
+GRADIENT_MIN = 3
 
 
 @dataclass
@@ -53,6 +57,7 @@ class Drawing:
     x1: float
     y1: float
     edge: bool = False
+    graded: bool = False
 
     @property
     def w(self) -> float:
@@ -79,6 +84,7 @@ def read(pdf: Path) -> list[Drawing]:
             for p in range(len(doc)):
                 page = doc[p]
                 h = page.get_height()
+                shown = _Shown(page)
                 forms: list[tuple[int, tuple | None, float]] = []
                 for obj in page.get_objects(max_depth=4):
                     while forms and forms[-1][0] >= obj.level:
@@ -90,7 +96,7 @@ def read(pdf: Path) -> list[Drawing]:
                             alpha *= a.value / 255
                         forms.append((obj.level, clip, alpha))
                         continue
-                    if obj.type not in (raw.FPDF_PAGEOBJ_PATH, raw.FPDF_PAGEOBJ_IMAGE):
+                    if obj.type not in (raw.FPDF_PAGEOBJ_PATH, raw.FPDF_PAGEOBJ_IMAGE, raw.FPDF_PAGEOBJ_SHADING):
                         continue
                     left, bottom, right, top = obj.get_bounds()
                     if clip:
@@ -100,6 +106,12 @@ def read(pdf: Path) -> list[Drawing]:
                             continue
                     if obj.type == raw.FPDF_PAGEOBJ_IMAGE:
                         out.append(Drawing(p, "picture", None, left, h - top, right, h - bottom))
+                        continue
+                    if obj.type == raw.FPDF_PAGEOBJ_SHADING:
+                        box = Drawing(p, "vector", None, left, h - top, right, h - bottom, graded=True)
+                        box.colour = shown.colour(box)
+                        if box.weight >= MIN_WEIGHT:
+                            out.append(box)
                         continue
                     if not raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke):
                         continue
@@ -111,6 +123,10 @@ def read(pdf: Path) -> list[Drawing]:
                     if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
                         stroke_colour = _on_paper(r.value, g.value, b.value, a.value * alpha)
                     box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom)
+                    if fill == (255, 255, 255) and min(box.w, box.h) >= PATTERN_MIN_PT and _is_rect(obj):
+                        seen = shown.colour(box)
+                        if any(abs(x - y) > COLOUR_TOLERANCE for x, y in zip(seen, fill)):
+                            box.colour, box.graded = seen, True
                     if stroke_colour and _is_frame(obj, box):
                         if fill:
                             out.append(box)
@@ -126,6 +142,37 @@ def read(pdf: Path) -> list[Drawing]:
         finally:
             doc.close()
     return out
+
+
+def _is_rect(obj) -> bool:
+    """A path of axis-aligned straight sides only."""
+    n = raw.FPDFPath_CountSegments(obj.raw)
+    if not 4 <= n <= 6:
+        return False
+    pts = _points(raw.FPDFPath_GetPathSegment(obj.raw, i) for i in range(n))
+    return all(k != raw.FPDF_SEGMENT_BEZIERTO and (abs(x1 - x0) < 1e-3 or abs(y1 - y0) < 1e-3)
+               for (_, x0, y0), (k, x1, y1) in zip(pts, pts[1:]))
+
+
+class _Shown:
+    """The page as printed, rendered once on first use, to read the colour a
+    gradient shows: pdfium reports a pattern fill as white and a shading
+    without a colour of its own."""
+
+    def __init__(self, page):
+        self.page, self.pixels = page, None
+
+    def colour(self, d: Drawing) -> tuple[int, int, int]:
+        import numpy as np
+
+        if self.pixels is None:
+            self.pixels = np.asarray(self.page.render(scale=SHOWN_SCALE).to_pil().convert("RGB"), dtype=float)
+        ph, pw = self.pixels.shape[:2]
+        x0, x1 = (min(pw, max(0, round(v * SHOWN_SCALE))) for v in (d.x0, d.x1))
+        y0, y1 = (min(ph, max(0, round(v * SHOWN_SCALE))) for v in (d.y0, d.y1))
+        if x1 <= x0 or y1 <= y0:
+            return (255, 255, 255)
+        return tuple(round(v) for v in self.pixels[y0:y1, x0:x1].reshape(-1, 3).mean(axis=0))
 
 
 def _stroked_bounds(obj, bounds: tuple) -> tuple:
@@ -278,8 +325,50 @@ def merge(ds: list[Drawing]) -> list[Drawing]:
         ):
             p.x1 = max(p.x1, d.x1)
             continue
-        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge))
-    return _stack(out)
+        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge, d.graded))
+    return _gradients(_stack(out))
+
+
+def _gradients(ds: list[Drawing]) -> list[Drawing]:
+    """A gradient a writer prints as bands, or as several shadings, is one
+    drawing: fills sharing one span across that overlap or abut down the
+    page (or one span down that run across it), each within a small step of
+    colour from the last, either three or more of them shading one way or
+    one of them a shading itself. Its colour is the bands' mean."""
+    out = list(ds)
+    for across in (True, False):
+        def span(d: Drawing):
+            return (d.x0, d.x1) if across else (d.y0, d.y1)
+
+        def run(d: Drawing):
+            return (d.y0, d.y1) if across else (d.x0, d.x1)
+
+        fills = sorted((d for d in out if d.kind == "vector" and d.colour and d.w > THIN_PT and d.h > THIN_PT),
+                       key=lambda d: (d.page, round(span(d)[0]), round(span(d)[1]), run(d)[0]))
+        groups: list[list[Drawing]] = []
+        for d in fills:
+            g = groups[-1] if groups else None
+            if (g and g[-1].page == d.page and all(abs(a - b) <= 1.0 for a, b in zip(span(g[-1]), span(d)))
+                    and run(d)[0] <= max(run(m)[1] for m in g) + 1.0
+                    and all(abs(a - b) <= GRADIENT_STEP for a, b in zip(g[-1].colour, d.colour))):
+                g.append(d)
+            else:
+                groups.append([d])
+        for g in groups:
+            if len(g) < 2 or not (any(m.graded for m in g) or (len(g) >= GRADIENT_MIN and _one_way(g))):
+                continue
+            ids = {id(m) for m in g}
+            colour = tuple(round(sum(m.colour[c] for m in g) / len(g)) for c in range(3))
+            merged = Drawing(g[0].page, "vector", colour, min(m.x0 for m in g), min(m.y0 for m in g),
+                             max(m.x1 for m in g), max(m.y1 for m in g), graded=True)
+            out = [d for d in out if id(d) not in ids] + [merged]
+    return out
+
+
+def _one_way(g: list[Drawing]) -> bool:
+    lum = [sum(m.colour) for m in g]
+    steps = [b - a for a, b in zip(lum, lum[1:])]
+    return lum[0] != lum[-1] and (all(s >= 0 for s in steps) or all(s <= 0 for s in steps))
 
 
 def _stack(ds: list[Drawing]) -> list[Drawing]:
