@@ -28,6 +28,8 @@ class Word:
     y0: float
     x1: float
     y1: float
+    base: float = 0.0
+    size: float = 0.0
 
     @property
     def cx(self) -> float:
@@ -35,11 +37,15 @@ class Word:
 
     @property
     def cy(self) -> float:
-        return (self.y0 + self.y1) / 2
+        """The baseline: a word's box comes from its font's bounding box,
+        which differs between two writers' copies of one face, so positions
+        are compared at the baseline."""
+        return self.base
 
     @property
     def height(self) -> float:
-        return self.y1 - self.y0
+        """The font size, an em."""
+        return self.size
 
 
 @dataclass
@@ -95,10 +101,59 @@ def read(pdf: Path) -> Doc:
                 for text in LEADER.split(w.text or ""):
                     if text:
                         doc.words.append(Word(text, normalize(text), p, line_no, *box))
+    _baselines(pdf, doc)
     _join_touching(doc)
     _join_hyphenated(doc)
     doc.words = [w for w in doc.words if w.token]
     return doc
+
+
+def _baselines(pdf: Path, doc: Doc) -> None:
+    """Each word's baseline and font size, from pdfium's character origins:
+    the median over the characters whose boxes centre inside the word's."""
+    import ctypes
+
+    import pypdfium2 as pdfium
+    import pypdfium2.raw as raw
+
+    by_page: dict[int, list[Word]] = {}
+    for w in doc.words:
+        by_page.setdefault(w.page, []).append(w)
+    with PDFIUM:
+        pdf_doc = pdfium.PdfDocument(str(pdf))
+        try:
+            for p, words in by_page.items():
+                page = pdf_doc[p]
+                h = page.get_height()
+                tp = page.get_textpage()
+                chars = []
+                x, y = ctypes.c_double(), ctypes.c_double()
+                l, r, b, t = (ctypes.c_double() for _ in range(4))
+                for k in range(tp.count_chars()):
+                    if not raw.FPDFText_GetCharBox(tp.raw, k, l, r, b, t):
+                        continue
+                    raw.FPDFText_GetCharOrigin(tp.raw, k, x, y)
+                    size = raw.FPDFText_GetFontSize(tp.raw, k)
+                    chars.append(((l.value + r.value) / 2, h - (b.value + t.value) / 2, h - y.value, size))
+                chars.sort(key=lambda c: c[1])
+                ys = [c[1] for c in chars]
+                import bisect
+
+                for w in words:
+                    lo = bisect.bisect_left(ys, w.y0 - 1)
+                    hi = bisect.bisect_right(ys, w.y1 + 1)
+                    hits = [c for c in chars[lo:hi] if w.x0 - 0.5 <= c[0] <= w.x1 + 0.5]
+                    if hits:
+                        bases = sorted(c[2] for c in hits)
+                        sizes = sorted(c[3] for c in hits)
+                        w.base = bases[len(bases) // 2]
+                        w.size = sizes[len(sizes) // 2] or (w.y1 - w.y0) * 0.6
+                    else:
+                        w.base = w.y1 - 0.2 * (w.y1 - w.y0)
+                        w.size = 0.6 * (w.y1 - w.y0)
+                tp.close()
+        finally:
+            pdf_doc.close()
 
 
 def _join_touching(doc: Doc) -> None:
@@ -120,6 +175,7 @@ def _join_touching(doc: Doc) -> None:
             prev.x1 = w.x1
             prev.y0 = min(prev.y0, w.y0)
             prev.y1 = max(prev.y1, w.y1)
+            prev.size = max(prev.size, w.size)
             continue
         merged.append(w)
     doc.words = merged

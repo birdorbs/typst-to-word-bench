@@ -30,6 +30,29 @@ The dev loop for a Quillmark fix: build qmcli on your branch, then
 bench run --cases probe,#2658 --quillmark-repo ../quillmark
 ```
 
+### Scoring a Quillmark branch in CI
+
+Where packages.typst.org is out of reach, CI fetches the corpus instead:
+push a branch of this repository whose `QUILLMARK_REF` file names the
+Quillmark branch or commit, and the `bench` workflow builds qmcli from it, runs
+the tuning, probe and fixture cases with `--edit` on LibreOffice, gates
+against `results/baseline/libreoffice/results.json`, and commits its results to
+the `ci-results` branch under `runs/<branch with / as ->/`:
+
+```sh
+git switch -c fix/2658 && echo my-quillmark-branch > QUILLMARK_REF
+git commit -am "bench: score my-quillmark-branch" && git push -u origin fix/2658
+# about 10 minutes later
+git fetch origin ci-results && git show origin/ci-results:runs/fix-2658/compare.md
+```
+
+A commit that touches only `results/` or `*.md`, or says `[skip ci]`, starts no
+run. A new push to the same branch cancels its running job.
+
+The held-out split stays out of routine runs: it was scored once on
+Quillmark ae26c90, before any fix, in `results/heldout-baseline/`, and is
+scored again only at the end of the sprint.
+
 `--cases` takes ids, splits (`tuning`, `heldout`, `probe`), sources
 (`universe`, `local`, `quillmark-fixture`), issue numbers (`#2658`) or `all`.
 
@@ -53,7 +76,7 @@ Every score is a percentage, per case, and they are never added together.
 |---|---|
 | content | the reference's words found in the Word PDF (F1). A block read in another order still counts, through a second alignment pass; `order` reports the share found in order |
 | placement | line edges and the gaps between words where the reference sets them, on lines both documents set alike, so reflow costs nothing here |
-| spacing | the distance between two neighbouring lines, where both documents set them as neighbours |
+| spacing | the distance between two neighbouring lines, where both documents set them as neighbours; none below three such pairs |
 | breaks | line breaks in the same places |
 | strict | the #2733 metric: words on the same page within 3% of the page diagonal of their reference place |
 | structure | of the headings, list items, tables, equations, links and footnotes the reference PDF's tags hold, the share the `.docx` holds as Word's own |
@@ -61,7 +84,9 @@ Every score is a percentage, per case, and they are never added together.
 | follow | with `--edit`: after three paragraphs are typed at the top of the Word file, the share of drawings that move with the text beside them (margin bands and page-sized fills left out) |
 | gaps | with `--edit`: after a sentence is typed at the start of the first long paragraph, so it rewraps, the share of gaps between neighbouring words that keep their width; a tab to a fixed stop jumps |
 
-Also reported: page counts, line drift in points, the converter's warnings, and
+Also reported: page counts, line drift in points, the first-line offset (how
+far below the reference's the first line of each page sits, median over
+pages), the converter's warnings, and
 the Word file's pictures, shapes, text boxes, line breaks and fields.
 
 The reference counts for **structure** come from the tagged PDF Typst writes,

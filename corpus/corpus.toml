@@ -1,5 +1,8 @@
 # The benchmark corpus. Each case is a Typst project the converters turn into Word.
 #
+# A case with `excluded` names why it does not run: no such package, or a version that does not
+# compile on the Typst the converters use. It runs only when named by id.
+#
 # source = "universe": a Typst Universe template's own example, at the pinned version.
 #   An empty version is resolved once by `bench lock` and then pinned in corpus.lock.toml.
 # source = "local": a project in cases/<id>/ of this repository, written for the benchmark. Each one
@@ -94,12 +97,13 @@ source = "universe"
 package = "crisp-invoice"
 version = "1.2.0"
 split = "tuning"
+excluded = "Typst Universe has no package named crisp-invoice"
 
 [[case]]
 id = "tonguetoquill-usaf-memo"
 source = "universe"
 package = "tonguetoquill-usaf-memo"
-version = "3.0.0"
+version = "5.2.0"
 split = "tuning"
 
 [[case]]
@@ -231,6 +235,7 @@ source = "universe"
 package = "tufte-memo"
 version = ""
 split = "tuning"
+excluded = "0.1.2 does not compile on Typst 0.15"
 
 [[case]]
 id = "definitely-not-isec-thesis"
@@ -266,6 +271,7 @@ source = "universe"
 package = "springer-spaniel"
 version = ""
 split = "tuning"
+excluded = "0.1.0 does not compile on Typst 0.15 (ctheorems 1.1.2)"
 
 [[case]]
 id = "elsearticle"
@@ -308,6 +314,7 @@ source = "universe"
 package = "lapreprint"
 version = ""
 split = "tuning"
+excluded = "Typst Universe has no package named lapreprint"
 
 [[case]]
 id = "modern-technique-report"
@@ -315,6 +322,7 @@ source = "universe"
 package = "modern-technique-report"
 version = ""
 split = "tuning"
+excluded = "0.1.0 does not compile on Typst 0.15"
 
 [[case]]
 id = "invoice-maker"

@@ -20,6 +20,7 @@ START_TOLERANCE_PT = 6.0
 GAP_TOLERANCE_EM = 0.5
 SPACING_TOLERANCE_PT = 2.0
 SPACING_TOLERANCE_SHARE = 0.15
+SPACING_MIN_PAIRS = 3
 
 
 def _lcs(a: list[int], b: list[int]) -> list[tuple[int, int]]:
@@ -92,6 +93,7 @@ def score(ref: Doc, out: Doc) -> dict:
         "spacing": _spacing(ref, out, pairs),
         "breaks": _breaks(ref, out, pairs),
         "drift_pt": _drift(ref, out, pairs),
+        "first_line_offset_pt": _first_line_offset(ref, out, pairs),
     }
     result["page_ratio"] = (
         None if not ref.pages else round(len(out.pages) / len(ref.pages), 3)
@@ -170,7 +172,8 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
     """Vertical rhythm, free of drift: for two lines next to each other on a
     reference page whose first words are next-to-each-other lines on one page
     of the converted document too, the distance between them agrees within
-    2 pt or 15%."""
+    2 pt or 15%. Fewer than three such pairs score nothing, since one pair
+    is all or none."""
     index = dict(pairs)
     heads = _line_heads(ref)
     order = sorted(heads)
@@ -189,11 +192,11 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
         if lob.index != loa.index + 1:
             continue
         total += 1
-        gap_r = lb.y1 - la.y1
-        gap_o = lob.y1 - loa.y1
+        gap_r = ref.words[heads[b]].base - ref.words[heads[a]].base
+        gap_o = ob.base - oa.base
         if abs(gap_r - gap_o) <= max(SPACING_TOLERANCE_PT, SPACING_TOLERANCE_SHARE * abs(gap_r)):
             ok += 1
-    return pct(ok, total)
+    return None if total < SPACING_MIN_PAIRS else pct(ok, total)
 
 
 def _breaks(ref: Doc, out: Doc, pairs) -> float | None:
@@ -225,3 +228,23 @@ def _drift(ref: Doc, out: Doc, pairs) -> dict | None:
         "median": round(statistics.median(d), 1),
         "p90": round(d[int(0.9 * (len(d) - 1))], 1),
     }
+
+
+def _first_line_offset(ref: Doc, out: Doc, pairs) -> float | None:
+    """How far below the reference's the converted document sets the first
+    line of each page, in points (median over pages whose first line's first
+    word lands on the same page): the offset a word processor adds above the
+    first baseline, which every line below inherits."""
+    index = dict(pairs)
+    heads = _line_heads(ref)
+    seen, offsets = set(), []
+    for line_no in sorted(heads):
+        page = ref.lines[line_no].page
+        if page in seen:
+            continue
+        seen.add(page)
+        j = index.get(heads[line_no])
+        if j is None or out.words[j].page != page:
+            continue
+        offsets.append(out.words[j].base - ref.words[heads[line_no]].base)
+    return round(statistics.median(offsets), 1) if offsets else None

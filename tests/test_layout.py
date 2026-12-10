@@ -10,11 +10,11 @@ def doc(lines, dy=0.0, page_h=792.0):
         d.lines.append(Line(0, li, 72, y, 72 + 40 * len(words), y + 10))
         for k, t in enumerate(words):
             x = 72 + 40 * k
-            d.words.append(Word(t, normalize(t), 0, li, x, y, x + 30, y + 10))
+            d.words.append(Word(t, normalize(t), 0, li, x, y, x + 30, y + 10, base=y + 8, size=10.0))
     return d
 
 
-TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"]]
+TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]]
 
 
 def test_identical_scores_full():
@@ -24,7 +24,7 @@ def test_identical_scores_full():
 
 
 def test_lost_word_costs_content_only_there():
-    out = doc([["alpha", "beta", "gamma"], ["delta", "zeta"], ["eta", "theta", "iota"]])
+    out = doc([["alpha", "beta", "gamma"], ["delta", "zeta"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]])
     s = score(doc(TEXT), out)
     assert s["recall"] < 100 and s["precision"] == 100.0
 
@@ -36,7 +36,7 @@ def test_drift_costs_strict_not_placement_or_spacing():
 
 
 def test_moved_block_is_found_out_of_order():
-    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"]])
+    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]])
     s = score(doc(TEXT), out)
     assert s["content"] == 100.0 and s["order"] < 100
 
@@ -44,3 +44,8 @@ def test_moved_block_is_found_out_of_order():
 def test_normalize_folds_case_dashes_and_ligatures():
     assert normalize("Eﬃcient—") == normalize("efficient")
     assert normalize("well-known") == "wellknown"
+
+
+def test_first_line_offset():
+    s = score(doc(TEXT), doc(TEXT, dy=4.5))
+    assert s["first_line_offset_pt"] == 4.5

@@ -26,6 +26,7 @@ class Case:
     version: str | None = None
     path: str | None = None
     issues: list[int] = field(default_factory=list)
+    excluded: str | None = None
 
     @property
     def spec(self) -> str:
@@ -51,15 +52,18 @@ def filter_cases(cases: list[Case], select: str | None) -> list[Case]:
     if not select:
         select = "tuning"
     if select == "all":
-        return cases
+        return [c for c in cases if c.excluded is None]
     keys = {s.strip() for s in select.split(",") if s.strip()}
     picked = [
         c
         for c in cases
         if c.id in keys
-        or c.split in keys
-        or c.source in keys
-        or (c.issues and any(f"#{i}" in keys for i in c.issues))
+        or c.excluded is None
+        and (
+            c.split in keys
+            or c.source in keys
+            or (c.issues and any(f"#{i}" in keys for i in c.issues))
+        )
     ]
     unknown = keys - {c.id for c in cases} - {c.split for c in cases} - {c.source for c in cases}
     unknown = {k for k in unknown if not k.startswith("#")}
@@ -122,7 +126,7 @@ def lock(work: Path) -> dict:
     old = tomllib.loads(LOCK.read_text()).get("version", {}) if LOCK.exists() else {}
     pinned, failed = dict(old), {}
     for c in cases:
-        if c.source != "universe" or c.version or c.id in pinned:
+        if c.source != "universe" or c.version or c.id in pinned or c.excluded:
             continue
         tmp = work / "lock" / c.id
         if tmp.exists():

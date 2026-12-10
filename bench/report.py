@@ -4,6 +4,7 @@ given, and each case's pages side by side with lost and moved words boxed."""
 from __future__ import annotations
 
 import html
+import json
 import os
 from pathlib import Path
 
@@ -101,6 +102,14 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
                 for v in c["judge"]["pages"]
             ]
             out.append("<p>Judge: " + html.escape(" · ".join(items)) + "</p>")
+        lay = c.get("layout", {})
+        out.append(
+            f"<p class=muted>Pages {lay.get('pages_out')}/{lay.get('pages_ref')} · first line offset "
+            f"{lay.get('first_line_offset_pt')} pt · drift {lay.get('drift_pt')} · words {lay.get('words_matched')}/{lay.get('words_ref')} "
+            f"matched, {lay.get('order')}% in order</p>"
+        )
+        if c.get("editability"):
+            out.append("<p class=muted>Edits: " + html.escape(json.dumps(c["editability"])) + "</p>")
         if c.get("warnings"):
             out.append("<p class=muted>Warnings: " + ", ".join(f"{k}×{v}" for k, v in c["warnings"].items()) + "</p>")
         pages = run_dir / "cases" / cid / "pages"
