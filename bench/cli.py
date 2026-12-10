@@ -56,6 +56,11 @@ def main(argv=None):
     lk = sub.add_parser("lock", help="pin each unpinned Universe case to its current version")
     lk.add_argument("--work", default=str(ROOT / "work"))
 
+    j = sub.add_parser("judge", help="ask Claude to compare each case's pages (needs credentials)")
+    j.add_argument("run_dir")
+    j.add_argument("--cases", default=None, help="comma list of case ids (default: all in the run)")
+    j.add_argument("--pages", type=int, default=2, help="pages per case")
+
     ls = sub.add_parser("list", help="list the selected cases")
     ls.add_argument("--cases", default="all")
 
@@ -92,6 +97,15 @@ def main(argv=None):
         result = cmp.compare(cmp.load(Path(a.base)), cmp.load(Path(a.new)), a.threshold)
         print(cmp.markdown(result))
         return 1 if result["regressions"] and not a.no_gate else 0
+
+    if a.cmd == "judge":
+        from bench import judge
+
+        d = Path(a.run_dir)
+        ids = [c.strip() for c in a.cases.split(",")] if a.cases else None
+        doc = judge.judge_run(d, ids, a.pages)
+        report.write(d, doc, None, d / "report.html")
+        return 0
 
     if a.cmd == "report":
         d = Path(a.run_dir)
