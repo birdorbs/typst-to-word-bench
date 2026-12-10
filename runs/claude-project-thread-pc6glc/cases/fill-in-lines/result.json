@@ -60,21 +60,18 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 71.5,
+  "shapes": 100.0,
   "drawings_ref": 3,
   "drawings_out": 4,
   "lost": [],
-  "changed": [
-   "p1 vector #000000 113\u00d70 at (109, 199) rasterized",
-   "p1 vector #000000 113\u00d70 at (120, 213) rasterized"
-  ],
+  "changed": [],
   "extra": [
    "p1 vector #000000 171\u00d71 at (72, 262)"
   ]
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 4,
+  "drawings": 3,
   "gaps": 100.0,
   "gap_pairs": 19,
   "ragged_before": 0,
@@ -89,7 +86,7 @@
   "strict": 100.0,
   "structure": null,
   "paint": 100.0,
-  "shapes": 71.5,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

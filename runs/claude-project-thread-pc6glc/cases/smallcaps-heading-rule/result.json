@@ -72,7 +72,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 4,
+  "drawings": 2,
   "gaps": 100.0,
   "gap_pairs": 19,
   "ragged_before": 1,

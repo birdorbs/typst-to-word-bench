@@ -62,46 +62,41 @@
   }
  },
  "visual": {
-  "paint": 99.88,
+  "paint": 99.92,
   "painted_cells_ref": 3,
-  "painted_cells_out": 4
+  "painted_cells_out": 1
  },
  "drawings": {
-  "shapes": 45.82,
+  "shapes": 99.32,
   "drawings_ref": 241,
-  "drawings_out": 29,
-  "lost": [
-   "p5 vector #1cc6b5 36\u00d740 at (358, 402)",
-   "p5 vector #ffffff 36\u00d740 at (361, 396)",
-   "p4 vector #1cc6b5 36\u00d740 at (158, 396)",
-   "p4 vector #ffffff 36\u00d740 at (161, 391)",
-   "p5 vector #1cc6b5 36\u00d740 at (158, 402)",
-   "p5 vector #ffffff 36\u00d740 at (161, 396)",
-   "p5 vector #ffffff 30\u00d738 at (409, 398)",
-   "p4 vector #1cc6b5 30\u00d738 at (207, 398)",
-   "p4 vector #ffffff 30\u00d738 at (210, 393)",
-   "p5 vector #1cc6b5 30\u00d738 at (207, 404)",
-   "p5 vector #ffffff 30\u00d738 at (210, 398)",
-   "p5 vector #1cc6b5 30\u00d738 at (406, 404)"
-  ],
+  "drawings_out": 292,
+  "lost": [],
   "changed": [
-   "37 vectors p4 193\u00d7109 at (201, 145) rasterized as one picture",
-   "26 vectors p4 187\u00d7105 at (104, 312) rasterized as one picture",
-   "26 vectors p4 187\u00d7105 at (304, 312) rasterized as one picture",
-   "37 vectors p5 193\u00d7109 at (201, 145) rasterized as one picture",
-   "26 vectors p5 187\u00d7105 at (104, 317) rasterized as one picture",
-   "26 vectors p5 187\u00d7105 at (304, 317) rasterized as one picture",
-   "11 vectors rasterized as one picture, moved to p3 236\u00d748 at (180, 237)"
+   "p4 vector #ffffff 24\u00d734 at (291, 164) resized to 17\u00d730",
+   "p5 vector #ffffff 24\u00d734 at (291, 164) resized to 17\u00d730",
+   "p4 vector #ffffff 23\u00d733 at (191, 353) resized to 16\u00d729",
+   "p4 vector #ffffff 23\u00d733 at (391, 353) resized to 16\u00d729",
+   "p5 vector #ffffff 23\u00d733 at (191, 358) resized to 16\u00d729",
+   "p5 vector #ffffff 23\u00d733 at (391, 358) resized to 16\u00d729"
   ],
   "extra": [
-   "p6 picture 214\u00d730 at (190, 264)",
    "p1 vector #000000 388\u00d71 at (104, 283)",
-   "p2 vector #000000 388\u00d71 at (104, 218)"
+   "p2 vector #000000 388\u00d71 at (104, 218)",
+   "p3 vector #000000 11\u00d727 at (219, 238)",
+   "p6 vector #000000 8\u00d79 at (377, 282)",
+   "p6 vector #000000 8\u00d79 at (378, 264)",
+   "p6 vector #000000 6\u00d711 at (213, 264)",
+   "p3 vector #000000 12\u00d75 at (183, 277)",
+   "p3 vector #000000 8\u00d78 at (241, 275)",
+   "p3 vector #000000 6\u00d78 at (406, 273)",
+   "p6 vector #000000 6\u00d78 at (395, 282)",
+   "p3 vector #000000 6\u00d78 at (239, 246)",
+   "p6 vector #000000 6\u00d78 at (191, 285)"
   ]
  },
  "editability": {
-  "follow": 96.55,
-  "drawings": 29,
+  "follow": 98.33,
+  "drawings": 60,
   "gaps": 100.0,
   "gap_pairs": 150,
   "ragged_before": 7,
@@ -115,9 +110,9 @@
   "breaks": 89.32,
   "strict": 35.27,
   "structure": 64.28,
-  "paint": 99.88,
-  "shapes": 45.82,
-  "follow": 96.55,
+  "paint": 99.92,
+  "shapes": 99.32,
+  "follow": 98.33,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

@@ -71,25 +71,13 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 2.34,
+  "shapes": 99.83,
   "drawings_ref": 37,
-  "drawings_out": 10,
+  "drawings_out": 36,
   "lost": [
-   "p2 vector #ffffff 333\u00d7127 at (151, 226)",
-   "p2 vector #231f20 333\u00d7116 at (151, 238)",
-   "p2 vector #bf4c49 333\u00d734 at (151, 289)",
-   "p2 vector #87898c 3\u00d7128 at (148, 226)",
-   "p2 vector #87898c 1\u00d7127 at (150, 226)",
-   "p2 vector #231f20 22\u00d75 at (223, 247)",
-   "p2 vector #231f20 21\u00d75 at (223, 260)",
-   "p2 vector #231f20 8\u00d75 at (135, 249)",
-   "p2 vector #231f20 8\u00d75 at (135, 223)",
-   "p2 vector #231f20 8\u00d75 at (135, 274)",
-   "p2 vector #231f20 8\u00d75 at (135, 299)",
-   "p2 vector #231f20 8\u00d75 at (135, 236)"
+   "p2 vector #87898c 1\u00d7127 at (150, 226)"
   ],
   "changed": [
-   "10 vectors p2 353\u00d7143 at (135, 343) rasterized as one picture",
    "p1 vector #000000 58\u00d71 at (134, 653) resized to 88\u00d71",
    "p2 vector #000000 58\u00d71 at (134, 642) resized to 88\u00d71"
   ],
@@ -97,7 +85,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 10,
+  "drawings": 21,
   "gaps": 100.0,
   "gap_pairs": 206,
   "ragged_before": 20,
@@ -112,7 +100,7 @@
   "strict": 11.45,
   "structure": 75.76,
   "paint": 100.0,
-  "shapes": 2.34,
+  "shapes": 99.83,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

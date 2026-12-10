@@ -2,9 +2,7 @@
  "split": "tuning",
  "spec": "quillmark-fixture:status_report/0.2.0",
  "issues": [],
- "warnings": {
-  "docx::rasterized": 1
- },
+ "warnings": {},
  "layout": {
   "words_ref": 47,
   "words_out": 47,
@@ -15,15 +13,15 @@
   "order": 100.0,
   "recall": 100.0,
   "precision": 100.0,
-  "strict": 95.74,
-  "placement": 97.87,
+  "strict": 100.0,
+  "placement": 100.0,
   "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 13.5,
-   "p90": 13.5
+   "median": 0.4,
+   "p90": 0.5
   },
-  "first_line_offset_pt": 13.8,
+  "first_line_offset_pt": -0.0,
   "page_ratio": 1.0
  },
  "structure": {
@@ -44,8 +42,8 @@
    "links": 0,
    "footnotes": 0,
    "line_breaks": 0,
-   "pictures": 1,
-   "shapes": 0,
+   "pictures": 0,
+   "shapes": 1,
    "text_boxes": 0,
    "fields": {}
   },
@@ -60,13 +58,11 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 50.0,
+  "shapes": 100.0,
   "drawings_ref": 1,
   "drawings_out": 1,
   "lost": [],
-  "changed": [
-   "p1 vector #e6e6e6 52\u00d720 at (72, 72) rasterized"
-  ],
+  "changed": [],
   "extra": []
  },
  "editability": {
@@ -80,13 +76,13 @@
  "status": "ok",
  "scores": {
   "content": 100.0,
-  "placement": 97.87,
+  "placement": 100.0,
   "spacing": 100.0,
   "breaks": 100.0,
-  "strict": 95.74,
+  "strict": 100.0,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 50.0,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
