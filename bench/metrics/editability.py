@@ -39,6 +39,7 @@ SIZE_SHARE = 0.3
 TALL_SHARE = 0.8
 RULE_PT = 1.5
 FOOTNOTE_SHARE = 0.95
+REF_MATCH_PT = 6.0
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 
 
@@ -218,14 +219,15 @@ def has_footnotes(docx: Path) -> bool:
     return any(f.get(f"{{{W}}}type") in (None, "normal") for f in root.iter(f"{{{W}}}footnote"))
 
 
-def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc, footnotes: bool = False) -> dict:
+def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc, footnotes: bool = False,
+          placed=()) -> dict:
     inserted = {w for line in INSERTED for w in line.lower().replace(".", "").split()}
     pairs = {i: j for i, j in align(before, after) if before.words[i].token not in inserted}
     if not pairs:
         return {"follow": None, "drawings": 0}
     groups, da = _group(_objects(before_pdf)), _objects(after_pdf)
     db = [(p, k, b) for p, k, b, _ in groups]
-    furniture = _furniture(db, before, footnotes)
+    furniture = _furniture(db, before, footnotes, placed)
     total = ok = 0
     for n, (page, kind, (x0, y0, x1, y1), members) in enumerate(groups):
         if page >= len(before.pages) or n in furniture:
@@ -257,12 +259,37 @@ def _close(a: float, b: float) -> bool:
     return abs(a - b) <= max(SIZE_PT, SIZE_SHARE * max(abs(a), abs(b)))
 
 
-def _furniture(db, doc: Doc, footnotes: bool = False) -> set[int]:
+def _around(words: list, box) -> list:
+    """The words not drawn inside `box`."""
+    x0, y0, x1, y1 = box
+    e = TOUCH_PT
+    return [w for w in words if not (w.x0 >= x0 - e and w.x1 <= x1 + e and w.y0 >= y0 - e and w.y1 <= y1 + e)]
+
+
+def _apart(words: list, box) -> bool:
+    """Whether `box` stands wholly beside, above or below all of `words`."""
+    x0, y0, x1, y1 = box
+    return bool(words) and (x1 <= min(w.x0 for w in words) or x0 >= max(w.x1 for w in words)
+                            or y1 <= min(w.y0 for w in words) or y0 >= max(w.y1 for w in words))
+
+
+def placed_apart(pdf: Path, doc: Doc) -> list[tuple[int, tuple]]:
+    """The reference's drawings that stand wholly apart from its page's text:
+    placed on the page, so the converted copy at the same place is furniture
+    even where the converted text has run up beside it."""
+    words: dict[int, list] = {}
+    for wd in doc.words:
+        words.setdefault(wd.page, []).append(wd)
+    return [(p, b) for p, _, b in drawings(pdf) if _apart(_around(words.get(p, []), b), b)]
+
+
+def _furniture(db, doc: Doc, footnotes: bool = False, placed=()) -> set[int]:
     """Drawings that belong to the page, not the text, and rightly stay put:
     ones repeated at the same place on two or more pages (header and footer
     rules, running sidebars), ones running most of the page's height, ones
     touching or bleeding off a page edge, ones wholly outside the page's text
     other than words drawn inside them (corner ornaments, logos, fold marks),
+    or at the place of a reference drawing that stands so in the reference,
     and the footnote separator: a thin rule with only smaller words below it,
     in a document with footnotes."""
     seen: dict[tuple, set[int]] = {}
@@ -286,10 +313,10 @@ def _furniture(db, doc: Doc, footnotes: bool = False) -> set[int]:
         if x0 <= e or y0 <= e or x1 >= pw - e or y1 >= ph - e:
             out.add(n)
             continue
-        ws = [w for w in words.get(page, [])
-              if not (w.x0 >= x0 - e and w.x1 <= x1 + e and w.y0 >= y0 - e and w.y1 <= y1 + e)]
-        if ws and (x1 <= min(w.x0 for w in ws) or x0 >= max(w.x1 for w in ws)
-                   or y1 <= min(w.y0 for w in ws) or y0 >= max(w.y1 for w in ws)):
+        ws = _around(words.get(page, []), (x0, y0, x1, y1))
+        if _apart(ws, (x0, y0, x1, y1)) or any(
+            rp == page and all(abs(a - b) <= REF_MATCH_PT for a, b in zip(rb, (x0, y0, x1, y1))) for rp, rb in placed
+        ):
             out.add(n)
             continue
         if footnotes and y1 - y0 <= RULE_PT and ws:

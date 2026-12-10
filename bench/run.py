@@ -13,7 +13,7 @@ from pathlib import Path
 from bench import corpus, extract, overlay, tools
 from bench.metrics import drawings, editability, fonts, layout, structure, visual
 
-METRICS_VERSION = 20
+METRICS_VERSION = 21
 LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "shapes", "paint", "follow", "gaps")
 EDITS = ("edited", "inline")
 
@@ -113,7 +113,8 @@ def run(
                     ed = {}
                     if (d / "edited.pdf").exists():
                         ed |= editability.score(out_pdf, d / "edited.pdf", out_doc, extract.read(d / "edited.pdf"),
-                                                editability.has_footnotes(d / "out.docx"))
+                                                editability.has_footnotes(d / "out.docx"),
+                                                editability.placed_apart(ref_pdf, ref_doc))
                     if (d / "inline.pdf").exists():
                         ed |= editability.gaps(out_doc, extract.read(d / "inline.pdf"))
                     if ed:
@@ -234,7 +235,8 @@ def rescore(run_dir: Path, progress=print, edits_renderer: str | None = None) ->
             ed = {}
             if (d / "edited.pdf").exists():
                 ed |= editability.score(out_pdf, d / "edited.pdf", out_doc, extract.read(d / "edited.pdf"),
-                                        editability.has_footnotes(d / "out.docx"))
+                                        editability.has_footnotes(d / "out.docx"),
+                                        editability.placed_apart(ref_pdf, ref_doc))
             if (d / "inline.pdf").exists():
                 ed |= editability.gaps(out_doc, extract.read(d / "inline.pdf"))
             if ed:
