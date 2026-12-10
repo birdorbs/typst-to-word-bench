@@ -7,7 +7,7 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark ffe6dc9db4 · metrics v2 · 2026-12-10T04:14:17+00:00</p>
+<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark 0dca3c51f8 · metrics v2 · 2026-12-10T04:28:54+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>paint</b>: page fills and tints agree.</p>
 <p><b>tuning</b>: 34 cases, 0 failed · medians content 99.01, placement 99.64, spacing 73.97, breaks 98.81, strict 71.63, structure 95.77, paint 100.0, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
@@ -24,7 +24,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#qm-roster-form'>qm-roster-form</a></td><td class=>100</td><td class=>100</td><td class=>88.89</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=bad>25</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#fireside'>fireside</a></td><td class=>92.87</td><td class=>100</td><td class=mid>60</td><td class=>94.58</td><td class=bad>25.32</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#elsearticle'>elsearticle</a></td><td class=>97.36</td><td class=>99.3</td><td class=>91.01</td><td class=>89.27</td><td class=bad>26.64</td><td class=mid>64.28</td><td class=>99.88</td><td class=>96.55</td><td class=>99.4</td><td>6/6</td><td>tuning</td></tr>
-<tr><td><a href='#ledger-rail'>ledger-rail</a></td><td class=mid>72.21</td><td class=>100</td><td class=>88.37</td><td class=>98.86</td><td class=bad>31.44</td><td class=>100</td><td class=>85.71</td><td class=>98.11</td><td class=>100</td><td>2/1</td><td>tuning</td></tr>
+<tr><td><a href='#ledger-rail'>ledger-rail</a></td><td class=mid>72.21</td><td class=>100</td><td class=>88.37</td><td class=>98.86</td><td class=bad>31.44</td><td class=>100</td><td class=>85.71</td><td class=>98.17</td><td class=>100</td><td>2/1</td><td>tuning</td></tr>
 <tr><td><a href='#basic-report'>basic-report</a></td><td class=>99.67</td><td class=>99.75</td><td class=bad>52.44</td><td class=>87.5</td><td class=bad>32.38</td><td class=>100</td><td class=>100</td><td class=bad>50</td><td class=>99.75</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#chapter-heading'>chapter-heading</a></td><td class=>100</td><td class=>98.42</td><td class=mid>65.22</td><td class=>100</td><td class=>96.32</td><td class=bad>37.5</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#sepia-memo'>sepia-memo</a></td><td class=>92.31</td><td class=>99.29</td><td class=mid>60</td><td class=>96.78</td><td class=bad>40.31</td><td class=>87.5</td><td class=>100</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
@@ -179,9 +179,9 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/elsearticle/pages/ref-6.png' loading=lazy><img src='cases/elsearticle/pages/out-6.png' loading=lazy></div>
 <h2 id='ledger-rail'>ledger-rail <span class=muted>@preview/ledger-rail:0.1.0</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2655'>#2655</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 1→12, equations 0→0, links 0→0, footnotes 0→0 · pictures 1, shapes 31, text boxes 4, line breaks 9</p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 1→12, equations 0→0, links 0→0, footnotes 0→0 · pictures 1, shapes 30, text boxes 4, line breaks 9</p>
 <p class=muted>Pages 2/1 · first line offset 9.1 pt · drift {'median': 41.6, 'p90': 141.4} · words 330/388 matched, 75.15% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: 98.11, &quot;drawings&quot;: 106, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 320, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
+<p class=muted>Edits: {&quot;follow&quot;: 98.17, &quot;drawings&quot;: 109, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 320, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
 <p class=muted>Warnings: docx::rasterized×1, typst::compile×7</p>
 <div class=pair><img src='cases/ledger-rail/pages/ref-1.png' loading=lazy><img src='cases/ledger-rail/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/ledger-rail/pages/out-2.png' loading=lazy></div>

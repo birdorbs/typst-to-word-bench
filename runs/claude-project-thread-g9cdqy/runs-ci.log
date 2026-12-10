@@ -4,7 +4,7 @@ check-six                        ok     content=100.0 placement=82.87 spacing=51
 pro-letter                       ok     content=100.0 placement=100.0 spacing=66.67 breaks=96.79 strict=81.15 structure=100.0 paint=100.0 follow=100.0 gaps=100.0
 sepia-memo                       ok     content=92.31 placement=99.29 spacing=60.0 breaks=96.78 strict=40.31 structure=87.5 paint=100.0 follow=100.0 gaps=100.0
 fireside                         ok     content=92.87 placement=100.0 spacing=60.0 breaks=94.58 strict=25.32 structure=- paint=100.0 follow=- gaps=100.0
-ledger-rail                      ok     content=72.21 placement=100.0 spacing=88.37 breaks=98.86 strict=31.44 structure=100.0 paint=85.71 follow=98.11 gaps=100.0
+ledger-rail                      ok     content=72.21 placement=100.0 spacing=88.37 breaks=98.86 strict=31.44 structure=100.0 paint=85.71 follow=98.17 gaps=100.0
 yagenda                          ok     content=97.05 placement=94.9 spacing=73.97 breaks=100.0 strict=78.02 structure=100.0 paint=100.0 follow=87.32 gaps=100.0
 classy-german-invoice            ok     content=99.01 placement=100.0 spacing=88.89 breaks=100.0 strict=99.01 structure=100.0 paint=99.88 follow=85.71 gaps=100.0
 dashing-dept-news                ok     content=98.85 placement=98.45 spacing=56.6 breaks=93.77 strict=48.29 structure=100.0 paint=92.14 follow=66.67 gaps=100.0
