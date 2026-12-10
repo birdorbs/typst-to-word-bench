@@ -332,11 +332,12 @@ def test_a_picture_stands_for_the_vectors_it_shows_only(tmp_path):
         return pdf
 
     sidebar = "0.082 0.137 0.231 rg 0 0 177 842 re f "
-    gold = "0.722 0.537 0.169 rg 20 700 38 38 re f 20 600 135 2 re f 20 560 135 2 re f"
+    gold = ("0.722 0.537 0.169 rg 20 700 38 38 re f 20 600 135 2 re f 20 560 135 2 re f "
+            "0.957 0.918 0.824 rg 20 400 135 1 re f 0.89 0.78 0.52 rg 30 300 5 5 re f")
     page(sidebar + gold).save(tmp_path / "ref.pdf")
     page("q 177 0 0 842 0 0 cm /Im0 Do Q", image=True).save(tmp_path / "out.pdf")
     r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
-    assert len(r["lost"]) == 3 and r["changed"] == ["p1 vector #15233b 177×842 at (0, 0) rasterized"]
+    assert len(r["lost"]) == 5 and r["changed"] == ["p1 vector #15233b 177×842 at (0, 0) rasterized"]
 
 
 def test_font_face_names():

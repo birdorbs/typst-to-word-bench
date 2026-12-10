@@ -47,7 +47,8 @@ GRADIENT_STEP = 12
 GRADIENT_MIN = 3
 COUNT_SHARE = 0.5
 INK_SCALE = 2.0
-INK_SLACK_PT = 2.0
+INK_RING_PT = 3.0
+INK_CONTRAST_MIN = 16.0
 INK_SHARE = 0.5
 
 
@@ -498,6 +499,7 @@ class _Ink:
         self.pdf, self.pages = pdf, {}
 
     def crop(self, page: int, box: tuple):
+        """The pixels of `box` on `page`, 2-D, or None."""
         import numpy as np
 
         if page not in self.pages:
@@ -506,7 +508,7 @@ class _Ink:
                 try:
                     pixels = None
                     if page < len(doc):
-                        pixels = np.asarray(doc[page].render(scale=INK_SCALE).to_pil().convert("RGB"), dtype=int)
+                        pixels = np.asarray(doc[page].render(scale=INK_SCALE).to_pil().convert("RGB"), dtype=float)
                 finally:
                     doc.close()
             self.pages[page] = pixels
@@ -514,28 +516,46 @@ class _Ink:
         if pixels is None:
             return None
         h, w = pixels.shape[:2]
-        x0, y0, x1, y1 = (round(v * INK_SCALE) for v in box)
-        return pixels[max(0, y0):min(h, y1), max(0, x0):min(w, x1)].reshape(-1, 3)
+        x0, y0 = max(0, round(box[0] * INK_SCALE)), max(0, round(box[1] * INK_SCALE))
+        x1, y1 = min(w, max(x0 + 1, round(box[2] * INK_SCALE))), min(h, max(y0 + 1, round(box[3] * INK_SCALE)))
+        return pixels[y0:y1, x0:x1] if x1 > x0 and y1 > y0 else None
+
+
+def _contrast(ink: _Ink, d: Drawing):
+    """The mean colour inside a drawing's box, and how far it stands from
+    the mean of a ring around the box."""
+    import numpy as np
+
+    t = INK_RING_PT
+    outer = ink.crop(d.page, (d.x0 - t, d.y0 - t, d.x1 + t, d.y1 + t))
+    if outer is None:
+        return None, 0.0
+    ox0, oy0 = max(0, round((d.x0 - t) * INK_SCALE)), max(0, round((d.y0 - t) * INK_SCALE))
+    ix0, iy0 = max(0, round(d.x0 * INK_SCALE)) - ox0, max(0, round(d.y0 * INK_SCALE)) - oy0
+    ix1 = max(ix0 + 1, round(d.x1 * INK_SCALE) - ox0)
+    iy1 = max(iy0 + 1, round(d.y1 * INK_SCALE) - oy0)
+    mask = np.zeros(outer.shape[:2], dtype=bool)
+    mask[iy0:iy1, ix0:ix1] = True
+    inner, ring = outer[mask], outer[~mask]
+    if not len(inner):
+        return None, 0.0
+    mean = inner.mean(axis=0)
+    return mean, (float(abs(mean - ring.mean(axis=0)).max()) if len(ring) else 0.0)
 
 
 def _shows(ref_ink: _Ink, out_ink: _Ink, d: Drawing) -> bool:
-    """Whether the export prints a reference vector where it stood: its
-    colour covers at least half the share of its box in the export that it
-    covers in the reference. A picture laid over a vector's place does not
-    stand for it unless it shows it."""
-    if not d.colour:
+    """Whether the export prints a reference vector where it stood: the box
+    stands out from its surroundings in the export at least half as much as
+    in the reference, in much the same colour. A picture laid over a
+    vector's place does not stand for it unless it shows it; a vector the
+    reference itself barely shows cannot be judged and passes."""
+    ref_mean, ref_contrast = _contrast(ref_ink, d)
+    if ref_mean is None or ref_contrast < INK_CONTRAST_MIN:
         return True
-    t = INK_SLACK_PT
-    box = (d.x0 - t, d.y0 - t, d.x1 + t, d.y1 + t)
-    r, o = ref_ink.crop(d.page, box), out_ink.crop(d.page, box)
-    if r is None or o is None or not len(r) or not len(o):
-        return True
-
-    def share(px) -> float:
-        return float((abs(px - d.colour).max(axis=1) <= COLOUR_TOLERANCE).mean())
-
-    want = share(r)
-    return want == 0 or share(o) >= INK_SHARE * want
+    out_mean, out_contrast = _contrast(out_ink, d)
+    if out_mean is None:
+        return False
+    return out_contrast >= INK_SHARE * ref_contrast and float(abs(out_mean - ref_mean).max()) <= 2 * COLOUR_TOLERANCE
 
 
 def _pieces_of(ref, out, lost: list[int], used: set[int]):
