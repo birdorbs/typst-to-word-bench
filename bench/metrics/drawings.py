@@ -29,6 +29,7 @@ RASTERIZED_CREDIT = 0.5
 NEAR_PT = 200.0
 RASTER_SLACK_PT = 2.0
 RASTER_FILL = 0.5
+RASTER_SLACK_SHARE = 0.05
 FRAME_MIN_PT = 6.0
 FRAME_STRAIGHT = 0.5
 THIN_PT = 2.0
@@ -72,11 +73,17 @@ def read(pdf: Path) -> list[Drawing]:
             for p in range(len(doc)):
                 page = doc[p]
                 h = page.get_height()
-                for obj in page.get_objects(
-                    filter=[raw.FPDF_PAGEOBJ_PATH, raw.FPDF_PAGEOBJ_IMAGE], max_depth=4
-                ):
+                forms: list[tuple[int, tuple | None]] = []
+                for obj in page.get_objects(max_depth=4):
+                    while forms and forms[-1][0] >= obj.level:
+                        forms.pop()
+                    clip = _intersect(forms[-1][1] if forms else None, _clip_bounds(obj))
+                    if obj.type == raw.FPDF_PAGEOBJ_FORM:
+                        forms.append((obj.level, clip))
+                        continue
+                    if obj.type not in (raw.FPDF_PAGEOBJ_PATH, raw.FPDF_PAGEOBJ_IMAGE):
+                        continue
                     left, bottom, right, top = obj.get_bounds()
-                    clip = _clip_bounds(obj)
                     if clip:
                         left, bottom = max(left, clip[0]), max(bottom, clip[1])
                         right, top = min(right, clip[2]), min(top, clip[3])
@@ -112,6 +119,12 @@ def _points(segments) -> list[tuple[int, float, float]]:
         raw.FPDFPathSegment_GetPoint(seg, x, y)
         out.append((raw.FPDFPathSegment_GetType(seg), x.value, y.value))
     return out
+
+
+def _intersect(a, b):
+    if a is None or b is None:
+        return a or b
+    return (max(a[0], b[0]), max(a[1], b[1]), min(a[2], b[2]), min(a[3], b[3]))
 
 
 def _clip_bounds(obj) -> tuple[float, float, float, float] | None:
@@ -249,7 +262,7 @@ def credit(ref: Drawing, out: Drawing) -> float:
 
 
 def _inside(d: Drawing, box: Drawing) -> bool:
-    t = RASTER_SLACK_PT
+    t = max(RASTER_SLACK_PT, RASTER_SLACK_SHARE * max(box.w, box.h))
     return (d.page == box.page and d.x0 >= box.x0 - t and d.y0 >= box.y0 - t
             and d.x1 <= box.x1 + t and d.y1 <= box.y1 + t)
 
@@ -292,7 +305,8 @@ def _moved_rasters(ref, out, skip: set[int], used: set[int]):
             if k in used or o.kind != "picture" or abs(o.page - page) > 1:
                 continue
             w, h = x1 - x0, y1 - y0
-            if w > o.w + RASTER_SLACK_PT or h > o.h + RASTER_SLACK_PT or max(w / o.w, h / o.h) < RASTER_FILL:
+            t = max(RASTER_SLACK_PT, RASTER_SLACK_SHARE * max(o.w, o.h))
+            if w > o.w + t or h > o.h + t or max(w / o.w, h / o.h) < RASTER_FILL:
                 continue
             e = (abs(o.page - page), abs(o.x0 - x0) + abs(o.y0 - y0))
             if key is None or e < key:
