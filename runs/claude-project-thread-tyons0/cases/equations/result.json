@@ -68,6 +68,22 @@
   ],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 2,

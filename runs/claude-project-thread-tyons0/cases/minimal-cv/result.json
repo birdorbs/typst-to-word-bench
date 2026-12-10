@@ -99,6 +99,21 @@
    "p3 picture 4\u00d74 at (68, 449)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCM10"
+  ],
+  "out": [
+   "DejaVuSans",
+   "LibertinusSerif"
+  ],
+  "substituted": [
+   "NewCM10"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 20,

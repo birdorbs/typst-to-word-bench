@@ -72,6 +72,23 @@
   "changed": [],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSerif",
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 66.67,
   "drawings": 3,

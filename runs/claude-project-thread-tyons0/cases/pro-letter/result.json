@@ -78,6 +78,17 @@
   ],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 10.0,
   "drawings": 10,

@@ -99,6 +99,17 @@
    "p1 vector #e9edf2 91\u00d737 at (409, 454)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 75.0,
   "drawings": 12,

@@ -89,6 +89,25 @@
    "p6 vector #000000 398\u00d72 at (113, 97)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSans",
+   "DejaVuSansMono",
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 11,

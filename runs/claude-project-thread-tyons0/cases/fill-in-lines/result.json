@@ -72,6 +72,17 @@
    "p1 vector #000000 171\u00d71 at (72, 262)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 3,

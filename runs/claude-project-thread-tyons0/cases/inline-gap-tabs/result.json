@@ -66,6 +66,19 @@
   ],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 1,

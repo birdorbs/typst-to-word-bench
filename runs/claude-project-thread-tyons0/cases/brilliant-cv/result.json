@@ -89,6 +89,19 @@
    "p2 picture 57\u00d710 at (40, 44)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCM10"
+  ],
+  "out": [
+   "LibertinusSerif",
+   "NewCM10"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 78.57,
   "drawings": 28,

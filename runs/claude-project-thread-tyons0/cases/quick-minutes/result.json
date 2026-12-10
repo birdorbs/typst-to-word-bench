@@ -103,6 +103,19 @@
    "p15 vector #000000 137\u00d70 at (113, 136)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [
+   "LibertinusSerif Italic"
+  ],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 10,

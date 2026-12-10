@@ -89,6 +89,19 @@
    "p4 picture 72\u00d71 at (475, 432)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif"
+  ],
+  "substituted": [
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 88.89,
   "drawings": 9,

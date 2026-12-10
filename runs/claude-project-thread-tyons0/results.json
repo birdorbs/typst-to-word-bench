@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 17,
+  "metrics_version": 18,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
-  "started": "2026-12-10T06:02:10+00:00",
-  "finished": "2026-12-10T06:04:21+00:00"
+  "started": "2026-12-10T06:10:10+00:00",
+  "finished": "2026-12-10T06:12:23+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -75,6 +75,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -177,6 +188,22 @@
      "p1 vector #000000 126\u00d71 at (54, 722)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "DejaVuSerif",
+     "LiberationSerif",
+     "LibertinusSerif"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 2,
@@ -267,6 +294,19 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "LiberationSerif"
+    ],
+    "substituted": [
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 100.0,
@@ -361,6 +401,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -460,6 +511,19 @@
      "p1 vector #000000 542\u00d72 at (35, 597)",
      "p1 vector #000000 542\u00d72 at (35, 705)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "out": [
+     "DejaVuSans",
+     "NewCM10"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 100.0,
@@ -566,6 +630,25 @@
      "p1 vector #000000 404\u00d78 at (104, 78)",
      "p1 vector #000000 398\u00d72 at (107, 132)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "NewCMMath",
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "DejaVuSansMono",
+     "DejaVuSerif",
+     "LiberationSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath",
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 100.0,
@@ -681,6 +764,19 @@
      "p2 picture 57\u00d710 at (40, 44)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "out": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 78.57,
     "drawings": 28,
@@ -788,6 +884,19 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "out": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 33.33,
     "drawings": 3,
@@ -886,6 +995,17 @@
      "p1 vector #ebebeb 0\u00d773 at (57, 63)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 2,
@@ -980,6 +1100,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -1089,6 +1220,22 @@
      "p2 vector #efefef 48\u00d713 at (107, 163)",
      "p2 vector #efefef 48\u00d713 at (107, 190)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "NewCMMath",
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "LiberationSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath",
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 100.0,
@@ -1208,6 +1355,17 @@
      "p1 vector #fff2a8 259\u00d70 at (34, 697)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 11,
@@ -1302,6 +1460,17 @@
      "p1 vector #ffffff 44\u00d744 at (303, 521) rasterized"
     ],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 85.71,
@@ -1416,6 +1585,25 @@
     "extra": [
      "p6 vector #000000 398\u00d72 at (113, 97)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "DejaVuSans",
+     "DejaVuSansMono",
+     "LiberationSerif",
+     "LibertinusSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 100.0,
@@ -1559,6 +1747,26 @@
      "p1 vector #800080 365\u00d72 at (115, 370)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "DejaVuSans",
+     "DejaVuSansMono",
+     "DejaVuSerif",
+     "LiberationSerif",
+     "LibertinusSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 36,
@@ -1653,6 +1861,17 @@
      "p1 vector #000000 70\u00d770 at (263, 90) rasterized"
     ],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 100.0,
@@ -1767,6 +1986,17 @@
      "p1 picture 23\u00d7227 at (472, 148)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 2,
@@ -1867,6 +2097,19 @@
     "extra": [
      "p3 vector #000000 364\u00d71 at (116, 488)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "DejaVuSans",
+     "NewCM10"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 100.0,
@@ -1992,6 +2235,22 @@
      "p2 vector #000000 388\u00d71 at (104, 218)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "LiberationSerif",
+     "NewCM10",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 90.91,
     "drawings": 11,
@@ -2084,6 +2343,22 @@
      "p1 vector #000000 28\u00d71 at (207, 138) resized to 36\u00d71"
     ],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "LiberationSerif",
+     "LibertinusSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 100.0,
@@ -2181,6 +2456,17 @@
     "extra": [
      "p1 vector #000000 171\u00d71 at (72, 262)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 100.0,
@@ -2302,6 +2588,27 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "DejaVuSansMono",
+     "DejaVuSerif",
+     "LiberationSerif",
+     "LibertinusSerif",
+     "NewCM10",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 4,
@@ -2395,6 +2702,17 @@
     ],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -2492,6 +2810,23 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "DejaVuSerif",
+     "LiberationSerif",
+     "LibertinusSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 66.67,
@@ -2602,6 +2937,23 @@
      "p2 vector #000000 543\u00d72 at (34, 402)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "DejaVuSans",
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 8,
@@ -2698,6 +3050,19 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "out": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 6,
@@ -2788,6 +3153,19 @@
      "p1 vector #e6e6e6 9\u00d711 at (237, 69) resized to 5\u00d710"
     ],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "out": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 100.0,
@@ -2913,6 +3291,17 @@
      "p1 vector #e9edf2 91\u00d737 at (409, 454)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 75.0,
     "drawings": 12,
@@ -3004,6 +3393,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -3097,6 +3497,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -3222,6 +3633,21 @@
      "p3 picture 4\u00d74 at (68, 449)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "out": [
+     "DejaVuSans",
+     "LibertinusSerif"
+    ],
+    "substituted": [
+     "NewCM10"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 20,
@@ -3325,6 +3751,19 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "out": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 25.0,
     "drawings": 4,
@@ -3413,6 +3852,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 0.0,
@@ -3509,6 +3959,17 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -3599,6 +4060,17 @@
     ],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -3703,6 +4175,17 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 10.0,
     "drawings": 10,
@@ -3791,6 +4274,19 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "Roboto"
+    ],
+    "out": [
+     "LiberationSans"
+    ],
+    "substituted": [
+     "Roboto"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -3877,6 +4373,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "Roboto"
+    ],
+    "out": [
+     "Roboto"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 100.0,
@@ -3976,6 +4483,21 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "CopperplateCCBold",
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "DejaVuSans",
+     "LiberationSerif"
+    ],
+    "substituted": [
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 3,
@@ -4070,6 +4592,17 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "Roboto"
+    ],
+    "out": [
+     "Roboto"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 1,
@@ -4156,6 +4689,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "Figtree"
+    ],
+    "out": [
+     "Figtree"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -4285,6 +4829,19 @@
      "p15 vector #000000 137\u00d70 at (113, 136)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Italic"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 10,
@@ -4373,6 +4930,17 @@
     ],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -4465,6 +5033,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -4561,6 +5140,22 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "LiberationSerif",
+     "NewCM10",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 50.0,
@@ -4667,6 +5262,17 @@
      "p1 vector #000000 3\u00d72 at (53, 230)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 3,
@@ -4758,6 +5364,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": null,
@@ -4877,6 +5494,22 @@
      "p1 vector #231f1a 79\u00d71 at (182, 133)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "LiberationSerif",
+     "LibertinusSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -4971,6 +5604,17 @@
      "p1 vector #000000 499\u00d72 at (57, 103)",
      "p1 vector #000000 499\u00d72 at (57, 167)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 100.0,
@@ -5086,6 +5730,19 @@
      "p4 picture 72\u00d71 at (475, 432)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "LiberationSerif"
+    ],
+    "substituted": [
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 88.89,
     "drawings": 9,
@@ -5199,6 +5856,25 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "DejaVuSans",
+     "DejaVuSansMono",
+     "LiberationSerif",
+     "LibertinusSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 96.67,
     "drawings": 30,
@@ -5306,6 +5982,24 @@
      "p1 vector #000000 5\u00d71 at (459, 534) resized to 8\u00d70"
     ],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "LiberationSerif",
+     "LibertinusSerif",
+     "NewCM10",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 100.0,
@@ -5433,6 +6127,17 @@
      "p3 vector #000000 2\u00d7106 at (71, 56)",
      "p3 vector #000000 2\u00d7106 at (211, 56)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 92.11,

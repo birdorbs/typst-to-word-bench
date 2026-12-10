@@ -81,6 +81,25 @@
    "p1 vector #000000 398\u00d72 at (107, 132)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "DejaVuSerif",
+   "LiberationSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 7,

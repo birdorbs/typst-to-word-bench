@@ -84,6 +84,22 @@
    "p2 vector #efefef 48\u00d713 at (107, 190)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 7,
