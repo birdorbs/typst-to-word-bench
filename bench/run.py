@@ -13,7 +13,7 @@ from pathlib import Path
 from bench import corpus, extract, overlay, tools
 from bench.metrics import drawings, editability, layout, structure, visual
 
-METRICS_VERSION = 14
+METRICS_VERSION = 15
 LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "shapes", "paint", "follow", "gaps")
 EDITS = ("edited", "inline")
 

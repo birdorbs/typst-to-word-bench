@@ -172,3 +172,12 @@ def test_margin_line_numbers_leave_the_words(tmp_path):
     _drop_line_numbers(d)
     assert [w.token for w in d.words].count("text") == 6 and "1" not in [w.token for w in d.words]
     assert "12" in [w.token for w in d.words] and d.lines[0].x0 == 72
+
+
+def test_follow_groups_touching_paths():
+    from bench.metrics.editability import _group
+
+    items = [(0, "path", (10, 10, 20, 20)), (0, "path", (20, 10, 30, 20)), (0, "image", (25, 15, 40, 30)),
+             (0, "path", (100, 100, 110, 110)), (1, "path", (10, 10, 20, 20))]
+    got = sorted(_group(items))
+    assert len(got) == 3 and (0, "image", (10, 10, 40, 30)) in got
