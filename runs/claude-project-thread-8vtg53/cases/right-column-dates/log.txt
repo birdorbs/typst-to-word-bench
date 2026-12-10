@@ -6,3 +6,24 @@ runs/ci/cases/right-column-dates/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/right-column-dates/fixture/quill --today 2026-01-01 -o runs/ci/cases/right-column-dates/out.docx --json
 [exit 0]
 
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1ieeyi5j --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/right-column-dates/lo runs/ci/cases/right-column-dates/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1ieeyi5j --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/right-column-dates/lo runs/ci/cases/right-column-dates/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1ieeyi5j --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/right-column-dates/lo runs/ci/cases/right-column-dates/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/right-column-dates/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
