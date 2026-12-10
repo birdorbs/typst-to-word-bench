@@ -3,6 +3,7 @@
  "spec": "@preview/tonguetoquill-usaf-memo:5.2.0",
  "issues": [],
  "warnings": {
+  "docx::rasterized": 1,
   "typst::compile": 2
  },
  "layout": {
@@ -44,8 +45,8 @@
    "links": 1,
    "footnotes": 0,
    "line_breaks": 8,
-   "pictures": 1,
-   "shapes": 5,
+   "pictures": 2,
+   "shapes": 3,
    "text_boxes": 3,
    "fields": {
     "PAGE": 1

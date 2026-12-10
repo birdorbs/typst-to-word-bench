@@ -5,7 +5,9 @@
   2677,
   2610
  ],
- "warnings": {},
+ "warnings": {
+  "docx::rasterized": 1
+ },
  "layout": {
   "words_ref": 36,
   "words_out": 36,
@@ -18,13 +20,13 @@
   "precision": 100.0,
   "strict": 100.0,
   "placement": 100.0,
-  "spacing": 60.0,
+  "spacing": 80.0,
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.0,
-   "p90": 4.3
+   "p90": 2.5
   },
-  "first_line_offset_pt": 4.3,
+  "first_line_offset_pt": 2.5,
   "page_ratio": 1.0
  },
  "structure": {
@@ -44,8 +46,8 @@
    "links": 0,
    "footnotes": 0,
    "line_breaks": 1,
-   "pictures": 0,
-   "shapes": 4,
+   "pictures": 2,
+   "shapes": 0,
    "text_boxes": 0,
    "fields": {}
   },
@@ -58,7 +60,7 @@
   "painted_cells_out": 0
  },
  "editability": {
-  "follow": 50.0,
+  "follow": 100.0,
   "drawings": 4,
   "gaps": 100.0,
   "gap_pairs": 19,
@@ -69,12 +71,12 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 60.0,
+  "spacing": 80.0,
   "breaks": 100.0,
   "strict": 100.0,
   "structure": null,
   "paint": 100.0,
-  "follow": 50.0,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }
