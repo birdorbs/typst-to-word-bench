@@ -20,7 +20,7 @@
   "recall": 100.0,
   "precision": 100.0,
   "strict": 83.25,
-  "placement": 96.23,
+  "placement": 98.08,
   "spacing": 81.58,
   "breaks": 100.0,
   "drift_pt": {
@@ -98,7 +98,7 @@
  "status": "ok",
  "scores": {
   "content": 100.0,
-  "placement": 96.23,
+  "placement": 98.08,
   "spacing": 81.58,
   "breaks": 100.0,
   "strict": 83.25,
