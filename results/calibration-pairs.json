@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "unequivocal-ams-p1",
+  "case": "unequivocal-ams",
+  "page": 1,
+  "split": "tuning",
+  "composite": 87.18,
+  "scores": {
+   "content": 95.05,
+   "placement": 98.33,
+   "spacing": 91.49,
+   "breaks": 96.21,
+   "strict": 61.78,
+   "structure": 76.67,
+   "paint": 100.0,
+   "shapes": 77.24,
+   "follow": 100.0,
+   "gaps": 75.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "definitely-not-isec-thesis-p3",
+  "case": "definitely-not-isec-thesis",
+  "page": 3,
+  "split": "tuning",
+  "composite": 70.27,
+  "scores": {
+   "content": 89.54,
+   "placement": 100.0,
+   "spacing": 89.55,
+   "breaks": 99.32,
+   "strict": 14.74,
+   "structure": 9.38,
+   "paint": 100.0,
+   "shapes": 0.17,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.167
+  }
+ },
+ {
+  "id": "brilliant-cv-p2",
+  "case": "brilliant-cv",
+  "page": 2,
+  "split": "tuning",
+  "composite": 76.59,
+  "scores": {
+   "content": 99.34,
+   "placement": 97.67,
+   "spacing": 67.71,
+   "breaks": 99.13,
+   "strict": 41.8,
+   "structure": 96.77,
+   "paint": 99.52,
+   "shapes": 78.22,
+   "follow": 85.71,
+   "gaps": 0.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "inline-gap-tabs-p1",
+  "case": "inline-gap-tabs",
+  "page": 1,
+  "split": "probe",
+  "composite": 84.38,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": null,
+   "breaks": 100.0,
+   "strict": 100.0,
+   "structure": null,
+   "paint": 100.0,
+   "shapes": 0.0,
+   "follow": 100.0,
+   "gaps": 75.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "clean-math-thesis-p4",
+  "case": "clean-math-thesis",
+  "page": 4,
+  "split": "tuning",
+  "composite": 82.77,
+  "scores": {
+   "content": 97.06,
+   "placement": 99.45,
+   "spacing": 61.69,
+   "breaks": 99.44,
+   "strict": 63.79,
+   "structure": 64.43,
+   "paint": 100.0,
+   "shapes": 41.81,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "rubber-article-p2",
+  "case": "rubber-article",
+  "page": 2,
+  "split": "tuning",
+  "composite": 90.32,
+  "scores": {
+   "content": 99.16,
+   "placement": 96.88,
+   "spacing": 100.0,
+   "breaks": 92.13,
+   "strict": 65.58,
+   "structure": 69.44,
+   "paint": 100.0,
+   "shapes": 100.0,
+   "follow": 80.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "clean-math-thesis-p6",
+  "case": "clean-math-thesis",
+  "page": 6,
+  "split": "tuning",
+  "composite": 82.77,
+  "scores": {
+   "content": 97.06,
+   "placement": 99.45,
+   "spacing": 61.69,
+   "breaks": 99.44,
+   "strict": 63.79,
+   "structure": 64.43,
+   "paint": 100.0,
+   "shapes": 41.81,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "basic-report-p3",
+  "case": "basic-report",
+  "page": 3,
+  "split": "tuning",
+  "composite": 82.17,
+  "scores": {
+   "content": 99.67,
+   "placement": 99.75,
+   "spacing": 52.44,
+   "breaks": 87.5,
+   "strict": 32.38,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 100.0,
+   "follow": 50.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "pro-letter-p2",
+  "case": "pro-letter",
+  "page": 2,
+  "split": "tuning",
+  "composite": 84.46,
+  "scores": {
+   "content": 100.0,
+   "placement": 99.47,
+   "spacing": 68.75,
+   "breaks": 98.4,
+   "strict": 80.63,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 87.36,
+   "follow": 10.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "bloated-neurips-p3",
+  "case": "bloated-neurips",
+  "page": 3,
+  "split": "tuning",
+  "composite": 89.68,
+  "scores": {
+   "content": 97.37,
+   "placement": 99.94,
+   "spacing": 99.58,
+   "breaks": 97.44,
+   "strict": 6.65,
+   "structure": 96.54,
+   "paint": 100.0,
+   "shapes": 99.26,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.692
+  }
+ },
+ {
+  "id": "ttuile-p1",
+  "case": "ttuile",
+  "page": 1,
+  "split": "tuning",
+  "composite": 93.06,
+  "scores": {
+   "content": 99.44,
+   "placement": 98.01,
+   "spacing": 70.67,
+   "breaks": 99.57,
+   "strict": 97.47,
+   "structure": 70.0,
+   "paint": 99.01,
+   "shapes": 98.52,
+   "follow": 97.92,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "elsearticle-p6",
+  "case": "elsearticle",
+  "page": 6,
+  "split": "tuning",
+  "composite": 76.62,
+  "scores": {
+   "content": 97.36,
+   "placement": 99.3,
+   "spacing": 91.01,
+   "breaks": 89.27,
+   "strict": 26.64,
+   "structure": 64.28,
+   "paint": 99.88,
+   "shapes": 1.87,
+   "follow": 96.55,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "quick-minutes-p4",
+  "case": "quick-minutes",
+  "page": 4,
+  "split": "tuning",
+  "composite": 65.32,
+  "scores": {
+   "content": 57.73,
+   "placement": 95.73,
+   "spacing": 65.91,
+   "breaks": 100.0,
+   "strict": 17.45,
+   "structure": 18.18,
+   "paint": 99.26,
+   "shapes": 1.55,
+   "follow": 97.37,
+   "gaps": 100.0,
+   "page_ratio": 4.0
+  }
+ },
+ {
+  "id": "yagenda-p3",
+  "case": "yagenda",
+  "page": 3,
+  "split": "tuning",
+  "composite": 87.39,
+  "scores": {
+   "content": 96.17,
+   "placement": 95.16,
+   "spacing": 73.97,
+   "breaks": 99.84,
+   "strict": 38.35,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 88.47,
+   "follow": 81.94,
+   "gaps": 100.0,
+   "page_ratio": 1.333
+  }
+ },
+ {
+  "id": "bloated-neurips-p1",
+  "case": "bloated-neurips",
+  "page": 1,
+  "split": "tuning",
+  "composite": 89.68,
+  "scores": {
+   "content": 97.37,
+   "placement": 99.94,
+   "spacing": 99.58,
+   "breaks": 97.44,
+   "strict": 6.65,
+   "structure": 96.54,
+   "paint": 100.0,
+   "shapes": 99.26,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.692
+  }
+ },
+ {
+  "id": "tonguetoquill-usaf-memo-p4",
+  "case": "tonguetoquill-usaf-memo",
+  "page": 4,
+  "split": "tuning",
+  "composite": 91.88,
+  "scores": {
+   "content": 98.67,
+   "placement": 99.93,
+   "spacing": 98.54,
+   "breaks": 98.91,
+   "strict": 77.69,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 89.03,
+   "follow": 56.0,
+   "gaps": 100.0,
+   "page_ratio": 0.833
+  }
+ },
+ {
+  "id": "clean-math-thesis-p2",
+  "case": "clean-math-thesis",
+  "page": 2,
+  "split": "tuning",
+  "composite": 82.77,
+  "scores": {
+   "content": 97.06,
+   "placement": 99.45,
+   "spacing": 61.69,
+   "breaks": 99.44,
+   "strict": 63.79,
+   "structure": 64.43,
+   "paint": 100.0,
+   "shapes": 41.81,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "ledger-rail-p1",
+  "case": "ledger-rail",
+  "page": 1,
+  "split": "tuning",
+  "composite": 74.64,
+  "scores": {
+   "content": 62.58,
+   "placement": 100.0,
+   "spacing": 86.05,
+   "breaks": 98.71,
+   "strict": 14.95,
+   "structure": 100.0,
+   "paint": 84.64,
+   "shapes": 7.05,
+   "follow": 92.47,
+   "gaps": 100.0,
+   "page_ratio": 2.0
+  }
+ },
+ {
+  "id": "rubber-article-p4",
+  "case": "rubber-article",
+  "page": 4,
+  "split": "tuning",
+  "composite": 90.32,
+  "scores": {
+   "content": 99.16,
+   "placement": 96.88,
+   "spacing": 100.0,
+   "breaks": 92.13,
+   "strict": 65.58,
+   "structure": 69.44,
+   "paint": 100.0,
+   "shapes": 100.0,
+   "follow": 80.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "quick-minutes-p2",
+  "case": "quick-minutes",
+  "page": 2,
+  "split": "tuning",
+  "composite": 65.32,
+  "scores": {
+   "content": 57.73,
+   "placement": 95.73,
+   "spacing": 65.91,
+   "breaks": 100.0,
+   "strict": 17.45,
+   "structure": 18.18,
+   "paint": 99.26,
+   "shapes": 1.55,
+   "follow": 97.37,
+   "gaps": 100.0,
+   "page_ratio": 4.0
+  }
+ },
+ {
+  "id": "tonguetoquill-usaf-memo-p2",
+  "case": "tonguetoquill-usaf-memo",
+  "page": 2,
+  "split": "tuning",
+  "composite": 91.88,
+  "scores": {
+   "content": 98.67,
+   "placement": 99.93,
+   "spacing": 98.54,
+   "breaks": 98.91,
+   "strict": 77.69,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 89.03,
+   "follow": 56.0,
+   "gaps": 100.0,
+   "page_ratio": 0.833
+  }
+ },
+ {
+  "id": "curves-p1",
+  "case": "curves",
+  "page": 1,
+  "split": "probe",
+  "composite": 88.89,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": 100.0,
+   "breaks": 100.0,
+   "strict": 100.0,
+   "structure": null,
+   "paint": 100.0,
+   "shapes": 0.0,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "yagenda-p1",
+  "case": "yagenda",
+  "page": 1,
+  "split": "tuning",
+  "composite": 87.39,
+  "scores": {
+   "content": 96.17,
+   "placement": 95.16,
+   "spacing": 73.97,
+   "breaks": 99.84,
+   "strict": 38.35,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 88.47,
+   "follow": 81.94,
+   "gaps": 100.0,
+   "page_ratio": 1.333
+  }
+ },
+ {
+  "id": "basic-resume-p1",
+  "case": "basic-resume",
+  "page": 1,
+  "split": "tuning",
+  "composite": 99.2,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": 98.08,
+   "breaks": 99.56,
+   "strict": 99.56,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 94.78,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "paragraphs-in-cell-p1",
+  "case": "paragraphs-in-cell",
+  "page": 1,
+  "split": "probe",
+  "composite": 67.86,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": 42.86,
+   "breaks": 100.0,
+   "strict": 100.0,
+   "structure": null,
+   "paint": 0.0,
+   "shapes": 0.0,
+   "follow": null,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "margin-row-numbers-p1",
+  "case": "margin-row-numbers",
+  "page": 1,
+  "split": "probe",
+  "composite": 96.63,
+  "scores": {
+   "content": 96.51,
+   "placement": 100.0,
+   "spacing": 80.0,
+   "breaks": 100.0,
+   "strict": 96.51,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": null,
+   "follow": null,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "qm-sample-memo-p1",
+  "case": "qm-sample-memo",
+  "page": 1,
+  "split": "tuning",
+  "composite": 96.54,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": 96.77,
+   "breaks": 100.0,
+   "strict": 78.85,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 89.79,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "bloated-neurips-p6",
+  "case": "bloated-neurips",
+  "page": 6,
+  "split": "tuning",
+  "composite": 89.68,
+  "scores": {
+   "content": 97.37,
+   "placement": 99.94,
+   "spacing": 99.58,
+   "breaks": 97.44,
+   "strict": 6.65,
+   "structure": 96.54,
+   "paint": 100.0,
+   "shapes": 99.26,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.692
+  }
+ },
+ {
+  "id": "fine-lncs-p3",
+  "case": "fine-lncs",
+  "page": 3,
+  "split": "tuning",
+  "composite": 77.75,
+  "scores": {
+   "content": 96.93,
+   "placement": 99.44,
+   "spacing": 97.37,
+   "breaks": 95.19,
+   "strict": 11.45,
+   "structure": 75.76,
+   "paint": 100.0,
+   "shapes": 1.33,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "imprecv-p1",
+  "case": "imprecv",
+  "page": 1,
+  "split": "tuning",
+  "composite": 94.86,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": 49.41,
+   "breaks": 99.53,
+   "strict": 99.77,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 99.9,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "clean-dhbw-p2",
+  "case": "clean-dhbw",
+  "page": 2,
+  "split": "tuning",
+  "composite": 78.19,
+  "scores": {
+   "content": 98.24,
+   "placement": 99.37,
+   "spacing": 67.97,
+   "breaks": 95.27,
+   "strict": 5.43,
+   "structure": 76.0,
+   "paint": 99.81,
+   "shapes": 43.95,
+   "follow": 95.83,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "inline-box-gaps-p1",
+  "case": "inline-box-gaps",
+  "page": 1,
+  "split": "probe",
+  "composite": 73.95,
+  "scores": {
+   "content": 100.0,
+   "placement": 97.85,
+   "spacing": 75.0,
+   "breaks": 96.84,
+   "strict": 95.83,
+   "structure": null,
+   "paint": 100.0,
+   "shapes": 0.0,
+   "follow": 100.0,
+   "gaps": 0.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "fireside-p1",
+  "case": "fireside",
+  "page": 1,
+  "split": "tuning",
+  "composite": 59.1,
+  "scores": {
+   "content": 92.87,
+   "placement": 100.0,
+   "spacing": 60.0,
+   "breaks": 94.58,
+   "strict": 25.32,
+   "structure": null,
+   "paint": 0.0,
+   "shapes": 0.0,
+   "follow": null,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "card-in-grid-p1",
+  "case": "card-in-grid",
+  "page": 1,
+  "split": "probe",
+  "composite": 93.63,
+  "scores": {
+   "content": 94.87,
+   "placement": 100.0,
+   "spacing": 50.0,
+   "breaks": 96.55,
+   "strict": 94.87,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": 100.0,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "clean-dhbw-p6",
+  "case": "clean-dhbw",
+  "page": 6,
+  "split": "tuning",
+  "composite": 78.19,
+  "scores": {
+   "content": 98.24,
+   "placement": 99.37,
+   "spacing": 67.97,
+   "breaks": 95.27,
+   "strict": 5.43,
+   "structure": 76.0,
+   "paint": 99.81,
+   "shapes": 43.95,
+   "follow": 95.83,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "elsearticle-p4",
+  "case": "elsearticle",
+  "page": 4,
+  "split": "tuning",
+  "composite": 76.62,
+  "scores": {
+   "content": 97.36,
+   "placement": 99.3,
+   "spacing": 91.01,
+   "breaks": 89.27,
+   "strict": 26.64,
+   "structure": 64.28,
+   "paint": 99.88,
+   "shapes": 1.87,
+   "follow": 96.55,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "elsearticle-p2",
+  "case": "elsearticle",
+  "page": 2,
+  "split": "tuning",
+  "composite": 76.62,
+  "scores": {
+   "content": 97.36,
+   "placement": 99.3,
+   "spacing": 91.01,
+   "breaks": 89.27,
+   "strict": 26.64,
+   "structure": 64.28,
+   "paint": 99.88,
+   "shapes": 1.87,
+   "follow": 96.55,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "runin-heading-p1",
+  "case": "runin-heading",
+  "page": 1,
+  "split": "probe",
+  "composite": 86.27,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": 25.0,
+   "breaks": 96.49,
+   "strict": 68.7,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": null,
+   "follow": null,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "modern-cv-p1",
+  "case": "modern-cv",
+  "page": 1,
+  "split": "tuning",
+  "composite": 74.41,
+  "scores": {
+   "content": 95.8,
+   "placement": 99.74,
+   "spacing": 50.0,
+   "breaks": 99.2,
+   "strict": 12.23,
+   "structure": 62.5,
+   "paint": 99.58,
+   "shapes": 100.0,
+   "follow": 25.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "sepia-memo-p2",
+  "case": "sepia-memo",
+  "page": 2,
+  "split": "tuning",
+  "composite": 67.62,
+  "scores": {
+   "content": 92.31,
+   "placement": 99.29,
+   "spacing": 60.0,
+   "breaks": 96.78,
+   "strict": 40.31,
+   "structure": 87.5,
+   "paint": 0.0,
+   "shapes": 0.03,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "clean-dhbw-p4",
+  "case": "clean-dhbw",
+  "page": 4,
+  "split": "tuning",
+  "composite": 78.19,
+  "scores": {
+   "content": 98.24,
+   "placement": 99.37,
+   "spacing": 67.97,
+   "breaks": 95.27,
+   "strict": 5.43,
+   "structure": 76.0,
+   "paint": 99.81,
+   "shapes": 43.95,
+   "follow": 95.83,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "dashing-dept-news-p2",
+  "case": "dashing-dept-news",
+  "page": 2,
+  "split": "tuning",
+  "composite": 84.53,
+  "scores": {
+   "content": 98.85,
+   "placement": 98.14,
+   "spacing": 56.6,
+   "breaks": 93.77,
+   "strict": 48.29,
+   "structure": 100.0,
+   "paint": 92.14,
+   "shapes": 90.86,
+   "follow": 66.67,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "qm-taro-p1",
+  "case": "qm-taro",
+  "page": 1,
+  "split": "tuning",
+  "composite": 100.0,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": null,
+   "breaks": 100.0,
+   "strict": 100.0,
+   "structure": null,
+   "paint": 100.0,
+   "shapes": null,
+   "follow": null,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "margin-grid-heading-p1",
+  "case": "margin-grid-heading",
+  "page": 1,
+  "split": "probe",
+  "composite": 80.38,
+  "scores": {
+   "content": 94.87,
+   "placement": 100.0,
+   "spacing": 100.0,
+   "breaks": 100.0,
+   "strict": 23.17,
+   "structure": 25.0,
+   "paint": 100.0,
+   "shapes": null,
+   "follow": null,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "definitely-not-isec-thesis-p5",
+  "case": "definitely-not-isec-thesis",
+  "page": 5,
+  "split": "tuning",
+  "composite": 70.27,
+  "scores": {
+   "content": 89.54,
+   "placement": 100.0,
+   "spacing": 89.55,
+   "breaks": 99.32,
+   "strict": 14.74,
+   "structure": 9.38,
+   "paint": 100.0,
+   "shapes": 0.17,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.167
+  }
+ },
+ {
+  "id": "right-column-dates-p1",
+  "case": "right-column-dates",
+  "page": 1,
+  "split": "probe",
+  "composite": 95.83,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": 66.67,
+   "breaks": 100.0,
+   "strict": 100.0,
+   "structure": 100.0,
+   "paint": 100.0,
+   "shapes": null,
+   "follow": null,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "fill-in-lines-p1",
+  "case": "fill-in-lines",
+  "page": 1,
+  "split": "probe",
+  "composite": 91.44,
+  "scores": {
+   "content": 100.0,
+   "placement": 100.0,
+   "spacing": 80.0,
+   "breaks": 100.0,
+   "strict": 100.0,
+   "structure": null,
+   "paint": 100.0,
+   "shapes": 43.0,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "charged-ieee-p2",
+  "case": "charged-ieee",
+  "page": 2,
+  "split": "tuning",
+  "composite": 77.78,
+  "scores": {
+   "content": 98.7,
+   "placement": 99.66,
+   "spacing": 95.97,
+   "breaks": 93.35,
+   "strict": 26.12,
+   "structure": 76.0,
+   "paint": 100.0,
+   "shapes": 88.01,
+   "follow": 100.0,
+   "gaps": 0.0,
+   "page_ratio": 1.0
+  }
+ },
+ {
+  "id": "definitely-not-isec-thesis-p1",
+  "case": "definitely-not-isec-thesis",
+  "page": 1,
+  "split": "tuning",
+  "composite": 70.27,
+  "scores": {
+   "content": 89.54,
+   "placement": 100.0,
+   "spacing": 89.55,
+   "breaks": 99.32,
+   "strict": 14.74,
+   "structure": 9.38,
+   "paint": 100.0,
+   "shapes": 0.17,
+   "follow": 100.0,
+   "gaps": 100.0,
+   "page_ratio": 1.167
+  }
+ },
+ {
+  "id": "bubble-p2",
+  "case": "bubble",
+  "page": 2,
+  "split": "tuning",
+  "composite": 78.88,
+  "scores": {
+   "content": 100.0,
+   "placement": 99.53,
+   "spacing": 65.71,
+   "breaks": 97.7,
+   "strict": 92.2,
+   "structure": 83.33,
+   "paint": 99.8,
+   "shapes": 7.71,
+   "follow": 42.86,
+   "gaps": 100.0,
+   "page_ratio": 1.0
+  }
+ }
+]
