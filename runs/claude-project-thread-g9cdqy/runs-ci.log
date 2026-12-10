@@ -1,4 +1,4 @@
-quick-minutes                    ok     content=100.0 placement=98.08 spacing=86.91 breaks=100.0 strict=83.25 structure=51.52 shapes=93.26 paint=99.38 follow=100.0 gaps=100.0
+quick-minutes                    ok     content=100.0 placement=98.08 spacing=86.91 breaks=100.0 strict=83.25 structure=51.52 shapes=100.0 paint=99.38 follow=100.0 gaps=100.0
 fine-lncs                        ok     content=96.93 placement=99.44 spacing=97.37 breaks=95.19 strict=11.45 structure=98.46 shapes=99.83 paint=100.0 follow=100.0 gaps=100.0
 check-six                        ok     content=100.0 placement=97.93 spacing=52.59 breaks=100.0 strict=65.03 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 pro-letter                       ok     content=100.0 placement=100.0 spacing=76.92 breaks=100.0 strict=100.0 structure=100.0 shapes=98.34 paint=100.0 follow=100.0 gaps=100.0
@@ -12,7 +12,7 @@ tonguetoquill-usaf-memo          ok     content=98.67 placement=99.93 spacing=98
 charged-ieee                     ok     content=98.7 placement=99.66 spacing=96.77 breaks=93.35 strict=26.12 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=0.0
 modern-cv                        ok     content=96.53 placement=99.74 spacing=52.5 breaks=100.0 strict=15.59 structure=95.83 shapes=100.0 paint=99.58 follow=100.0 gaps=100.0
 bubble                           ok     content=100.0 placement=99.53 spacing=75.06 breaks=97.24 strict=91.74 structure=83.33 shapes=48.76 paint=100.0 follow=100.0 gaps=100.0
-clean-math-thesis                ok     content=96.94 placement=99.63 spacing=66.37 breaks=99.44 strict=83.48 structure=77.93 shapes=83.28 paint=100.0 follow=100.0 gaps=100.0
+clean-math-thesis                ok     content=96.94 placement=99.63 spacing=66.37 breaks=99.44 strict=83.48 structure=77.93 shapes=97.72 paint=100.0 follow=100.0 gaps=100.0
 basic-resume                     ok     content=100.0 placement=100.0 spacing=99.78 breaks=99.56 strict=99.56 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 brilliant-cv                     ok     content=99.67 placement=97.68 spacing=66.91 breaks=99.48 strict=92.62 structure=100.0 shapes=89.14 paint=99.76 follow=100.0 gaps=75.0
 imprecv                          ok     content=100.0 placement=100.0 spacing=49.41 breaks=99.53 strict=99.77 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
@@ -65,7 +65,7 @@ report: runs/ci/report.html
 | check-six | 100 (+19.37) | 97.93 (+1.45) | 52.59 (-1.89) | 100 (+0.6) | 65.03 (+62.23) | – | 100 (+37.96) | 100 (+0.12) | 100 | 100 | 1 |
 | classy-german-invoice | 99.01 | 100 | 88.89 | 100 | 99.01 | 100 | 100 (+6.49) | 100 (+0.12) | 85.71 | 100 | 1 |
 | clean-dhbw ‡ | 98.24 | 99.73 | 68.26 (-0.24) | 95.27 | 5.26 (-0.17) | 92.27 (+14.66) | 100 (+17.01) | 99.81 | 100 | 100 | 1 |
-| clean-math-thesis ‡ | 96.94 (-0.12) | 99.63 (+0.18) | 66.37 (+3.67) | 99.44 | 83.48 (+19.69) | 77.93 (+10.67) | 83.28 (+28.66) | 100 | 100 | 100 | 1 |
+| clean-math-thesis ‡ | 96.94 (-0.12) | 99.63 (+0.18) | 66.37 (+3.67) | 99.44 | 83.48 (+19.69) | 77.93 (+10.67) | 97.72 (+43.1) | 100 | 100 | 100 | 1 |
 | curves | 100 | 100 | 100 | 100 | 100 | – | 100 (+50) | 100 | 100 | 100 | 1 |
 | dashing-dept-news | 98.85 | 98.45 (+0.31) | 54.72 (-1.88) | 93.77 | 48.29 | 100 | 86.97 | 93.04 (+0.9) | 100 | 100 | 1 |
 | definitely-not-isec-thesis | 88.06 | 100 | 97.12 | 99.29 | 15.18 | 78.12 (+68.74) | 68.96 | 100 | 100 | 100 | 1.167 |
@@ -86,7 +86,7 @@ report: runs/ci/report.html
 | paragraphs-in-cell | 100 | 100 | 37.1 (-5.76) | 100 | 100 | – | 100 (+100) | 100 (+100) | – | 100 | 1 |
 | pro-letter | 100 | 100 (+0.53) | 76.92 (+2.58) | 100 (+1.6) | 100 (+19.37) | 100 | 98.34 (+5.86) | 100 | 100 (+90) | 100 | 1 |
 | qm-status-report | 100 | 100 (+2.13) | 100 | 100 | 100 (+4.26) | 100 | 100 (+50) | 100 | – | 100 | 1 |
-| quick-minutes | 100 (+42.27) | 98.08 (-0.45) | 86.91 (+13.61) | 100 | 83.25 (+65.8) | 51.52 (+33.34) | 93.26 (+90.36) | 99.38 (+0.12) | 100 | 100 | 1 |
+| quick-minutes | 100 (+42.27) | 98.08 (-0.45) | 86.91 (+13.61) | 100 | 83.25 (+65.8) | 51.52 (+33.34) | 100 (+97.1) | 99.38 (+0.12) | 100 | 100 | 1 |
 | repeat-leaders | 100 | 100 | – | 100 | 100 | – | 100 (+100) | 100 | – | 100 | 1 |
 | right-column-dates | 100 | 100 | 77.37 (-3.93) | 100 | 100 | 100 | – | 100 | – | 100 | 1 |
 | rubber-article ‡ | 99.16 | 97.11 | 100 | 92.13 | 65.58 | 94.44 (+25) | 100 | 100 | 75 (+25) | 100 | 1 |
