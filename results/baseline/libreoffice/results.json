@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 25,
+  "metrics_version": 28,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
-  "started": "2026-12-10T08:21:27+00:00",
-  "finished": "2026-12-10T08:24:46+00:00"
+  "started": "2026-12-10T08:51:09+00:00",
+  "finished": "2026-12-10T08:54:33+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -780,7 +780,7 @@
    "editability": {
     "follow": 78.57,
     "drawings": 28,
-    "gaps": 0.0,
+    "gaps": 49.82,
     "gap_pairs": 283,
     "ragged_before": 5,
     "ragged_after": 11
@@ -796,7 +796,7 @@
     "paint": 99.52,
     "shapes": 84.56,
     "follow": 78.57,
-    "gaps": 0.0,
+    "gaps": 49.82,
     "page_ratio": 1.0
    }
   },
@@ -1239,7 +1239,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 7,
-    "gaps": 0.0,
+    "gaps": 100.0,
     "gap_pairs": 94,
     "ragged_before": 10,
     "ragged_after": 14
@@ -1255,7 +1255,7 @@
     "paint": 100.0,
     "shapes": 94.33,
     "follow": 100.0,
-    "gaps": 0.0,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -1456,7 +1456,7 @@
     "drawings_out": 7,
     "lost": [],
     "changed": [
-     "p1 vector #ffffff 44\u00d744 at (303, 521) rasterized"
+     "p1 vector #363636 44\u00d744 at (303, 521) rasterized"
     ],
     "extra": []
    },
@@ -4381,7 +4381,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 1,
-    "gaps": 25.0,
+    "gaps": 100.0,
     "gap_pairs": 14,
     "ragged_before": 2,
     "ragged_after": 5
@@ -4397,7 +4397,7 @@
     "paint": 100.0,
     "shapes": 100.0,
     "follow": 100.0,
-    "gaps": 25.0,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -5990,7 +5990,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 13,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "gap_pairs": 206,
     "ragged_before": 5,
     "ragged_after": 6
@@ -6006,7 +6006,7 @@
     "paint": 100.0,
     "shapes": 93.51,
     "follow": 100.0,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
