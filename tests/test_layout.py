@@ -359,6 +359,50 @@ def test_rules_pair_with_their_own_length_before_a_resize(tmp_path):
     assert r["changed"] == [] and r["lost"] == []
 
 
+def test_tiling_pattern_fill_takes_its_tile_colour(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, name: str, pattern: bool = False):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pg = pdf.pages[0]
+        if pattern:
+            tile = pdf.make_stream(b"0.8 0.7 0.5 rg 0 0 8 8 re f")
+            for k, v in dict(Type=pikepdf.Name.Pattern, PatternType=1, PaintType=1, TilingType=1,
+                             BBox=[0, 0, 8, 8], XStep=8, YStep=8, Resources=pikepdf.Dictionary()).items():
+                tile[f"/{k}"] = v
+            pg.Resources = pikepdf.Dictionary(Pattern=pikepdf.Dictionary(P0=tile))
+        pg.Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    page("0.8 0.7 0.5 rg 0 0 595 842 re f", "ref.pdf")
+    page("/Pattern cs /P0 scn 0 0 595 842 re f", "out.pdf", pattern=True)
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["lost"] == [] and r["extra"] == []
+
+
+def test_border_segments_in_one_path_are_separate_rules(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+    from bench.metrics.editability import _objects
+
+    def page(ops: str, name: str):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pdf.pages[0].Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    rules = [(111.8, 252.0), (255.8, 396.0), (399.8, 540.0)]
+    page(" ".join(f"0 G 1 w {a} 100 m {b} 100 l S" for a, b in rules), "ref.pdf")
+    page("0 G 1 w " + " ".join(f"{a} 100 m {b} 100 l" for a, b in rules) + " S", "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["changed"] == [] and r["lost"] == [] and r["extra"] == []
+    assert [round(b[2] - b[0]) for _, _, b in _objects(tmp_path / "out.pdf")] == [141, 141, 141]
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 

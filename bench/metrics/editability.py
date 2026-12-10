@@ -28,6 +28,7 @@ import pypdfium2.raw as pdfium_c
 from lxml import etree
 
 from bench.extract import PDFIUM, Doc
+from bench.metrics.drawings import subpaths
 from bench.metrics.layout import align
 
 INSERTED = ["Inserted line one for the edit test.", "Inserted line two.", "Inserted line three."]
@@ -216,9 +217,12 @@ def _objects(pdf: Path) -> list[tuple[int, str, tuple[float, float, float, float
                 for obj in page.get_objects(
                     filter=[pdfium_c.FPDF_PAGEOBJ_PATH, pdfium_c.FPDF_PAGEOBJ_IMAGE], max_depth=4
                 ):
-                    left, bottom, right, top = obj.get_bounds()
-                    kind = "image" if obj.type == pdfium_c.FPDF_PAGEOBJ_IMAGE else "path"
-                    out.append((p, kind, (left, h - top, right, h - bottom)))
+                    bounds = obj.get_bounds()
+                    if obj.type == pdfium_c.FPDF_PAGEOBJ_IMAGE:
+                        out.append((p, "image", (bounds[0], h - bounds[3], bounds[2], h - bounds[1])))
+                        continue
+                    for left, bottom, right, top in subpaths(obj, bounds):
+                        out.append((p, "path", (left, h - top, right, h - bottom)))
         finally:
             doc.close()
     return out
