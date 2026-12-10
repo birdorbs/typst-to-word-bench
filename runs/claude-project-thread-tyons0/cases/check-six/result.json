@@ -4,19 +4,81 @@
  "issues": [
   2678
  ],
- "status": "failed",
- "failed_at": "convert",
- "error": "check-six: adopt failed: npm error code ENOTEMPTY\nnpm error syscall rmdir\nnpm error path /home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/yaml/dist/parse\nnpm error errno -39\nnpm error ENOTEMPTY: directory not empty, rmdir '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/yaml/dist/parse'\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T02_42_52_633Z-debug-0.log",
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::page_number_frozen": 1,
+  "typst::compile": 4
+ },
+ "layout": {
+  "words_ref": 286,
+  "words_out": 287,
+  "words_matched": 231,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 80.63,
+  "order": 43.29,
+  "recall": 80.77,
+  "precision": 80.49,
+  "strict": 2.8,
+  "placement": 96.48,
+  "spacing": 48.65,
+  "breaks": 99.4,
+  "drift_pt": {
+   "median": 50.7,
+   "p90": 589.9
+  },
+  "first_line_offset_pt": 48.7,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 64,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 1,
+   "pictures": 8,
+   "shapes": 1,
+   "text_boxes": 1,
+   "fields": {}
+  },
+  "structure": null,
+  "kinds": {}
+ },
+ "visual": {
+  "paint": 99.88,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 1
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 44,
+  "gaps": 100.0,
+  "gap_pairs": 103,
+  "ragged_before": 44,
+  "ragged_after": 44
+ },
+ "status": "ok",
  "scores": {
-  "content": 0.0,
-  "placement": 0.0,
-  "spacing": 0.0,
-  "breaks": 0.0,
-  "strict": 0.0,
-  "structure": 0.0,
-  "paint": 0.0,
-  "follow": null,
-  "gaps": null,
-  "page_ratio": null
+  "content": 80.63,
+  "placement": 96.48,
+  "spacing": 48.65,
+  "breaks": 99.4,
+  "strict": 2.8,
+  "structure": null,
+  "paint": 99.88,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
  }
 }
