@@ -1,0 +1,33 @@
+{
+ "pinned": {
+  "appreciated-letter": "0.1.0",
+  "arkheion": "0.1.3",
+  "basic-report": "0.5.0",
+  "basic-resume": "0.2.10",
+  "bloated-neurips": "0.8.0",
+  "brilliant-cv": "4.1.1",
+  "bubble": "0.2.2",
+  "charged-ieee": "0.1.4",
+  "clean-dhbw": "0.6.0",
+  "clean-math-thesis": "0.4.0",
+  "definitely-not-isec-thesis": "2.0.1",
+  "elsearticle": "3.1.0",
+  "graceful-genetics": "0.2.0",
+  "ilm": "3.1.0",
+  "imprecv": "1.0.1",
+  "invoice-maker": "1.1.0",
+  "kunskap": "0.1.0",
+  "letter-pro": "3.0.0",
+  "minimal-cv": "0.2.0",
+  "modern-cv": "0.10.0",
+  "rubber-article": "0.5.2",
+  "scholarly-epfl-thesis": "0.2.0",
+  "silky-report-insa": "0.5.3",
+  "simple-technical-resume": "0.1.1",
+  "starter-journal-article": "0.5.1",
+  "ttuile": "0.2.0",
+  "unequivocal-ams": "0.1.2",
+  "wonderous-book": "0.1.2"
+ },
+ "failed": {}
+}

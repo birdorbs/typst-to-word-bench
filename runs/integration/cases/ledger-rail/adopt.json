@@ -1,0 +1,99 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/ledger-rail/0.1.0/quill/main.typ",
+    "work/cases/ledger-rail/0.1.0/quill/Quill.yaml",
+    "work/cases/ledger-rail/0.1.0/quill/packages/ledger-rail-0.1.0/LICENSE",
+    "work/cases/ledger-rail/0.1.0/quill/packages/ledger-rail-0.1.0/README.md",
+    "work/cases/ledger-rail/0.1.0/quill/packages/ledger-rail-0.1.0/lib.typ",
+    "work/cases/ledger-rail/0.1.0/quill/packages/ledger-rail-0.1.0/template/main.typ",
+    "work/cases/ledger-rail/0.1.0/quill/packages/ledger-rail-0.1.0/typst.toml",
+    "work/cases/ledger-rail/0.1.0/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/ledger-rail/0.1.0/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/ledger-rail/0.1.0/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/ledger-rail/0.1.0/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/ledger-rail/0.1.0/quill/assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: inter",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 193,
+      "col": 22,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: playfair display",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 200,
+      "col": 19,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: playfair display",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 208,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: inter",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 145,
+      "col": 20,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: inter",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 265,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: playfair display",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 145,
+      "col": 20,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: playfair display",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 321,
+      "col": 20,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/ledger-rail/0.1.0/quill -f docx",
+  "quill": {
+    "name": "ledger_rail",
+    "version": "0.0.1",
+    "path": "work/cases/ledger-rail/0.1.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/ledger-rail:0.1.0",
+  "packages": [
+    {
+      "spec": "@preview/ledger-rail:0.1.0",
+      "license": "MIT AND MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}

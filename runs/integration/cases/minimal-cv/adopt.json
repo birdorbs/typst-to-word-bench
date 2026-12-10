@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/minimal-cv/0.2.0/quill/main.typ",
+    "work/cases/minimal-cv/0.2.0/quill/Quill.yaml",
+    "work/cases/minimal-cv/0.2.0/quill/packages/minimal-cv-0.2.0/LICENSE",
+    "work/cases/minimal-cv/0.2.0/quill/packages/minimal-cv-0.2.0/README.md",
+    "work/cases/minimal-cv/0.2.0/quill/packages/minimal-cv-0.2.0/package.typ",
+    "work/cases/minimal-cv/0.2.0/quill/packages/minimal-cv-0.2.0/template/main.typ",
+    "work/cases/minimal-cv/0.2.0/quill/packages/minimal-cv-0.2.0/typst.toml",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/NewCM10-Bold.ttf",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/NewCM10-BoldItalic.ttf",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/NewCM10-Italic.ttf",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/NewCM10-Regular.ttf",
+    "work/cases/minimal-cv/0.2.0/quill/assets/fonts/Typst-LICENSES.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: inria sans",
+      "code": "typst::compile",
+      "file": "@preview/minimal-cv:0.2.0/package.typ",
+      "line": 140,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "no loaded font has a glyph for `い` (U+3044), `き` (U+304D), `す` (U+3059), `た` (U+305F), `だ` (U+3060), `ま` (U+307E), `喜` (U+559C), `恭` (U+606D), 18 more; the page draws an empty box in its place",
+      "code": "typst::missing_glyph",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ],
+  "next": "npx quillmark render work/cases/minimal-cv/0.2.0/quill -f docx",
+  "quill": {
+    "name": "minimal_cv",
+    "version": "0.0.1",
+    "path": "work/cases/minimal-cv/0.2.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/minimal-cv:0.2.0",
+  "packages": [
+    {
+      "spec": "@preview/minimal-cv:0.2.0",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "New Computer Modern"
+  ]
+}
