@@ -176,7 +176,9 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
     of the converted document too, the distance between them agrees within
     2 pt or 15%, with credit falling linearly to none at twice that, so one
     pair just over the line moves the score a little, not a whole pair.
-    Fewer than three such pairs score nothing."""
+    The gap below a page's first converted line is left out, since
+    `first_line_offset_pt` already reports where that line sits. Fewer than
+    three such pairs score nothing."""
     index = dict(pairs)
     heads = _line_heads(ref)
     order = sorted(heads)
@@ -192,7 +194,7 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
         if oa.page != ob.page:
             continue
         loa, lob = out.lines[oa.line], out.lines[ob.line]
-        if lob.index != loa.index + 1:
+        if lob.index != loa.index + 1 or loa.index == 0:
             continue
         total += 1
         gap_r = ref.words[heads[b]].base - ref.words[heads[a]].base

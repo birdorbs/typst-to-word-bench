@@ -110,7 +110,7 @@ jobs:
           if [ -n "$base" ]; then git fetch -q --depth 1 origin "$base" || base=""; fi
           if [ -z "$base" ]; then git fetch -q --deepen 1 origin && base="$(git rev-parse HEAD^)" || exit 0; fi
           git worktree add -q /tmp/base "$base"
-          if diff -rq bench /tmp/base/bench >/dev/null; then echo "The metrics did not change since $base."; exit 0; fi
+          if diff -rq -x __pycache__ bench /tmp/base/bench >/dev/null; then echo "The metrics did not change since $base."; exit 0; fi
           .venv/bin/python scripts/stability.py /tmp/base runs/ci | tee runs/ci/stability.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Gate
