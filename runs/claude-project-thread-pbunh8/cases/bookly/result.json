@@ -14,13 +14,13 @@
   "pages_ref": 38,
   "pages_out": 39,
   "content": 99.26,
-  "order": 99.4,
+  "order": 99.59,
   "recall": 99.18,
   "precision": 99.34,
-  "strict": 22.86,
+  "strict": 23.32,
   "placement": 99.87,
-  "spacing": 97.2,
-  "breaks": 91.0,
+  "spacing": 98.89,
+  "breaks": 90.97,
   "drift_pt": {
    "median": 14.4,
    "p90": 61.0
@@ -48,7 +48,7 @@
    "footnotes": 2,
    "line_breaks": 1,
    "pictures": 23,
-   "shapes": 42,
+   "shapes": 63,
    "text_boxes": 34,
    "anchors_in_text_boxes": 0,
    "fields": {
@@ -67,14 +67,14 @@
   }
  },
  "visual": {
-  "paint": 99.48,
+  "paint": 99.47,
   "painted_cells_ref": 372,
-  "painted_cells_out": 328
+  "painted_cells_out": 333
  },
  "drawings": {
-  "shapes": 95.78,
-  "shapes_by_size": 98.08,
-  "shapes_by_count": 93.48,
+  "shapes": 96.36,
+  "shapes_by_size": 98.49,
+  "shapes_by_count": 94.24,
   "drawings_ref": 632,
   "drawings_out": 688,
   "lost": [
@@ -92,18 +92,18 @@
    "p33 vector #bcbcbc 122\u00d72 at (403, 237)"
   ],
   "changed": [
-   "p23 vector #1d90d0 1\u00d742 at (524, 451) with square corners",
-   "p23 vector #00a651 1\u00d742 at (524, 518) with square corners",
-   "p23 vector #ff851b 1\u00d742 at (524, 584) with square corners",
-   "p23 vector #f74242 1\u00d742 at (524, 651) with square corners",
    "p23 vector #239dad 1\u00d742 at (524, 717) with square corners",
-   "p23 vector #1d90d0 456\u00d71 at (70, 451) with square corners",
-   "p23 vector #1d90d0 1\u00d742 at (70, 451) with square corners",
-   "p23 vector #00a651 456\u00d71 at (70, 518) with square corners",
-   "p23 vector #00a651 1\u00d742 at (70, 518) with square corners",
+   "p23 vector #f74242 1\u00d742 at (524, 651) with square corners",
+   "p23 vector #ff851b 1\u00d742 at (524, 584) with square corners",
+   "p23 vector #00a651 1\u00d742 at (524, 518) with square corners",
+   "p23 vector #1d90d0 1\u00d742 at (524, 451) with square corners",
+   "p23 vector #239dad 456\u00d71 at (70, 717) with square corners",
+   "p23 vector #239dad 1\u00d742 at (70, 717) with square corners",
+   "p23 vector #f74242 456\u00d71 at (70, 651) with square corners",
+   "p23 vector #f74242 1\u00d742 at (70, 651) with square corners",
    "p23 vector #ff851b 456\u00d71 at (70, 584) with square corners",
    "p23 vector #ff851b 1\u00d742 at (70, 584) with square corners",
-   "p23 vector #f74242 456\u00d71 at (70, 651) with square corners"
+   "p23 vector #00a651 456\u00d71 at (70, 518) with square corners"
   ],
   "extra": [
    "p1 vector #c1002a 537\u00d72 at (21, 184)",
@@ -140,20 +140,20 @@
   "follow": 100.0,
   "drawings": 54,
   "gaps": 100.0,
-  "gap_pairs": 2320,
-  "ragged_before": 3,
-  "ragged_after": 3
+  "gap_pairs": 2329,
+  "ragged_before": 5,
+  "ragged_after": 5
  },
  "status": "ok",
  "scores": {
   "content": 99.26,
   "placement": 99.87,
-  "spacing": 97.2,
-  "breaks": 91.0,
-  "strict": 22.86,
+  "spacing": 98.89,
+  "breaks": 90.97,
+  "strict": 23.32,
   "structure": 86.29,
-  "paint": 99.48,
-  "shapes": 95.78,
+  "paint": 99.47,
+  "shapes": 96.36,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.026
