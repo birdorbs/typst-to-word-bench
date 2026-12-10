@@ -8,20 +8,20 @@
  "layout": {
   "words_ref": 662,
   "words_out": 672,
-  "words_matched": 634,
+  "words_matched": 633,
   "pages_ref": 2,
   "pages_out": 2,
-  "content": 95.05,
+  "content": 94.9,
   "order": 99.37,
-  "recall": 95.77,
-  "precision": 94.35,
+  "recall": 95.62,
+  "precision": 94.2,
   "strict": 61.78,
   "placement": 98.32,
-  "spacing": 95.24,
-  "breaks": 96.21,
+  "spacing": 94.91,
+  "breaks": 96.36,
   "drift_pt": {
-   "median": 1.0,
-   "p90": 87.3
+   "median": 0.2,
+   "p90": 73.2
   },
   "first_line_offset_pt": 2.2,
   "page_ratio": 1.0
@@ -66,20 +66,18 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 89.86,
-  "shapes_by_size": 94.12,
-  "shapes_by_count": 85.6,
+  "shapes": 93.28,
+  "shapes_by_size": 97.63,
+  "shapes_by_count": 88.92,
   "drawings_ref": 20,
   "drawings_out": 20,
   "lost": [],
   "changed": [
    "p1 vector #000000 6\u00d70 at (389, 530) resized to 8\u00d70",
    "p1 vector #000000 5\u00d70 at (441, 534) resized to 8\u00d71",
+   "p2 vector #000000 1\u00d794 at (148, 229) resized to 1\u00d7111",
+   "p2 vector #000000 1\u00d794 at (461, 229) resized to 1\u00d7111",
    "p1 vector #000000 14\u00d70 at (411, 534) resized to 24\u00d71",
-   "p2 vector #000000 1\u00d794 at (383, 229) resized to 1\u00d7123",
-   "p2 vector #000000 1\u00d794 at (324, 229) resized to 1\u00d7123",
-   "p2 vector #000000 1\u00d794 at (148, 229) resized to 1\u00d7125",
-   "p2 vector #000000 1\u00d794 at (461, 229) resized to 1\u00d7125",
    "p1 vector #000000 5\u00d70 at (460, 534) resized to 9\u00d71",
    "p2 vector #000000 5\u00d70 at (351, 295) resized to 8\u00d70"
   ],
@@ -107,20 +105,20 @@
   "follow": 100.0,
   "drawings": 13,
   "gaps": 100.0,
-  "gap_pairs": 206,
-  "ragged_before": 5,
-  "ragged_after": 6
+  "gap_pairs": 208,
+  "ragged_before": 7,
+  "ragged_after": 8
  },
  "status": "ok",
  "scores": {
-  "content": 95.05,
+  "content": 94.9,
   "placement": 98.32,
-  "spacing": 95.24,
-  "breaks": 96.21,
+  "spacing": 94.91,
+  "breaks": 96.36,
   "strict": 61.78,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 89.86,
+  "shapes": 93.28,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

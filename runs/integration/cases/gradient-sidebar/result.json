@@ -17,10 +17,10 @@
   "precision": 100.0,
   "strict": 75.95,
   "placement": 100.0,
-  "spacing": 98.78,
+  "spacing": 97.33,
   "breaks": 92.36,
   "drift_pt": {
-   "median": 1.2,
+   "median": 1.6,
    "p90": 4.6
   },
   "first_line_offset_pt": -3.0,
@@ -56,7 +56,7 @@
   }
  },
  "visual": {
-  "paint": 99.4,
+  "paint": 99.52,
   "painted_cells_ref": 245,
   "painted_cells_out": 245
  },
@@ -89,17 +89,17 @@
   "gaps": 100.0,
   "gap_pairs": 10,
   "ragged_before": 0,
-  "ragged_after": 0
+  "ragged_after": 1
  },
  "status": "ok",
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 98.78,
+  "spacing": 97.33,
   "breaks": 92.36,
   "strict": 75.95,
   "structure": 100.0,
-  "paint": 99.4,
+  "paint": 99.52,
   "shapes": 98.08,
   "follow": null,
   "gaps": 100.0,
