@@ -69,7 +69,9 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 82.99,
+  "shapes": 77.43,
+  "shapes_by_size": 82.99,
+  "shapes_by_count": 71.88,
   "drawings_ref": 32,
   "drawings_out": 24,
   "lost": [
@@ -125,7 +127,7 @@
   "strict": 5.43,
   "structure": 77.61,
   "paint": 99.81,
-  "shapes": 82.99,
+  "shapes": 77.43,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
