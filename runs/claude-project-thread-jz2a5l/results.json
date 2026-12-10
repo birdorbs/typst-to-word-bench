@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "46cdc017fd66f32d0e7038001fa6dd0e377616fe",
-  "started": "2026-12-10T10:06:34+00:00",
-  "finished": "2026-12-10T10:09:13+00:00"
+  "quillmark_commit": "c739845a2cc1773a4a634305e8ae0fdc8a133a71",
+  "started": "2026-12-10T10:46:38+00:00",
+  "finished": "2026-12-10T10:48:48+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -705,22 +705,22 @@
    "layout": {
     "words_ref": 610,
     "words_out": 610,
-    "words_matched": 606,
+    "words_matched": 610,
     "pages_ref": 2,
     "pages_out": 2,
-    "content": 99.34,
-    "order": 93.73,
-    "recall": 99.34,
-    "precision": 99.34,
-    "strict": 95.57,
-    "placement": 97.68,
-    "spacing": 66.85,
-    "breaks": 99.65,
+    "content": 100.0,
+    "order": 94.59,
+    "recall": 100.0,
+    "precision": 100.0,
+    "strict": 96.23,
+    "placement": 97.69,
+    "spacing": 68.64,
+    "breaks": 99.48,
     "drift_pt": {
-     "median": 15.4,
-     "p90": 19.6
+     "median": 3.6,
+     "p90": 10.4
     },
-    "first_line_offset_pt": 7.5,
+    "first_line_offset_pt": 1.9,
     "page_ratio": 1.0
    },
    "structure": {
@@ -797,11 +797,11 @@
    },
    "status": "ok",
    "scores": {
-    "content": 99.34,
-    "placement": 97.68,
-    "spacing": 66.85,
-    "breaks": 99.65,
-    "strict": 95.57,
+    "content": 100.0,
+    "placement": 97.69,
+    "spacing": 68.64,
+    "breaks": 99.48,
+    "strict": 96.23,
     "structure": 100.0,
     "paint": 99.76,
     "shapes": 94.4,
@@ -1766,7 +1766,7 @@
     "follow": 100.0,
     "drawings": 65,
     "gaps": 100.0,
-    "gap_pairs": 1144,
+    "gap_pairs": 1148,
     "ragged_before": 10,
     "ragged_after": 10
    },
@@ -1903,22 +1903,22 @@
    "layout": {
     "words_ref": 350,
     "words_out": 348,
-    "words_matched": 345,
+    "words_matched": 348,
     "pages_ref": 2,
     "pages_out": 2,
-    "content": 98.85,
-    "order": 97.68,
-    "recall": 98.57,
-    "precision": 99.14,
-    "strict": 44.86,
-    "placement": 98.45,
-    "spacing": 53.85,
-    "breaks": 93.77,
+    "content": 99.71,
+    "order": 99.14,
+    "recall": 99.43,
+    "precision": 100.0,
+    "strict": 71.71,
+    "placement": 98.47,
+    "spacing": 54.72,
+    "breaks": 93.53,
     "drift_pt": {
-     "median": 23.9,
-     "p90": 54.8
+     "median": 15.8,
+     "p90": 25.1
     },
-    "first_line_offset_pt": 23.9,
+    "first_line_offset_pt": 6.7,
     "page_ratio": 1.0
    },
    "structure": {
@@ -1952,7 +1952,7 @@
     }
    },
    "visual": {
-    "paint": 93.15,
+    "paint": 93.1,
     "painted_cells_ref": 715,
     "painted_cells_out": 716
    },
@@ -2014,13 +2014,13 @@
    },
    "status": "ok",
    "scores": {
-    "content": 98.85,
-    "placement": 98.45,
-    "spacing": 53.85,
-    "breaks": 93.77,
-    "strict": 44.86,
+    "content": 99.71,
+    "placement": 98.47,
+    "spacing": 54.72,
+    "breaks": 93.53,
+    "strict": 71.71,
     "structure": 100.0,
-    "paint": 93.15,
+    "paint": 93.1,
     "shapes": 62.9,
     "follow": 100.0,
     "gaps": 100.0,
@@ -3695,7 +3695,7 @@
     "breaks": 100.0,
     "drift_pt": {
      "median": 65.9,
-     "p90": 96.5
+     "p90": 95.8
     },
     "first_line_offset_pt": 3.2,
     "page_ratio": 1.0
@@ -4765,11 +4765,11 @@
     "precision": 99.3,
     "strict": 82.78,
     "placement": 98.07,
-    "spacing": 84.87,
+    "spacing": 85.0,
     "breaks": 100.0,
     "drift_pt": {
      "median": 10.0,
-     "p90": 22.6
+     "p90": 21.0
     },
     "first_line_offset_pt": 10.0,
     "page_ratio": 1.0
@@ -4809,9 +4809,9 @@
     }
    },
    "visual": {
-    "paint": 99.38,
+    "paint": 99.35,
     "painted_cells_ref": 25,
-    "painted_cells_out": 32
+    "painted_cells_out": 33
    },
    "drawings": {
     "shapes": 100.0,
@@ -4844,7 +4844,7 @@
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 10,
+    "drawings": 12,
     "gaps": 100.0,
     "gap_pairs": 240,
     "ragged_before": 8,
@@ -4854,11 +4854,11 @@
    "scores": {
     "content": 99.53,
     "placement": 98.07,
-    "spacing": 84.87,
+    "spacing": 85.0,
     "breaks": 100.0,
     "strict": 82.78,
     "structure": 51.52,
-    "paint": 99.38,
+    "paint": 99.35,
     "shapes": 100.0,
     "follow": 100.0,
     "gaps": 100.0,
