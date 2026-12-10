@@ -1,7 +1,7 @@
 quick-minutes                    ok     content=99.53 placement=98.07 spacing=97.41 breaks=100.0 strict=88.44 structure=83.34 shapes=92.97 paint=99.35 follow=100.0 gaps=100.0
 fine-lncs                        ok     content=96.76 placement=98.51 spacing=97.3 breaks=95.03 strict=12.48 structure=98.46 shapes=96.71 paint=100.0 follow=100.0 gaps=100.0
 check-six                        ok     content=99.47 placement=98.75 spacing=99.07 breaks=99.64 strict=70.63 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
-pro-letter                       ok     content=100.0 placement=100.0 spacing=96.73 breaks=100.0 strict=100.0 structure=100.0 shapes=97.43 paint=100.0 follow=100.0 gaps=100.0
+pro-letter                       ok     content=100.0 placement=100.0 spacing=96.73 breaks=100.0 strict=100.0 structure=100.0 shapes=77.51 paint=100.0 follow=100.0 gaps=100.0
 sepia-memo                       ok     content=92.81 placement=99.6 spacing=95.31 breaks=97.19 strict=84.71 structure=100.0 shapes=73.27 paint=100.0 follow=- gaps=100.0
 fireside                         ok     content=92.41 placement=100.0 spacing=87.88 breaks=94.91 strict=22.73 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
 ledger-rail                      ok     content=89.31 placement=99.71 spacing=82.06 breaks=100.0 strict=89.18 structure=100.0 shapes=99.01 paint=91.43 follow=- gaps=100.0
@@ -58,11 +58,14 @@ rounded-pills                    ok     content=100.0 placement=100.0 spacing=10
 translucent-rounded-box          ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=- shapes=89.13 paint=100.0 follow=- gaps=100.0
 cover-svg                        ok     content=100.0 placement=100.0 spacing=100.0 breaks=95.29 strict=91.86 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
 half-point-column                ok     content=100.0 placement=100.0 spacing=100.0 breaks=92.71 strict=73.0 structure=- shapes=100.0 paint=96.67 follow=- gaps=100.0
+breaks-ragged                    ok     content=100.0 placement=100.0 spacing=99.04 breaks=100.0 strict=100.0 structure=- shapes=- paint=100.0 follow=- gaps=100.0
+breaks-justified                 ok     content=100.0 placement=100.0 spacing=98.77 breaks=96.66 strict=90.56 structure=- shapes=- paint=100.0 follow=- gaps=100.0
+breaks-blocks                    ok     content=100.0 placement=99.3 spacing=91.06 breaks=98.15 strict=91.76 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 
 report: runs/ci/report.html
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **median** | 100 (+0.44) | 100 | 99.95 (+1.38) | 99.56 (+0.16) | 96.37 (+18.1) | 100 | 100 (+27.15) | 100 | 100 | 100 | |
+| **median** | 100 (+0.44) | 100 | 99.29 (+0.72) | 99.56 (+0.16) | 96.23 (+17.96) | 100 | 100 (+27.15) | 100 | 100 | 100 | |
 | article-two-column ‡ | 98.91 | 96.18 (-0.03) | 93.18 (-0.3) | 90.32 (-0.71) | 55.14 | 100 | 100 | 100 | 100 | 100 | 1 |
 | basic-report | 99.67 | 99.75 | 100 | 87.5 | 34.03 (+2.21) | 100 | 100 (+20) | 100 | – | 100 | 1 |
 | bloated-neurips ‡ | 99.12 (+2.6) | 99.84 (-0.1) | 99.27 (-0.73) | 97.42 (+0.01) | 50.34 (+42.96) | 100 | 98.26 | 100 | 100 | 100 | 1 |
@@ -97,7 +100,7 @@ report: runs/ci/report.html
 | page-own-callout | 100 | 100 | 99.32 | 100 | 100 | – | 100 (+50) | 100 | – | 100 | 1 |
 | page-tint | 100 | 100 | 100 | 100 | 100 | 100 | 100 (+100) | 100 (+100) | – | 100 | 1 |
 | paragraphs-in-cell | 100 | 100 | 100 | 100 | 100 | – | 100 (+100) | 100 (+100) | – | 100 | 1 |
-| pro-letter | 100 | 100 (+0.53) | 96.73 (+4.1) | 100 (+1.6) | 100 (+19.37) | 100 | 97.43 (+23.04) | 100 | 100 (+90) | 100 | 1 |
+| pro-letter | 100 | 100 (+0.53) | 96.73 (+4.1) | 100 (+1.6) | 100 (+19.37) | 100 | 77.51 (+3.12) | 100 | 100 (+90) | 100 | 1 |
 | qm-sample-memo ‡ | 99.52 (-0.48) | 100 | 96.67 (-2.08) | 99.51 (-0.49) | 99.52 (+20.67) | 100 | 97.44 | 100 | 100 | 100 | 1 |
 | qm-status-report | 100 | 100 (+2.13) | 100 | 100 | 100 (+4.26) | 100 | 100 (+50) | 100 | – | 100 | 1 |
 | quick-minutes | 99.53 (+41.8) | 98.07 (-0.46) | 97.41 (+6.11) | 100 | 88.44 (+70.99) | 83.34 (+33.34) | 92.97 (+79.04) | 99.35 (+0.09) | 100 | 100 | 1 |
