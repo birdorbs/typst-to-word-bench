@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "8e5a035d4ca53b5d4c4cd0668d336bf289e3226e",
-  "started": "2026-12-10T09:41:49+00:00",
-  "finished": "2026-12-10T09:43:56+00:00"
+  "quillmark_commit": "b9a2c54fc70efc9e576789e8f243250b74a9f1f3",
+  "started": "2026-12-10T09:59:43+00:00",
+  "finished": "2026-12-10T10:01:56+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -862,7 +862,7 @@
      "figures": 1
     },
     "converted": {
-     "paragraphs": 24,
+     "paragraphs": 23,
      "headings": 5,
      "list_items": 3,
      "tables": 0,
@@ -871,8 +871,8 @@
      "footnotes": 0,
      "line_breaks": 5,
      "pictures": 1,
-     "shapes": 6,
-     "text_boxes": 3,
+     "shapes": 5,
+     "text_boxes": 2,
      "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1,
@@ -1543,7 +1543,7 @@
      "figures": 13
     },
     "converted": {
-     "paragraphs": 135,
+     "paragraphs": 134,
      "headings": 12,
      "list_items": 14,
      "tables": 4,
@@ -1552,8 +1552,8 @@
      "footnotes": 0,
      "line_breaks": 3,
      "pictures": 2,
-     "shapes": 24,
-     "text_boxes": 15,
+     "shapes": 23,
+     "text_boxes": 14,
      "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 1,
@@ -1570,7 +1570,7 @@
     }
    },
    "visual": {
-    "paint": 99.81,
+    "paint": 99.82,
     "painted_cells_ref": 10,
     "painted_cells_out": 10
    },
@@ -1631,7 +1631,7 @@
     "breaks": 95.27,
     "strict": 5.26,
     "structure": 92.27,
-    "paint": 99.81,
+    "paint": 99.82,
     "shapes": 100.0,
     "follow": 100.0,
     "gaps": 100.0,
@@ -4494,7 +4494,7 @@
      "figures": 1
     },
     "converted": {
-     "paragraphs": 43,
+     "paragraphs": 42,
      "list_items": 2,
      "tables": 7,
      "equations": 0,
@@ -4502,8 +4502,8 @@
      "footnotes": 0,
      "line_breaks": 3,
      "pictures": 1,
-     "shapes": 8,
-     "text_boxes": 8,
+     "shapes": 7,
+     "text_boxes": 7,
      "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
@@ -5491,8 +5491,8 @@
      "footnotes": 0,
      "line_breaks": 1,
      "pictures": 5,
-     "shapes": 24,
-     "text_boxes": 9,
+     "shapes": 19,
+     "text_boxes": 4,
      "anchors_in_text_boxes": 0,
      "fields": {}
     },
@@ -5726,7 +5726,7 @@
      "figures": 1
     },
     "converted": {
-     "paragraphs": 100,
+     "paragraphs": 99,
      "list_items": 2,
      "tables": 10,
      "equations": 0,
@@ -5734,8 +5734,8 @@
      "footnotes": 0,
      "line_breaks": 8,
      "pictures": 1,
-     "shapes": 4,
-     "text_boxes": 3,
+     "shapes": 3,
+     "text_boxes": 2,
      "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
