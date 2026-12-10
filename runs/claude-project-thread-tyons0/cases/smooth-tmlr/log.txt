@@ -1,0 +1,459 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/smooth-tmlr/0.7.0/quill --today 2026-01-01 -o runs/ci/cases/smooth-tmlr/ref.pdf
+[exit 0]
+runs/ci/cases/smooth-tmlr/ref.pdf
+
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:166:2
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:206:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:207:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:208:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:209:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:210:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:210:38
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:210:51
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:211:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:212:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:212:43
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:212:88
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:213:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:213:84
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:214:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:215:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:216:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:225:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:226:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:227:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:228:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:228:58
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:228:66
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:229:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:229:42
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:229:50
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:230:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:230:42
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:230:60
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:231:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:231:74
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:231:95
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:232:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:233:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:233:55
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:233:73
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:242:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:242:19
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:242:33
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:243:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:243:37
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:243:66
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:244:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:244:24
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:244:41
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:245:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:245:26
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:245:40
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:246:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:246:29
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:246:43
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:247:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:247:33
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:247:61
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:248:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:249:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:249:28
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:249:53
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:258:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:258:44
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:258:64
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:259:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:259:64
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:259:84
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:260:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:260:35
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:260:55
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:261:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:261:45
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:261:65
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:262:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:262:71
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:262:91
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:263:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:263:64
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:263:95
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:264:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:264:81
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:264:100
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:265:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:266:48
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:267:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:268:38
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:268:61
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:277:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:278:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:279:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:279:42
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:279:72
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:280:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:280:68
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:280:91
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:281:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:281:41
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:281:54
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:282:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:282:43
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:282:54
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:282:67
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:283:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:283:62
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:284:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:284:54
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:284:62
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:285:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:285:73
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:285:93
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:285:119
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:294:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:294:37
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:294:53
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:294:68
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:295:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:295:60
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:295:68
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:296:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:297:18
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:297:44
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:298:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:298:38
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:299:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:299:37
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:300:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:300:34
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:301:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:301:26
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:302:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:302:23
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:302:37
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:303:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:303:23
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:303:37
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:304:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:304:28
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:304:39
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:305:3
+  hint: make sure your images and equations have alt text
+[WARN] unknown font family: latin modern roman (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:283:18
+[WARN] unknown font family: cmu serif (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:283:18
+[WARN] unknown font family: latin modern sans (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:288:32
+[WARN] unknown font family: new computer modern sans (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:288:32
+[WARN] unknown font family: cmu sans serif (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:288:32
+[WARN] unknown font family: latin modern sans (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:145:16
+[WARN] unknown font family: new computer modern sans (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:145:16
+[WARN] unknown font family: cmu sans serif (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:145:16
+[WARN] unknown font family: latin modern sans (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:177:15
+[WARN] unknown font family: new computer modern sans (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:177:15
+[WARN] unknown font family: cmu sans serif (typst::compile)
+  --> @preview/smooth-tmlr:0.7.0/tmlr.typ:177:15
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/smooth-tmlr/0.7.0/quill --today 2026-01-01 -o runs/ci/cases/smooth-tmlr/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-pww3bvmo --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/smooth-tmlr/lo runs/ci/cases/smooth-tmlr/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smooth-tmlr/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smooth-tmlr/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-pww3bvmo --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/smooth-tmlr/lo runs/ci/cases/smooth-tmlr/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smooth-tmlr/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smooth-tmlr/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-pww3bvmo --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/smooth-tmlr/lo runs/ci/cases/smooth-tmlr/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smooth-tmlr/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smooth-tmlr/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+

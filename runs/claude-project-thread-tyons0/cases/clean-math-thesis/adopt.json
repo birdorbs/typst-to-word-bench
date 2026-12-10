@@ -1,0 +1,130 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/clean-math-thesis/0.4.0/quill/References.bib",
+    "work/cases/clean-math-thesis/0.4.0/quill/chapter/abstract.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/chapter/appendix.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/chapter/conclusions_outlook.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/chapter/declaration.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/chapter/dummy_chapter.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/chapter/introduction.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/customization/colors.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/customization/great-theorems-customized.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/images/logo_placeholder.svg",
+    "work/cases/clean-math-thesis/0.4.0/quill/main.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/Quill.yaml",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/lovelace-0.3.0/LICENSE",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/lovelace-0.3.0/lib.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/lovelace-0.3.0/lovelace.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/lovelace-0.3.0/typst.toml",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/great-theorems-0.1.2/LICENSE",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/great-theorems-0.1.2/README.md",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/great-theorems-0.1.2/lib.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/great-theorems-0.1.2/typst.toml",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/rich-counters-0.2.2/LICENSE",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/rich-counters-0.2.2/README.md",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/rich-counters-0.2.2/lib.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/rich-counters-0.2.2/typst.toml",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/LICENSE",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/README.md",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/hacks.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/headings.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/lib.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/References.bib",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/chapter/abstract.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/chapter/appendix.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/chapter/conclusions_outlook.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/chapter/declaration.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/chapter/dummy_chapter.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/chapter/introduction.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/customization/colors.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/customization/great-theorems-customized.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/images/logo_placeholder.svg",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/template/main.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/clean-math-thesis-0.4.0/typst.toml",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/CHANGELOG.md",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/LICENSE",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/README.md",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/src/_pkgs.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/src/core.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/src/lib.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/src/selectors.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/src/util/assert.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/src/util/core.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/src/util.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/hydra-0.6.1/typst.toml",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/equate-0.3.2/LICENSE",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/equate-0.3.2/README.md",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/equate-0.3.2/src/equate.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/equate-0.3.2/src/lib.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/equate-0.3.2/typst.toml",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/i-figured-0.2.4/LICENSE",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/i-figured-0.2.4/i-figured.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/i-figured-0.2.4/typst.toml",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/oxifmt-0.2.1/LICENSE",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/oxifmt-0.2.1/README.md",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/oxifmt-0.2.1/oxifmt.typ",
+    "work/cases/clean-math-thesis/0.4.0/quill/packages/oxifmt-0.2.1/typst.toml",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/DejaVuSansMono-Bold.ttf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/DejaVuSansMono.ttf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/clean-math-thesis/0.4.0/quill/assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render work/cases/clean-math-thesis/0.4.0/quill -f docx",
+  "quill": {
+    "name": "clean_math_thesis",
+    "version": "0.0.1",
+    "path": "work/cases/clean-math-thesis/0.4.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/clean-math-thesis:0.4.0",
+  "packages": [
+    {
+      "spec": "@preview/lovelace:0.3.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/great-theorems:0.1.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/rich-counters:0.2.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/clean-math-thesis:0.4.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/hydra:0.6.1",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/equate:0.3.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/i-figured:0.2.4",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/oxifmt:0.2.1",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "DejaVu Sans Mono",
+    "NewComputerModern Math"
+  ]
+}

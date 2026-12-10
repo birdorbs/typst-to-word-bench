@@ -1,0 +1,102 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/bookly/5.3.1/quill --today 2026-01-01 -o runs/ci/cases/bookly/ref.pdf
+[exit 0]
+runs/ci/cases/bookly/ref.pdf
+
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:34:12
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:33:11
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> @preview/equate:0.3.3/src/equate.typ:224:6
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/intro.typ:11:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/intro.typ:20:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/ch1.typ:13:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/ch1.typ:17:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/ch1.typ:28:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/ch1.typ:35:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/ch1.typ:36:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> @preview/bookly:5.3.1/src/bookly-helper.typ:446:10
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/ch2.typ:10:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/ch2.typ:17:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> chapters/ch2.typ:18:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> appendix/app1.typ:10:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> appendix/app2.typ:8:10
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> appendix/app2.typ:7:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> appendix/app2.typ:11:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> appendix/app2.typ:18:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> appendix/app2.typ:25:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> appendix/app2.typ:26:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:86:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:87:3
+  hint: make sure your images and equations have alt text
+[WARN] unknown font family: lato (typst::compile)
+  --> @preview/bookly:5.3.1/src/bookly.typ:61:18
+[WARN] unknown font family: lete sans math (typst::compile)
+  --> @preview/bookly:5.3.1/src/bookly.typ:65:38
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/bookly/5.3.1/quill --today 2026-01-01 -o runs/ci/cases/bookly/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dsdovinv --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/out.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dsdovinv --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/edited.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dsdovinv --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/bookly/lo runs/ci/cases/bookly/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/bookly/lo/inline.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
