@@ -1,0 +1,108 @@
+{
+ "split": "tuning",
+ "spec": "@preview/unequivocal-ams:0.1.2",
+ "issues": [],
+ "warnings": {
+  "typst::compile": 1
+ },
+ "layout": {
+  "words_ref": 662,
+  "words_out": 672,
+  "words_matched": 634,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 95.05,
+  "order": 99.37,
+  "recall": 95.77,
+  "precision": 94.35,
+  "strict": 61.78,
+  "placement": 98.32,
+  "spacing": 91.49,
+  "breaks": 96.21,
+  "drift_pt": {
+   "median": 1.0,
+   "p90": 91.8
+  },
+  "first_line_offset_pt": 2.2,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 4,
+   "list_items": 1,
+   "tables": 1,
+   "equations": 25,
+   "links": 6,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 35,
+   "headings": 4,
+   "tables": 1,
+   "equations": 25,
+   "links": 5,
+   "footnotes": 0,
+   "line_breaks": 4,
+   "pictures": 0,
+   "shapes": 2,
+   "text_boxes": 2,
+   "fields": {
+    "PAGE": 2
+   }
+  },
+  "structure": 76.67,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 0.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 83.33
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 93.73,
+  "drawings_ref": 20,
+  "drawings_out": 20,
+  "lost": [],
+  "changed": [
+   "p2 vector #000000 2\u00d795 at (148, 229) resized to 2\u00d7130",
+   "p2 vector #000000 2\u00d795 at (324, 229) resized to 2\u00d7128",
+   "p2 vector #000000 2\u00d795 at (383, 229) resized to 2\u00d7128",
+   "p2 vector #000000 2\u00d795 at (460, 229) resized to 2\u00d7130",
+   "p1 vector #000000 15\u00d71 at (411, 534) resized to 24\u00d71",
+   "p1 vector #000000 7\u00d71 at (363, 529) resized to 8\u00d70",
+   "p1 vector #000000 6\u00d71 at (389, 530) resized to 8\u00d71",
+   "p1 vector #000000 5\u00d71 at (441, 534) resized to 9\u00d71",
+   "p1 vector #000000 5\u00d71 at (459, 534) resized to 8\u00d70"
+  ],
+  "extra": []
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 20,
+  "gaps": 75.0,
+  "gap_pairs": 206,
+  "ragged_before": 5,
+  "ragged_after": 6
+ },
+ "status": "ok",
+ "scores": {
+  "content": 95.05,
+  "placement": 98.32,
+  "spacing": 91.49,
+  "breaks": 96.21,
+  "strict": 61.78,
+  "structure": 76.67,
+  "paint": 100.0,
+  "shapes": 93.73,
+  "follow": 100.0,
+  "gaps": 75.0,
+  "page_ratio": 1.0
+ }
+}

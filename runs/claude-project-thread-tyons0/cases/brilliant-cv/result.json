@@ -1,0 +1,114 @@
+{
+ "split": "tuning",
+ "spec": "@preview/brilliant-cv:4.1.1",
+ "issues": [],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::link_internal": 1,
+  "typst::compile": 6,
+  "typst::missing_glyph": 1
+ },
+ "layout": {
+  "words_ref": 610,
+  "words_out": 610,
+  "words_matched": 606,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 99.34,
+  "order": 93.89,
+  "recall": 99.34,
+  "precision": 99.34,
+  "strict": 41.8,
+  "placement": 97.67,
+  "spacing": 67.71,
+  "breaks": 99.13,
+  "drift_pt": {
+   "median": 32.0,
+   "p90": 48.8
+  },
+  "first_line_offset_pt": 15.8,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 31,
+   "tables": 48,
+   "equations": 0,
+   "links": 15,
+   "footnotes": 0,
+   "figures": 6
+  },
+  "converted": {
+   "paragraphs": 157,
+   "list_items": 28,
+   "tables": 48,
+   "equations": 0,
+   "links": 21,
+   "footnotes": 0,
+   "line_breaks": 1,
+   "pictures": 11,
+   "shapes": 7,
+   "text_boxes": 1,
+   "fields": {}
+  },
+  "structure": 96.77,
+  "kinds": {
+   "list_items": 90.32,
+   "tables": 100.0,
+   "links": 100.0
+  }
+ },
+ "visual": {
+  "paint": 99.52,
+  "painted_cells_ref": 10,
+  "painted_cells_out": 10
+ },
+ "drawings": {
+  "shapes": 81.59,
+  "drawings_ref": 31,
+  "drawings_out": 31,
+  "lost": [
+   "p1 picture 16\u00d716 at (40, 568)"
+  ],
+  "changed": [
+   "p2 vector #ededee 79\u00d716 at (212, 453) resized to 70\u00d711",
+   "p2 vector #ededee 77\u00d716 at (299, 453) resized to 68\u00d711",
+   "p2 vector #ededee 68\u00d716 at (137, 453) resized to 59\u00d711",
+   "p2 vector #ededee 66\u00d716 at (384, 453) resized to 57\u00d711",
+   "p2 vector #000000 473\u00d72 at (83, 383) resized to 473\u00d73",
+   "p1 vector #000000 440\u00d72 at (116, 152) resized to 440\u00d73",
+   "p2 vector #000000 423\u00d72 at (133, 299) resized to 423\u00d73",
+   "p2 vector #000000 356\u00d72 at (201, 211) resized to 356\u00d73",
+   "p1 vector #ededee 64\u00d710 at (40, 303) rasterized",
+   "p1 vector #000000 344\u00d72 at (212, 704) resized to 345\u00d73",
+   "p1 vector #000000 338\u00d72 at (218, 400) resized to 338\u00d73",
+   "p1 vector #ededee 57\u00d710 at (40, 796) rasterized"
+  ],
+  "extra": [
+   "p2 picture 57\u00d710 at (40, 44)"
+  ]
+ },
+ "editability": {
+  "follow": 85.71,
+  "drawings": 42,
+  "gaps": 0.0,
+  "gap_pairs": 283,
+  "ragged_before": 5,
+  "ragged_after": 11
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.34,
+  "placement": 97.67,
+  "spacing": 67.71,
+  "breaks": 99.13,
+  "strict": 41.8,
+  "structure": 96.77,
+  "paint": 99.52,
+  "shapes": 81.59,
+  "follow": 85.71,
+  "gaps": 0.0,
+  "page_ratio": 1.0
+ }
+}
