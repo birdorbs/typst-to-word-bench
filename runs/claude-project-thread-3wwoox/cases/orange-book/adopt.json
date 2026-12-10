@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/orange-book/0.7.1/quill/background.svg",
+    "work/cases/orange-book/0.7.1/quill/creodocs_logo.svg",
+    "work/cases/orange-book/0.7.1/quill/main.typ",
+    "work/cases/orange-book/0.7.1/quill/orange1.jpg",
+    "work/cases/orange-book/0.7.1/quill/orange2.jpg",
+    "work/cases/orange-book/0.7.1/quill/orange3.jpg",
+    "work/cases/orange-book/0.7.1/quill/placeholder.jpg",
+    "work/cases/orange-book/0.7.1/quill/sample.bib",
+    "work/cases/orange-book/0.7.1/quill/Quill.yaml",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/LICENSE",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/README.md",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/lib.typ",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/my-index.typ",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/my-outline.typ",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/template/background.svg",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/template/creodocs_logo.svg",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/template/main.typ",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/template/orange1.jpg",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/template/orange2.jpg",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/template/orange3.jpg",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/template/placeholder.jpg",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/template/sample.bib",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/theorems.typ",
+    "work/cases/orange-book/0.7.1/quill/packages/orange-book-0.7.1/typst.toml",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/NewCMMath-Regular.otf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/texgyretermes-regular.otf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/texgyretermes-italic.otf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/texgyretermes-bold.otf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/texgyretermes-bolditalic.otf",
+    "work/cases/orange-book/0.7.1/quill/assets/fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render work/cases/orange-book/0.7.1/quill -f docx",
+  "quill": {
+    "name": "orange_book",
+    "version": "0.0.1",
+    "path": "work/cases/orange-book/0.7.1/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/orange-book:0.7.1",
+  "packages": [
+    {
+      "spec": "@preview/orange-book:0.7.1",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "NewComputerModern Math",
+    "TeX Gyre Termes"
+  ]
+}
