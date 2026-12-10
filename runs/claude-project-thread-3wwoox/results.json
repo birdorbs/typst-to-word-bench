@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "d6f1fb1efda53ebe724a721e1896a75e165e8064",
-  "started": "2026-12-10T04:37:28+00:00",
-  "finished": "2026-12-10T04:39:36+00:00"
+  "quillmark_commit": "d66021a8c7386315a17f192983e493ffde6029fb",
+  "started": "2026-12-10T04:53:00+00:00",
+  "finished": "2026-12-10T04:55:36+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -657,16 +657,10 @@
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 69.79,
+    "shapes": 85.65,
     "drawings_ref": 31,
     "drawings_out": 31,
     "lost": [
-     "p2 vector #000000 473\u00d72 at (83, 383)",
-     "p1 vector #000000 440\u00d72 at (116, 152)",
-     "p2 vector #000000 423\u00d72 at (133, 299)",
-     "p2 vector #000000 356\u00d72 at (201, 211)",
-     "p1 vector #000000 344\u00d72 at (212, 704)",
-     "p1 vector #000000 338\u00d72 at (218, 400)",
      "p1 picture 16\u00d716 at (40, 568)"
     ],
     "changed": [
@@ -684,13 +678,7 @@
      "p2 vector #ededee 34\u00d710 at (40, 183) resized to 24\u00d79"
     ],
     "extra": [
-     "p2 picture 57\u00d710 at (40, 27)",
-     "p2 vector #343a40 474\u00d70 at (82, 411)",
-     "p1 vector #343a40 441\u00d70 at (115, 164)",
-     "p2 vector #343a40 423\u00d70 at (132, 327)",
-     "p2 vector #343a40 356\u00d70 at (200, 235)",
-     "p1 vector #343a40 345\u00d70 at (211, 717)",
-     "p1 vector #343a40 338\u00d70 at (217, 410)"
+     "p2 picture 57\u00d710 at (40, 27)"
     ]
    },
    "editability": {
@@ -710,7 +698,7 @@
     "strict": 92.62,
     "structure": 90.11,
     "paint": 99.76,
-    "shapes": 69.79,
+    "shapes": 85.65,
     "follow": 100.0,
     "gaps": 0.0,
     "page_ratio": 1.0
@@ -3324,22 +3312,12 @@
     "painted_cells_out": 16
    },
    "drawings": {
-    "shapes": 77.68,
+    "shapes": 100.0,
     "drawings_ref": 5,
     "drawings_out": 5,
-    "lost": [
-     "p1 vector #000000 485\u00d72 at (86, 628)",
-     "p1 vector #000000 467\u00d72 at (104, 158)",
-     "p2 vector #000000 452\u00d72 at (119, 38)",
-     "p1 vector #000000 444\u00d72 at (126, 310)"
-    ],
+    "lost": [],
     "changed": [],
-    "extra": [
-     "p1 vector #333333 482\u00d71 at (87, 716)",
-     "p1 vector #333333 465\u00d71 at (105, 166)",
-     "p2 vector #333333 450\u00d71 at (120, 45)",
-     "p1 vector #333333 442\u00d71 at (127, 356)"
-    ]
+    "extra": []
    },
    "editability": {
     "follow": 100.0,
@@ -3358,7 +3336,7 @@
     "strict": 12.47,
     "structure": 62.5,
     "paint": 99.58,
-    "shapes": 77.68,
+    "shapes": 100.0,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
