@@ -1,0 +1,88 @@
+{
+ "split": "tuning",
+ "spec": "@preview/pro-letter:0.1.1",
+ "issues": [
+  2677
+ ],
+ "warnings": {
+  "docx::spacing_dropped": 1,
+  "typst::compile": 8
+ },
+ "layout": {
+  "words_ref": 191,
+  "words_out": 191,
+  "words_matched": 191,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 100.0,
+  "order": 98.43,
+  "recall": 100.0,
+  "precision": 100.0,
+  "strict": 81.15,
+  "placement": 100.0,
+  "spacing": 66.67,
+  "breaks": 96.79,
+  "drift_pt": {
+   "median": 2.8,
+   "p90": 20.6
+  },
+  "first_line_offset_pt": 12.4,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 2,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 16,
+   "tables": 0,
+   "equations": 0,
+   "links": 2,
+   "footnotes": 0,
+   "line_breaks": 12,
+   "pictures": 0,
+   "shapes": 2,
+   "text_boxes": 1,
+   "fields": {
+    "PAGE": 1,
+    "NUMPAGES": 1
+   }
+  },
+  "structure": 100.0,
+  "kinds": {
+   "links": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "editability": {
+  "follow": 50.0,
+  "drawings": 2,
+  "gaps": 100.0,
+  "gap_pairs": 87,
+  "ragged_before": 0,
+  "ragged_after": 0
+ },
+ "status": "ok",
+ "scores": {
+  "content": 100.0,
+  "placement": 100.0,
+  "spacing": 66.67,
+  "breaks": 96.79,
+  "strict": 81.15,
+  "structure": 100.0,
+  "paint": 100.0,
+  "follow": 50.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
