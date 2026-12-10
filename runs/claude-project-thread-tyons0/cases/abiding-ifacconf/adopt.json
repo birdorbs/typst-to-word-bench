@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/abiding-ifacconf/0.2.1/quill/main.typ",
+    "work/cases/abiding-ifacconf/0.2.1/quill/refs.bib",
+    "work/cases/abiding-ifacconf/0.2.1/quill/Quill.yaml",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/CSL/LICENSE.md",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/CSL/ifac-conference-citep.csl",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/CSL/ifac-conference.csl",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/LICENSE.MD",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/README.md",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/ifacconf.pdf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/lib.typ",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/template/main.typ",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/template/refs.bib",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/abiding-ifacconf-0.2.1/typst.toml",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/ctheorems-1.1.3/LICENSE",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/ctheorems-1.1.3/README.md",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/ctheorems-1.1.3/lib.typ",
+    "work/cases/abiding-ifacconf/0.2.1/quill/packages/ctheorems-1.1.3/typst.toml",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/DejaVuSansMono-Bold.ttf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/DejaVuSansMono.ttf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/NewCM10-Bold.ttf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/NewCM10-BoldItalic.ttf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/NewCM10-Italic.ttf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/NewCM10-Regular.ttf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/abiding-ifacconf/0.2.1/quill/assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render work/cases/abiding-ifacconf/0.2.1/quill -f docx",
+  "quill": {
+    "name": "abiding_ifacconf",
+    "version": "0.0.1",
+    "path": "work/cases/abiding-ifacconf/0.2.1/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/abiding-ifacconf:0.2.1",
+  "packages": [
+    {
+      "spec": "@preview/abiding-ifacconf:0.2.1",
+      "license": "MIT-0"
+    },
+    {
+      "spec": "@preview/ctheorems:1.1.3",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "DejaVu Sans Mono",
+    "New Computer Modern",
+    "NewComputerModern Math"
+  ]
+}

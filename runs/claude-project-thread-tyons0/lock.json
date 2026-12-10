@@ -27,23 +27,7 @@
   "starter-journal-article": "0.5.1",
   "ttuile": "0.2.0",
   "unequivocal-ams": "0.1.2",
-  "wonderous-book": "0.1.2",
-  "smooth-tmlr": "0.7.0",
-  "classic-jmlr": "0.7.0",
-  "abiding-ifacconf": "0.2.1",
-  "bookly": "5.3.1",
-  "orange-book": "0.7.1",
-  "moderner-cv": "0.2.2",
-  "pesha": "0.5.0",
-  "red-agora": "0.2.0",
-  "athena-tu-darmstadt-thesis": "0.1.2",
-  "grape-suite": "4.0.0",
-  "fh-joanneum-iit-thesis": "2.4.0"
+  "wonderous-book": "0.1.2"
  },
- "failed": {
-  "lucky-icml": "lucky-icml: adopt failed 3 times: ",
-  "clear-iclr": "clear-iclr: adopt failed 3 times: ",
-  "vantage-cv": "vantage-cv: adopt failed 3 times: ",
-  "dear-letter": "dear-letter: adopt failed 3 times: "
- }
+ "failed": {}
 }
