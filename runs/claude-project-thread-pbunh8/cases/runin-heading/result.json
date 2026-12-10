@@ -20,7 +20,7 @@
   "spacing": 100.0,
   "breaks": 94.74,
   "drift_pt": {
-   "median": 0.9,
+   "median": 0.1,
    "p90": 4.6
   },
   "first_line_offset_pt": 4.9,

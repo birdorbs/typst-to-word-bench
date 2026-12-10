@@ -43,21 +43,21 @@ runs/ci/cases/modern-cv/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/modern-cv/0.10.0/quill --today 2026-01-01 -o runs/ci/cases/modern-cv/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-djkbnyy6 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/modern-cv/lo runs/ci/cases/modern-cv/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-3b_kdvex --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/modern-cv/lo runs/ci/cases/modern-cv/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/modern-cv/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/modern-cv/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-djkbnyy6 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/modern-cv/lo runs/ci/cases/modern-cv/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-3b_kdvex --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/modern-cv/lo runs/ci/cases/modern-cv/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/modern-cv/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/modern-cv/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-djkbnyy6 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/modern-cv/lo runs/ci/cases/modern-cv/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-3b_kdvex --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/modern-cv/lo runs/ci/cases/modern-cv/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/modern-cv/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/modern-cv/lo/inline.pdf using filter : writer_pdf_Export
 

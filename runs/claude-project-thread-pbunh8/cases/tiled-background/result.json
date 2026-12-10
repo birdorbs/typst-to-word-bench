@@ -17,10 +17,10 @@
   "precision": 100.0,
   "strict": 56.08,
   "placement": 100.0,
-  "spacing": 99.27,
+  "spacing": 98.4,
   "breaks": 91.42,
   "drift_pt": {
-   "median": 1.1,
+   "median": 0.3,
    "p90": 4.7
   },
   "first_line_offset_pt": 4.9,
@@ -100,15 +100,15 @@
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 108,
-  "ragged_before": 0,
+  "gap_pairs": 119,
+  "ragged_before": 1,
   "ragged_after": 0
  },
  "status": "ok",
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 99.27,
+  "spacing": 98.4,
   "breaks": 91.42,
   "strict": 56.08,
   "structure": 100.0,

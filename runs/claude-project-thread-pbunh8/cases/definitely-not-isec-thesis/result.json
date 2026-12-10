@@ -8,24 +8,24 @@
  },
  "layout": {
   "words_ref": 303,
-  "words_out": 367,
-  "words_matched": 295,
+  "words_out": 303,
+  "words_matched": 302,
   "pages_ref": 18,
-  "pages_out": 21,
-  "content": 88.06,
+  "pages_out": 18,
+  "content": 99.67,
   "order": 100.0,
-  "recall": 97.36,
-  "precision": 80.38,
-  "strict": 15.18,
+  "recall": 99.67,
+  "precision": 99.67,
+  "strict": 41.25,
   "placement": 100.0,
-  "spacing": 95.87,
-  "breaks": 99.29,
+  "spacing": 100.0,
+  "breaks": 99.33,
   "drift_pt": {
-   "median": 800.4,
-   "p90": 2482.0
+   "median": 43.7,
+   "p90": 43.7
   },
-  "first_line_offset_pt": -0.1,
-  "page_ratio": 1.167
+  "first_line_offset_pt": -43.7,
+  "page_ratio": 1.0
  },
  "structure": {
   "reference": {
@@ -75,7 +75,7 @@
   "changed": [],
   "extra": [
    "p1 vector #f7094c 87\u00d731 at (255, 50)",
-   "p3 vector #000000 363\u00d70 at (116, 488)"
+   "p2 vector #000000 363\u00d70 at (116, 488)"
   ]
  },
  "fonts": {
@@ -95,22 +95,22 @@
   "follow": 100.0,
   "drawings": 1,
   "gaps": 100.0,
-  "gap_pairs": 65,
-  "ragged_before": 20,
-  "ragged_after": 20
+  "gap_pairs": 69,
+  "ragged_before": 3,
+  "ragged_after": 3
  },
  "status": "ok",
  "scores": {
-  "content": 88.06,
+  "content": 99.67,
   "placement": 100.0,
-  "spacing": 95.87,
-  "breaks": 99.29,
-  "strict": 15.18,
+  "spacing": 100.0,
+  "breaks": 99.33,
+  "strict": 41.25,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
-  "page_ratio": 1.167
+  "page_ratio": 1.0
  }
 }
