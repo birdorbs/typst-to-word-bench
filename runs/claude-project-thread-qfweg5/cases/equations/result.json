@@ -12,16 +12,16 @@
   "pages_ref": 1,
   "pages_out": 1,
   "content": 60.76,
-  "order": 100.0,
+  "order": 95.83,
   "recall": 66.67,
   "precision": 55.81,
-  "strict": 47.22,
-  "placement": 68.42,
-  "spacing": 54.0,
+  "strict": 44.44,
+  "placement": 66.67,
+  "spacing": 50.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 19.0,
-   "p90": 42.7
+   "median": 17.7,
+   "p90": 34.3
   },
   "first_line_offset_pt": 4.2,
   "page_ratio": 1.0
@@ -60,9 +60,9 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 78.83,
-  "shapes_by_size": 78.33,
-  "shapes_by_count": 79.34,
+  "shapes": 78.9,
+  "shapes_by_size": 78.41,
+  "shapes_by_count": 79.39,
   "drawings_ref": 2,
   "drawings_out": 2,
   "lost": [],
@@ -92,20 +92,20 @@
   "follow": 100.0,
   "drawings": 2,
   "gaps": 100.0,
-  "gap_pairs": 18,
-  "ragged_before": 1,
-  "ragged_after": 1
+  "gap_pairs": 20,
+  "ragged_before": 5,
+  "ragged_after": 5
  },
  "status": "ok",
  "scores": {
   "content": 60.76,
-  "placement": 68.42,
-  "spacing": 54.0,
+  "placement": 66.67,
+  "spacing": 50.0,
   "breaks": 100.0,
-  "strict": 47.22,
+  "strict": 44.44,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 78.83,
+  "shapes": 78.9,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
