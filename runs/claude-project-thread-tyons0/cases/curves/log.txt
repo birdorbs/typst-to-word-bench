@@ -1,0 +1,38 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/curves/fixture/quill --today 2026-01-01 -o runs/ci/cases/curves/ref.pdf
+[exit 0]
+runs/ci/cases/curves/ref.pdf
+
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:3:2
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:4:2
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:5:2
+  hint: make sure your images and equations have alt text
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/curves/fixture/quill --today 2026-01-01 -o runs/ci/cases/curves/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-wyqhql4f --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/curves/lo runs/ci/cases/curves/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/curves/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/curves/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-wyqhql4f --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/curves/lo runs/ci/cases/curves/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/curves/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/curves/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-wyqhql4f --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/curves/lo runs/ci/cases/curves/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/curves/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/curves/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+

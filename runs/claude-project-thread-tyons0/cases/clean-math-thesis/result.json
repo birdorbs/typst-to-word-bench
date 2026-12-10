@@ -1,0 +1,128 @@
+{
+ "split": "tuning",
+ "spec": "@preview/clean-math-thesis:0.4.0",
+ "issues": [
+  2642
+ ],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::spacing_dropped": 1
+ },
+ "layout": {
+  "words_ref": 1737,
+  "words_out": 1657,
+  "words_matched": 1647,
+  "pages_ref": 13,
+  "pages_out": 13,
+  "content": 97.06,
+  "order": 99.21,
+  "recall": 94.82,
+  "precision": 99.4,
+  "strict": 63.79,
+  "placement": 99.45,
+  "spacing": 61.69,
+  "breaks": 99.44,
+  "drift_pt": {
+   "median": 13.9,
+   "p90": 268.8
+  },
+  "first_line_offset_pt": 0.2,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 25,
+   "list_items": 8,
+   "tables": 3,
+   "equations": 30,
+   "links": 30,
+   "footnotes": 0,
+   "figures": 7
+  },
+  "converted": {
+   "paragraphs": 149,
+   "list_items": 7,
+   "headings": 7,
+   "tables": 7,
+   "equations": 18,
+   "links": 14,
+   "footnotes": 0,
+   "line_breaks": 2,
+   "pictures": 13,
+   "shapes": 21,
+   "text_boxes": 4,
+   "fields": {
+    "TOC": 3,
+    "PAGE": 3
+   }
+  },
+  "structure": 64.43,
+  "kinds": {
+   "headings": 28.0,
+   "list_items": 87.5,
+   "tables": 100.0,
+   "equations": 60.0,
+   "links": 46.67
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 76,
+  "painted_cells_out": 73
+ },
+ "drawings": {
+  "shapes": 41.81,
+  "drawings_ref": 116,
+  "drawings_out": 82,
+  "lost": [
+   "p7 vector #cc0000 456\u00d783 at (70, 282)",
+   "p7 vector #0000cc 456\u00d769 at (70, 376)",
+   "p7 vector #660066 456\u00d756 at (70, 516)",
+   "p7 vector #660066 456\u00d727 at (70, 457)",
+   "p7 vector #cc8400 456\u00d727 at (70, 582)",
+   "p9 vector #008002 63\u00d763 at (397, 77)",
+   "p9 vector #008002 63\u00d763 at (334, 130)",
+   "p9 vector #008002 63\u00d763 at (167, 77)",
+   "p9 vector #008002 63\u00d763 at (105, 130)",
+   "p9 vector #008002 63\u00d763 at (366, 103)",
+   "p9 vector #008002 63\u00d763 at (136, 103)",
+   "p9 vector #008002 55\u00d757 at (310, 157)"
+  ],
+  "extra": [
+   "p9 picture 202\u00d7202 at (82, 245)",
+   "p9 picture 202\u00d7202 at (306, 245)",
+   "p7 picture 455\u00d782 at (71, 283)",
+   "p7 picture 455\u00d768 at (71, 422)",
+   "p7 picture 455\u00d755 at (71, 588)",
+   "p8 picture 288\u00d759 at (71, 376)",
+   "p7 picture 455\u00d726 at (71, 534)",
+   "p7 picture 455\u00d726 at (71, 686)",
+   "p1 picture 88\u00d788 at (115, 71)",
+   "p1 picture 88\u00d788 at (392, 71)",
+   "p7 picture 58\u00d729 at (71, 505)",
+   "p7 picture 50\u00d728 at (71, 393)"
+  ]
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 82,
+  "gaps": 100.0,
+  "gap_pairs": 1139,
+  "ragged_before": 8,
+  "ragged_after": 8
+ },
+ "status": "ok",
+ "scores": {
+  "content": 97.06,
+  "placement": 99.45,
+  "spacing": 61.69,
+  "breaks": 99.44,
+  "strict": 63.79,
+  "structure": 64.43,
+  "paint": 100.0,
+  "shapes": 41.81,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}

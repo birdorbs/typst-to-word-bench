@@ -1,0 +1,102 @@
+{
+ "split": "probe",
+ "spec": "cases/inline-box-gaps",
+ "issues": [
+  2710
+ ],
+ "warnings": {},
+ "layout": {
+  "words_ref": 96,
+  "words_out": 96,
+  "words_matched": 96,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 100.0,
+  "order": 100.0,
+  "recall": 100.0,
+  "precision": 100.0,
+  "strict": 95.83,
+  "placement": 97.85,
+  "spacing": 75.0,
+  "breaks": 96.84,
+  "drift_pt": {
+   "median": 4.3,
+   "p90": 10.1
+  },
+  "first_line_offset_pt": 4.2,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 1,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 0,
+   "text_boxes": 0,
+   "fields": {}
+  },
+  "structure": null,
+  "kinds": {}
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 0.0,
+  "drawings_ref": 6,
+  "drawings_out": 6,
+  "lost": [
+   "p1 vector #e6e6e6 54\u00d713 at (280, 83)",
+   "p1 vector #e6e6e6 43\u00d713 at (333, 68)",
+   "p1 vector #e6e6e6 43\u00d713 at (71, 112)",
+   "p1 vector #e6e6e6 43\u00d713 at (107, 68)",
+   "p1 vector #e6e6e6 32\u00d713 at (250, 97)",
+   "p1 vector #e6e6e6 27\u00d713 at (407, 83)"
+  ],
+  "extra": [
+   "p1 vector #e6e6e6 49\u00d710 at (283, 88)",
+   "p1 vector #e6e6e6 38\u00d710 at (336, 74)",
+   "p1 vector #e6e6e6 38\u00d710 at (110, 74)",
+   "p1 vector #e6e6e6 38\u00d710 at (483, 103)",
+   "p1 vector #e6e6e6 27\u00d710 at (253, 103)",
+   "p1 vector #e6e6e6 22\u00d710 at (410, 88)"
+  ]
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 6,
+  "gaps": 0.0,
+  "gap_pairs": 13,
+  "ragged_before": 2,
+  "ragged_after": 10
+ },
+ "status": "ok",
+ "scores": {
+  "content": 100.0,
+  "placement": 97.85,
+  "spacing": 75.0,
+  "breaks": 96.84,
+  "strict": 95.83,
+  "structure": null,
+  "paint": 100.0,
+  "shapes": 0.0,
+  "follow": 100.0,
+  "gaps": 0.0,
+  "page_ratio": 1.0
+ }
+}

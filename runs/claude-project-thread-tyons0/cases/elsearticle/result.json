@@ -1,0 +1,122 @@
+{
+ "split": "tuning",
+ "spec": "@preview/elsearticle:3.1.0",
+ "issues": [],
+ "warnings": {
+  "docx::rasterized": 1,
+  "typst::compile": 6
+ },
+ "layout": {
+  "words_ref": 672,
+  "words_out": 655,
+  "words_matched": 646,
+  "pages_ref": 6,
+  "pages_out": 6,
+  "content": 97.36,
+  "order": 97.68,
+  "recall": 96.13,
+  "precision": 98.63,
+  "strict": 26.64,
+  "placement": 99.3,
+  "spacing": 91.01,
+  "breaks": 89.27,
+  "drift_pt": {
+   "median": 15.3,
+   "p90": 83.7
+  },
+  "first_line_offset_pt": -0.0,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 13,
+   "list_items": 1,
+   "tables": 2,
+   "equations": 11,
+   "links": 17,
+   "footnotes": 0,
+   "figures": 8
+  },
+  "converted": {
+   "paragraphs": 77,
+   "headings": 13,
+   "tables": 6,
+   "equations": 3,
+   "links": 16,
+   "footnotes": 0,
+   "line_breaks": 1,
+   "pictures": 8,
+   "shapes": 4,
+   "text_boxes": 3,
+   "fields": {
+    "PAGE": 1
+   }
+  },
+  "structure": 64.28,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 0.0,
+   "tables": 100.0,
+   "equations": 27.27,
+   "links": 94.12
+  }
+ },
+ "visual": {
+  "paint": 99.88,
+  "painted_cells_ref": 3,
+  "painted_cells_out": 3
+ },
+ "drawings": {
+  "shapes": 1.87,
+  "drawings_ref": 241,
+  "drawings_out": 29,
+  "lost": [
+   "p4 vector #ffffff 72\u00d772 at (267, 144)",
+   "p5 vector #ffffff 72\u00d772 at (267, 144)",
+   "p4 vector #1cc6b5 72\u00d772 at (264, 150)",
+   "p5 vector #1cc6b5 72\u00d772 at (264, 150)",
+   "p4 vector #1cc6b5 70\u00d770 at (165, 339)",
+   "p4 vector #1cc6b5 70\u00d770 at (364, 339)",
+   "p4 vector #ffffff 70\u00d770 at (168, 334)",
+   "p4 vector #ffffff 70\u00d770 at (367, 334)",
+   "p5 vector #1cc6b5 70\u00d770 at (165, 345)",
+   "p5 vector #1cc6b5 70\u00d770 at (364, 345)",
+   "p5 vector #ffffff 70\u00d770 at (168, 339)",
+   "p5 vector #ffffff 70\u00d770 at (367, 339)"
+  ],
+  "extra": [
+   "p4 picture 193\u00d7109 at (201, 145)",
+   "p5 picture 193\u00d7109 at (201, 145)",
+   "p5 picture 187\u00d7105 at (104, 427)",
+   "p5 picture 187\u00d7105 at (304, 427)",
+   "p4 picture 187\u00d7105 at (104, 422)",
+   "p4 picture 187\u00d7105 at (304, 422)",
+   "p3 picture 236\u00d748 at (179, 237)",
+   "p6 picture 215\u00d730 at (190, 352)",
+   "p1 vector #000000 388\u00d71 at (104, 283)",
+   "p2 vector #000000 388\u00d71 at (104, 218)"
+  ]
+ },
+ "editability": {
+  "follow": 96.55,
+  "drawings": 29,
+  "gaps": 100.0,
+  "gap_pairs": 150,
+  "ragged_before": 7,
+  "ragged_after": 7
+ },
+ "status": "ok",
+ "scores": {
+  "content": 97.36,
+  "placement": 99.3,
+  "spacing": 91.01,
+  "breaks": 89.27,
+  "strict": 26.64,
+  "structure": 64.28,
+  "paint": 99.88,
+  "shapes": 1.87,
+  "follow": 96.55,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
