@@ -11,7 +11,7 @@ dashing-dept-news                ok     content=98.85 placement=98.45 spacing=54
 tonguetoquill-usaf-memo          ok     content=98.67 placement=99.93 spacing=98.54 breaks=98.91 strict=77.69 structure=100.0 shapes=97.63 paint=100.0 follow=56.0 gaps=100.0
 charged-ieee                     ok     content=98.7 placement=99.66 spacing=95.97 breaks=93.35 strict=26.12 structure=76.0 shapes=100.0 paint=100.0 follow=100.0 gaps=0.0
 modern-cv                        ok     content=96.53 placement=99.74 spacing=44.74 breaks=98.94 strict=12.47 structure=62.5 shapes=100.0 paint=99.58 follow=100.0 gaps=100.0
-bubble                           ok     content=100.0 placement=99.53 spacing=65.71 breaks=97.7 strict=92.2 structure=83.33 shapes=22.17 paint=97.38 follow=42.86 gaps=100.0
+bubble                           ok     content=100.0 placement=99.53 spacing=65.71 breaks=97.7 strict=92.2 structure=83.33 shapes=48.59 paint=99.96 follow=42.86 gaps=100.0
 clean-math-thesis                ok     content=96.94 placement=99.63 spacing=65.38 breaks=99.44 strict=83.48 structure=74.83 shapes=81.52 paint=99.83 follow=99.62 gaps=100.0
 basic-resume                     ok     content=100.0 placement=100.0 spacing=98.08 breaks=99.56 strict=99.56 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 brilliant-cv                     ok     content=99.67 placement=97.68 spacing=64.58 breaks=99.48 strict=92.62 structure=90.11 shapes=88.6 paint=99.76 follow=100.0 gaps=0.0
@@ -57,7 +57,7 @@ report: runs/ci/report.html
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | **median** | 100 (+0.66) | 100 (+0.06) | 71.32 (+1.61) | 99.53 (+0.09) | 92.2 (+11.9) | 100 | 99.91 (+16.76) | 100 | 100 | 100 | |
 | brilliant-cv | 99.67 (+0.33) | 97.68 (+0.01) | 64.58 (-3.13) | 99.48 (+0.35) | 92.62 (+50.82) | 90.11 (-6.66) | 88.6 (+7.01) | 99.76 (+0.24) | 100 (+14.29) | 0 | 1 |
-| bubble | 100 | 99.53 | 65.71 | 97.7 | 92.2 | 83.33 | 22.17 (-6.06) | 97.38 (-2.42) | 42.86 | 100 | 1 |
+| bubble | 100 | 99.53 | 65.71 | 97.7 | 92.2 | 83.33 | 48.59 (+20.36) | 99.96 (+0.16) | 42.86 | 100 | 1 |
 | card-in-grid | 94.87 | 100 | 60 (+10) | 96.55 | 94.87 | 100 | 100 | 100 | 100 | 100 | 1 |
 | chapter-heading | 100 | 100 (+1.58) | 65.22 | 100 | 96.32 | 87.5 (+75) | – | 100 | – | 100 | 1 |
 | charged-ieee | 98.7 | 99.66 | 95.97 | 93.35 | 26.12 | 76 | 100 (+6) | 100 | 100 | 0 | 1 |
@@ -99,8 +99,6 @@ report: runs/ci/report.html
 **Regressions**
 - brilliant-cv: spacing 67.71 -> 64.58
 - brilliant-cv: structure 96.77 -> 90.11
-- bubble: shapes 28.23 -> 22.17
-- bubble: paint 99.8 -> 97.38
 - check-six: spacing 48.65 -> 38.71
 - clean-dhbw: follow 95.83 -> 82.76
 - dashing-dept-news: shapes 90.84 -> 86.83

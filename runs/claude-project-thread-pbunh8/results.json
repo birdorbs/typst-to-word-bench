@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "c994b0563dfa9207889739a92892d18e5f13fcd2",
-  "started": "2026-12-10T05:05:54+00:00",
-  "finished": "2026-12-10T05:09:10+00:00"
+  "quillmark_commit": "5d793c12f2e623f0dea61baaecaece8664e45145",
+  "started": "2026-12-10T05:15:01+00:00",
+  "finished": "2026-12-10T05:18:17+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -771,25 +771,20 @@
     }
    },
    "visual": {
-    "paint": 97.38,
+    "paint": 99.96,
     "painted_cells_ref": 96,
-    "painted_cells_out": 96
+    "painted_cells_out": 95
    },
    "drawings": {
-    "shapes": 22.17,
+    "shapes": 48.59,
     "drawings_ref": 5,
     "drawings_out": 5,
-    "lost": [
-     "p1 vector #f4a4a2 300\u00d7300 at (406, 681)"
-    ],
+    "lost": [],
     "changed": [
-     "p1 vector #e94845 300\u00d7300 at (-88, -125) resized to 212\u00d7175",
-     "p1 vector #f4a4a2 150\u00d7150 at (26, 71) rasterized",
-     "p1 picture 170\u00d795 at (354, 71) rasterized"
+     "p1 vector #f4a4a2 300\u00d7300 at (406, 681) resized to 187\u00d7161",
+     "p1 vector #e94845 300\u00d7300 at (-88, -125) resized to 212\u00d7175"
     ],
-    "extra": [
-     "p1 vector #000000 187\u00d7161 at (408, 681)"
-    ]
+    "extra": []
    },
    "editability": {
     "follow": 42.86,
@@ -807,8 +802,8 @@
     "breaks": 97.7,
     "strict": 92.2,
     "structure": 83.33,
-    "paint": 97.38,
-    "shapes": 22.17,
+    "paint": 99.96,
+    "shapes": 48.59,
     "follow": 42.86,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2851,7 +2846,7 @@
    "drawings": {
     "shapes": 86.96,
     "drawings_ref": 50,
-    "drawings_out": 101,
+    "drawings_out": 105,
     "lost": [
      "p1 vector #15233b 357\u00d71 at (207, 652)"
     ],
@@ -2881,7 +2876,7 @@
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 94,
+    "drawings": 98,
     "gaps": 100.0,
     "gap_pairs": 306,
     "ragged_before": 2,

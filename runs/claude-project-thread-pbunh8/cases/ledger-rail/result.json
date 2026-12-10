@@ -66,7 +66,7 @@
  "drawings": {
   "shapes": 86.96,
   "drawings_ref": 50,
-  "drawings_out": 101,
+  "drawings_out": 105,
   "lost": [
    "p1 vector #15233b 357\u00d71 at (207, 652)"
   ],
@@ -96,7 +96,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 94,
+  "drawings": 98,
   "gaps": 100.0,
   "gap_pairs": 306,
   "ragged_before": 2,

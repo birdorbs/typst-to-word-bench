@@ -66,25 +66,20 @@
   }
  },
  "visual": {
-  "paint": 97.38,
+  "paint": 99.96,
   "painted_cells_ref": 96,
-  "painted_cells_out": 96
+  "painted_cells_out": 95
  },
  "drawings": {
-  "shapes": 22.17,
+  "shapes": 48.59,
   "drawings_ref": 5,
   "drawings_out": 5,
-  "lost": [
-   "p1 vector #f4a4a2 300\u00d7300 at (406, 681)"
-  ],
+  "lost": [],
   "changed": [
-   "p1 vector #e94845 300\u00d7300 at (-88, -125) resized to 212\u00d7175",
-   "p1 vector #f4a4a2 150\u00d7150 at (26, 71) rasterized",
-   "p1 picture 170\u00d795 at (354, 71) rasterized"
+   "p1 vector #f4a4a2 300\u00d7300 at (406, 681) resized to 187\u00d7161",
+   "p1 vector #e94845 300\u00d7300 at (-88, -125) resized to 212\u00d7175"
   ],
-  "extra": [
-   "p1 vector #000000 187\u00d7161 at (408, 681)"
-  ]
+  "extra": []
  },
  "editability": {
   "follow": 42.86,
@@ -102,8 +97,8 @@
   "breaks": 97.7,
   "strict": 92.2,
   "structure": 83.33,
-  "paint": 97.38,
-  "shapes": 22.17,
+  "paint": 99.96,
+  "shapes": 48.59,
   "follow": 42.86,
   "gaps": 100.0,
   "page_ratio": 1.0
