@@ -4,10 +4,10 @@
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
-  "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
+  "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks",
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
-  "started": "2026-12-10T13:29:30+00:00",
-  "finished": "2026-12-10T13:30:27+00:00"
+  "started": "2026-12-10T15:06:17+00:00",
+  "finished": "2026-12-10T15:07:18+00:00"
  },
  "cases": {
   "arkheion": {
@@ -1115,21 +1115,21 @@
     "words_out": 2537,
     "words_matched": 2531,
     "pages_ref": 14,
-    "pages_out": 11,
+    "pages_out": 14,
     "content": 99.8,
     "order": 99.6,
     "recall": 99.84,
     "precision": 99.76,
-    "strict": 0.16,
+    "strict": 18.19,
     "placement": 99.55,
     "spacing": 100.0,
     "breaks": 88.91,
     "drift_pt": {
-     "median": 2136.7,
-     "p90": 2153.1
+     "median": 21.1,
+     "p90": 27.2
     },
-    "first_line_offset_pt": -85.0,
-    "page_ratio": 0.786
+    "first_line_offset_pt": -11.4,
+    "page_ratio": 1.0
    },
    "structure": {
     "reference": {
@@ -1204,13 +1204,13 @@
     "placement": 99.55,
     "spacing": 100.0,
     "breaks": 88.91,
-    "strict": 0.16,
+    "strict": 18.19,
     "structure": 62.5,
     "paint": 100.0,
     "shapes": null,
     "follow": null,
     "gaps": 100.0,
-    "page_ratio": 0.786
+    "page_ratio": 1.0
    }
   }
  }
