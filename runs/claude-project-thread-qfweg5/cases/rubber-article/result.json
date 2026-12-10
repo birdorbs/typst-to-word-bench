@@ -65,8 +65,8 @@
  },
  "drawings": {
   "shapes": 100.0,
-  "drawings_ref": 10,
-  "drawings_out": 10,
+  "drawings_ref": 13,
+  "drawings_out": 13,
   "lost": [],
   "changed": [],
   "extra": []

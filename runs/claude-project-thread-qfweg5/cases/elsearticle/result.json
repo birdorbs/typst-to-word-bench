@@ -9,20 +9,20 @@
  "layout": {
   "words_ref": 672,
   "words_out": 655,
-  "words_matched": 646,
+  "words_matched": 647,
   "pages_ref": 6,
   "pages_out": 6,
-  "content": 97.36,
+  "content": 97.51,
   "order": 97.68,
-  "recall": 96.13,
-  "precision": 98.63,
-  "strict": 26.64,
-  "placement": 99.3,
-  "spacing": 91.01,
-  "breaks": 89.27,
+  "recall": 96.28,
+  "precision": 98.78,
+  "strict": 35.27,
+  "placement": 99.31,
+  "spacing": 92.31,
+  "breaks": 89.32,
   "drift_pt": {
    "median": 15.3,
-   "p90": 83.7
+   "p90": 67.3
   },
   "first_line_offset_pt": -0.0,
   "page_ratio": 1.0
@@ -64,7 +64,7 @@
  "visual": {
   "paint": 99.88,
   "painted_cells_ref": 3,
-  "painted_cells_out": 3
+  "painted_cells_out": 4
  },
  "drawings": {
   "shapes": 1.87,
@@ -88,12 +88,12 @@
   "extra": [
    "p4 picture 193\u00d7109 at (201, 145)",
    "p5 picture 193\u00d7109 at (201, 145)",
-   "p5 picture 187\u00d7105 at (104, 427)",
-   "p5 picture 187\u00d7105 at (304, 427)",
-   "p4 picture 187\u00d7105 at (104, 422)",
-   "p4 picture 187\u00d7105 at (304, 422)",
+   "p4 picture 187\u00d7105 at (104, 312)",
+   "p5 picture 187\u00d7105 at (104, 317)",
+   "p4 picture 187\u00d7105 at (304, 312)",
+   "p5 picture 187\u00d7105 at (304, 317)",
    "p3 picture 236\u00d748 at (179, 237)",
-   "p6 picture 215\u00d730 at (190, 352)",
+   "p6 picture 215\u00d730 at (190, 264)",
    "p1 vector #000000 388\u00d71 at (104, 283)",
    "p2 vector #000000 388\u00d71 at (104, 218)"
   ]
@@ -108,11 +108,11 @@
  },
  "status": "ok",
  "scores": {
-  "content": 97.36,
-  "placement": 99.3,
-  "spacing": 91.01,
-  "breaks": 89.27,
-  "strict": 26.64,
+  "content": 97.51,
+  "placement": 99.31,
+  "spacing": 92.31,
+  "breaks": 89.32,
+  "strict": 35.27,
   "structure": 64.28,
   "paint": 99.88,
   "shapes": 1.87,

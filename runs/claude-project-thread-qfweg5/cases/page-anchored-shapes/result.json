@@ -58,8 +58,8 @@
  },
  "drawings": {
   "shapes": 100.0,
-  "drawings_ref": 2,
-  "drawings_out": 2,
+  "drawings_ref": 5,
+  "drawings_out": 5,
   "lost": [],
   "changed": [],
   "extra": []
