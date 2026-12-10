@@ -11,7 +11,7 @@
   "words_out": 33,
   "words_matched": 30,
   "pages_ref": 8,
-  "pages_out": 10,
+  "pages_out": 9,
   "content": 95.24,
   "order": 100.0,
   "recall": 100.0,
@@ -25,7 +25,7 @@
    "p90": 29.5
   },
   "first_line_offset_pt": 28.1,
-  "page_ratio": 1.25
+  "page_ratio": 1.125
  },
  "structure": {
   "reference": {
@@ -62,49 +62,43 @@
   }
  },
  "visual": {
-  "paint": 87.31,
+  "paint": 87.29,
   "painted_cells_ref": 412,
-  "painted_cells_out": 441
+  "painted_cells_out": 442
  },
  "drawings": {
-  "shapes": 61.1,
-  "shapes_by_size": 53.41,
-  "shapes_by_count": 68.79,
+  "shapes": 64.49,
+  "shapes_by_size": 54.06,
+  "shapes_by_count": 74.93,
   "drawings_ref": 46,
   "drawings_out": 44,
   "lost": [
    "p2 vector #000000 138\u00d762 at (415, 312)",
    "p2 vector #000000 510\u00d71 at (43, 802)",
-   "p2 vector #ffffff 156\u00d731 at (415, 388)",
-   "p7 vector #000000 167\u00d70 at (89, 630)",
-   "p7 vector #000000 417\u00d71 at (89, 676)",
-   "p7 vector #aaaaaa 40\u00d740 at (278, 359)"
+   "p2 vector #ffffff 156\u00d731 at (415, 388)"
   ],
   "changed": [
    "4 vectors p1 454\u00d773 at (71, 71) rasterized as one picture",
    "p2 vector #000000 511\u00d71 at (42, 58) resized to 511\u00d72, stroked 2.4 pt, not 1.2 pt",
    "p3 vector #b90f22 417\u00d711 at (89, 85) resized to 510\u00d711",
-   "p7 vector #000000 417\u00d71 at (89, 193) resized to 418\u00d72, stroked 2.4 pt, not 0.75 pt",
    "p3 vector #000000 418\u00d71 at (89, 100) resized to 511\u00d72, stroked 2.4 pt, not 1.2 pt",
    "p3 vector #000000 417\u00d71 at (89, 676) rasterized",
-   "p8 vector #000000 417\u00d71 at (89, 676) stroked 1.2 pt, not 0.6 pt",
+   "p7 vector #000000 167\u00d70 at (89, 630) resized to 104\u00d71",
    "p4 vector #000000 417\u00d71 at (89, 676) rasterized",
    "p2 vector #b90f22 510\u00d7522 at (43, 280) rasterized",
    "p2 vector #ffffff 156\u00d762 at (415, 312) rasterized",
    "p5 vector #000000 417\u00d71 at (89, 676) resized to 418\u00d72, stroked 2.4 pt, not 0.6 pt",
-   "p6 vector #000000 417\u00d71 at (89, 676) resized to 418\u00d72, stroked 2.4 pt, not 0.6 pt"
+   "p6 vector #000000 417\u00d71 at (89, 676) resized to 418\u00d72, stroked 2.4 pt, not 0.6 pt",
+   "p7 vector #000000 417\u00d71 at (89, 676) resized to 418\u00d72, stroked 2.4 pt, not 0.6 pt"
   ],
   "extra": [
-   "p10 vector #b90f22 417\u00d711 at (89, 85)",
-   "p9 vector #aaaaaa 40\u00d740 at (278, 359)",
+   "p9 vector #b90f22 417\u00d711 at (89, 85)",
    "p4 vector #000000 418\u00d72 at (89, 100)",
+   "p8 vector #000000 418\u00d72 at (89, 100)",
    "p9 vector #000000 418\u00d72 at (89, 100)",
-   "p10 vector #000000 418\u00d72 at (89, 100)",
-   "p10 vector #000000 417\u00d71 at (89, 675)",
-   "p10 vector #000000 417\u00d71 at (89, 124)",
-   "p10 vector #000000 417\u00d71 at (89, 124)",
-   "p4 vector #000000 142\u00d70 at (364, 124)",
-   "p9 vector #000000 104\u00d71 at (89, 618)"
+   "p9 vector #000000 417\u00d71 at (89, 675)",
+   "p9 vector #000000 417\u00d71 at (89, 124)",
+   "p4 vector #000000 142\u00d70 at (364, 124)"
   ]
  },
  "fonts": {
@@ -136,10 +130,10 @@
   "breaks": 100.0,
   "strict": 93.33,
   "structure": 70.37,
-  "paint": 87.31,
-  "shapes": 61.1,
+  "paint": 87.29,
+  "shapes": 64.49,
   "follow": 100.0,
   "gaps": 100.0,
-  "page_ratio": 1.25
+  "page_ratio": 1.125
  }
 }
