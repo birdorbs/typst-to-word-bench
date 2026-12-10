@@ -543,3 +543,21 @@ id = "half-point-column"
 source = "local"
 path = "cases/half-point-column"
 split = "probe"
+
+[[case]]
+id = "breaks-ragged"
+source = "local"
+path = "cases/breaks-ragged"
+split = "probe"
+
+[[case]]
+id = "breaks-justified"
+source = "local"
+path = "cases/breaks-justified"
+split = "probe"
+
+[[case]]
+id = "breaks-blocks"
+source = "local"
+path = "cases/breaks-blocks"
+split = "probe"
