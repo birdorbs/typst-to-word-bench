@@ -1,0 +1,139 @@
+{
+ "split": "tuning",
+ "spec": "@preview/sepia-memo:0.4.1",
+ "issues": [
+  2658
+ ],
+ "warnings": {
+  "docx::rasterized": 1,
+  "typst::compile": 2
+ },
+ "layout": {
+  "words_ref": 1099,
+  "words_out": 1099,
+  "words_matched": 1020,
+  "pages_ref": 3,
+  "pages_out": 3,
+  "content": 92.81,
+  "order": 98.82,
+  "recall": 92.81,
+  "precision": 92.81,
+  "strict": 84.99,
+  "placement": 99.6,
+  "spacing": 59.49,
+  "breaks": 97.19,
+  "drift_pt": {
+   "median": 8.4,
+   "p90": 26.7
+  },
+  "first_line_offset_pt": -0.1,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 3,
+   "list_items": 0,
+   "tables": 1,
+   "equations": 10,
+   "links": 2,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 132,
+   "headings": 3,
+   "tables": 4,
+   "equations": 10,
+   "links": 2,
+   "footnotes": 0,
+   "line_breaks": 1,
+   "pictures": 4,
+   "shapes": 12,
+   "text_boxes": 3,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "PAGE": 2
+   }
+  },
+  "structure": 100.0,
+  "kinds": {
+   "headings": 100.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 2520,
+  "painted_cells_out": 2520
+ },
+ "drawings": {
+  "shapes": 50.0,
+  "shapes_by_size": 50.01,
+  "shapes_by_count": 50.0,
+  "drawings_ref": 22,
+  "drawings_out": 1319,
+  "lost": [
+   "p1 vector #231f1a 199\u00d70 at (183, 137)",
+   "p3 vector #231f1a 7\u00d71 at (245, 85)"
+  ],
+  "changed": [
+   "4 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
+   "5 vectors p2 595\u00d7842 at (0, 0) rasterized as one picture",
+   "9 vectors p3 595\u00d7842 at (0, 0) rasterized as one picture"
+  ],
+  "extra": [
+   "p1 vector #f4ebdd 595\u00d7842 at (0, 0)",
+   "p2 vector #f4ebdd 595\u00d7842 at (0, 0)",
+   "p3 vector #f4ebdd 595\u00d7842 at (0, 0)",
+   "p3 vector #e9e0d3 409\u00d7104 at (78, 420)",
+   "p3 vector #f1f0ef 409\u00d7104 at (78, 421)",
+   "p3 vector #e9e8e6 408\u00d7104 at (79, 422)",
+   "p3 vector #e6dcce 312\u00d786 at (78, 438)",
+   "p3 vector #e6dbcc 294\u00d760 at (78, 464)",
+   "p1 picture 67\u00d767 at (0, 67)",
+   "p1 picture 67\u00d767 at (67, 67)",
+   "p1 picture 67\u00d767 at (134, 67)",
+   "p1 picture 67\u00d767 at (201, 67)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": null,
+  "drawings": 0,
+  "gaps": 100.0,
+  "gap_pairs": 314,
+  "ragged_before": 6,
+  "ragged_after": 6
+ },
+ "status": "ok",
+ "scores": {
+  "content": 92.81,
+  "placement": 99.6,
+  "spacing": 59.49,
+  "breaks": 97.19,
+  "strict": 84.99,
+  "structure": 100.0,
+  "paint": 100.0,
+  "shapes": 50.0,
+  "follow": null,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
