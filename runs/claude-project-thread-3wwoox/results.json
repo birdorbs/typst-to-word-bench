@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "5100a90483c23aeb06f8301d121114be06738df7",
-  "started": "2026-12-10T03:54:21+00:00",
-  "finished": "2026-12-10T03:57:14+00:00"
+  "quillmark_commit": "eb1e8e72bc8fb632a70491e94d93827e884a0b94",
+  "started": "2026-12-10T04:10:28+00:00",
+  "finished": "2026-12-10T04:12:18+00:00"
  },
  "cases": {
   "appreciated-letter": {
