@@ -27,6 +27,9 @@ SIZE_MIN_PT = 2.0
 MIN_SIZE_RATIO = 0.5
 RASTERIZED_CREDIT = 0.5
 NEAR_PT = 200.0
+FRAME_MIN_PT = 6.0
+THIN_PT = 2.0
+UNDERLINE_GAP_PT = 6.0
 MIN_WEIGHT = 2.0
 
 
@@ -39,6 +42,7 @@ class Drawing:
     y0: float
     x1: float
     y1: float
+    edge: bool = False
 
     @property
     def w(self) -> float:
@@ -72,21 +76,61 @@ def read(pdf: Path) -> list[Drawing]:
                     if obj.type == raw.FPDF_PAGEOBJ_IMAGE:
                         out.append(Drawing(p, "picture", None, left, h - top, right, h - bottom))
                         continue
-                    colour = None
-                    if raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke):
-                        if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
-                            colour = (r.value, g.value, b.value)
-                        elif stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
-                            colour = (r.value, g.value, b.value)
-                    if colour is None:
+                    if not raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke):
                         continue
-                    d = Drawing(p, "vector", colour, left, h - top, right, h - bottom)
-                    if d.weight >= MIN_WEIGHT:
-                        out.append(d)
+                    fill = stroke_colour = None
+                    if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
+                        fill = (r.value, g.value, b.value)
+                    if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
+                        stroke_colour = (r.value, g.value, b.value)
+                    box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom)
+                    if stroke_colour and _is_frame(obj, box):
+                        if fill:
+                            out.append(box)
+                        out.extend(_edges(box, stroke_colour, _stroke_width(obj, box)))
+                    elif box.colour and box.weight >= MIN_WEIGHT:
+                        out.append(box)
                 out.extend(_underscore_rules(page, p, h))
         finally:
             doc.close()
     return out
+
+
+def _is_frame(obj, box: Drawing) -> bool:
+    """A stroked rectangle: straight segments only, big enough in both
+    directions to read as a frame rather than a rule."""
+    if box.w < FRAME_MIN_PT or box.h < FRAME_MIN_PT:
+        return False
+    n = raw.FPDFPath_CountSegments(obj.raw)
+    if not 4 <= n <= 6:
+        return False
+    return all(
+        raw.FPDFPathSegment_GetType(raw.FPDFPath_GetPathSegment(obj.raw, i)) != raw.FPDF_SEGMENT_BEZIERTO
+        for i in range(n)
+    )
+
+
+def _stroke_width(obj, box: Drawing) -> float:
+    """The stroke width on the page: the width a writer gives is in the
+    path's own units, which the object's matrix scales (Word writes EMU)."""
+    w = ctypes.c_float()
+    if not raw.FPDFPageObj_GetStrokeWidth(obj.raw, w) or w.value <= 0:
+        return 1.0
+    a, b, c, d, _, _ = obj.get_matrix().get()
+    width = w.value * abs(a * d - b * c) ** 0.5
+    return min(max(width, 0.1), min(box.w, box.h) / 2)
+
+
+def _edges(box: Drawing, colour: tuple, sw: float) -> list[Drawing]:
+    """A frame drawn as one stroked rectangle and one drawn as four border
+    lines, as Word draws paragraph borders, both become their four edges."""
+    p, x0, y0, x1, y1 = box.page, box.x0, box.y0, box.x1, box.y1
+    return [
+        Drawing(p, "vector", colour, x0, y0, x1, y0 + sw, True),
+        Drawing(p, "vector", colour, x0, y1 - sw, x1, y1, True),
+        Drawing(p, "vector", colour, x0, y0, x0 + sw, y1, True),
+        Drawing(p, "vector", colour, x1 - sw, y0, x1, y1, True),
+    ]
 
 
 def _underscore_rules(page, p: int, h: float) -> list[Drawing]:
@@ -121,7 +165,8 @@ def _underscore_rules(page, p: int, h: float) -> list[Drawing]:
 
 def merge(ds: list[Drawing]) -> list[Drawing]:
     """Pieces of one rule a writer draws in segments, same colour on one
-    row or column and touching, are one drawing."""
+    row and touching, are one drawing. Thin rules also join across a word
+    space, since Typst underlines word by word where Word draws one line."""
     ds = sorted(ds, key=lambda d: (d.page, d.kind, d.colour or (), round(d.y0, 0), round(d.y1, 0), d.x0))
     out: list[Drawing] = []
     for d in ds:
@@ -133,11 +178,11 @@ def merge(ds: list[Drawing]) -> list[Drawing]:
             and (p.page, p.colour) == (d.page, d.colour)
             and abs(p.y0 - d.y0) <= 0.5
             and abs(p.y1 - d.y1) <= 0.5
-            and -0.5 <= d.x0 - p.x1 <= 1.0
+            and -0.5 <= d.x0 - p.x1 <= (UNDERLINE_GAP_PT if max(p.h, d.h) <= THIN_PT and not (p.edge or d.edge) else 1.0)
         ):
             p.x1 = max(p.x1, d.x1)
             continue
-        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1))
+        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge))
     return out
 
 
