@@ -20,7 +20,7 @@
   "precision": 99.3,
   "strict": 70.63,
   "placement": 98.75,
-  "spacing": 100.0,
+  "spacing": 99.07,
   "breaks": 99.64,
   "drift_pt": {
    "median": 0.0,
@@ -96,7 +96,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 12,
+  "drawings": 11,
   "gaps": 100.0,
   "gap_pairs": 87,
   "ragged_before": 0,
@@ -106,7 +106,7 @@
  "scores": {
   "content": 99.47,
   "placement": 98.75,
-  "spacing": 100.0,
+  "spacing": 99.07,
   "breaks": 99.64,
   "strict": 70.63,
   "structure": null,

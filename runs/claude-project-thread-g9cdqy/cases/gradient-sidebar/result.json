@@ -61,13 +61,15 @@
   "painted_cells_out": 245
  },
  "drawings": {
-  "shapes": 100.0,
-  "shapes_by_size": 100.0,
-  "shapes_by_count": 100.0,
+  "shapes": 98.08,
+  "shapes_by_size": 99.72,
+  "shapes_by_count": 96.43,
   "drawings_ref": 7,
   "drawings_out": 7,
   "lost": [],
-  "changed": [],
+  "changed": [
+   "p1 vector #b8892b 40\u00d740 at (24, 48) with square corners"
+  ],
   "extra": []
  },
  "fonts": {
@@ -98,7 +100,7 @@
   "strict": 75.95,
   "structure": 100.0,
   "paint": 99.52,
-  "shapes": 100.0,
+  "shapes": 98.08,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0
