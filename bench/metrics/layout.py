@@ -178,10 +178,12 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
     of the converted document too, the distance between them agrees within
     2 pt or 15%, with credit falling linearly to none at twice that, so one
     pair just over the line moves the score a little, not a whole pair.
-    The first gaps of each converted page are judged together, as one span
-    whose miss is forgiven up to `first_line_offset_pt` (at most 10 pt): a
-    word processor sets the first line low and takes the deficit from
-    whichever gaps follow, which that offset already reports. Fewer than
+    The gap below a page's first converted line is left out, since
+    `first_line_offset_pt` reports where that line sits. A word processor
+    that sets the first line low takes the deficit back from whichever gaps
+    follow, so the second and third gaps of a page also earn the credit of
+    the page's first three gaps taken as one span, with up to that offset
+    (at most 10 pt) of its miss forgiven, where that is higher. Fewer than
     three pairs score nothing."""
     index = dict(pairs)
     heads = _line_heads(ref)
@@ -205,15 +207,17 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
         gap_r = ref.words[heads[b]].base - ref.words[heads[a]].base
         gap_o = ob.base - oa.base
         if loa.index < TOP_GAPS:
-            t = top.setdefault(oa.page, [0.0, 0.0, 0])
-            t[0], t[1], t[2] = t[0] + gap_r, t[1] + gap_o, t[2] + 1
+            t = top.setdefault(oa.page, [0.0, 0.0, []])
+            t[0], t[1] = t[0] + gap_r, t[1] + gap_o
+            if loa.index > 0:
+                t[2].append(_gap_credit(gap_r, gap_o))
             continue
         total += 1
         ok += _gap_credit(gap_r, gap_o)
-    for gap_r, gap_o, n in top.values():
-        total += n
-        miss = max(0.0, abs(gap_o - gap_r) - slack)
-        ok += n * _gap_credit(gap_r, gap_r + miss)
+    for gap_r, gap_o, credits in top.values():
+        span = _gap_credit(gap_r, gap_r + max(0.0, abs(gap_o - gap_r) - slack))
+        total += len(credits)
+        ok += sum(max(c, span) for c in credits)
     return None if total < SPACING_MIN_PAIRS else pct(ok, total)
 
 
