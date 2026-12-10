@@ -15,10 +15,10 @@
   "order": 100.0,
   "recall": 100.0,
   "precision": 100.0,
-  "strict": 91.86,
+  "strict": 100.0,
   "placement": 100.0,
   "spacing": 100.0,
-  "breaks": 95.29,
+  "breaks": 100.0,
   "drift_pt": {
    "median": 0.0,
    "p90": 0.0
@@ -91,8 +91,8 @@
   "content": 100.0,
   "placement": 100.0,
   "spacing": 100.0,
-  "breaks": 95.29,
-  "strict": 91.86,
+  "breaks": 100.0,
+  "strict": 100.0,
   "structure": null,
   "paint": 100.0,
   "shapes": 100.0,
