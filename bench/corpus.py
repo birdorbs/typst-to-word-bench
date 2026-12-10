@@ -4,8 +4,8 @@ in the work directory."""
 
 from __future__ import annotations
 
-import json
 import os
+import re
 import shutil
 import subprocess
 import tomllib
@@ -135,7 +135,7 @@ def lock(work: Path) -> dict:
         )
         version = None
         if proc.returncode == 0:
-            version = _version_from(tmp, proc.stdout)
+            version = _version_from(tmp, proc.stdout, c.package)
         if version:
             pinned[c.id] = version
         else:
@@ -150,21 +150,14 @@ def lock(work: Path) -> dict:
     return {"pinned": pinned, "failed": failed}
 
 
-def _version_from(quill: Path, report: str) -> str | None:
-    try:
-        data = json.loads(report)
-    except json.JSONDecodeError:
-        data = {}
-    for key in ("version", "templateVersion", "packageVersion"):
-        if isinstance(data.get(key), str):
-            return data[key]
-    template = data.get("template") if isinstance(data, dict) else None
-    if isinstance(template, dict) and isinstance(template.get("version"), str):
-        return template["version"]
-    for p in (quill / "packages" / "preview").glob("*/*"):
-        if p.is_dir():
-            pass
-    typst_toml = quill / "typst.toml"
-    if typst_toml.exists():
-        return tomllib.loads(typst_toml.read_text()).get("package", {}).get("version")
-    return None
+def _version_from(quill: Path, report: str, name: str) -> str | None:
+    """The template version `adopt` laid out: named in its report, else the
+    package directory it vendored."""
+    m = re.search(rf"@preview/{re.escape(name)}:(\d+\.\d+\.\d+)", report)
+    if m:
+        return m.group(1)
+    versions = sorted(
+        (p.name for p in (quill / "packages" / "preview" / name).glob("*") if p.is_dir()),
+        key=lambda v: tuple(int(x) for x in v.split(".") if x.isdigit()),
+    )
+    return versions[-1] if versions else None
