@@ -4,30 +4,31 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 
 | Layer | Cases moved | Mean change |
 |---|---|---|
-| spacing | 36 | +21.40 |
-| strict | 9 | +0.34 |
+| spacing | 36 | +22.45 |
+| strict | 8 | +0.16 |
 | shapes | 1 | +0.06 |
 | follow | 1 | +0.88 |
 
 | Template | Layer | Base | This commit |
 |---|---|---|---|
+| tiled-background | spacing | 41.76 | 98.40 |
 | runin-heading | spacing | 44.44 | 100.00 |
 | translucent-rounded-box | spacing | 45.38 | 100.00 |
-| check-six | spacing | 45.90 | 99.07 |
+| check-six | spacing | 46.67 | 100.00 |
 | gradient-sidebar | spacing | 44.44 | 97.33 |
+| cover-svg | spacing | 52.49 | 100.00 |
 | page-own-callout | spacing | 51.84 | 99.32 |
 | half-point-column | spacing | 55.56 | 100.00 |
 | rounded-pills | spacing | 56.05 | 100.00 |
 | dashing-dept-news | spacing | 54.72 | 98.11 |
 | imprecv | spacing | 57.83 | 100.00 |
+| graceful-genetics | spacing | 57.58 | 98.48 |
 | basic-report | spacing | 59.76 | 100.00 |
 | page-tint | spacing | 60.00 | 100.00 |
-| tiled-background | spacing | 58.53 | 98.40 |
 | right-column-dates | spacing | 58.41 | 96.75 |
-| graceful-genetics | spacing | 60.61 | 98.48 |
 | modern-cv | spacing | 58.47 | 95.04 |
-| article-two-column | spacing | 56.82 | 93.18 |
 | appreciated-letter | spacing | 64.71 | 100.00 |
+| article-two-column | spacing | 63.16 | 97.37 |
 | sepia-memo | spacing | 61.15 | 95.31 |
 | paragraphs-in-cell | spacing | 66.67 | 100.00 |
 | rounded-pills | follow | 66.67 | 100.00 |
@@ -46,15 +47,13 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 | quick-minutes | spacing | 84.71 | 97.41 |
 | pro-letter | spacing | 84.61 | 96.73 |
 | classy-german-invoice | spacing | 88.24 | 100.00 |
-| cover-svg | spacing | 92.49 | 100.00 |
-| tiled-background | strict | 49.77 | 56.08 |
-| cover-svg | strict | 87.21 | 91.86 |
-| dashing-dept-news | strict | 71.71 | 74.86 |
+| dashing-dept-news | strict | 83.14 | 87.14 |
 | ledger-rail | shapes | 96.05 | 99.01 |
-| graceful-genetics | strict | 80.00 | 82.88 |
-| minimal-cv | strict | 42.86 | 40.71 |
+| graceful-genetics | strict | 89.70 | 92.42 |
 | quick-minutes | strict | 86.56 | 88.44 |
+| minimal-cv | strict | 45.71 | 43.93 |
 | ledger-rail | spacing | 80.34 | 82.06 |
 | gradient-sidebar | strict | 74.68 | 75.95 |
 | inline-box-gaps | strict | 83.33 | 84.38 |
+| article-two-column | strict | 70.09 | 69.47 |
 | chapter-heading | strict | 96.32 | 96.84 |
