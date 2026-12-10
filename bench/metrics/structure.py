@@ -24,6 +24,7 @@ NS = {
     "wps": "http://schemas.microsoft.com/office/word/2010/wordprocessingShape",
     "mc": "http://schemas.openxmlformats.org/markup-compatibility/2006",
     "v": "urn:schemas-microsoft-com:vml",
+    "wp": "http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing",
 }
 KINDS = ("headings", "list_items", "tables", "equations", "links", "footnotes")
 FIELD = re.compile(r"^\s*([A-Z]+)")
@@ -40,14 +41,14 @@ def pdf_tags(pdf: Path) -> Counter | None:
         if "/RoleMap" in root:
             role_map = {str(k)[1:]: str(v)[1:] for k, v in root.RoleMap.items()}
         counts: Counter = Counter()
-        stack = [root.get("/K")]
+        stack = [(root.get("/K"), None)]
         seen = set()
         while stack:
-            node = stack.pop()
+            node, parent = stack.pop()
             if node is None:
                 continue
             if isinstance(node, pikepdf.Array):
-                stack.extend(node)
+                stack.extend((n, parent) for n in node)
                 continue
             if not isinstance(node, pikepdf.Dictionary):
                 continue
@@ -56,27 +57,33 @@ def pdf_tags(pdf: Path) -> Counter | None:
                 if key in seen:
                     continue
                 seen.add(key)
+            name = parent
             s = node.get("/S")
             if s is not None:
-                name = str(s)[1:]
-                counts[role_map.get(name, name)] += 1
+                name = role_map.get(str(s)[1:], str(s)[1:])
+                counts[name] += 1
+                if name == "Link" and parent == "Lbl":
+                    counts["LblLink"] += 1
             k = node.get("/K")
             if k is not None:
-                stack.append(k)
+                stack.append((k, name))
         return counts
 
 
 def reference(pdf: Path) -> dict | None:
+    """What the reference's tags hold. Typst tags its bibliography as a list
+    whose labels link back; Word has no such list, so bibliography entries
+    and label links are not counted."""
     tags = pdf_tags(pdf)
     if tags is None:
         return None
     headings = sum(v for k, v in tags.items() if re.fullmatch(r"H\d*", k))
     return {
         "headings": headings,
-        "list_items": tags["LI"],
+        "list_items": tags["LI"] - tags["BibEntry"],
         "tables": tags["Table"],
         "equations": tags["Formula"],
-        "links": tags["Link"],
+        "links": tags["Link"] - tags["LblLink"],
         "footnotes": tags["FENote"] + tags["Note"],
         "figures": tags["Figure"],
     }
@@ -170,6 +177,10 @@ def converted(docx: Path) -> dict:
         shapes += sum(1 for e in root.iter(f"{{{NS['wps']}}}wsp") if not _in_fallback(e))
         textboxes += sum(1 for e in root.iter(f"{{{W}}}txbxContent") if not _in_fallback(e))
     out["pictures"], out["shapes"], out["text_boxes"] = pictures, shapes, textboxes
+    out["anchors_in_text_boxes"] = sum(
+        1 for root in trees.values() for box in root.iter(f"{{{W}}}txbxContent") if not _in_fallback(box)
+        for _ in box.iter(f"{{{NS['wp']}}}anchor")
+    )
     out["fields"] = dict(fields)
     return dict(out)
 

@@ -174,8 +174,11 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
     """Vertical rhythm, free of drift: for two lines next to each other on a
     reference page whose first words are next-to-each-other lines on one page
     of the converted document too, the distance between them agrees within
-    2 pt or 15%. Fewer than three such pairs score nothing, since one pair
-    is all or none."""
+    2 pt or 15%, with credit falling linearly to none at twice that, so one
+    pair just over the line moves the score a little, not a whole pair.
+    The gap below a page's first converted line is left out, since
+    `first_line_offset_pt` already reports where that line sits. Fewer than
+    three such pairs score nothing."""
     index = dict(pairs)
     heads = _line_heads(ref)
     order = sorted(heads)
@@ -191,13 +194,13 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
         if oa.page != ob.page:
             continue
         loa, lob = out.lines[oa.line], out.lines[ob.line]
-        if lob.index != loa.index + 1:
+        if lob.index != loa.index + 1 or loa.index == 0:
             continue
         total += 1
         gap_r = ref.words[heads[b]].base - ref.words[heads[a]].base
         gap_o = ob.base - oa.base
-        if abs(gap_r - gap_o) <= max(SPACING_TOLERANCE_PT, SPACING_TOLERANCE_SHARE * abs(gap_r)):
-            ok += 1
+        tol = max(SPACING_TOLERANCE_PT, SPACING_TOLERANCE_SHARE * abs(gap_r))
+        ok += min(1.0, max(0.0, 2.0 - abs(gap_r - gap_o) / tol))
     return None if total < SPACING_MIN_PAIRS else pct(ok, total)
 
 

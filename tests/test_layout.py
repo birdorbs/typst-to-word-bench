@@ -14,7 +14,8 @@ def doc(lines, dy=0.0, page_h=792.0):
     return d
 
 
-TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]]
+TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"],
+        ["nu", "xi", "omicron"]]
 
 
 def test_identical_scores_full():
@@ -36,7 +37,8 @@ def test_drift_costs_strict_not_placement_or_spacing():
 
 
 def test_moved_block_is_found_out_of_order():
-    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]])
+    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"],
+               ["nu", "xi", "omicron"]])
     s = score(doc(TEXT), out)
     assert s["content"] == 100.0 and s["order"] < 100
 
@@ -174,6 +176,21 @@ def test_margin_line_numbers_leave_the_words(tmp_path):
     assert "12" in [w.token for w in d.words] and d.lines[0].x0 == 72
 
 
+def test_right_aligned_line_numbers_above_a_page_number_leave_the_words():
+    from bench.extract import Doc, Line, Page, Word, _drop_line_numbers
+
+    d = Doc(pages=[Page(612.0, 792.0)])
+    for li in range(12):
+        y, n = 72 + 14 * li, str(li + 1)
+        d.lines.append(Line(0, li, 40, y, 300, y + 10))
+        d.words.append(Word(n, n, 0, li, 97 - 3.5 * len(n), y, 97, y + 10))
+        d.words.append(Word("text", "text", 0, li, 108, y, 300, y + 10))
+    d.lines.append(Line(0, 12, 93, 733, 97, 743))
+    d.words.append(Word("1", "1", 0, 12, 93.5, 733, 97, 743))
+    _drop_line_numbers(d)
+    assert [w.token for w in d.words if w.token != "text"] == ["1"]
+
+
 def test_follow_groups_touching_paths():
     from bench.metrics.editability import _group
 
@@ -193,3 +210,158 @@ def test_follow_leaves_out_page_furniture():
     db = [(0, "path", (72, 85, 540, 86)), (1, "path", (72, 85, 540, 86)),
           (0, "path", (10, 10, 40, 40)), (0, "path", (0, 0, 221, 792)), (0, "path", (100, 300, 300, 301))]
     assert _furniture(db, d) == {0, 1, 2, 3}
+
+
+def test_follow_furniture_edges_logos_and_footnote_separator():
+    from bench.extract import Doc, Page, Word
+    from bench.metrics.editability import _furniture
+
+    d = Doc(pages=[Page(595.0, 842.0)])
+    d.words += [Word("title", "title", 0, 0, 160, 280, 430, 300, size=24),
+                Word("body", "body", 0, 1, 72, 320, 520, 590, size=11),
+                Word("rows", "rows", 0, 2, 72, 610, 520, 700, size=11),
+                Word("logo", "logo", 0, 2, 380, 80, 500, 100, size=9),
+                Word("note", "note", 0, 3, 72, 730, 300, 740, size=8)]
+    db = [(0, "path", (-88, -125, 212, 221)), (0, "path", (45, 0, 148, 71)),
+          (0, "image", (354, 71, 524, 166)), (0, "path", (72, 720, 216, 720.5)),
+          (0, "path", (72, 500, 300, 560)), (0, "path", (72, 600, 520, 600.5))]
+    assert _furniture(db, d, footnotes=True) == {0, 1, 2, 3}
+    assert _furniture(db, d) == {0, 1, 2}
+
+
+def test_word_slabs_and_border_pieces_stack_into_one_box():
+    from bench.metrics.drawings import Drawing, merge
+
+    grey, black = (230, 230, 230), (0, 0, 0)
+    out = merge([Drawing(5, "vector", grey, 113, 172, 509, 188), Drawing(5, "vector", grey, 113, 188, 488, 204),
+                 Drawing(5, "vector", grey, 113, 204, 509, 220), Drawing(5, "vector", black, 113, 172, 114, 200),
+                 Drawing(5, "vector", black, 113, 200, 114, 230), Drawing(5, "vector", black, 300, 50, 320, 70),
+                 Drawing(5, "vector", black, 300, 70, 325, 90)])
+    boxes = sorted((round(d.x0), round(d.y0), round(d.x1), round(d.y1)) for d in out)
+    assert boxes == [(113, 172, 114, 230), (113, 172, 509, 220), (300, 50, 320, 70), (300, 70, 325, 90)]
+
+
+def test_translucent_fill_reads_as_it_shows_on_paper():
+    from bench.metrics.drawings import _on_paper
+
+    assert _on_paper(0xFF, 0x41, 0x36, 0x33) == (0xFF, 0xD9, 0xD7)
+    assert _on_paper(10, 20, 30, 255) == (10, 20, 30)
+
+
+def test_libreoffice_rounded_box_is_a_frame_and_bounded_by_its_points(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import read
+
+    pdf = pikepdf.new()
+    pdf.add_blank_page(page_size=(595, 842))
+    ops = ["1 0 0 RG 1 w 199.4 740 m 199.4 740 l 199.4 742 200.1 742.9 202.2 745 c 205.1 745.7 l",
+           "390.1 745.7 l 390.1 745.7 l 393 745 395.6 742 395.9 740 c 396 732.2 l 396 732.2 l",
+           "395.2 729.3 392.2 726.7 390.2 726.5 c 205.1 726.4 l 205.1 726.4 l",
+           "202.2 727.2 199.6 730.2 199.4 732.2 c 199.4 740 l S"]
+    pdf.pages[0].Contents = pdf.make_stream(" ".join(ops).encode())
+    pdf.save(tmp_path / "box.pdf")
+    edges = read(tmp_path / "box.pdf")
+    assert len(edges) == 4 and all(e.edge for e in edges)
+    assert min(e.y0 for e in edges) > 95 and max(e.y1 for e in edges) < 117
+
+
+def test_outlined_letters_drawn_as_one_word_path_are_found():
+    from bench.metrics.drawings import Drawing, _pieces_of
+
+    green, purple = (0, 128, 2), (128, 0, 128)
+    ref = [Drawing(8, "vector", green, 84, 169, 132, 211), Drawing(8, "vector", green, 115, 140, 157, 183),
+           Drawing(8, "vector", purple, 120, 150, 157, 179), Drawing(8, "vector", green, 400, 400, 440, 440)]
+    out = [Drawing(8, "vector", green, 83, 87, 219, 210), Drawing(8, "vector", purple, 99, 126, 268, 272)]
+    assert _pieces_of(ref, out, [0, 1, 2, 3], set()) == [(0, [0, 1])]
+
+
+def test_forced_break_lines_left_alone_are_not_newly_ragged():
+    from bench.extract import Doc, Line, Page, Word
+    from bench.metrics.editability import gaps
+
+    def roster(first: float, third: float) -> Doc:
+        d = Doc(pages=[Page(612.0, 792.0)])
+        widths = [first, 200.0, third, 120.0, 90.0]
+        for li, w in enumerate(widths):
+            y = 72 + 14 * li
+            d.lines.append(Line(0, li, 72, y, 72 + w, y + 10, 0))
+            names = [f"name{li}", f"role{li}"]
+            d.words.append(Word(names[0], names[0], 0, li, 72, y, 72 + w / 3, y + 10, size=10))
+            d.words.append(Word(names[1], names[1], 0, li, 72 + w / 2, y, 72 + w, y + 10, size=10))
+        return d
+
+    assert gaps(roster(200, 200), roster(400, 200))["gaps"] == 100.0
+    assert gaps(roster(200, 200), roster(200, 100))["gaps"] == 100.0
+    jumped = roster(200, 100)
+    role = next(w for w in jumped.words if w.token == "role2")
+    role.line, role.x0, role.x1, role.y0, role.y1 = 3, 72, 120, 114, 124
+    jumped.lines[2].x1 = 72 + 100 / 3
+    jumped.words.sort(key=lambda w: (w.line, w.x0))
+    assert gaps(roster(200, 200), jumped)["gaps"] == 75.0
+
+
+def test_gradient_bands_and_shadings_are_one_drawing():
+    from bench.metrics.drawings import Drawing, merge
+
+    bands = [Drawing(0, "vector", (0x15 + k, 0x23 + 2 * k, 0x3b + 3 * k), 0, 28 * k, 177, 842) for k in range(20)]
+    assert [(round(d.y0), round(d.y1)) for d in merge(bands)] == [(0, 842)]
+    shadings = [Drawing(0, "vector", (20 + 10 * k, 35, 60), 0, 281 * k, 177, 281 * (k + 1), graded=True)
+                for k in range(3)]
+    assert len(merge(shadings)) == 1
+    zebra = [Drawing(0, "vector", (245, 245, 245) if k % 2 else (235, 235, 235), 72, 100 + 14 * k, 540, 114 + 14 * k)
+             for k in range(6)]
+    assert len(merge(zebra)) == 6
+
+
+def test_a_picture_stands_for_the_vectors_it_shows_only(tmp_path):
+    import zlib
+
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, image: bool = False):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pg = pdf.pages[0]
+        if image:
+            navy = bytes([0x15, 0x23, 0x3B]) * (16 * 16)
+            pg.Resources = pikepdf.Dictionary(XObject=pikepdf.Dictionary(Im0=pikepdf.Stream(pdf, zlib.compress(navy), {
+                "/Type": pikepdf.Name.XObject, "/Subtype": pikepdf.Name.Image, "/Width": 16, "/Height": 16,
+                "/ColorSpace": pikepdf.Name.DeviceRGB, "/BitsPerComponent": 8, "/Filter": pikepdf.Name.FlateDecode})))
+        pg.Contents = pdf.make_stream(ops.encode())
+        return pdf
+
+    sidebar = "0.082 0.137 0.231 rg 0 0 177 842 re f "
+    gold = ("0.722 0.537 0.169 rg 20 700 38 38 re f 20 600 135 2 re f 20 560 135 2 re f "
+            "0.957 0.918 0.824 rg 20 400 135 1 re f 0.89 0.78 0.52 rg 30 300 5 5 re f")
+    page(sidebar + gold).save(tmp_path / "ref.pdf")
+    page("q 177 0 0 842 0 0 cm /Im0 Do Q", image=True).save(tmp_path / "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert len(r["lost"]) == 5 and r["changed"] == ["p1 vector #15233b 177×842 at (0, 0) rasterized"]
+
+
+def test_rules_pair_with_their_own_length_before_a_resize(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, name: str):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pdf.pages[0].Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    page("0 g 221 742 171 1 re f 221 658 122 1 re f", "ref.pdf")
+    page("0 g 221 742 122 1 re f 221 600 171 1 re f", "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["changed"] == [] and r["lost"] == []
+
+
+def test_font_face_names():
+    from bench.metrics.fonts import _face
+
+    assert _face("AQIPOK+LibertinusSerif-BoldItalic") == ("libertinusserif", True, True)
+    assert _face("TimesNewRomanPSMT") == ("timesnewroman", False, False)
+    assert _face("NewCMMath-Book") == ("newcmmath", False, False)
