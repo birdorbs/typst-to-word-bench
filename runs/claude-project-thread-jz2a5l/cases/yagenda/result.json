@@ -18,7 +18,7 @@
   "recall": 98.38,
   "precision": 100.0,
   "strict": 98.38,
-  "placement": 85.98,
+  "placement": 94.97,
   "spacing": 63.0,
   "breaks": 100.0,
   "drift_pt": {
@@ -81,13 +81,13 @@
   ],
   "changed": [],
   "extra": [
-   "p2 vector #000000 2\u00d7469 at (74, 56)",
-   "p2 vector #000000 2\u00d7469 at (218, 56)",
-   "p2 vector #000000 2\u00d7469 at (459, 56)",
+   "p2 vector #000000 2\u00d7469 at (72, 56)",
+   "p2 vector #000000 2\u00d7469 at (212, 56)",
+   "p2 vector #000000 2\u00d7469 at (447, 56)",
    "p1 vector #000000 716\u00d71 at (70, 510)",
-   "p1 vector #000000 2\u00d7401 at (74, 111)",
-   "p1 vector #000000 2\u00d7401 at (218, 111)",
-   "p1 vector #000000 2\u00d7401 at (459, 111)"
+   "p1 vector #000000 2\u00d7401 at (72, 111)",
+   "p1 vector #000000 2\u00d7401 at (212, 111)",
+   "p1 vector #000000 2\u00d7401 at (447, 111)"
   ]
  },
  "editability": {
@@ -101,7 +101,7 @@
  "status": "ok",
  "scores": {
   "content": 99.18,
-  "placement": 85.98,
+  "placement": 94.97,
   "spacing": 63.0,
   "breaks": 100.0,
   "strict": 98.38,

@@ -1,39 +1,39 @@
-quick-minutes                    ok     content=97.35 placement=98.07 spacing=77.78 breaks=100.0 strict=82.55 structure=51.52 shapes=99.5 paint=99.35 follow=100.0 gaps=100.0
-fine-lncs                        ok     content=93.53 placement=99.22 spacing=97.3 breaks=95.05 strict=12.99 structure=75.76 shapes=2.34 paint=100.0 follow=100.0 gaps=100.0
+quick-minutes                    ok     content=97.35 placement=98.07 spacing=77.78 breaks=100.0 strict=82.55 structure=51.52 shapes=99.52 paint=99.35 follow=100.0 gaps=100.0
+fine-lncs                        ok     content=96.93 placement=98.51 spacing=97.37 breaks=95.19 strict=11.45 structure=75.76 shapes=2.34 paint=100.0 follow=100.0 gaps=100.0
 check-six                        ok     content=100.0 placement=98.76 spacing=44.26 breaks=99.64 strict=70.98 structure=- shapes=80.15 paint=100.0 follow=100.0 gaps=100.0
 pro-letter                       ok     content=100.0 placement=100.0 spacing=73.33 breaks=96.79 strict=85.86 structure=100.0 shapes=62.11 paint=100.0 follow=100.0 gaps=100.0
-sepia-memo                       ok     content=92.3 placement=99.28 spacing=59.14 breaks=96.77 strict=40.22 structure=87.5 shapes=50.0 paint=100.0 follow=- gaps=100.0
-fireside                         ok     content=93.8 placement=100.0 spacing=66.67 breaks=93.24 strict=22.08 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
-ledger-rail                      ok     content=86.34 placement=97.89 spacing=77.36 breaks=100.0 strict=86.08 structure=100.0 shapes=87.43 paint=91.19 follow=- gaps=100.0
-yagenda                          ok     content=99.18 placement=85.98 spacing=63.0 breaks=100.0 strict=98.38 structure=100.0 shapes=89.25 paint=100.0 follow=100.0 gaps=100.0
+sepia-memo                       ok     content=92.31 placement=99.28 spacing=60.0 breaks=96.78 strict=40.31 structure=87.5 shapes=50.0 paint=100.0 follow=- gaps=100.0
+fireside                         ok     content=92.41 placement=100.0 spacing=64.0 breaks=94.91 strict=22.4 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
+ledger-rail                      ok     content=91.37 placement=100.0 spacing=84.48 breaks=100.0 strict=91.24 structure=100.0 shapes=87.42 paint=91.19 follow=- gaps=100.0
+yagenda                          ok     content=99.18 placement=94.97 spacing=63.0 breaks=100.0 strict=98.38 structure=100.0 shapes=89.25 paint=100.0 follow=100.0 gaps=100.0
 classy-german-invoice            ok     content=99.01 placement=100.0 spacing=88.89 breaks=100.0 strict=99.01 structure=100.0 shapes=93.85 paint=99.88 follow=85.71 gaps=100.0
-dashing-dept-news                ok     content=98.43 placement=98.14 spacing=55.77 breaks=93.75 strict=48.29 structure=100.0 shapes=86.82 paint=92.62 follow=100.0 gaps=100.0
-tonguetoquill-usaf-memo          ok     content=98.6 placement=99.38 spacing=98.44 breaks=98.7 strict=77.62 structure=100.0 shapes=97.63 paint=100.0 follow=88.89 gaps=100.0
+dashing-dept-news                ok     content=98.85 placement=98.45 spacing=54.72 breaks=93.77 strict=48.29 structure=100.0 shapes=86.82 paint=92.62 follow=100.0 gaps=100.0
+tonguetoquill-usaf-memo          ok     content=98.67 placement=99.93 spacing=97.78 breaks=98.84 strict=77.69 structure=100.0 shapes=97.63 paint=100.0 follow=88.89 gaps=100.0
 charged-ieee                     ok     content=98.7 placement=99.66 spacing=95.97 breaks=93.35 strict=26.12 structure=76.0 shapes=94.0 paint=100.0 follow=100.0 gaps=0.0
 modern-cv                        ok     content=96.53 placement=99.74 spacing=44.74 breaks=98.94 strict=12.47 structure=95.83 shapes=100.0 paint=99.58 follow=100.0 gaps=100.0
 bubble                           ok     content=100.0 placement=99.53 spacing=65.71 breaks=97.7 strict=92.2 structure=83.33 shapes=28.15 paint=99.8 follow=33.33 gaps=100.0
 clean-math-thesis                ok     content=96.94 placement=99.63 spacing=64.97 breaks=99.5 strict=83.48 structure=74.83 shapes=79.4 paint=100.0 follow=100.0 gaps=100.0
 basic-resume                     ok     content=100.0 placement=100.0 spacing=98.08 breaks=99.56 strict=99.56 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
-brilliant-cv                     ok     content=99.34 placement=95.69 spacing=65.26 breaks=99.65 strict=95.57 structure=90.11 shapes=85.65 paint=99.7 follow=100.0 gaps=0.0
+brilliant-cv                     ok     content=99.34 placement=97.68 spacing=65.26 breaks=99.65 strict=95.57 structure=90.11 shapes=85.65 paint=99.76 follow=100.0 gaps=0.0
 imprecv                          ok     content=100.0 placement=100.0 spacing=49.41 breaks=99.53 strict=99.77 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
-bloated-neurips                  ok     content=94.39 placement=99.86 spacing=99.27 breaks=97.34 strict=50.28 structure=96.54 shapes=94.68 paint=100.0 follow=85.71 gaps=100.0
-clean-dhbw                       ok     content=98.83 placement=99.82 spacing=67.46 breaks=95.4 strict=6.76 structure=91.52 shapes=84.22 paint=99.81 follow=100.0 gaps=100.0
-unequivocal-ams                  ok     content=95.35 placement=97.99 spacing=91.84 breaks=96.39 strict=61.78 structure=76.67 shapes=97.96 paint=100.0 follow=100.0 gaps=75.0
-ttuile                           ok     content=99.44 placement=98.99 spacing=65.33 breaks=99.57 strict=97.47 structure=84.0 shapes=97.57 paint=98.85 follow=100.0 gaps=100.0
-rubber-article                   ok     content=99.16 placement=96.41 spacing=100.0 breaks=92.13 strict=65.58 structure=94.44 shapes=100.0 paint=100.0 follow=75.0 gaps=100.0
+bloated-neurips                  ok     content=94.39 placement=99.9 spacing=99.27 breaks=97.34 strict=50.28 structure=96.54 shapes=94.93 paint=100.0 follow=85.71 gaps=100.0
+clean-dhbw                       ok     content=98.16 placement=99.82 spacing=66.93 breaks=95.45 strict=5.43 structure=91.52 shapes=84.22 paint=99.81 follow=100.0 gaps=100.0
+unequivocal-ams                  ok     content=94.9 placement=98.32 spacing=90.91 breaks=96.36 strict=61.78 structure=76.67 shapes=97.96 paint=100.0 follow=100.0 gaps=75.0
+ttuile                           ok     content=99.44 placement=98.99 spacing=65.33 breaks=99.57 strict=97.47 structure=84.0 shapes=97.59 paint=98.85 follow=100.0 gaps=100.0
+rubber-article                   ok     content=99.16 placement=97.11 spacing=100.0 breaks=92.13 strict=65.58 structure=94.44 shapes=100.0 paint=100.0 follow=75.0 gaps=100.0
 definitely-not-isec-thesis       ok     content=99.67 placement=100.0 spacing=100.0 breaks=99.33 strict=15.18 structure=78.12 shapes=68.97 paint=100.0 follow=100.0 gaps=100.0
 graceful-genetics                ok     content=99.01 placement=97.82 spacing=59.7 breaks=91.68 strict=80.3 structure=100.0 shapes=73.85 paint=99.17 follow=100.0 gaps=100.0
 appreciated-letter               ok     content=100.0 placement=100.0 spacing=55.56 breaks=100.0 strict=100.0 structure=- shapes=- paint=100.0 follow=- gaps=100.0
-elsearticle                      ok     content=97.51 placement=97.9 spacing=92.13 breaks=88.7 strict=35.27 structure=64.28 shapes=45.82 paint=99.88 follow=90.91 gaps=100.0
+elsearticle                      ok     content=97.51 placement=99.31 spacing=92.31 breaks=89.32 strict=35.27 structure=64.28 shapes=45.82 paint=99.88 follow=90.91 gaps=100.0
 basic-report                     ok     content=99.67 placement=99.75 spacing=54.76 breaks=87.5 strict=34.03 structure=100.0 shapes=100.0 paint=100.0 follow=- gaps=100.0
-minimal-cv                       ok     content=84.7 placement=94.17 spacing=78.79 breaks=94.63 strict=62.14 structure=100.0 shapes=97.91 paint=100.0 follow=90.48 gaps=100.0
+minimal-cv                       ok     content=92.53 placement=95.92 spacing=78.38 breaks=93.83 strict=43.93 structure=100.0 shapes=97.76 paint=100.0 follow=100.0 gaps=100.0
 qm-numbered-letter               ok     content=100.0 placement=100.0 spacing=100.0 breaks=96.08 strict=98.18 structure=- shapes=- paint=100.0 follow=- gaps=100.0
 qm-roster-form                   ok     content=100.0 placement=100.0 spacing=88.89 breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=25.0
-qm-sample-memo                   ok     content=99.04 placement=97.98 spacing=95.83 breaks=98.45 strict=77.4 structure=100.0 shapes=99.91 paint=100.0 follow=100.0 gaps=100.0
+qm-sample-memo                   ok     content=100.0 placement=100.0 spacing=93.33 breaks=99.5 strict=78.85 structure=100.0 shapes=99.91 paint=100.0 follow=100.0 gaps=100.0
 qm-status-report                 ok     content=100.0 placement=97.87 spacing=100.0 breaks=100.0 strict=95.74 structure=100.0 shapes=50.0 paint=100.0 follow=100.0 gaps=100.0
 qm-taro                          ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=- paint=100.0 follow=- gaps=100.0
 page-tint                        ok     content=100.0 placement=100.0 spacing=66.67 breaks=100.0 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=- gaps=100.0
-card-in-grid                     ok     content=94.87 placement=97.22 spacing=60.0 breaks=96.55 strict=94.87 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
+card-in-grid                     ok     content=94.87 placement=100.0 spacing=60.0 breaks=96.55 strict=94.87 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 margin-grid-heading              ok     content=100.0 placement=100.0 spacing=87.5 breaks=100.0 strict=100.0 structure=100.0 shapes=- paint=100.0 follow=- gaps=100.0
 runin-heading                    ok     content=100.0 placement=100.0 spacing=50.0 breaks=94.74 strict=69.57 structure=100.0 shapes=- paint=100.0 follow=- gaps=100.0
 rule-under-heading               ok     content=100.0 placement=100.0 spacing=63.64 breaks=100.0 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
@@ -46,8 +46,8 @@ margin-row-numbers               ok     content=96.51 placement=100.0 spacing=80
 equations                        ok     content=60.76 placement=68.42 spacing=50.0 breaks=100.0 strict=47.22 structure=100.0 shapes=83.15 paint=100.0 follow=100.0 gaps=100.0
 chapter-heading                  ok     content=100.0 placement=100.0 spacing=65.22 breaks=100.0 strict=96.32 structure=87.5 shapes=- paint=100.0 follow=- gaps=100.0
 paragraphs-in-cell               ok     content=100.0 placement=100.0 spacing=28.57 breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
-auto-columns                     ok     content=100.0 placement=85.19 spacing=100.0 breaks=100.0 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
-article-two-column               ok     content=98.91 placement=94.79 spacing=57.78 breaks=90.32 strict=55.14 structure=87.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
+auto-columns                     ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
+article-two-column               ok     content=98.91 placement=96.18 spacing=57.78 breaks=90.32 strict=55.14 structure=87.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 page-anchored-shapes             ok     content=100.0 placement=100.0 spacing=75.0 breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 inline-gap-tabs                  ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=56.27 paint=100.0 follow=100.0 gaps=75.0
 repeat-leaders                   ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
@@ -55,71 +55,62 @@ repeat-leaders                   ok     content=100.0 placement=100.0 spacing=- 
 report: runs/ci/report.html
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **median** | 99.67 (+0.33) | 99.75 (-0.25) | 74.16 (+4.45) | 99.56 (+0.12) | 94.87 (+14.57) | 100 | 94.68 (+11.53) | 100 | 100 | 100 | |
-| article-two-column | 98.91 | 94.79 (-1.42) | 57.78 (+2.46) | 90.32 (-0.71) | 55.14 | 87 | 100 | 100 | 100 | 100 | 1 |
-| auto-columns | 100 | 85.19 (-14.81) | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 1 |
+| **median** | 99.67 (+0.33) | 100 | 74.16 (+4.45) | 99.56 (+0.12) | 94.87 (+14.57) | 100 | 94.93 (+11.78) | 100 | 100 | 100 | |
+| article-two-column | 98.91 | 96.18 (-0.03) | 57.78 (+2.46) | 90.32 (-0.71) | 55.14 | 87 | 100 | 100 | 100 | 100 | 1 |
 | basic-report | 99.67 | 99.75 | 54.76 (+2.32) | 87.5 | 34.03 (+1.65) | 100 | 100 | 100 | – | 100 | 1 |
-| bloated-neurips | 94.39 (-2.13) | 99.86 (-0.08) | 99.27 (-0.73) | 97.34 (-0.07) | 50.28 (+42.9) | 96.54 | 94.68 (-4.49) | 100 | 85.71 (-14.29) | 100 | 1 |
-| brilliant-cv | 99.34 | 95.69 (-1.98) | 65.26 (-2.45) | 99.65 (+0.52) | 95.57 (+53.77) | 90.11 (-6.66) | 85.65 (+4.06) | 99.7 (+0.18) | 100 (+14.29) | 0 | 1 |
+| bloated-neurips | 94.39 (-2.13) | 99.9 (-0.04) | 99.27 (-0.73) | 97.34 (-0.07) | 50.28 (+42.9) | 96.54 | 94.93 (-4.24) | 100 | 85.71 (-14.29) | 100 | 1 |
+| brilliant-cv | 99.34 | 97.68 (+0.01) | 65.26 (-2.45) | 99.65 (+0.52) | 95.57 (+53.77) | 90.11 (-6.66) | 85.65 (+4.06) | 99.76 (+0.24) | 100 (+14.29) | 0 | 1 |
 | bubble | 100 | 99.53 | 65.71 | 97.7 | 92.2 | 83.33 | 28.15 | 99.8 | 33.33 (-9.53) | 100 | 1 |
-| card-in-grid | 94.87 | 97.22 (-2.78) | 60 (+10) | 96.55 | 94.87 | 100 | 100 | 100 | 100 | 100 | 1 |
+| card-in-grid | 94.87 | 100 | 60 (+10) | 96.55 | 94.87 | 100 | 100 | 100 | 100 | 100 | 1 |
 | chapter-heading | 100 | 100 | 65.22 | 100 | 96.32 | 87.5 (+75) | – | 100 | – | 100 | 1 |
 | check-six | 100 (+19.37) | 98.76 (+2.28) | 44.26 (-4.39) | 99.64 (+0.24) | 70.98 (+68.18) | – | 80.15 (+18.15) | 100 (+0.12) | 100 | 100 | 1 |
-| clean-dhbw | 98.83 (+0.59) | 99.82 (+0.09) | 67.46 (-0.51) | 95.4 (+0.13) | 6.76 (+1.33) | 91.52 (+15.52) | 84.22 (+1.22) | 99.81 | 100 (+4.17) | 100 | 1 |
+| clean-dhbw | 98.16 (-0.08) | 99.82 (+0.09) | 66.93 (-1.04) | 95.45 (+0.18) | 5.43 | 91.52 (+15.52) | 84.22 (+1.22) | 99.81 | 100 (+4.17) | 100 | 1 |
 | clean-math-thesis | 96.94 (-0.12) | 99.63 (+0.18) | 64.97 (+3.28) | 99.5 (+0.06) | 83.48 (+19.69) | 74.83 (+10.4) | 79.4 (+25.89) | 100 | 100 | 100 | 1 |
-| dashing-dept-news | 98.43 (-0.42) | 98.14 | 55.77 (-0.83) | 93.75 (-0.02) | 48.29 | 100 | 86.82 | 92.62 (+0.48) | 100 (+33.33) | 100 | 1 |
+| dashing-dept-news | 98.85 | 98.45 (+0.31) | 54.72 (-1.88) | 93.77 | 48.29 | 100 | 86.82 | 92.62 (+0.48) | 100 (+33.33) | 100 | 1 |
 | definitely-not-isec-thesis | 99.67 (+11.61) | 100 | 100 (+7.14) | 99.33 (+0.04) | 15.18 | 78.12 (+68.74) | 68.97 | 100 | 100 | 100 | 1.056 |
-| elsearticle | 97.51 (+0.15) | 97.9 (-1.4) | 92.13 (+1.12) | 88.7 (-0.57) | 35.27 (+8.63) | 64.28 | 45.82 (+26.19) | 99.88 | 90.91 (-5.64) | 100 | 1 |
+| elsearticle | 97.51 (+0.15) | 99.31 (+0.01) | 92.31 (+1.3) | 89.32 (+0.05) | 35.27 (+8.63) | 64.28 | 45.82 (+26.19) | 99.88 | 90.91 (-5.64) | 100 | 1 |
 | equations | 60.76 (-6.81)† | 68.42† | 50 (+16.67)† | 100 | 47.22 (+2.78)† | 100 | 83.15† | 100 | 100 | 100 | 1 |
-| fine-lncs | 93.53 (-3.4) | 99.22 (-0.22) | 97.3 (-0.07) | 95.05 (-0.14) | 12.99 (+1.54) | 75.76 | 2.34 | 100 | 100 | 100 | 1 |
-| fireside | 93.8 (+0.93) | 100 | 66.67 (+6.67) | 93.24 (-1.34) | 22.08 (-3.24) | – | 100 (+100) | 100 (+100) | – | 100 | 1 |
+| fine-lncs | 96.93 | 98.51 (-0.93) | 97.37 | 95.19 | 11.45 | 75.76 | 2.34 | 100 | 100 | 100 | 1 |
+| fireside | 92.41 (-0.46) | 100 | 64 (+4) | 94.91 (+0.33) | 22.4 (-2.92) | – | 100 (+100) | 100 (+100) | – | 100 | 1 |
 | graceful-genetics | 99.01 | 97.82 | 59.7 | 91.68 | 80.3 | 100 (+5) | 73.85 (-26.15) | 99.17 (-0.47) | 100 (+33.33) | 100 | 1 |
-| ledger-rail | 86.34 (+23.76) | 97.89 (-2.11) | 77.36 (-8.69) | 100 (+1.29) | 86.08 (+71.13) | 100 | 87.43 (+66.2) | 91.19 (+6.55) | – | 100 | 1 |
+| ledger-rail | 91.37 (+28.79) | 100 | 84.48 (-1.57) | 100 (+1.29) | 91.24 (+76.29) | 100 | 87.42 (+66.19) | 91.19 (+6.55) | – | 100 | 1 |
 | margin-grid-heading | 100 (+5.13) | 100 | 87.5 (-12.5) | 100 | 100 (+76.83) | 100 (+75) | – | 100 | – | 100 | 1 |
-| minimal-cv | 84.7 (-0.82) | 94.17 (-3.71) | 78.79 (+17.25) | 94.63 (+0.7) | 62.14 (+45) | 100 | 97.91 (+24.03) | 100 | 90.48 (-9.52) | 100 | 2 |
+| minimal-cv | 92.53 (+7.01) | 95.92 (-1.96) | 78.38 (+16.84) | 93.83 (-0.1) | 43.93 (+26.79) | 100 | 97.76 (+23.88) | 100 | 100 | 100 | 2 |
 | modern-cv | 96.53 (+0.73) | 99.74 | 44.74 (-5.26) | 98.94 (-0.26) | 12.47 (+0.24) | 95.83 (+33.33) | 100 (+7.46) | 99.58 | 100 (+75) | 100 | 1 |
 | page-anchored-shapes | 100 | 100 | 75 | 100 | 100 | – | 100 | 100 | 100 (+100) | 100 | 1 |
 | page-tint | 100 | 100 | 66.67 | 100 | 100 | 100 | 100 (+100) | 100 (+100) | – | 100 | 1 |
 | paragraphs-in-cell | 100 | 100 | 28.57 (-14.29) | 100 | 100 | – | 100 (+100) | 100 (+100) | – | 100 | 1 |
 | pro-letter | 100 | 100 (+0.53) | 73.33 (+4.58) | 96.79 (-1.61) | 85.86 (+5.23) | 100 | 62.11 (-30.32) | 100 | 100 (+90) | 100 | 1 |
-| qm-sample-memo | 99.04 (-0.96) | 97.98 (-2.02) | 95.83 (-0.94) | 98.45 (-1.55) | 77.4 (-1.45) | 100 | 99.91 | 100 | 100 | 100 | 1 |
-| quick-minutes | 97.35 (+39.62) | 98.07 (-0.46) | 77.78 (+11.87) | 100 | 82.55 (+65.1) | 51.52 (+33.34) | 99.5 (+96.59) | 99.35 (+0.09) | 100 (+2.63) | 100 | 1 |
+| qm-sample-memo | 100 | 100 | 93.33 (-3.44) | 99.5 (-0.5) | 78.85 | 100 | 99.91 | 100 | 100 | 100 | 1 |
+| quick-minutes | 97.35 (+39.62) | 98.07 (-0.46) | 77.78 (+11.87) | 100 | 82.55 (+65.1) | 51.52 (+33.34) | 99.52 (+96.61) | 99.35 (+0.09) | 100 (+2.63) | 100 | 1 |
 | repeat-leaders | 100 | 100 | – | 100 | 100 | – | 100 (+100) | 100 | – | 100 | 1 |
-| rubber-article | 99.16 | 96.41 (-0.7) | 100 | 92.13 | 65.58 | 94.44 (+25) | 100 | 100 | 75 (-5) | 100 | 1 |
+| rubber-article | 99.16 | 97.11 | 100 | 92.13 | 65.58 | 94.44 (+25) | 100 | 100 | 75 (-5) | 100 | 1 |
 | rule-under-heading | 100 | 100 | 63.64 | 100 | 100 | 100 | 100 (+100) | 100 | 100 | 100 | 1 |
 | runin-heading | 100 | 100 | 50 (+25) | 94.74 (-1.75) | 69.57 (+0.87) | 100 | – | 100 | – | 100 | 1 |
-| sepia-memo | 92.3 (-0.01) | 99.28 | 59.14 (-0.86) | 96.77 (-0.01) | 40.22 (-0.09) | 87.5 | 50 | 100 (+100) | – | 100 | 1 |
-| tonguetoquill-usaf-memo | 98.6 (-0.07) | 99.38 (-0.55) | 98.44 (-0.1) | 98.7 (-0.21) | 77.62 (-0.07) | 100 | 97.63 | 100 | 88.89 (+32.89) | 100 | 0.833 |
-| ttuile | 99.44 | 98.99 | 65.33 (-5.34) | 99.57 | 97.47 | 84 (+14) | 97.57 (-1.98) | 98.85 (-0.16) | 100 (+2.08) | 100 | 1 |
-| unequivocal-ams | 95.35 (+0.3) | 97.99 (-0.33) | 91.84 (+0.35) | 96.39 (+0.18) | 61.78 | 76.67 | 97.96 (+4.23) | 100 | 100 | 75 | 1 |
-| yagenda | 99.18 (+3.01) | 85.98 (-9.18) | 63 (-10.97) | 100 (+0.16) | 98.38 (+60.03) | 100 | 89.25 (+1.37) | 100 | 100 (+18.06) | 100 | 1 |
+| sepia-memo | 92.31 | 99.28 | 60 | 96.78 | 40.31 | 87.5 | 50 | 100 (+100) | – | 100 | 1 |
+| tonguetoquill-usaf-memo | 98.67 | 99.93 | 97.78 (-0.76) | 98.84 (-0.07) | 77.69 | 100 | 97.63 | 100 | 88.89 (+32.89) | 100 | 0.833 |
+| ttuile | 99.44 | 98.99 | 65.33 (-5.34) | 99.57 | 97.47 | 84 (+14) | 97.59 (-1.96) | 98.85 (-0.16) | 100 (+2.08) | 100 | 1 |
+| unequivocal-ams | 94.9 (-0.15) | 98.32 | 90.91 (-0.58) | 96.36 (+0.15) | 61.78 | 76.67 | 97.96 (+4.23) | 100 | 100 | 75 | 1 |
+| yagenda | 99.18 (+3.01) | 94.97 (-0.19) | 63 (-10.97) | 100 (+0.16) | 98.38 (+60.03) | 100 | 89.25 (+1.37) | 100 | 100 (+18.06) | 100 | 1 |
 
 † limited by this renderer (see `renderer_limited` in corpus.toml); not gated.
 
 **Regressions**
-- auto-columns: placement 100.0 -> 85.19
 - bloated-neurips: content 96.52 -> 94.39
-- bloated-neurips: shapes 99.17 -> 94.68
+- bloated-neurips: shapes 99.17 -> 94.93
 - bloated-neurips: follow 100.0 -> 85.71
 - brilliant-cv: spacing 67.71 -> 65.26
 - brilliant-cv: structure 96.77 -> 90.11
 - bubble: follow 42.86 -> 33.33
-- card-in-grid: placement 100.0 -> 97.22
 - check-six: spacing 48.65 -> 44.26
 - elsearticle: follow 96.55 -> 90.91
-- fine-lncs: content 96.93 -> 93.53
-- fireside: strict 25.32 -> 22.08
+- fireside: strict 25.32 -> 22.4
 - graceful-genetics: shapes 100.0 -> 73.85
-- ledger-rail: placement 100.0 -> 97.89
-- ledger-rail: spacing 86.05 -> 77.36
 - margin-grid-heading: spacing 100.0 -> 87.5
-- minimal-cv: placement 97.88 -> 94.17
-- minimal-cv: follow 100.0 -> 90.48
 - modern-cv: spacing 50.0 -> 44.74
 - paragraphs-in-cell: spacing 42.86 -> 28.57
 - pro-letter: shapes 92.43 -> 62.11
-- qm-sample-memo: placement 100.0 -> 97.98
+- qm-sample-memo: spacing 96.77 -> 93.33
 - rubber-article: follow 80.0 -> 75.0
 - ttuile: spacing 70.67 -> 65.33
-- yagenda: placement 95.16 -> 85.98
 - yagenda: spacing 73.97 -> 63.0
