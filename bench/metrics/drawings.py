@@ -45,6 +45,7 @@ PATTERN_MIN_PT = 20.0
 SHOWN_SCALE = 0.5
 GRADIENT_STEP = 12
 GRADIENT_MIN = 3
+COUNT_SHARE = 0.5
 
 
 @dataclass
@@ -520,9 +521,11 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
             rasterized.update(group)
             used.add(k)
             changed.append(f"{len(group)} vectors {_describe(o).replace('picture ', '')} rasterized as one picture")
+    got_of: dict[int, float] = {}
     for i in rasterized:
         total += ref[i].weight
         found += ref[i].weight * RASTERIZED_CREDIT
+        got_of[i] = RASTERIZED_CREDIT
     for i, d in sorted(enumerate(ref), key=lambda kv: -kv[1].weight):
         if i in rasterized:
             continue
@@ -542,6 +545,7 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
             continue
         used.add(best)
         found += d.weight * got
+        got_of[i] = got
         if got < 1:
             o = out[best]
             how = "rasterized" if o.kind != d.kind else f"resized to {o.w:.0f}×{o.h:.0f}"
@@ -550,6 +554,7 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     for k, group in moved:
         used.add(k)
         found += sum(ref[i].weight for i in group) * RASTERIZED_CREDIT
+        got_of.update((i, RASTERIZED_CREDIT) for i in group)
         lost = [i for i in lost if i not in group]
         changed.append(f"{len(group)} vectors rasterized as one picture, moved to {_describe(out[k]).replace('picture ', '')}")
     for k, group in _pieces_of(ref, out, lost, used):
@@ -558,11 +563,15 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
         union = Drawing(o.page, "vector", ref[group[0]].colour, min(ref[i].x0 for i in group),
                         min(ref[i].y0 for i in group), max(ref[i].x1 for i in group), max(ref[i].y1 for i in group))
         found += sum(ref[i].weight for i in group) * credit(union, o)
+        got_of.update((i, credit(union, o)) for i in group)
         lost = [i for i in lost if i not in group]
     lost = [ref[i] for i in lost]
     extra = [o for k, o in enumerate(out) if k not in used]
     return {
-        "shapes": None if total == 0 else round(100.0 * found / total, 2),
+        "shapes": None if total == 0 else round(
+            100.0 * ((1 - COUNT_SHARE) * found / total + COUNT_SHARE * sum(got_of.values()) / len(ref)), 2),
+        "shapes_by_size": None if total == 0 else round(100.0 * found / total, 2),
+        "shapes_by_count": None if not ref else round(100.0 * sum(got_of.values()) / len(ref), 2),
         "drawings_ref": len(ref),
         "drawings_out": len(out),
         "lost": [_describe(d) for d in lost[:12]],
