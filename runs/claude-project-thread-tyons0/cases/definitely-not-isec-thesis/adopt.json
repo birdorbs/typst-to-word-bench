@@ -1,0 +1,61 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/bibliography.bib",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/thesis.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/Quill.yaml",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/LICENSE",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/README.md",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/assets/tuglogo.svg",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/helper.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/lib.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/packages/acrostiche.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/packages/notations.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/pages/abstract.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/pages/acknowledgements.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/pages/acronyms.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/pages/affidavit.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/pages/kurzfassung.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/pages/notations.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/pages/table-of-contents.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/src/pages/title.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/template/bibliography.bib",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/template/thesis.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/definitely-not-isec-thesis-2.0.0/typst.toml",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/acrostiche-0.5.0/LICENSE",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/acrostiche-0.5.0/README.md",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/acrostiche-0.5.0/acrostiche.typ",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/packages/acrostiche-0.5.0/typst.toml",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/assets/fonts/NewCM10-Bold.ttf",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/assets/fonts/NewCM10-BoldItalic.ttf",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/assets/fonts/NewCM10-Italic.ttf",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/assets/fonts/NewCM10-Regular.ttf",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/definitely-not-isec-thesis/2.0.1/quill/assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render work/cases/definitely-not-isec-thesis/2.0.1/quill -f docx",
+  "quill": {
+    "name": "definitely_not_isec_thesis",
+    "version": "0.0.1",
+    "path": "work/cases/definitely-not-isec-thesis/2.0.1/quill",
+    "plate": "thesis.typ"
+  },
+  "source": "@preview/definitely-not-isec-thesis:2.0.1",
+  "packages": [
+    {
+      "spec": "@preview/definitely-not-isec-thesis:2.0.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/acrostiche:0.5.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "New Computer Modern",
+    "NewComputerModern Math"
+  ]
+}

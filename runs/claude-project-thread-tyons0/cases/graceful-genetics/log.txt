@@ -1,0 +1,49 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/graceful-genetics/0.2.0/quill --today 2026-01-01 -o runs/ci/cases/graceful-genetics/ref.pdf
+[exit 0]
+runs/ci/cases/graceful-genetics/ref.pdf
+
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:61:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:76:3
+  hint: make sure your images and equations have alt text
+[WARN] unknown font family: tex gyre pagella (typst::compile)
+  --> @preview/graceful-genetics:0.2.0/src/impl.typ:3:21
+[WARN] unknown font family: tex gyre heros (typst::compile)
+  --> @preview/graceful-genetics:0.2.0/src/impl.typ:6:24
+[WARN] unknown font family: tex gyre pagella (typst::compile)
+  --> @preview/graceful-genetics:0.2.0/src/impl.typ:68:26
+[WARN] unknown font family: tex gyre heros (typst::compile)
+  --> @preview/graceful-genetics:0.2.0/src/impl.typ:72:50
+[WARN] unknown font family: tex gyre heros (typst::compile)
+  --> @preview/graceful-genetics:0.2.0/src/impl.typ:17:18
+[WARN] unknown font family: tex gyre pagella (typst::compile)
+  --> @preview/graceful-genetics:0.2.0/src/impl.typ:44:17
+[WARN] unknown font family: tex gyre pagella (typst::compile)
+  --> @preview/graceful-genetics:0.2.0/src/impl.typ:46:43
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/graceful-genetics/0.2.0/quill --today 2026-01-01 -o runs/ci/cases/graceful-genetics/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-2yqm75i9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/graceful-genetics/lo runs/ci/cases/graceful-genetics/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/graceful-genetics/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/graceful-genetics/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-2yqm75i9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/graceful-genetics/lo runs/ci/cases/graceful-genetics/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/graceful-genetics/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/graceful-genetics/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-2yqm75i9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/graceful-genetics/lo runs/ci/cases/graceful-genetics/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/graceful-genetics/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/graceful-genetics/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+

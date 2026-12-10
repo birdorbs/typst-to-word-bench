@@ -1,0 +1,110 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/dashing-dept-news/0.1.1/quill/main.typ",
+    "work/cases/dashing-dept-news/0.1.1/quill/newsletter-cover.jpg",
+    "work/cases/dashing-dept-news/0.1.1/quill/Quill.yaml",
+    "work/cases/dashing-dept-news/0.1.1/quill/packages/dashing-dept-news-0.1.1/LICENSE",
+    "work/cases/dashing-dept-news/0.1.1/quill/packages/dashing-dept-news-0.1.1/README.md",
+    "work/cases/dashing-dept-news/0.1.1/quill/packages/dashing-dept-news-0.1.1/lib.typ",
+    "work/cases/dashing-dept-news/0.1.1/quill/packages/dashing-dept-news-0.1.1/template/main.typ",
+    "work/cases/dashing-dept-news/0.1.1/quill/packages/dashing-dept-news-0.1.1/template/newsletter-cover.jpg",
+    "work/cases/dashing-dept-news/0.1.1/quill/packages/dashing-dept-news-0.1.1/typst.toml",
+    "work/cases/dashing-dept-news/0.1.1/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/dashing-dept-news/0.1.1/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/dashing-dept-news/0.1.1/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/dashing-dept-news/0.1.1/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/dashing-dept-news/0.1.1/quill/assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "main.typ",
+      "line": 54,
+      "col": 31,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 39,
+      "col": 24,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 42,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 92,
+      "col": 16,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne tactile",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 109,
+      "col": 54,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 143,
+      "col": 26,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 154,
+      "col": 46,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 68,
+      "col": 24,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/dashing-dept-news/0.1.1/quill -f docx",
+  "quill": {
+    "name": "dashing_dept_news",
+    "version": "0.0.1",
+    "path": "work/cases/dashing-dept-news/0.1.1/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/dashing-dept-news:0.1.1",
+  "packages": [
+    {
+      "spec": "@preview/dashing-dept-news:0.1.1",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
