@@ -20,10 +20,10 @@
   "spacing": 60.0,
   "breaks": 96.55,
   "drift_pt": {
-   "median": 0.4,
-   "p90": 12.8
+   "median": 0.1,
+   "p90": 13.0
   },
-  "first_line_offset_pt": 0.3,
+  "first_line_offset_pt": 0.0,
   "page_ratio": 1.0
  },
  "structure": {
@@ -44,7 +44,7 @@
    "footnotes": 0,
    "line_breaks": 6,
    "pictures": 0,
-   "shapes": 0,
+   "shapes": 1,
    "text_boxes": 0,
    "fields": {}
   },
@@ -60,7 +60,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 17,
+  "drawings": 10,
   "gaps": 100.0,
   "gap_pairs": 18,
   "ragged_before": 2,

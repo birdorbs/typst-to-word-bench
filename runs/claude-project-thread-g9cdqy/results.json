@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "4348c65cbd348aaaa774479009a8427031a8fafe",
-  "started": "2026-12-10T05:47:16+00:00",
-  "finished": "2026-12-10T05:50:12+00:00"
+  "quillmark_commit": "b991fd81cd5f0d9e44a6f352007d730b8409c036",
+  "started": "2026-12-10T06:09:55+00:00",
+  "finished": "2026-12-10T06:11:42+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -573,7 +573,7 @@
      "footnotes": 0,
      "line_breaks": 1,
      "pictures": 11,
-     "shapes": 1,
+     "shapes": 11,
      "text_boxes": 1,
      "fields": {}
     },
@@ -591,7 +591,7 @@
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 36,
+    "drawings": 30,
     "gaps": 75.0,
     "gap_pairs": 442,
     "ragged_before": 5,
@@ -726,10 +726,10 @@
     "spacing": 60.0,
     "breaks": 96.55,
     "drift_pt": {
-     "median": 0.4,
-     "p90": 12.8
+     "median": 0.1,
+     "p90": 13.0
     },
-    "first_line_offset_pt": 0.3,
+    "first_line_offset_pt": 0.0,
     "page_ratio": 1.0
    },
    "structure": {
@@ -750,7 +750,7 @@
      "footnotes": 0,
      "line_breaks": 6,
      "pictures": 0,
-     "shapes": 0,
+     "shapes": 1,
      "text_boxes": 0,
      "fields": {}
     },
@@ -766,7 +766,7 @@
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 17,
+    "drawings": 10,
     "gaps": 100.0,
     "gap_pairs": 18,
     "ragged_before": 2,
@@ -1100,13 +1100,13 @@
     }
    },
    "visual": {
-    "paint": 99.88,
+    "paint": 100.0,
     "painted_cells_ref": 0,
-    "painted_cells_out": 1
+    "painted_cells_out": 0
    },
    "editability": {
-    "follow": 85.71,
-    "drawings": 7,
+    "follow": 99.85,
+    "drawings": 678,
     "gaps": 100.0,
     "gap_pairs": 67,
     "ragged_before": 0,
@@ -1120,8 +1120,8 @@
     "breaks": 100.0,
     "strict": 99.01,
     "structure": 100.0,
-    "paint": 99.88,
-    "follow": 85.71,
+    "paint": 100.0,
+    "follow": 99.85,
     "gaps": 100.0,
     "page_ratio": 1.0
    }
@@ -1197,8 +1197,8 @@
     "painted_cells_out": 10
    },
    "editability": {
-    "follow": 98.75,
-    "drawings": 80,
+    "follow": 94.12,
+    "drawings": 85,
     "gaps": 100.0,
     "gap_pairs": 968,
     "ragged_before": 4,
@@ -1213,7 +1213,7 @@
     "strict": 5.26,
     "structure": 90.19,
     "paint": 99.81,
-    "follow": 98.75,
+    "follow": 94.12,
     "gaps": 100.0,
     "page_ratio": 1.0
    }
@@ -1269,7 +1269,7 @@
      "footnotes": 0,
      "line_breaks": 2,
      "pictures": 8,
-     "shapes": 12,
+     "shapes": 8,
      "text_boxes": 4,
      "fields": {
       "TOC": 3,
@@ -1291,8 +1291,8 @@
     "painted_cells_out": 76
    },
    "editability": {
-    "follow": 100.0,
-    "drawings": 78,
+    "follow": 99.61,
+    "drawings": 256,
     "gaps": 100.0,
     "gap_pairs": 1370,
     "ragged_before": 6,
@@ -1307,7 +1307,7 @@
     "strict": 83.48,
     "structure": 74.83,
     "paint": 100.0,
-    "follow": 100.0,
+    "follow": 99.61,
     "gaps": 100.0,
     "page_ratio": 1.0
    }
@@ -1452,13 +1452,13 @@
     }
    },
    "visual": {
-    "paint": 92.62,
+    "paint": 93.04,
     "painted_cells_ref": 715,
     "painted_cells_out": 716
    },
    "editability": {
-    "follow": 66.67,
-    "drawings": 9,
+    "follow": 88.89,
+    "drawings": 27,
     "gaps": 100.0,
     "gap_pairs": 214,
     "ragged_before": 6,
@@ -1472,8 +1472,8 @@
     "breaks": 93.77,
     "strict": 48.29,
     "structure": 100.0,
-    "paint": 92.62,
-    "follow": 66.67,
+    "paint": 93.04,
+    "follow": 88.89,
     "gaps": 100.0,
     "page_ratio": 1.0
    }
@@ -1630,13 +1630,13 @@
     }
    },
    "visual": {
-    "paint": 99.88,
+    "paint": 99.92,
     "painted_cells_ref": 3,
-    "painted_cells_out": 4
+    "painted_cells_out": 1
    },
    "editability": {
-    "follow": 96.55,
-    "drawings": 29,
+    "follow": 99.66,
+    "drawings": 295,
     "gaps": 99.4,
     "gap_pairs": 497,
     "ragged_before": 7,
@@ -1650,8 +1650,8 @@
     "breaks": 89.32,
     "strict": 35.27,
     "structure": 64.28,
-    "paint": 99.88,
-    "follow": 96.55,
+    "paint": 99.92,
+    "follow": 99.66,
     "gaps": 99.4,
     "page_ratio": 1.0
    }
@@ -1895,7 +1895,7 @@
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 10,
+    "drawings": 37,
     "gaps": 100.0,
     "gap_pairs": 410,
     "ragged_before": 20,
@@ -2356,8 +2356,8 @@
     "order": 75.75,
     "recall": 86.08,
     "precision": 63.5,
-    "strict": 35.05,
-    "placement": 100.0,
+    "strict": 34.79,
+    "placement": 99.7,
     "spacing": 89.8,
     "breaks": 98.89,
     "drift_pt": {
@@ -2385,7 +2385,7 @@
      "footnotes": 0,
      "line_breaks": 9,
      "pictures": 1,
-     "shapes": 28,
+     "shapes": 29,
      "text_boxes": 4,
      "fields": {
       "PAGE": 2
@@ -2397,13 +2397,13 @@
     }
    },
    "visual": {
-    "paint": 85.71,
+    "paint": 85.95,
     "painted_cells_ref": 357,
     "painted_cells_out": 357
    },
    "editability": {
-    "follow": 99.11,
-    "drawings": 112,
+    "follow": 99.06,
+    "drawings": 106,
     "gaps": 100.0,
     "gap_pairs": 320,
     "ragged_before": 2,
@@ -2412,13 +2412,13 @@
    "status": "ok",
    "scores": {
     "content": 73.09,
-    "placement": 100.0,
+    "placement": 99.7,
     "spacing": 89.8,
     "breaks": 98.89,
-    "strict": 35.05,
+    "strict": 34.79,
     "structure": 100.0,
-    "paint": 85.71,
-    "follow": 99.11,
+    "paint": 85.95,
+    "follow": 99.06,
     "gaps": 100.0,
     "page_ratio": 2.0
    }
@@ -3346,9 +3346,7 @@
    "split": "tuning",
    "spec": "quillmark-fixture:status_report/0.2.0",
    "issues": [],
-   "warnings": {
-    "docx::rasterized": 1
-   },
+   "warnings": {},
    "layout": {
     "words_ref": 47,
     "words_out": 47,
@@ -3359,15 +3357,15 @@
     "order": 100.0,
     "recall": 100.0,
     "precision": 100.0,
-    "strict": 95.74,
-    "placement": 97.87,
+    "strict": 100.0,
+    "placement": 100.0,
     "spacing": 100.0,
     "breaks": 100.0,
     "drift_pt": {
-     "median": 13.5,
-     "p90": 13.5
+     "median": 0.4,
+     "p90": 0.5
     },
-    "first_line_offset_pt": 13.8,
+    "first_line_offset_pt": -0.0,
     "page_ratio": 1.0
    },
    "structure": {
@@ -3388,8 +3386,8 @@
      "links": 0,
      "footnotes": 0,
      "line_breaks": 0,
-     "pictures": 1,
-     "shapes": 0,
+     "pictures": 0,
+     "shapes": 1,
      "text_boxes": 0,
      "fields": {}
     },
@@ -3414,10 +3412,10 @@
    "status": "ok",
    "scores": {
     "content": 100.0,
-    "placement": 97.87,
+    "placement": 100.0,
     "spacing": 100.0,
     "breaks": 100.0,
-    "strict": 95.74,
+    "strict": 100.0,
     "structure": 100.0,
     "paint": 100.0,
     "follow": 100.0,
@@ -3554,7 +3552,7 @@
      "footnotes": 0,
      "line_breaks": 6,
      "pictures": 0,
-     "shapes": 18,
+     "shapes": 15,
      "text_boxes": 10,
      "fields": {
       "TOC": 1,
@@ -3569,12 +3567,12 @@
     }
    },
    "visual": {
-    "paint": 99.35,
+    "paint": 99.38,
     "painted_cells_ref": 25,
-    "painted_cells_out": 33
+    "painted_cells_out": 32
    },
    "editability": {
-    "follow": 93.33,
+    "follow": 90.0,
     "drawings": 30,
     "gaps": 100.0,
     "gap_pairs": 335,
@@ -3589,8 +3587,8 @@
     "breaks": 100.0,
     "strict": 83.25,
     "structure": 51.52,
-    "paint": 99.35,
-    "follow": 93.33,
+    "paint": 99.38,
+    "follow": 90.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    }

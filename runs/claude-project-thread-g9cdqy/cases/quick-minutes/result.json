@@ -49,7 +49,7 @@
    "footnotes": 0,
    "line_breaks": 6,
    "pictures": 0,
-   "shapes": 18,
+   "shapes": 15,
    "text_boxes": 10,
    "fields": {
     "TOC": 1,
@@ -64,12 +64,12 @@
   }
  },
  "visual": {
-  "paint": 99.35,
+  "paint": 99.38,
   "painted_cells_ref": 25,
-  "painted_cells_out": 33
+  "painted_cells_out": 32
  },
  "editability": {
-  "follow": 93.33,
+  "follow": 90.0,
   "drawings": 30,
   "gaps": 100.0,
   "gap_pairs": 335,
@@ -84,8 +84,8 @@
   "breaks": 100.0,
   "strict": 83.25,
   "structure": 51.52,
-  "paint": 99.35,
-  "follow": 93.33,
+  "paint": 99.38,
+  "follow": 90.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }
