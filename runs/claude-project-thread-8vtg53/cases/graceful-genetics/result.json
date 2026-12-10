@@ -15,15 +15,15 @@
   "order": 99.85,
   "recall": 99.39,
   "precision": 98.8,
-  "strict": 80.3,
+  "strict": 80.0,
   "placement": 97.82,
   "spacing": 60.61,
   "breaks": 91.54,
   "drift_pt": {
-   "median": 7.2,
-   "p90": 20.3
+   "median": 8.2,
+   "p90": 21.3
   },
-  "first_line_offset_pt": -14.1,
+  "first_line_offset_pt": -13.6,
   "page_ratio": 1.0
  },
  "structure": {
@@ -73,7 +73,7 @@
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #8c8c8c 103\u00d771 at (45, 9)"
+   "p1 vector #8c8c8c 103\u00d771 at (45, 10)"
   ]
  },
  "fonts": {
@@ -107,7 +107,7 @@
   "placement": 97.82,
   "spacing": 60.61,
   "breaks": 91.54,
-  "strict": 80.3,
+  "strict": 80.0,
   "structure": 100.0,
   "paint": 99.23,
   "shapes": 100.0,
