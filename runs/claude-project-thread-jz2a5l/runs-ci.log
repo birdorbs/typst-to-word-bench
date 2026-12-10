@@ -4,7 +4,7 @@ check-six                        ok     content=100.0 placement=98.76 spacing=45
 pro-letter                       ok     content=100.0 placement=100.0 spacing=84.61 breaks=100.0 strict=100.0 structure=100.0 shapes=97.43 paint=100.0 follow=100.0 gaps=100.0
 sepia-memo                       ok     content=92.4 placement=99.28 spacing=62.1 breaks=96.78 strict=40.58 structure=87.5 shapes=76.4 paint=100.0 follow=- gaps=100.0
 fireside                         ok     content=92.41 placement=100.0 spacing=62.88 breaks=94.91 strict=22.4 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
-ledger-rail                      ok     content=91.37 placement=100.0 spacing=82.26 breaks=100.0 strict=91.24 structure=100.0 shapes=96.14 paint=91.43 follow=- gaps=100.0
+ledger-rail                      ok     content=91.24 placement=99.71 spacing=80.67 breaks=100.0 strict=90.98 structure=100.0 shapes=96.32 paint=91.43 follow=- gaps=100.0
 yagenda                          ok     content=100.0 placement=95.05 spacing=68.79 breaks=98.38 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 classy-german-invoice            ok     content=99.01 placement=100.0 spacing=88.24 breaks=100.0 strict=99.01 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 dashing-dept-news                ok     content=99.71 placement=98.47 spacing=54.72 breaks=93.53 strict=71.71 structure=100.0 shapes=65.86 paint=93.21 follow=100.0 gaps=100.0
@@ -80,7 +80,7 @@ report: runs/ci/report.html
 | imprecv ‡ | 100 | 100 | 57.83 (+7.23) | 99.53 | 99.77 | 100 | 100 | 100 | 100 | 100 | 1 |
 | inline-box-gaps | 100 | 100 (+2.15) | – | 95.79 (-1.05) | 83.33 (-12.5) | – | 71.32 | 100 | 100 | 100 (+100) | 1 |
 | inline-gap-tabs | 100 | 100 | – | 100 | 100 | – | 56.27 | 100 | 100 | 100 (+25) | 1 |
-| ledger-rail | 91.37 (+28.79) | 100 | 82.26 (-6.89) | 100 (+1.29) | 91.24 (+76.29) | 100 | 96.14 (+45.82) | 91.43 (+6.79) | – | 100 | 1 |
+| ledger-rail | 91.24 (+28.66) | 99.71 (-0.29) | 80.67 (-8.48) | 100 (+1.29) | 90.98 (+76.03) | 100 | 96.32 (+46) | 91.43 (+6.79) | – | 100 | 1 |
 | margin-grid-heading | 100 (+5.13) | 100 | 100 | 100 | 100 (+76.83) | 100 (+75) | – | 100 | – | 100 | 1 |
 | minimal-cv ‡ | 88.61 (+3.09) | 97.84 (-0.04) | 77.78 (+11.93) | 94.06 (+0.13) | 42.86 (+25.72) | 100 | 98.84 (+22.73) | 100 | 94.74 (-5.26) | 100 | 2 |
 | modern-cv | 99.04 (+3.24) | 100 (+0.26) | 58.47 (+8.47) | 100 (+0.8) | 98.32 (+86.09) | 100 (+37.5) | 100 | 99.58 | 100 (+75) | 100 | 1 |
@@ -131,7 +131,7 @@ report: runs/ci/report.html
 - fill-in-lines: spacing 75.0 -> 68.28
 - fireside: strict 25.32 -> 22.4
 - inline-box-gaps: strict 95.83 -> 83.33
-- ledger-rail: spacing 89.15 -> 82.26
+- ledger-rail: spacing 89.15 -> 80.67
 - minimal-cv: follow 100.0 -> 94.74
 - qm-sample-memo: spacing 98.75 -> 96.67
 - right-column-dates: spacing 82.85 -> 58.41
