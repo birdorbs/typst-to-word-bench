@@ -420,8 +420,10 @@ def main():
                 # fresh session prints it.
                 restart_word("retrying %s" % rec["name"])
                 time.sleep(5)
+                first = rec["error"]
                 rec = render_one(f, out_dir, a.stage, work, "%s-%dr" % (tag, n),
                                  a.timeout, can_restart)
+                rec["retried_after"] = first
             manifest["files"][os.path.basename(f)] = rec
             log("%-6s %s%s" % (rec["status"], rec["name"],
                                 ": %s pages, %ss" % (rec["pages"], rec["seconds"]) if rec["status"] == "ok"

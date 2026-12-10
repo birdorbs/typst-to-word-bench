@@ -128,7 +128,9 @@ so no converter's reading of the page decides them.
 - `batch:<command>`: any command with the batch contract:
   `<command> CASE.docx... --out DIR` writes `DIR/CASE.pdf` for each input and
   may write `DIR/word-manifest.json` (`word_version`, and `files` mapping each
-  input name to `{status, pages, seconds, error, dialogs}`). Exit 0 is all
+  input name to `{status, pages, seconds, error, dialogs}`; word_mac.py adds
+  `retried_after`, the first error, to a file it printed again after a -1708
+  failure). Exit 0 is all
   printed, 1 is some printed, anything else is none.
   With `--edit`, each case's edited copy is in the same batch as `<case>~edited.docx` and `<case>~inline.docx`.
 - `cmd:<command>`: one file per call, `{docx}`, `{pdf}` and `{case}` replaced.
