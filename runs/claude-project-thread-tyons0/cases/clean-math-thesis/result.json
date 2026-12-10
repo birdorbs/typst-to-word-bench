@@ -4,91 +4,19 @@
  "issues": [
   2642
  ],
- "warnings": {
-  "docx::rasterized": 1,
-  "docx::spacing_dropped": 1
- },
- "layout": {
-  "words_ref": 1737,
-  "words_out": 1657,
-  "words_matched": 1647,
-  "pages_ref": 13,
-  "pages_out": 13,
-  "content": 97.06,
-  "order": 99.21,
-  "recall": 94.82,
-  "precision": 99.4,
-  "strict": 63.79,
-  "placement": 99.45,
-  "spacing": 61.69,
-  "breaks": 99.44,
-  "drift_pt": {
-   "median": 13.9,
-   "p90": 268.8
-  },
-  "first_line_offset_pt": 0.2,
-  "page_ratio": 1.0
- },
- "structure": {
-  "reference": {
-   "headings": 25,
-   "list_items": 8,
-   "tables": 3,
-   "equations": 30,
-   "links": 30,
-   "footnotes": 0,
-   "figures": 7
-  },
-  "converted": {
-   "paragraphs": 149,
-   "list_items": 7,
-   "headings": 7,
-   "tables": 7,
-   "equations": 18,
-   "links": 14,
-   "footnotes": 0,
-   "line_breaks": 2,
-   "pictures": 13,
-   "shapes": 21,
-   "text_boxes": 4,
-   "fields": {
-    "TOC": 3,
-    "PAGE": 3
-   }
-  },
-  "structure": 64.43,
-  "kinds": {
-   "headings": 28.0,
-   "list_items": 87.5,
-   "tables": 100.0,
-   "equations": 60.0,
-   "links": 46.67
-  }
- },
- "visual": {
-  "paint": 100.0,
-  "painted_cells_ref": 76,
-  "painted_cells_out": 73
- },
- "editability": {
-  "follow": 100.0,
-  "drawings": 82,
-  "gaps": 100.0,
-  "gap_pairs": 1370,
-  "ragged_before": 8,
-  "ragged_after": 8
- },
- "status": "ok",
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "clean-math-thesis: adopt failed: sh: 1: quillmark: not found",
  "scores": {
-  "content": 97.06,
-  "placement": 99.45,
-  "spacing": 61.69,
-  "breaks": 99.44,
-  "strict": 63.79,
-  "structure": 64.43,
-  "paint": 100.0,
-  "follow": 100.0,
-  "gaps": 100.0,
-  "page_ratio": 1.0
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
  }
 }
