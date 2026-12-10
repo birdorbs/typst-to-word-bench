@@ -19,7 +19,7 @@
   "precision": 99.14,
   "strict": 44.86,
   "placement": 98.45,
-  "spacing": 54.72,
+  "spacing": 53.85,
   "breaks": 93.77,
   "drift_pt": {
    "median": 23.9,
@@ -49,6 +49,7 @@
    "pictures": 2,
    "shapes": 10,
    "text_boxes": 0,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": 100.0,
@@ -63,29 +64,30 @@
   "painted_cells_out": 716
  },
  "drawings": {
-  "shapes": 86.83,
-  "drawings_ref": 18,
+  "shapes": 62.9,
+  "shapes_by_size": 86.97,
+  "shapes_by_count": 38.84,
+  "drawings_ref": 17,
   "drawings_out": 27,
   "lost": [
    "p2 vector #ffffff 287\u00d782 at (70, 224)",
    "p2 vector #ff7d79 285\u00d780 at (62, 236)",
-   "p1 vector #ffffff 161\u00d74 at (390, 521)",
-   "p1 vector #ffffff 145\u00d74 at (390, 540)",
-   "p2 vector #ffffff 96\u00d74 at (390, 85)",
+   "p1 vector #ffffff 159\u00d72 at (391, 522)",
    "p2 vector #000000 287\u00d71 at (70, 305)",
+   "p1 vector #ffffff 143\u00d72 at (391, 541)",
+   "p2 vector #ffffff 111\u00d72 at (391, 276)",
+   "p2 vector #ffffff 94\u00d72 at (391, 86)",
+   "p1 vector #ffffff 3\u00d747 at (482, 386)",
    "p2 vector #000000 1\u00d782 at (70, 224)",
-   "p2 vector #000000 1\u00d782 at (356, 224)",
-   "p1 vector #ffffff 46\u00d71 at (457, 725)"
+   "p2 vector #000000 1\u00d782 at (356, 224)"
   ],
   "changed": [
    "p1 picture 397\u00d7284 at (71, 147) resized to 321\u00d7284",
-   "p2 vector #ffffff 87\u00d74 at (416, 275) resized to 46\u00d71",
-   "p1 vector #ffffff 6\u00d750 at (481, 384) resized to 9\u00d750",
-   "p2 vector #000000 287\u00d71 at (70, 224) resized to 229\u00d71",
-   "p2 vector #ffffff 22\u00d74 at (390, 275) resized to 16\u00d76"
+   "p2 vector #000000 287\u00d71 at (70, 224) resized to 228\u00d70"
   ],
   "extra": [
    "p1 vector #ffffff 16\u00d717 at (478, 148)",
+   "p1 vector #ffffff 6\u00d747 at (481, 386)",
    "p1 vector #ffffff 18\u00d712 at (478, 203)",
    "p1 vector #ffffff 11\u00d718 at (478, 163)",
    "p1 vector #ffffff 11\u00d718 at (478, 224)",
@@ -95,9 +97,19 @@
    "p1 vector #ffffff 11\u00d713 at (478, 250)",
    "p1 vector #ffffff 11\u00d710 at (478, 183)",
    "p1 vector #ffffff 11\u00d79 at (478, 330)",
-   "p1 vector #ffffff 11\u00d79 at (478, 365)",
-   "p1 vector #ffffff 11\u00d79 at (478, 312)"
+   "p1 vector #ffffff 11\u00d79 at (478, 365)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
@@ -111,12 +123,12 @@
  "scores": {
   "content": 98.85,
   "placement": 98.45,
-  "spacing": 54.72,
+  "spacing": 53.85,
   "breaks": 93.77,
   "strict": 44.86,
   "structure": 100.0,
   "paint": 93.15,
-  "shapes": 86.83,
+  "shapes": 62.9,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

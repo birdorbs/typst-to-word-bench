@@ -46,6 +46,7 @@
    "pictures": 0,
    "shapes": 0,
    "text_boxes": 0,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": null,
@@ -58,6 +59,8 @@
  },
  "drawings": {
   "shapes": 56.27,
+  "shapes_by_size": 56.27,
+  "shapes_by_count": 56.27,
   "drawings_ref": 1,
   "drawings_out": 1,
   "lost": [],
@@ -65,6 +68,19 @@
    "p1 vector #e6e6e6 9\u00d711 at (237, 69) resized to 5\u00d710"
   ],
   "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,

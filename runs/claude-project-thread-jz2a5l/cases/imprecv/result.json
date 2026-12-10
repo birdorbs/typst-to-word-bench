@@ -18,7 +18,7 @@
   "precision": 100.0,
   "strict": 99.77,
   "placement": 100.0,
-  "spacing": 56.47,
+  "spacing": 55.42,
   "breaks": 99.53,
   "drift_pt": {
    "median": 3.3,
@@ -49,6 +49,7 @@
    "pictures": 0,
    "shapes": 2,
    "text_boxes": 2,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 1,
     "NUMPAGES": 1
@@ -68,21 +69,40 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 11,
   "drawings_out": 20,
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 543\u00d72 at (34, 119)",
-   "p1 vector #000000 543\u00d72 at (34, 409)",
-   "p1 vector #000000 543\u00d72 at (34, 511)",
-   "p1 vector #000000 543\u00d72 at (34, 682)",
-   "p2 vector #000000 543\u00d72 at (34, 51)",
-   "p2 vector #000000 543\u00d72 at (34, 184)",
-   "p2 vector #000000 543\u00d72 at (34, 236)",
-   "p2 vector #000000 543\u00d72 at (34, 288)",
-   "p2 vector #000000 543\u00d72 at (34, 403)"
+   "p1 vector #000000 542\u00d71 at (35, 119)",
+   "p1 vector #000000 542\u00d71 at (35, 410)",
+   "p1 vector #000000 542\u00d71 at (35, 512)",
+   "p1 vector #000000 542\u00d71 at (35, 683)",
+   "p2 vector #000000 542\u00d71 at (35, 51)",
+   "p2 vector #000000 542\u00d71 at (35, 185)",
+   "p2 vector #000000 542\u00d71 at (35, 237)",
+   "p2 vector #000000 542\u00d71 at (35, 288)",
+   "p2 vector #000000 542\u00d71 at (35, 403)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSans",
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": 100.0,
@@ -96,7 +116,7 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 56.47,
+  "spacing": 55.42,
   "breaks": 99.53,
   "strict": 99.77,
   "structure": 100.0,

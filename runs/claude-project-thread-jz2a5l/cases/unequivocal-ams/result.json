@@ -17,7 +17,7 @@
   "precision": 94.2,
   "strict": 61.78,
   "placement": 98.32,
-  "spacing": 90.91,
+  "spacing": 94.91,
   "breaks": 96.36,
   "drift_pt": {
    "median": 0.2,
@@ -29,10 +29,10 @@
  "structure": {
   "reference": {
    "headings": 4,
-   "list_items": 1,
+   "list_items": 0,
    "tables": 1,
    "equations": 25,
-   "links": 6,
+   "links": 5,
    "footnotes": 0,
    "figures": 0
   },
@@ -47,17 +47,17 @@
    "pictures": 0,
    "shapes": 2,
    "text_boxes": 2,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 2
    }
   },
-  "structure": 76.67,
+  "structure": 100.0,
   "kinds": {
    "headings": 100.0,
-   "list_items": 0.0,
    "tables": 100.0,
    "equations": 100.0,
-   "links": 83.33
+   "links": 100.0
   }
  },
  "visual": {
@@ -66,25 +66,46 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 97.96,
+  "shapes": 92.98,
+  "shapes_by_size": 97.59,
+  "shapes_by_count": 88.38,
   "drawings_ref": 20,
   "drawings_out": 20,
   "lost": [],
   "changed": [
-   "p2 vector #000000 2\u00d795 at (148, 229) resized to 2\u00d7112",
-   "p2 vector #000000 2\u00d795 at (460, 229) resized to 2\u00d7112",
-   "p1 vector #000000 15\u00d71 at (411, 534) resized to 24\u00d71",
-   "p1 vector #000000 7\u00d71 at (363, 529) resized to 8\u00d70",
-   "p1 vector #000000 6\u00d71 at (389, 530) resized to 8\u00d71",
-   "p1 vector #000000 5\u00d71 at (441, 534) resized to 9\u00d71",
-   "p1 vector #000000 5\u00d71 at (459, 534) resized to 8\u00d70"
+   "p2 vector #000000 1\u00d794 at (148, 229) resized to 1\u00d7111",
+   "p2 vector #000000 1\u00d794 at (461, 229) resized to 1\u00d7111",
+   "p1 vector #000000 14\u00d70 at (411, 534) resized to 24\u00d71",
+   "p1 vector #000000 6\u00d70 at (363, 529) resized to 8\u00d70",
+   "p1 vector #000000 6\u00d70 at (389, 530) resized to 8\u00d71",
+   "p2 vector #000000 5\u00d70 at (351, 295) resized to 7\u00d70",
+   "p1 vector #000000 5\u00d70 at (441, 534) resized to 9\u00d71",
+   "p1 vector #000000 5\u00d70 at (460, 534) resized to 8\u00d70"
   ],
   "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCM10",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "NewCM10",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": 100.0,
   "drawings": 13,
-  "gaps": 75.0,
+  "gaps": 100.0,
   "gap_pairs": 208,
   "ragged_before": 7,
   "ragged_after": 8
@@ -93,14 +114,14 @@
  "scores": {
   "content": 94.9,
   "placement": 98.32,
-  "spacing": 90.91,
+  "spacing": 94.91,
   "breaks": 96.36,
   "strict": 61.78,
-  "structure": 76.67,
+  "structure": 100.0,
   "paint": 100.0,
-  "shapes": 97.96,
+  "shapes": 92.98,
   "follow": 100.0,
-  "gaps": 75.0,
+  "gaps": 100.0,
   "page_ratio": 1.0
  }
 }

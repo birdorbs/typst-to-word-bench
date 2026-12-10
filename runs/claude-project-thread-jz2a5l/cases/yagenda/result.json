@@ -19,7 +19,7 @@
   "precision": 100.0,
   "strict": 98.38,
   "placement": 94.97,
-  "spacing": 63.0,
+  "spacing": 62.89,
   "breaks": 100.0,
   "drift_pt": {
    "median": 2.8,
@@ -50,6 +50,7 @@
    "pictures": 0,
    "shapes": 4,
    "text_boxes": 2,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 2,
     "NUMPAGES": 2
@@ -68,27 +69,40 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 89.25,
+  "shapes": 88.07,
+  "shapes_by_size": 84.97,
+  "shapes_by_count": 91.18,
   "drawings_ref": 68,
   "drawings_out": 69,
   "lost": [
-   "p2 vector #aaaaaa 1\u00d7473 at (70, 56)",
-   "p2 vector #aaaaaa 1\u00d7473 at (210, 56)",
-   "p2 vector #aaaaaa 1\u00d7473 at (442, 56)",
-   "p1 vector #aaaaaa 1\u00d7427 at (70, 112)",
-   "p1 vector #aaaaaa 1\u00d7427 at (210, 112)",
-   "p1 vector #aaaaaa 1\u00d7427 at (442, 112)"
+   "p2 vector #aaaaaa 0\u00d7472 at (211, 56)",
+   "p2 vector #aaaaaa 0\u00d7472 at (442, 56)",
+   "p2 vector #aaaaaa 0\u00d7472 at (71, 56)",
+   "p1 vector #aaaaaa 0\u00d7427 at (211, 112)",
+   "p1 vector #aaaaaa 0\u00d7427 at (442, 112)",
+   "p1 vector #aaaaaa 0\u00d7427 at (71, 112)"
   ],
   "changed": [],
   "extra": [
-   "p2 vector #000000 2\u00d7469 at (72, 56)",
-   "p2 vector #000000 2\u00d7469 at (212, 56)",
-   "p2 vector #000000 2\u00d7469 at (447, 56)",
-   "p1 vector #000000 716\u00d71 at (70, 510)",
-   "p1 vector #000000 2\u00d7401 at (72, 111)",
-   "p1 vector #000000 2\u00d7401 at (212, 111)",
-   "p1 vector #000000 2\u00d7401 at (447, 111)"
+   "p1 vector #000000 716\u00d71 at (71, 511)",
+   "p2 vector #000000 1\u00d7468 at (72, 56)",
+   "p2 vector #000000 1\u00d7468 at (212, 56)",
+   "p2 vector #000000 1\u00d7468 at (447, 56)",
+   "p1 vector #000000 1\u00d7400 at (72, 111)",
+   "p1 vector #000000 1\u00d7400 at (212, 111)",
+   "p1 vector #000000 1\u00d7400 at (447, 111)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
@@ -102,12 +116,12 @@
  "scores": {
   "content": 99.18,
   "placement": 94.97,
-  "spacing": 63.0,
+  "spacing": 62.89,
   "breaks": 100.0,
   "strict": 98.38,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 89.25,
+  "shapes": 88.07,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

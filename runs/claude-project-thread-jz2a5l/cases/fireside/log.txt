@@ -13,21 +13,21 @@ runs/ci/cases/fireside/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/fireside/1.0.0/quill --today 2026-01-01 -o runs/ci/cases/fireside/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-uy8h2wu4 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-v21ofs0t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-uy8h2wu4 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-v21ofs0t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-uy8h2wu4 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-v21ofs0t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/lo/inline.pdf using filter : writer_pdf_Export
 

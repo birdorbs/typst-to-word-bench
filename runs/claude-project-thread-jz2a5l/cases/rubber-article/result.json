@@ -15,7 +15,7 @@
   "precision": 98.95,
   "strict": 65.26,
   "placement": 97.11,
-  "spacing": 99.16,
+  "spacing": 99.95,
   "breaks": 92.13,
   "drift_pt": {
    "median": 21.4,
@@ -45,6 +45,7 @@
    "pictures": 0,
    "shapes": 6,
    "text_boxes": 5,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "TOC": 2,
     "PAGE": 2
@@ -65,11 +66,29 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 13,
   "drawings_out": 13,
   "lost": [],
   "changed": [],
   "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "NewCM10",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "NewCM10",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": 75.0,
@@ -83,7 +102,7 @@
  "scores": {
   "content": 99.16,
   "placement": 97.11,
-  "spacing": 99.16,
+  "spacing": 99.95,
   "breaks": 92.13,
   "strict": 65.26,
   "structure": 94.44,
