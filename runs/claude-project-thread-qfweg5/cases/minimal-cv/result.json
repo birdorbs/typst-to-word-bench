@@ -21,8 +21,8 @@
   "spacing": 76.08,
   "breaks": 95.89,
   "drift_pt": {
-   "median": 27.0,
-   "p90": 240.1
+   "median": 26.4,
+   "p90": 239.8
   },
   "first_line_offset_pt": 10.3,
   "page_ratio": 2.0
@@ -77,7 +77,7 @@
   ],
   "extra": [
    "p1 vector #6697c1 5\u00d75 at (65, 154)",
-   "p1 vector #6697c1 5\u00d75 at (65, 651)"
+   "p1 vector #6697c1 5\u00d75 at (65, 650)"
   ]
  },
  "fonts": {
