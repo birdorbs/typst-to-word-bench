@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "49134302fbcadae471450171a8aa4ae5e66a4226",
-  "started": "2026-12-10T09:45:29+00:00",
-  "finished": "2026-12-10T09:47:45+00:00"
+  "quillmark_commit": "a808f461d241e7bbabc14954df12db8f1377e811",
+  "started": "2026-12-10T09:53:06+00:00",
+  "finished": "2026-12-10T09:55:21+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -1658,13 +1658,13 @@
     "order": 99.22,
     "recall": 95.45,
     "precision": 99.22,
-    "strict": 84.0,
-    "placement": 99.51,
+    "strict": 87.05,
+    "placement": 99.57,
     "spacing": 67.62,
     "breaks": 99.44,
     "drift_pt": {
      "median": 1.7,
-     "p90": 89.7
+     "p90": 26.9
     },
     "first_line_offset_pt": 0.2,
     "page_ratio": 1.0
@@ -1680,10 +1680,10 @@
      "figures": 7
     },
     "converted": {
-     "paragraphs": 144,
+     "paragraphs": 140,
      "headings": 10,
      "list_items": 7,
-     "tables": 7,
+     "tables": 6,
      "equations": 21,
      "links": 26,
      "footnotes": 0,
@@ -1782,10 +1782,10 @@
    "status": "ok",
    "scores": {
     "content": 97.3,
-    "placement": 99.51,
+    "placement": 99.57,
     "spacing": 67.62,
     "breaks": 99.44,
-    "strict": 84.0,
+    "strict": 87.05,
     "structure": 79.93,
     "paint": 100.0,
     "shapes": 93.61,
@@ -2172,13 +2172,13 @@
     "order": 97.68,
     "recall": 96.28,
     "precision": 98.78,
-    "strict": 35.27,
+    "strict": 46.13,
     "placement": 99.31,
-    "spacing": 93.94,
+    "spacing": 96.14,
     "breaks": 89.32,
     "drift_pt": {
-     "median": 15.3,
-     "p90": 67.3
+     "median": 11.1,
+     "p90": 25.1
     },
     "first_line_offset_pt": -0.0,
     "page_ratio": 1.0
@@ -2194,9 +2194,9 @@
      "figures": 8
     },
     "converted": {
-     "paragraphs": 77,
+     "paragraphs": 73,
      "headings": 13,
-     "tables": 6,
+     "tables": 4,
      "equations": 3,
      "links": 16,
      "footnotes": 0,
@@ -2280,9 +2280,9 @@
    "scores": {
     "content": 97.51,
     "placement": 99.31,
-    "spacing": 93.94,
+    "spacing": 96.14,
     "breaks": 89.32,
-    "strict": 35.27,
+    "strict": 46.13,
     "structure": 81.82,
     "paint": 99.92,
     "shapes": 99.17,
