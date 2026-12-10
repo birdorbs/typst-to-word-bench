@@ -239,6 +239,79 @@ def test_word_slabs_and_border_pieces_stack_into_one_box():
     assert boxes == [(113, 172, 114, 230), (113, 172, 509, 220), (300, 50, 320, 70), (300, 70, 325, 90)]
 
 
+def test_translucent_fill_reads_as_it_shows_on_paper():
+    from bench.metrics.drawings import _on_paper
+
+    assert _on_paper(0xFF, 0x41, 0x36, 0x33) == (0xFF, 0xD9, 0xD7)
+    assert _on_paper(10, 20, 30, 255) == (10, 20, 30)
+
+
+def test_libreoffice_rounded_box_is_a_frame_and_bounded_by_its_points(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import read
+
+    pdf = pikepdf.new()
+    pdf.add_blank_page(page_size=(595, 842))
+    ops = ["1 0 0 RG 1 w 199.4 740 m 199.4 740 l 199.4 742 200.1 742.9 202.2 745 c 205.1 745.7 l",
+           "390.1 745.7 l 390.1 745.7 l 393 745 395.6 742 395.9 740 c 396 732.2 l 396 732.2 l",
+           "395.2 729.3 392.2 726.7 390.2 726.5 c 205.1 726.4 l 205.1 726.4 l",
+           "202.2 727.2 199.6 730.2 199.4 732.2 c 199.4 740 l S"]
+    pdf.pages[0].Contents = pdf.make_stream(" ".join(ops).encode())
+    pdf.save(tmp_path / "box.pdf")
+    edges = read(tmp_path / "box.pdf")
+    assert len(edges) == 4 and all(e.edge for e in edges)
+    assert min(e.y0 for e in edges) > 95 and max(e.y1 for e in edges) < 117
+
+
+def test_outlined_letters_drawn_as_one_word_path_are_found():
+    from bench.metrics.drawings import Drawing, _pieces_of
+
+    green, purple = (0, 128, 2), (128, 0, 128)
+    ref = [Drawing(8, "vector", green, 84, 169, 132, 211), Drawing(8, "vector", green, 115, 140, 157, 183),
+           Drawing(8, "vector", purple, 120, 150, 157, 179), Drawing(8, "vector", green, 400, 400, 440, 440)]
+    out = [Drawing(8, "vector", green, 83, 87, 219, 210), Drawing(8, "vector", purple, 99, 126, 268, 272)]
+    assert _pieces_of(ref, out, [0, 1, 2, 3], set()) == [(0, [0, 1])]
+
+
+def test_forced_break_lines_left_alone_are_not_newly_ragged():
+    from bench.extract import Doc, Line, Page, Word
+    from bench.metrics.editability import gaps
+
+    def roster(first: float, third: float) -> Doc:
+        d = Doc(pages=[Page(612.0, 792.0)])
+        widths = [first, 200.0, third, 120.0, 90.0]
+        for li, w in enumerate(widths):
+            y = 72 + 14 * li
+            d.lines.append(Line(0, li, 72, y, 72 + w, y + 10, 0))
+            names = [f"name{li}", f"role{li}"]
+            d.words.append(Word(names[0], names[0], 0, li, 72, y, 72 + w / 3, y + 10, size=10))
+            d.words.append(Word(names[1], names[1], 0, li, 72 + w / 2, y, 72 + w, y + 10, size=10))
+        return d
+
+    assert gaps(roster(200, 200), roster(400, 200))["gaps"] == 100.0
+    assert gaps(roster(200, 200), roster(200, 100))["gaps"] == 100.0
+    jumped = roster(200, 100)
+    role = next(w for w in jumped.words if w.token == "role2")
+    role.line, role.x0, role.x1, role.y0, role.y1 = 3, 72, 120, 114, 124
+    jumped.lines[2].x1 = 72 + 100 / 3
+    jumped.words.sort(key=lambda w: (w.line, w.x0))
+    assert gaps(roster(200, 200), jumped)["gaps"] == 75.0
+
+
+def test_gradient_bands_and_shadings_are_one_drawing():
+    from bench.metrics.drawings import Drawing, merge
+
+    bands = [Drawing(0, "vector", (0x15 + k, 0x23 + 2 * k, 0x3b + 3 * k), 0, 28 * k, 177, 842) for k in range(20)]
+    assert [(round(d.y0), round(d.y1)) for d in merge(bands)] == [(0, 842)]
+    shadings = [Drawing(0, "vector", (20 + 10 * k, 35, 60), 0, 281 * k, 177, 281 * (k + 1), graded=True)
+                for k in range(3)]
+    assert len(merge(shadings)) == 1
+    zebra = [Drawing(0, "vector", (245, 245, 245) if k % 2 else (235, 235, 235), 72, 100 + 14 * k, 540, 114 + 14 * k)
+             for k in range(6)]
+    assert len(merge(zebra)) == 6
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 
