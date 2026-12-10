@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 11,
+  "metrics_version": 12,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
   "quillmark_commit": "d6d50850359aa49acc794639847c9713858177aa",
-  "started": "2026-12-10T04:33:22+00:00",
-  "finished": "2026-12-10T04:35:28+00:00"
+  "started": "2026-12-10T04:40:26+00:00",
+  "finished": "2026-12-10T04:42:40+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -927,7 +927,7 @@
     "recall": 100.0,
     "precision": 100.0,
     "strict": 96.32,
-    "placement": 98.42,
+    "placement": 100.0,
     "spacing": 65.22,
     "breaks": 100.0,
     "drift_pt": {
@@ -992,7 +992,7 @@
    "status": "ok",
    "scores": {
     "content": 100.0,
-    "placement": 98.42,
+    "placement": 100.0,
     "spacing": 65.22,
     "breaks": 100.0,
     "strict": 96.32,
@@ -1134,7 +1134,7 @@
     "recall": 100.0,
     "precision": 100.0,
     "strict": 71.33,
-    "placement": 83.57,
+    "placement": 98.76,
     "spacing": 38.71,
     "breaks": 100.0,
     "drift_pt": {
@@ -1214,7 +1214,7 @@
    "status": "ok",
    "scores": {
     "content": 100.0,
-    "placement": 83.57,
+    "placement": 98.76,
     "spacing": 38.71,
     "breaks": 100.0,
     "strict": 71.33,
@@ -1340,7 +1340,7 @@
     "recall": 97.83,
     "precision": 98.65,
     "strict": 5.43,
-    "placement": 99.37,
+    "placement": 99.73,
     "spacing": 67.97,
     "breaks": 95.27,
     "drift_pt": {
@@ -1417,7 +1417,7 @@
    "status": "ok",
    "scores": {
     "content": 98.24,
-    "placement": 99.37,
+    "placement": 99.73,
     "spacing": 67.97,
     "breaks": 95.27,
     "strict": 5.43,
@@ -4183,7 +4183,7 @@
     "recall": 100.0,
     "precision": 100.0,
     "strict": 83.25,
-    "placement": 96.23,
+    "placement": 98.08,
     "spacing": 81.58,
     "breaks": 100.0,
     "drift_pt": {
@@ -4261,7 +4261,7 @@
    "status": "ok",
    "scores": {
     "content": 100.0,
-    "placement": 96.23,
+    "placement": 98.08,
     "spacing": 81.58,
     "breaks": 100.0,
     "strict": 83.25,
@@ -4468,7 +4468,7 @@
     "recall": 99.37,
     "precision": 98.95,
     "strict": 65.58,
-    "placement": 96.88,
+    "placement": 97.11,
     "spacing": 100.0,
     "breaks": 92.13,
     "drift_pt": {
@@ -4536,7 +4536,7 @@
    "status": "ok",
    "scores": {
     "content": 99.16,
-    "placement": 96.88,
+    "placement": 97.11,
     "spacing": 100.0,
     "breaks": 92.13,
     "strict": 65.58,
@@ -4762,7 +4762,7 @@
     "recall": 92.27,
     "precision": 92.35,
     "strict": 40.31,
-    "placement": 99.29,
+    "placement": 99.28,
     "spacing": 60.0,
     "breaks": 96.78,
     "drift_pt": {
@@ -4844,7 +4844,7 @@
    "status": "ok",
    "scores": {
     "content": 92.31,
-    "placement": 99.29,
+    "placement": 99.28,
     "spacing": 60.0,
     "breaks": 96.78,
     "strict": 40.31,
@@ -5085,7 +5085,7 @@
     "recall": 99.44,
     "precision": 99.44,
     "strict": 97.47,
-    "placement": 98.01,
+    "placement": 98.99,
     "spacing": 67.57,
     "breaks": 99.57,
     "drift_pt": {
@@ -5181,7 +5181,7 @@
    "status": "ok",
    "scores": {
     "content": 99.44,
-    "placement": 98.01,
+    "placement": 98.99,
     "spacing": 67.57,
     "breaks": 99.57,
     "strict": 97.47,
@@ -5211,7 +5211,7 @@
     "recall": 95.77,
     "precision": 94.35,
     "strict": 61.78,
-    "placement": 98.33,
+    "placement": 98.32,
     "spacing": 91.49,
     "breaks": 96.21,
     "drift_pt": {
@@ -5289,7 +5289,7 @@
    "status": "ok",
    "scores": {
     "content": 95.05,
-    "placement": 98.33,
+    "placement": 98.32,
     "spacing": 91.49,
     "breaks": 96.21,
     "strict": 61.78,
