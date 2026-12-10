@@ -1,0 +1,36 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/fine-lncs/0.6.5/quill --today 2026-01-01 -o runs/ci/cases/fine-lncs/ref.pdf
+[exit 0]
+runs/ci/cases/fine-lncs/ref.pdf
+
+[WARN] not PDF/UA-1: invalid document structure, this element's PDF tag would be split up (typst::pdf_ua)
+  --> main.typ:63:5
+  hint: this is probably caused by paragraph grouping
+[WARN] unknown font family: new computer modern mono (typst::compile)
+  --> @preview/fine-lncs:0.6.5/src/lib.typ:289:19
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/fine-lncs/0.6.5/quill --today 2026-01-01 -o runs/ci/cases/fine-lncs/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-yabewdlj --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fine-lncs/lo runs/ci/cases/fine-lncs/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fine-lncs/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fine-lncs/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+Fontconfig error: No writable cache directories
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-yabewdlj --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fine-lncs/lo runs/ci/cases/fine-lncs/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fine-lncs/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fine-lncs/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-yabewdlj --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fine-lncs/lo runs/ci/cases/fine-lncs/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fine-lncs/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fine-lncs/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
