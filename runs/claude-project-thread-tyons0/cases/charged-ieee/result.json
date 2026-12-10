@@ -1,0 +1,125 @@
+{
+ "split": "tuning",
+ "spec": "@preview/charged-ieee:0.1.4",
+ "issues": [
+  2660
+ ],
+ "warnings": {
+  "docx::rasterized": 1
+ },
+ "layout": {
+  "words_ref": 1275,
+  "words_out": 1274,
+  "words_matched": 1258,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 98.7,
+  "order": 97.06,
+  "recall": 98.67,
+  "precision": 98.74,
+  "strict": 26.12,
+  "placement": 99.66,
+  "spacing": 96.77,
+  "breaks": 93.35,
+  "drift_pt": {
+   "median": 34.9,
+   "p90": 48.1
+  },
+  "first_line_offset_pt": 4.3,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 4,
+   "list_items": 2,
+   "tables": 1,
+   "equations": 1,
+   "links": 10,
+   "footnotes": 0,
+   "figures": 1
+  },
+  "converted": {
+   "paragraphs": 46,
+   "headings": 4,
+   "tables": 2,
+   "equations": 1,
+   "links": 8,
+   "footnotes": 0,
+   "line_breaks": 9,
+   "pictures": 1,
+   "shapes": 0,
+   "text_boxes": 0,
+   "fields": {}
+  },
+  "structure": 76.0,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 0.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 80.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 94.0,
+  "drawings_ref": 7,
+  "drawings_out": 15,
+  "lost": [],
+  "changed": [
+   "p1 vector #000000 32\u00d732 at (421, 500) rasterized"
+  ],
+  "extra": [
+   "p2 vector #efefef 88\u00d713 at (155, 110)",
+   "p2 vector #efefef 88\u00d713 at (155, 136)",
+   "p2 vector #efefef 88\u00d713 at (155, 163)",
+   "p2 vector #efefef 88\u00d713 at (155, 190)",
+   "p2 vector #efefef 48\u00d713 at (107, 110)",
+   "p2 vector #efefef 48\u00d713 at (107, 136)",
+   "p2 vector #efefef 48\u00d713 at (107, 163)",
+   "p2 vector #efefef 48\u00d713 at (107, 190)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 7,
+  "gaps": 0.0,
+  "gap_pairs": 94,
+  "ragged_before": 10,
+  "ragged_after": 14
+ },
+ "status": "ok",
+ "scores": {
+  "content": 98.7,
+  "placement": 99.66,
+  "spacing": 96.77,
+  "breaks": 93.35,
+  "strict": 26.12,
+  "structure": 76.0,
+  "paint": 100.0,
+  "shapes": 94.0,
+  "follow": 100.0,
+  "gaps": 0.0,
+  "page_ratio": 1.0
+ }
+}
