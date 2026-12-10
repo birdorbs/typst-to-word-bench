@@ -51,19 +51,18 @@ article-two-column               ok     content=98.91 placement=96.21 spacing=54
 page-anchored-shapes             ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=0.0 gaps=100.0
 inline-gap-tabs                  ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=56.27 paint=100.0 follow=100.0 gaps=75.0
 repeat-leaders                   ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=0.0 paint=100.0 follow=- gaps=-
+gradient-sidebar                 ok     content=99.36 placement=99.31 spacing=37.5 breaks=92.21 strict=72.78 structure=100.0 shapes=64.33 paint=98.1 follow=- gaps=100.0
+tiled-background                 ok     content=100.0 placement=100.0 spacing=34.48 breaks=88.26 strict=23.65 structure=100.0 shapes=50.0 paint=100.0 follow=- gaps=100.0
+page-own-callout                 ok     content=100.0 placement=100.0 spacing=51.84 breaks=100.0 strict=100.0 structure=- shapes=50.0 paint=100.0 follow=- gaps=100.0
+rounded-pills                    ok     content=100.0 placement=100.0 spacing=51.66 breaks=99.39 strict=32.32 structure=- shapes=82.74 paint=100.0 follow=66.67 gaps=100.0
+translucent-rounded-box          ok     content=100.0 placement=98.73 spacing=62.05 breaks=100.0 strict=56.96 structure=- shapes=78.25 paint=100.0 follow=66.67 gaps=100.0
+cover-svg                        ok     content=100.0 placement=100.0 spacing=96.03 breaks=95.29 strict=88.37 structure=- shapes=50.0 paint=100.0 follow=- gaps=100.0
+half-point-column                ok     content=98.51 placement=100.0 spacing=50.0 breaks=92.63 strict=72.0 structure=- shapes=90.83 paint=96.67 follow=- gaps=100.0
 
 report: runs/ci/report.html
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **median** | 99.34 | 100 | 75 | 99.44 | 80.3 | 100 | 80.87 | 100 | 100 | 100 | |
-| clean-dhbw ‡ | 98.24 | 99.73 | 69.59 | 95.27 | 5.43 | 82.61 (+5) | 80.87 | 99.81 | 100 | 100 | 1 |
-| clean-math-thesis ‡ | 97.06 | 99.45 | 63.95 | 99.44 | 63.79 | 77.66 (+10.4) | 66.55 | 100 | 100 | 100 | 1 |
-| definitely-not-isec-thesis | 88.06 | 100 | 95.87 | 99.29 | 15.18 | 31.25 (+21.87) | 67.81 | 100 | 100 | 100 | 1.167 |
-| graceful-genetics ‡ | 99.01 | 97.82 | 59.73 | 91.68 | 80.3 | 100 (+5) | 100 | 99.64 | 100 | 100 | 1 |
-| modern-cv | 95.8 | 99.74 | 50 | 99.2 | 12.23 | 95.83 (+33.33) | 100 | 99.58 | 25 | 100 | 1 |
-| quick-minutes ‡ | 57.73 | 98.53 | 74.95 | 100 | 17.45 | 50 (+31.82) | 13.93 | 99.26 | 100 | 100 | 4 |
-| rubber-article ‡ | 99.16 | 97.11 | 100 | 92.13 | 65.58 | 75 (+5.56) | 100 | 100 | 75 | 100 | 1 |
-| ttuile ‡ | 99.44 | 98.99 | 70.83 | 99.57 | 97.47 | 72.5 (+2) | 98.19 | 99.01 | 96.55 | 100 | 1 |
+| **median** | 99.56 (+0.22) | 100 | 73.84 (-1.16) | 99.4 (-0.04) | 78.27 (-2.03) | 100 | 78.54 (-2.33) | 100 | 100 | 100 | |
 
 ‡ fonts substituted in the renderer (20 cases): widths and breaks there may differ for that reason, not the export.
 - article-two-column: substituted NewCMMath
