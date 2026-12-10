@@ -450,6 +450,8 @@ source = "local"
 path = "cases/equations"
 split = "probe"
 issues = [2713]
+# LibreOffice draws OMML with its own math renderer: the fraction bar comes out 36pt where Word and Typst draw 28pt, and `&` alignment marks read back as ∧.
+renderer_limited = { libreoffice = ["content", "placement", "spacing", "strict", "shapes"] }
 
 [[case]]
 id = "chapter-heading"

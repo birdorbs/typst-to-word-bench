@@ -38,10 +38,22 @@ jobs:
 
       - name: Pick the Quillmark ref
         id: ref
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           ref="${{ github.event.inputs.quillmark_ref }}"
           if [ -z "$ref" ] && [ -f QUILLMARK_REF ]; then ref="$(tr -d '[:space:]' < QUILLMARK_REF)"; fi
-          echo "ref=${ref:-main}" >> "$GITHUB_OUTPUT"
+          ref="${ref:-main}"
+          if [[ "$ref" =~ ^[0-9a-f]{7,39}$ ]]; then
+            full="$(gh api "repos/birdorbs/quillmark/commits/$ref" --jq .sha 2>/dev/null || true)"
+            if [ -z "$full" ]; then
+              echo "::error::QUILLMARK_REF '$ref' looks like a short sha that birdorbs/quillmark does not resolve; give a full 40-character sha or a branch name."
+              exit 1
+            fi
+            echo "Resolved $ref to $full"
+            ref="$full"
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
           echo "cases=${{ github.event.inputs.cases || 'tuning,probe,quillmark-fixture' }}" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v4

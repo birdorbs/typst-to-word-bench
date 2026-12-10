@@ -109,6 +109,16 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
             f"{lay.get('first_line_offset_pt')} pt · drift {lay.get('drift_pt')} · words {lay.get('words_matched')}/{lay.get('words_ref')} "
             f"matched, {lay.get('order')}% in order</p>"
         )
+        fo = c.get("fonts") or {}
+        if fo and not fo.get("ok", True):
+            out.append(
+                "<p class=down>Fonts substituted in the renderer: "
+                + html.escape("; ".join(filter(None, [
+                    ("substituted " + ", ".join(fo.get("substituted", []))) if fo.get("substituted") else "",
+                    ("synthesized " + ", ".join(fo.get("synthesized", []))) if fo.get("synthesized") else "",
+                ])))
+                + ". Widths and line breaks may differ for that reason.</p>"
+            )
         dr = c.get("drawings") or {}
         if dr.get("lost") or dr.get("changed") or dr.get("extra"):
             out.append(

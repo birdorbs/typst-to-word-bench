@@ -131,7 +131,8 @@ def _placement(ref: Doc, out: Doc, pairs) -> float | None:
     is placed right when the line's left edge, right edge or centre is within
     6 pt of the reference's; a word after the same matched word on the same
     line in both is placed right when the gap before it is within half an em
-    of the reference's."""
+    of the reference's. A gap filled by a leader (dots, underscores) is the
+    writer's tab, not a placement, and is not scored."""
     r_first, o_first = _first_in_line(ref), _first_in_line(out)
     index = dict(pairs)
     ok = total = 0
@@ -149,6 +150,7 @@ def _placement(ref: Doc, out: Doc, pairs) -> float | None:
         elif (
             i not in r_first
             and j not in o_first
+            and not (r.after_leader or o.after_leader)
             and index.get(i - 1) == j - 1
             and ref.words[i - 1].line == r.line
             and out.words[j - 1].line == o.line
@@ -172,8 +174,9 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
     """Vertical rhythm, free of drift: for two lines next to each other on a
     reference page whose first words are next-to-each-other lines on one page
     of the converted document too, the distance between them agrees within
-    2 pt or 15%. Fewer than three such pairs score nothing, since one pair
-    is all or none."""
+    2 pt or 15%, with credit falling linearly to none at twice that, so one
+    pair just over the line moves the score a little, not a whole pair.
+    Fewer than three such pairs score nothing."""
     index = dict(pairs)
     heads = _line_heads(ref)
     order = sorted(heads)
@@ -194,8 +197,8 @@ def _spacing(ref: Doc, out: Doc, pairs) -> float | None:
         total += 1
         gap_r = ref.words[heads[b]].base - ref.words[heads[a]].base
         gap_o = ob.base - oa.base
-        if abs(gap_r - gap_o) <= max(SPACING_TOLERANCE_PT, SPACING_TOLERANCE_SHARE * abs(gap_r)):
-            ok += 1
+        tol = max(SPACING_TOLERANCE_PT, SPACING_TOLERANCE_SHARE * abs(gap_r))
+        ok += min(1.0, max(0.0, 2.0 - abs(gap_r - gap_o) / tol))
     return None if total < SPACING_MIN_PAIRS else pct(ok, total)
 
 
