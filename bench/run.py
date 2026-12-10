@@ -13,7 +13,7 @@ from pathlib import Path
 from bench import corpus, extract, overlay, tools
 from bench.metrics import editability, layout, structure, visual
 
-METRICS_VERSION = 2
+METRICS_VERSION = 3
 LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "paint", "follow", "gaps")
 EDITS = ("edited", "inline")
 
@@ -183,6 +183,45 @@ def _fail(res: dict, e: Exception, log: Path, stage: str) -> None:
     res["error"] = str(e)
     with log.open("a") as f:
         f.write(traceback.format_exc())
+
+
+def rescore(run_dir: Path, progress=print) -> dict:
+    """Scores a finished run again from the PDFs and Word files it kept, under
+    the current metrics, so runs scored under an older version compare."""
+    path = run_dir / "results.json"
+    doc = json.loads(path.read_text())
+    for cid, res in doc["cases"].items():
+        d = run_dir / "cases" / cid
+        if not (d / "ref.pdf").exists() or not (d / "out.pdf").exists():
+            continue
+        for k in ("layout", "structure", "visual", "editability", "edit_error"):
+            res.pop(k, None)
+        if res.get("failed_at") in ("score", None):
+            res["status"] = "ok"
+            res.pop("error", None)
+            res.pop("failed_at", None)
+        try:
+            ref_pdf, out_pdf = d / "ref.pdf", d / "out.pdf"
+            ref_doc, out_doc = extract.read(ref_pdf), extract.read(out_pdf)
+            res["layout"] = layout.score(ref_doc, out_doc)
+            res["structure"] = structure.score(ref_pdf, d / "out.docx")
+            res["visual"] = visual.score(ref_pdf, out_pdf)
+            ed = {}
+            if (d / "edited.pdf").exists():
+                ed |= editability.score(out_pdf, d / "edited.pdf", out_doc, extract.read(d / "edited.pdf"))
+            if (d / "inline.pdf").exists():
+                ed |= editability.gaps(out_doc, extract.read(d / "inline.pdf"))
+            if ed:
+                res["editability"] = ed
+        except Exception as e:  # noqa: BLE001
+            _fail(res, e, d / "log.txt", "score")
+        res["scores"] = summarize(res)
+        (d / "result.json").write_text(json.dumps(res, indent=1, default=str))
+        progress(f"{cid:32} rescored")
+    doc["meta"]["metrics_version"] = METRICS_VERSION
+    doc["meta"]["rescored"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    path.write_text(json.dumps(doc, indent=1))
+    return doc
 
 
 def summarize(res: dict) -> dict:

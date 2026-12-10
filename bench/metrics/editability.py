@@ -62,16 +62,20 @@ def gaps(before: Doc, after: Doc) -> dict:
     """`gaps`: after the inline edit, of the word pairs next to each other on
     one line in both prints, the share whose gap kept its width within half
     an em. A tab to a fixed stop jumps when its line rewraps; a space does
-    not."""
+    not. A line that fills its block's width and is not the block's last
+    may be justified, so its gaps stretch as it rewraps: it is left out."""
     typed = {w.casefold().strip(".") for w in INLINE.split()}
     pairs = [(i, j) for i, j in align(before, after) if before.words[i].token not in typed]
     index = dict(pairs)
+    full_b, full_a = _full_lines(before), _full_lines(after)
     ok = total = 0
     for i, j in pairs:
         if index.get(i - 1) != j - 1:
             continue
         b0, b1, a0, a1 = before.words[i - 1], before.words[i], after.words[j - 1], after.words[j]
         if b0.line != b1.line or a0.line != a1.line:
+            continue
+        if b1.line in full_b or a1.line in full_a:
             continue
         total += 1
         if abs((b1.x0 - b0.x1) - (a1.x0 - a0.x1)) <= 0.5 * max(b1.height, 1.0):
@@ -83,6 +87,17 @@ def gaps(before: Doc, after: Doc) -> dict:
     new_ragged = max(0, ra - rb)
     score = gap_share * max(0.0, 1.0 - RAGGED_COST * new_ragged)
     return {"gaps": round(100.0 * score, 2), "gap_pairs": total, "ragged_before": rb, "ragged_after": ra}
+
+
+def _full_lines(doc: Doc) -> set[int]:
+    by_block: dict[int, list[int]] = {}
+    for k, ln in enumerate(doc.lines):
+        by_block.setdefault(ln.block, []).append(k)
+    full = set()
+    for ks in by_block.values():
+        right = max(doc.lines[k].x1 for k in ks)
+        full.update(k for k in ks[:-1] if doc.lines[k].x1 >= right - 1.0)
+    return full
 
 
 RAGGED_COST = 0.25

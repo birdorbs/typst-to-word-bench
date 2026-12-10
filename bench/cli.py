@@ -62,6 +62,9 @@ def main(argv=None):
     j.add_argument("--cases", default=None, help="comma list of case ids (default: all in the run)")
     j.add_argument("--pages", type=int, default=2, help="pages per case")
 
+    rs = sub.add_parser("rescore", help="score a finished run again under the current metrics")
+    rs.add_argument("run_dir")
+
     ls = sub.add_parser("list", help="list the selected cases")
     ls.add_argument("--cases", default="all")
 
@@ -105,6 +108,12 @@ def main(argv=None):
         d = Path(a.run_dir)
         ids = [c.strip() for c in a.cases.split(",")] if a.cases else None
         doc = judge.judge_run(d, ids, a.pages)
+        report.write(d, doc, None, d / "report.html")
+        return 0
+
+    if a.cmd == "rescore":
+        d = Path(a.run_dir)
+        doc = run.rescore(d)
         report.write(d, doc, None, d / "report.html")
         return 0
 
