@@ -65,11 +65,11 @@
   "painted_cells_out": 371
  },
  "drawings": {
-  "shapes": 49.57,
-  "shapes_by_size": 21.19,
-  "shapes_by_count": 77.95,
+  "shapes": 52.98,
+  "shapes_by_size": 24.1,
+  "shapes_by_count": 81.86,
   "drawings_ref": 50,
-  "drawings_out": 97,
+  "drawings_out": 76,
   "lost": [
    "p1 vector #f4f5f7 595\u00d7842 at (0, 0)"
   ],
@@ -77,29 +77,29 @@
    "p1 vector #b8892b 1\u00d717 at (530, 102) stroked 0.051 pt, not 1.1 pt",
    "p1 vector #15233b 72\u00d718 at (492, 31) resized to 72\u00d722, with square corners",
    "p1 vector #b8892b 38\u00d738 at (22, 30) resized to 44\u00d725",
-   "p1 vector #f2f4f7 357\u00d735 at (207, 476) resized to 235\u00d737",
    "p1 vector #162133 177\u00d7842 at (0, 0) rasterized",
    "p1 vector #d9b45c 5\u00d75 at (22, 265) rasterized",
    "p1 vector #d9b45c 5\u00d75 at (22, 291) rasterized",
    "p1 vector #e3c785 5\u00d75 at (22, 317) rasterized",
    "p1 vector #e3c785 5\u00d75 at (22, 342) rasterized",
    "p1 vector #b8892b 2\u00d755 at (206, 146) rasterized",
-   "p1 vector #f2f4f7 357\u00d735 at (207, 407) resized to 235\u00d737",
-   "p1 vector #15233b 357\u00d718 at (207, 216) resized to 235\u00d718"
+   "p1 vector #d3d9e1 1\u00d761 at (326, 661) rasterized",
+   "p1 vector #0c1626 4\u00d74 at (22, 343) rasterized",
+   "p1 vector #0c1626 4\u00d74 at (22, 317) rasterized"
   ],
   "extra": [
    "p2 picture 177\u00d7842 at (0, 0)",
-   "p1 vector #e9edf2 235\u00d737 at (207, 528)",
-   "p1 vector #e9edf2 202\u00d737 at (207, 380)",
-   "p1 vector #e9edf2 202\u00d737 at (207, 454)",
-   "p1 vector #e9edf2 202\u00d737 at (207, 528)",
-   "p1 vector #e9edf2 121\u00d737 at (442, 380)",
-   "p1 vector #e9edf2 121\u00d737 at (442, 454)",
-   "p1 vector #e9edf2 121\u00d737 at (442, 528)",
-   "p1 vector #e9edf2 121\u00d737 at (442, 306)",
-   "p1 vector #15233b 202\u00d718 at (207, 251)",
-   "p1 vector #e9edf2 91\u00d737 at (409, 380)",
-   "p1 vector #e9edf2 91\u00d737 at (409, 454)"
+   "p2 vector #b8892b 2\u00d7842 at (177, 0)",
+   "p2 vector #b8892b 44\u00d725 at (19, 35)",
+   "p2 vector #d3d9e1 357\u00d71 at (207, 807)",
+   "p2 vector #f4ead2 135\u00d71 at (22, 124)",
+   "p2 vector #f4ead2 135\u00d71 at (22, 233)",
+   "p2 vector #f4ead2 135\u00d71 at (22, 373)",
+   "p2 vector #f4ead2 135\u00d71 at (22, 479)",
+   "p2 vector #f4ead2 135\u00d71 at (22, 563)",
+   "p2 vector #f4ead2 135\u00d71 at (22, 647)",
+   "p2 vector #f4ead2 135\u00d71 at (22, 787)",
+   "p2 vector #f0e1be 1\u00d788 at (25, 267)"
   ]
  },
  "fonts": {
@@ -130,7 +130,7 @@
   "strict": 14.69,
   "structure": 100.0,
   "paint": 84.64,
-  "shapes": 49.57,
+  "shapes": 52.98,
   "follow": 75.0,
   "gaps": 100.0,
   "page_ratio": 2.0

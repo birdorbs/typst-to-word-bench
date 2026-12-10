@@ -60,13 +60,12 @@
   "shapes_by_size": 91.96,
   "shapes_by_count": 89.7,
   "drawings_ref": 2,
-  "drawings_out": 9,
+  "drawings_out": 8,
   "lost": [],
   "changed": [
    "p1 vector #15233b 357\u00d731 at (207, 243) resized to 361\u00d739"
   ],
   "extra": [
-   "p1 vector #15233b 361\u00d739 at (207, 256)",
    "p1 vector #15233b 361\u00d70 at (207, 256)",
    "p1 vector #15233b 361\u00d70 at (207, 256)",
    "p1 vector #15233b 361\u00d70 at (207, 294)",

@@ -64,13 +64,12 @@
   "shapes_by_size": 78.71,
   "shapes_by_count": 97.5,
   "drawings_ref": 10,
-  "drawings_out": 16,
+  "drawings_out": 15,
   "lost": [],
   "changed": [
    "p1 vector #ebebeb 235\u00d766 at (57, 57) with square corners"
   ],
   "extra": [
-   "p1 vector #ebebeb 238\u00d773 at (57, 63)",
    "p1 vector #ebebeb 235\u00d70 at (57, 135)",
    "p1 vector #ebebeb 235\u00d70 at (57, 135)",
    "p1 vector #ebebeb 235\u00d70 at (57, 63)",

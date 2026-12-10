@@ -19,7 +19,7 @@
   "strict": 15.18,
   "placement": 100.0,
   "spacing": 95.87,
-  "breaks": 99.29,
+  "breaks": 95.05,
   "drift_pt": {
    "median": 800.4,
    "p90": 2482.0
@@ -96,7 +96,7 @@
   "follow": 100.0,
   "drawings": 1,
   "gaps": 100.0,
-  "gap_pairs": 65,
+  "gap_pairs": 64,
   "ragged_before": 20,
   "ragged_after": 20
  },
@@ -105,7 +105,7 @@
   "content": 88.06,
   "placement": 100.0,
   "spacing": 95.87,
-  "breaks": 99.29,
+  "breaks": 95.05,
   "strict": 15.18,
   "structure": 31.25,
   "paint": 100.0,

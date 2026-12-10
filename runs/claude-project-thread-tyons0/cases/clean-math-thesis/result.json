@@ -76,7 +76,7 @@
   "shapes_by_size": 60.04,
   "shapes_by_count": 46.81,
   "drawings_ref": 131,
-  "drawings_out": 82,
+  "drawings_out": 81,
   "lost": [
    "p1 vector #800080 9\u00d711 at (187, 118)",
    "p1 vector #800080 9\u00d711 at (464, 118)",
@@ -111,13 +111,13 @@
    "p7 picture 58\u00d729 at (71, 505)",
    "p7 picture 50\u00d728 at (71, 393)",
    "p8 picture 117\u00d712 at (71, 562)",
-   "p9 vector #2ecc40 71\u00d718 at (275, 596)",
    "p3 vector #0000ff 454\u00d71 at (71, 71)",
    "p3 vector #0000ff 454\u00d71 at (71, 110)",
    "p4 vector #0000ff 454\u00d71 at (71, 71)",
    "p4 vector #0000ff 454\u00d71 at (71, 110)",
    "p5 vector #0000ff 454\u00d71 at (71, 71)",
-   "p5 vector #0000ff 454\u00d71 at (71, 110)"
+   "p5 vector #0000ff 454\u00d71 at (71, 110)",
+   "p6 vector #0000ff 454\u00d71 at (71, 71)"
   ]
  },
  "fonts": {
