@@ -130,7 +130,7 @@ jobs:
             cp "$d"/result.json "$d"/log.txt /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
             cp work/cases/"$id"/*/adopt.* /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
             cp -r "$d"/pages /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
-            cp "$d"/out.docx "$d"/ref.pdf /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
+            cp "$d"/out.docx "$d"/ref.pdf "$d"/out.pdf "$d"/lo/out.pdf /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
           done
           echo "${{ github.sha }} quillmark=${{ steps.ref.outputs.ref }}" > /tmp/pub/"$dest"/SOURCE
           for attempt in 1 2 3; do
