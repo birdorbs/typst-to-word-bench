@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "8336d63e78b8fda6d8b09f061e682e32af9159d4",
-  "started": "2026-12-10T06:08:18+00:00",
-  "finished": "2026-12-10T06:10:27+00:00"
+  "quillmark_commit": "ed0c330e65eadc62574c866fd16a0d94e135b6b4",
+  "started": "2026-12-10T06:18:20+00:00",
+  "finished": "2026-12-10T06:21:00+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -4123,21 +4123,21 @@
    },
    "layout": {
     "words_ref": 424,
-    "words_out": 445,
+    "words_out": 426,
     "words_matched": 423,
     "pages_ref": 4,
     "pages_out": 4,
-    "content": 97.35,
-    "order": 96.22,
+    "content": 99.53,
+    "order": 96.45,
     "recall": 99.76,
-    "precision": 95.06,
-    "strict": 82.55,
+    "precision": 99.3,
+    "strict": 82.78,
     "placement": 98.07,
-    "spacing": 77.78,
+    "spacing": 79.71,
     "breaks": 100.0,
     "drift_pt": {
-     "median": 12.8,
-     "p90": 21.9
+     "median": 10.0,
+     "p90": 21.8
     },
     "first_line_offset_pt": 10.0,
     "page_ratio": 1.0
@@ -4209,11 +4209,11 @@
    },
    "status": "ok",
    "scores": {
-    "content": 97.35,
+    "content": 99.53,
     "placement": 98.07,
-    "spacing": 77.78,
+    "spacing": 79.71,
     "breaks": 100.0,
-    "strict": 82.55,
+    "strict": 82.78,
     "structure": 51.52,
     "paint": 99.35,
     "shapes": 99.52,
