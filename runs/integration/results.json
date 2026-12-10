@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 2,
+  "metrics_version": 3,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
   "quillmark_commit": "81c34782aa8a90821524da7d9cca0f34f706b8b9",
-  "started": "2026-12-10T02:36:56+00:00",
-  "finished": "2026-12-10T02:39:09+00:00"
+  "started": "2026-12-10T02:44:03+00:00",
+  "finished": "2026-12-10T02:46:53+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -72,7 +72,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 109,
+    "gap_pairs": 85,
     "ragged_before": 2,
     "ragged_after": 2
    },
@@ -161,8 +161,8 @@
    "editability": {
     "follow": 100.0,
     "drawings": 10,
-    "gaps": 97.19,
-    "gap_pairs": 249,
+    "gaps": 100.0,
+    "gap_pairs": 43,
     "ragged_before": 1,
     "ragged_after": 1
    },
@@ -176,7 +176,7 @@
     "structure": 87.0,
     "paint": 100.0,
     "follow": 100.0,
-    "gaps": 97.19,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -244,7 +244,7 @@
     "follow": 100.0,
     "drawings": 9,
     "gaps": 100.0,
-    "gap_pairs": 9,
+    "gap_pairs": 3,
     "ragged_before": 3,
     "ragged_after": 3
    },
@@ -328,8 +328,8 @@
    "editability": {
     "follow": 50.0,
     "drawings": 2,
-    "gaps": 99.75,
-    "gap_pairs": 801,
+    "gaps": 100.0,
+    "gap_pairs": 87,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -343,7 +343,7 @@
     "structure": 100.0,
     "paint": 100.0,
     "follow": 50.0,
-    "gaps": 99.75,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -413,7 +413,7 @@
     "follow": 100.0,
     "drawings": 17,
     "gaps": 100.0,
-    "gap_pairs": 354,
+    "gap_pairs": 309,
     "ragged_before": 24,
     "ragged_after": 24
    },
@@ -505,7 +505,7 @@
     "follow": 100.0,
     "drawings": 10,
     "gaps": 100.0,
-    "gap_pairs": 3640,
+    "gap_pairs": 1332,
     "ragged_before": 19,
     "ragged_after": 19
    },
@@ -593,7 +593,7 @@
     "follow": 87.76,
     "drawings": 49,
     "gaps": 0.0,
-    "gap_pairs": 434,
+    "gap_pairs": 286,
     "ragged_before": 5,
     "ragged_after": 11
    },
@@ -687,7 +687,7 @@
     "follow": 42.86,
     "drawings": 7,
     "gaps": 100.0,
-    "gap_pairs": 162,
+    "gap_pairs": 53,
     "ragged_before": 8,
     "ragged_after": 8
    },
@@ -769,7 +769,7 @@
     "follow": 100.0,
     "drawings": 17,
     "gaps": 100.0,
-    "gap_pairs": 18,
+    "gap_pairs": 15,
     "ragged_before": 2,
     "ragged_after": 2
    },
@@ -855,7 +855,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 161,
+    "gap_pairs": 105,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -944,7 +944,7 @@
     "follow": 100.0,
     "drawings": 19,
     "gaps": 0.0,
-    "gap_pairs": 1014,
+    "gap_pairs": 94,
     "ragged_before": 10,
     "ragged_after": 14
    },
@@ -1028,7 +1028,7 @@
     "follow": 100.0,
     "drawings": 44,
     "gaps": 100.0,
-    "gap_pairs": 158,
+    "gap_pairs": 103,
     "ragged_before": 44,
     "ragged_after": 44
    },
@@ -1112,7 +1112,7 @@
     "follow": 85.71,
     "drawings": 7,
     "gaps": 100.0,
-    "gap_pairs": 67,
+    "gap_pairs": 44,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -1204,7 +1204,7 @@
     "follow": 95.83,
     "drawings": 24,
     "gaps": 100.0,
-    "gap_pairs": 968,
+    "gap_pairs": 959,
     "ragged_before": 4,
     "ragged_after": 4
    },
@@ -1298,7 +1298,7 @@
     "follow": 100.0,
     "drawings": 82,
     "gaps": 100.0,
-    "gap_pairs": 1370,
+    "gap_pairs": 1139,
     "ragged_before": 8,
     "ragged_after": 8
    },
@@ -1466,7 +1466,7 @@
     "follow": 66.67,
     "drawings": 9,
     "gaps": 100.0,
-    "gap_pairs": 214,
+    "gap_pairs": 59,
     "ragged_before": 6,
     "ragged_after": 6
    },
@@ -1554,7 +1554,7 @@
     "follow": 100.0,
     "drawings": 3,
     "gaps": 100.0,
-    "gap_pairs": 161,
+    "gap_pairs": 65,
     "ragged_before": 20,
     "ragged_after": 20
    },
@@ -1643,8 +1643,8 @@
    "editability": {
     "follow": 96.55,
     "drawings": 29,
-    "gaps": 99.4,
-    "gap_pairs": 497,
+    "gaps": 100.0,
+    "gap_pairs": 150,
     "ragged_before": 7,
     "ragged_after": 7
    },
@@ -1658,7 +1658,7 @@
     "structure": 64.28,
     "paint": 99.88,
     "follow": 96.55,
-    "gaps": 99.4,
+    "gaps": 100.0,
     "page_ratio": 1.0
    }
   },
@@ -1726,7 +1726,7 @@
     "follow": 100.0,
     "drawings": 2,
     "gaps": 100.0,
-    "gap_pairs": 24,
+    "gap_pairs": 18,
     "ragged_before": 1,
     "ragged_after": 1
    },
@@ -1903,7 +1903,7 @@
     "follow": 100.0,
     "drawings": 10,
     "gaps": 100.0,
-    "gap_pairs": 410,
+    "gap_pairs": 206,
     "ragged_before": 20,
     "ragged_after": 20
    },
@@ -1986,7 +1986,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 288,
+    "gap_pairs": 237,
     "ragged_before": 10,
     "ragged_after": 9
    },
@@ -2074,7 +2074,7 @@
     "follow": 66.67,
     "drawings": 3,
     "gaps": 100.0,
-    "gap_pairs": 463,
+    "gap_pairs": 94,
     "ragged_before": 1,
     "ragged_after": 1
    },
@@ -2164,7 +2164,7 @@
     "follow": 100.0,
     "drawings": 16,
     "gaps": 100.0,
-    "gap_pairs": 666,
+    "gap_pairs": 438,
     "ragged_before": 37,
     "ragged_after": 36
    },
@@ -2244,7 +2244,7 @@
     "follow": 100.0,
     "drawings": 6,
     "gaps": 0.0,
-    "gap_pairs": 65,
+    "gap_pairs": 13,
     "ragged_before": 2,
     "ragged_after": 10
    },
@@ -2324,7 +2324,7 @@
     "follow": 100.0,
     "drawings": 1,
     "gaps": 75.0,
-    "gap_pairs": 31,
+    "gap_pairs": 18,
     "ragged_before": 0,
     "ragged_after": 1
    },
@@ -2411,7 +2411,7 @@
     "follow": 92.47,
     "drawings": 93,
     "gaps": 100.0,
-    "gap_pairs": 320,
+    "gap_pairs": 306,
     "ragged_before": 2,
     "ragged_after": 2
    },
@@ -2494,7 +2494,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 40,
+    "gap_pairs": 10,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -2665,8 +2665,8 @@
    "editability": {
     "follow": 100.0,
     "drawings": 24,
-    "gaps": 97.06,
-    "gap_pairs": 170,
+    "gaps": 100.0,
+    "gap_pairs": 76,
     "ragged_before": 3,
     "ragged_after": 3
    },
@@ -2680,7 +2680,7 @@
     "structure": 100.0,
     "paint": 100.0,
     "follow": 100.0,
-    "gaps": 97.06,
+    "gaps": 100.0,
     "page_ratio": 4.0
    }
   },
@@ -2755,7 +2755,7 @@
     "follow": 25.0,
     "drawings": 4,
     "gaps": 100.0,
-    "gap_pairs": 332,
+    "gap_pairs": 133,
     "ragged_before": 4,
     "ragged_after": 4
    },
@@ -2835,7 +2835,7 @@
     "follow": 0.0,
     "drawings": 2,
     "gaps": 100.0,
-    "gap_pairs": 43,
+    "gap_pairs": 30,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -2919,7 +2919,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 70,
+    "gap_pairs": 21,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -2999,7 +2999,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 32,
+    "gap_pairs": 17,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -3087,7 +3087,7 @@
     "follow": 10.0,
     "drawings": 10,
     "gaps": 100.0,
-    "gap_pairs": 109,
+    "gap_pairs": 85,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -3166,7 +3166,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 29,
+    "gap_pairs": 18,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -3244,7 +3244,7 @@
     "follow": 100.0,
     "drawings": 1,
     "gaps": 25.0,
-    "gap_pairs": 19,
+    "gap_pairs": 14,
     "ragged_before": 2,
     "ragged_after": 5
    },
@@ -3330,7 +3330,7 @@
     "follow": 100.0,
     "drawings": 6,
     "gaps": 100.0,
-    "gap_pairs": 137,
+    "gap_pairs": 95,
     "ragged_before": 2,
     "ragged_after": 2
    },
@@ -3413,7 +3413,7 @@
     "follow": 100.0,
     "drawings": 1,
     "gaps": 100.0,
-    "gap_pairs": 27,
+    "gap_pairs": 12,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -3584,7 +3584,7 @@
     "follow": 86.67,
     "drawings": 30,
     "gaps": 100.0,
-    "gap_pairs": 335,
+    "gap_pairs": 240,
     "ragged_before": 12,
     "ragged_after": 12
    },
@@ -3745,7 +3745,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 11,
+    "gap_pairs": 6,
     "ragged_before": 1,
     "ragged_after": 1
    },
@@ -3832,7 +3832,7 @@
     "follow": 80.0,
     "drawings": 10,
     "gaps": 100.0,
-    "gap_pairs": 749,
+    "gap_pairs": 107,
     "ragged_before": 20,
     "ragged_after": 20
    },
@@ -3917,7 +3917,7 @@
     "follow": 100.0,
     "drawings": 6,
     "gaps": 100.0,
-    "gap_pairs": 20,
+    "gap_pairs": 14,
     "ragged_before": 1,
     "ragged_after": 1
    },
@@ -4000,7 +4000,7 @@
     "follow": null,
     "drawings": 0,
     "gaps": 100.0,
-    "gap_pairs": 95,
+    "gap_pairs": 70,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -4092,7 +4092,7 @@
     "follow": 100.0,
     "drawings": 7,
     "gaps": 100.0,
-    "gap_pairs": 646,
+    "gap_pairs": 320,
     "ragged_before": 5,
     "ragged_after": 5
    },
@@ -4263,7 +4263,7 @@
     "follow": 56.0,
     "drawings": 25,
     "gaps": 100.0,
-    "gap_pairs": 963,
+    "gap_pairs": 671,
     "ragged_before": 27,
     "ragged_after": 22
    },
@@ -4357,7 +4357,7 @@
     "follow": 97.92,
     "drawings": 48,
     "gaps": 100.0,
-    "gap_pairs": 616,
+    "gap_pairs": 295,
     "ragged_before": 4,
     "ragged_after": 4
    },
@@ -4446,7 +4446,7 @@
     "follow": 100.0,
     "drawings": 20,
     "gaps": 75.0,
-    "gap_pairs": 498,
+    "gap_pairs": 206,
     "ragged_before": 5,
     "ragged_after": 6
    },
@@ -4537,7 +4537,7 @@
     "follow": 81.94,
     "drawings": 72,
     "gaps": 100.0,
-    "gap_pairs": 477,
+    "gap_pairs": 376,
     "ragged_before": 1,
     "ragged_after": 1
    },

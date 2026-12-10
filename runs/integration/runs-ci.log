@@ -24,9 +24,9 @@ rubber-article                   ok     content=99.16 placement=96.88 spacing=10
 definitely-not-isec-thesis       ok     content=89.54 placement=100.0 spacing=89.55 breaks=99.32 strict=14.74 structure=28.12 paint=100.0 follow=100.0 gaps=100.0
 graceful-genetics                ok     content=99.01 placement=97.82 spacing=59.7 breaks=91.68 strict=80.3 structure=95.0 paint=99.64 follow=66.67 gaps=100.0
 appreciated-letter               ok     content=100.0 placement=100.0 spacing=55.56 breaks=100.0 strict=100.0 structure=- paint=100.0 follow=- gaps=100.0
-elsearticle                      ok     content=97.36 placement=99.3 spacing=91.01 breaks=89.27 strict=26.64 structure=64.28 paint=99.88 follow=96.55 gaps=99.4
-basic-report                     ok     content=99.67 placement=99.75 spacing=52.44 breaks=87.5 strict=32.38 structure=100.0 paint=100.0 follow=50.0 gaps=99.75
-minimal-cv                       ok     content=85.52 placement=97.88 spacing=61.54 breaks=93.93 strict=17.14 structure=100.0 paint=100.0 follow=100.0 gaps=97.06
+elsearticle                      ok     content=97.36 placement=99.3 spacing=91.01 breaks=89.27 strict=26.64 structure=64.28 paint=99.88 follow=96.55 gaps=100.0
+basic-report                     ok     content=99.67 placement=99.75 spacing=52.44 breaks=87.5 strict=32.38 structure=100.0 paint=100.0 follow=50.0 gaps=100.0
+minimal-cv                       ok     content=85.52 placement=97.88 spacing=61.54 breaks=93.93 strict=17.14 structure=100.0 paint=100.0 follow=100.0 gaps=100.0
 qm-numbered-letter               ok     content=100.0 placement=100.0 spacing=100.0 breaks=96.08 strict=98.18 structure=- paint=100.0 follow=- gaps=100.0
 qm-roster-form                   ok     content=100.0 placement=100.0 spacing=88.89 breaks=100.0 strict=100.0 structure=- paint=100.0 follow=100.0 gaps=25.0
 qm-sample-memo                   ok     content=100.0 placement=100.0 spacing=96.77 breaks=100.0 strict=78.85 structure=100.0 paint=100.0 follow=100.0 gaps=100.0
@@ -47,9 +47,35 @@ equations                        ok     content=60.76 placement=68.42 spacing=50
 chapter-heading                  ok     content=100.0 placement=98.42 spacing=65.22 breaks=100.0 strict=96.32 structure=37.5 paint=100.0 follow=- gaps=100.0
 paragraphs-in-cell               ok     content=100.0 placement=100.0 spacing=42.86 breaks=100.0 strict=100.0 structure=- paint=0.0 follow=- gaps=100.0
 auto-columns                     ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=100.0 paint=100.0 follow=100.0 gaps=100.0
-article-two-column               ok     content=98.91 placement=96.21 spacing=55.32 breaks=91.03 strict=55.14 structure=87.0 paint=100.0 follow=100.0 gaps=97.19
+article-two-column               ok     content=98.91 placement=96.21 spacing=55.32 breaks=91.03 strict=55.14 structure=87.0 paint=100.0 follow=100.0 gaps=100.0
 page-anchored-shapes             ok     content=100.0 placement=100.0 spacing=75.0 breaks=100.0 strict=100.0 structure=- paint=100.0 follow=0.0 gaps=100.0
 inline-gap-tabs                  ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- paint=100.0 follow=100.0 gaps=75.0
 repeat-leaders                   ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- paint=100.0 follow=- gaps=-
 
 report: runs/ci/report.html
+| case | content | placement | spacing | breaks | strict | structure | paint | follow | gaps | pages |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **median** | 99.44 (+0.1) | 99.94 | 72.32 (+2.61) | 99.44 | 80.63 (+0.33) | 100 | 100 | 100 | 100 | |
+| article-two-column | 98.91 | 96.21 | 55.32 | 91.03 | 55.14 | 87 | 100 | 100 | 100 (+2.81) | 1 |
+| basic-report | 99.67 | 99.75 | 52.44 | 87.5 | 32.38 | 100 | 100 | 50 | 100 (+0.25) | 1 |
+| brilliant-cv | 99.34 | 97.65 (-0.02) | 62.22 (-5.49) | 98.59 (-0.54) | 17.54 (-24.26) | 96.77 | 99.52 | 87.76 (+2.05) | 0 | 1 |
+| chapter-heading | 100 | 98.42 | 65.22 | 100 | 96.32 | 37.5 (+25) | 100 | – | 100 | 1 |
+| clean-dhbw | 98.24 | 99.37 | 67.97 | 95.27 | 5.43 | 79.75 (+3.75) | 99.81 | 95.83 | 100 | 1 |
+| clean-math-thesis | 97.06 | 99.45 | 61.69 | 99.44 | 63.79 | 66.83 (+2.4) | 100 | 100 | 100 | 1 |
+| dashing-dept-news | 98.85 | 98.45 (+0.31) | 56.6 | 93.77 | 48.29 | 100 | 92.14 | 66.67 | 100 | 1 |
+| definitely-not-isec-thesis | 89.54 | 100 | 89.55 | 99.32 | 14.74 | 28.12 (+18.74) | 100 | 100 | 100 | 1.167 |
+| elsearticle | 97.36 | 99.3 | 91.01 | 89.27 | 26.64 | 64.28 | 99.88 | 96.55 | 100 (+0.6) | 1 |
+| equations | 60.76 (-6.81) | 68.42 | 50 (+16.67) | 100 | 47.22 (+2.78) | 100 | 100 | 100 | 100 | 1 |
+| margin-grid-heading | 100 (+5.13) | 100 | 87.5 (-12.5) | 100 | 100 (+76.83) | 100 (+75) | 100 | – | 100 | 1 |
+| minimal-cv | 85.52 | 97.88 | 61.54 | 93.93 | 17.14 | 100 | 100 | 100 | 100 (+2.94) | 4 |
+| quick-minutes | 99.29 (+41.56) | 96.2 (+0.47) | 82.61 (+16.7) | 100 | 70.52 (+53.07) | 18.18 | 99.79 (+0.53) | 86.67 (-10.7) | 100 | 1 |
+| runin-heading | 100 | 100 | 50 (+25) | 89.47 (-7.02) | 64.35 (-4.35) | 100 | 100 | – | 100 | 1 |
+
+**Regressions**
+- brilliant-cv: spacing 67.71 -> 62.22
+- brilliant-cv: strict 41.8 -> 17.54
+- equations: content 67.57 -> 60.76
+- margin-grid-heading: spacing 100.0 -> 87.5
+- quick-minutes: follow 97.37 -> 86.67
+- runin-heading: breaks 96.49 -> 89.47
+- runin-heading: strict 68.7 -> 64.35

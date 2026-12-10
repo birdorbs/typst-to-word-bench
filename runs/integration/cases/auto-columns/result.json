@@ -62,7 +62,7 @@
   "follow": 100.0,
   "drawings": 9,
   "gaps": 100.0,
-  "gap_pairs": 9,
+  "gap_pairs": 3,
   "ragged_before": 3,
   "ragged_after": 3
  },
