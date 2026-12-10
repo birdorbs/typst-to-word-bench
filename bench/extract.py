@@ -109,7 +109,7 @@ def _join_touching(doc: Doc) -> None:
         if (
             prev is not None
             and prev.line == w.line
-            and 0 <= w.x0 - prev.x1 < TOUCH_PT
+            and -TOUCH_PT < w.x0 - prev.x1 < TOUCH_PT
             and prev.text[-1:].isalnum()
             and w.text[:1].isalnum()
         ):

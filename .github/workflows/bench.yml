@@ -1,0 +1,132 @@
+name: bench
+
+# Runs the corpus through Quillmark and LibreOffice. A push to a branch other
+# than ci-results scores it against the committed baseline; the results land
+# on the ci-results branch under runs/<branch>/, so a machine that cannot reach
+# packages.typst.org still reads them with git.
+on:
+  push:
+    branches-ignore: [ci-results]
+    paths-ignore: ["**.md"]
+  workflow_dispatch:
+    inputs:
+      quillmark_ref:
+        description: birdorbs/quillmark branch, tag or commit to build qmcli from
+        default: main
+      cases:
+        description: cases to run (see `bench run --help`)
+        default: all
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bench-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+  CARGO_PROFILE_RELEASE_DEBUG: 0
+
+jobs:
+  libreoffice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pick the Quillmark ref
+        id: ref
+        run: |
+          ref="${{ github.event.inputs.quillmark_ref }}"
+          if [ -z "$ref" ] && [ -f QUILLMARK_REF ]; then ref="$(tr -d '[:space:]' < QUILLMARK_REF)"; fi
+          echo "ref=${ref:-main}" >> "$GITHUB_OUTPUT"
+          echo "cases=${{ github.event.inputs.cases || 'all' }}" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        with:
+          repository: birdorbs/quillmark
+          ref: ${{ steps.ref.outputs.ref }}
+          path: quillmark
+          persist-credentials: false
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: quillmark
+
+      - name: Build qmcli
+        run: cargo build -p quillmark-cli --release --locked --manifest-path quillmark/Cargo.toml
+
+      - name: Install LibreOffice, poppler and fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libreoffice-writer-nogui libreoffice-math poppler-utils \
+            fonts-liberation fonts-crosextra-carlito fonts-crosextra-caladea fonts-dejavu-core
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: astral-sh/setup-uv@v5
+
+      - name: Install the bench
+        run: uv venv && uv pip install -e .
+
+      - name: Pin unpinned Universe cases
+        run: .venv/bin/bench lock
+
+      - name: Run
+        run: |
+          .venv/bin/bench run --cases "${{ steps.ref.outputs.cases }}" \
+            --quillmark-repo quillmark --out runs/ci --jobs 4 --no-gate | tee runs-ci.log
+
+      - name: Gate
+        id: gate
+        continue-on-error: true
+        run: |
+          base=results/baseline/libreoffice/results.json
+          if [ -f "$base" ]; then .venv/bin/bench compare "$base" runs/ci/results.json | tee -a "$GITHUB_STEP_SUMMARY"; fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bench-run
+          path: runs/ci
+          retention-days: 14
+
+      - name: Publish results to the ci-results branch
+        if: always()
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          dest="runs/${BRANCH//\//-}"
+          git config user.name "bench-ci"
+          git config user.email "bench-ci@users.noreply.github.com"
+          mkdir -p /tmp/pub/"$dest"
+          cp runs/ci/results.json runs/ci/report.html corpus/corpus.lock.toml runs-ci.log /tmp/pub/"$dest"/ 2>/dev/null || true
+          [ -f runs/ci/compare.md ] && cp runs/ci/compare.md /tmp/pub/"$dest"/ || true
+          for d in runs/ci/cases/*/; do
+            id="$(basename "$d")"
+            mkdir -p /tmp/pub/"$dest"/cases/"$id"
+            cp "$d"/result.json "$d"/log.txt /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
+            cp -r "$d"/pages /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
+          done
+          echo "${{ github.sha }} quillmark=${{ steps.ref.outputs.ref }}" > /tmp/pub/"$dest"/SOURCE
+          for attempt in 1 2 3; do
+            rm -rf /tmp/results && mkdir /tmp/results && cd /tmp/results
+            git init -q && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            if git fetch -q --depth 1 origin ci-results; then git checkout -q FETCH_HEAD -b ci-results; else git checkout -q --orphan ci-results; fi
+            rm -rf "$dest" && mkdir -p "$(dirname "$dest")" && cp -r /tmp/pub/"$dest" "$dest"
+            git add -A && git commit -q -m "results: $BRANCH at ${{ github.sha }}" || exit 0
+            git push -q origin ci-results && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: Fail on regressions
+        if: steps.gate.outcome == 'failure'
+        run: exit 1

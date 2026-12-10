@@ -12,6 +12,9 @@ dependencies = [
   "pillow>=10",
 ]
 
+[project.optional-dependencies]
+judge = ["anthropic>=1"]
+
 [project.scripts]
 bench = "bench.cli:main"
 

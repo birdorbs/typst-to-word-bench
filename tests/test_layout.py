@@ -1,0 +1,46 @@
+from bench.extract import Doc, Line, Page, Word, normalize
+from bench.metrics.layout import score
+
+
+def doc(lines, dy=0.0, page_h=792.0):
+    """lines: list of word lists; each line 14 pt below the last."""
+    d = Doc(pages=[Page(612.0, page_h)])
+    for li, words in enumerate(lines):
+        y = 72 + 14 * li + dy
+        d.lines.append(Line(0, li, 72, y, 72 + 40 * len(words), y + 10))
+        for k, t in enumerate(words):
+            x = 72 + 40 * k
+            d.words.append(Word(t, normalize(t), 0, li, x, y, x + 30, y + 10))
+    return d
+
+
+TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"]]
+
+
+def test_identical_scores_full():
+    s = score(doc(TEXT), doc(TEXT))
+    for k in ("content", "placement", "spacing", "breaks", "strict"):
+        assert s[k] == 100.0, k
+
+
+def test_lost_word_costs_content_only_there():
+    out = doc([["alpha", "beta", "gamma"], ["delta", "zeta"], ["eta", "theta", "iota"]])
+    s = score(doc(TEXT), out)
+    assert s["recall"] < 100 and s["precision"] == 100.0
+
+
+def test_drift_costs_strict_not_placement_or_spacing():
+    s = score(doc(TEXT), doc(TEXT, dy=60))
+    assert s["strict"] < 100
+    assert s["placement"] == 100.0 and s["spacing"] == 100.0 and s["breaks"] == 100.0
+
+
+def test_moved_block_is_found_out_of_order():
+    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"]])
+    s = score(doc(TEXT), out)
+    assert s["content"] == 100.0 and s["order"] < 100
+
+
+def test_normalize_folds_case_dashes_and_ligatures():
+    assert normalize("Eﬃcient—") == normalize("efficient")
+    assert normalize("well-known") == "wellknown"

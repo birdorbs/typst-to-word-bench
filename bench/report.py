@@ -95,6 +95,12 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
                 + f" · pictures {st['converted'].get('pictures', 0)}, shapes {st['converted'].get('shapes', 0)}, "
                 f"text boxes {st['converted'].get('text_boxes', 0)}, line breaks {st['converted'].get('line_breaks', 0)}</p>"
             )
+        if c.get("judge"):
+            items = [
+                f"p{v['page']}: {v.get('score')} " + "; ".join(f"[{i['severity']} {i['kind']}] {i['description']}" for i in v.get("issues", []))
+                for v in c["judge"]["pages"]
+            ]
+            out.append("<p>Judge: " + html.escape(" · ".join(items)) + "</p>")
         if c.get("warnings"):
             out.append("<p class=muted>Warnings: " + ", ".join(f"{k}×{v}" for k, v in c["warnings"].items()) + "</p>")
         pages = run_dir / "cases" / cid / "pages"
