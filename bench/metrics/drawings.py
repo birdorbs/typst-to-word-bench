@@ -77,13 +77,16 @@ def read(pdf: Path) -> list[Drawing]:
             for p in range(len(doc)):
                 page = doc[p]
                 h = page.get_height()
-                forms: list[tuple[int, tuple | None]] = []
+                forms: list[tuple[int, tuple | None, float]] = []
                 for obj in page.get_objects(max_depth=4):
                     while forms and forms[-1][0] >= obj.level:
                         forms.pop()
                     clip = _intersect(forms[-1][1] if forms else None, _clip_bounds(obj))
+                    alpha = forms[-1][2] if forms else 1.0
                     if obj.type == raw.FPDF_PAGEOBJ_FORM:
-                        forms.append((obj.level, clip))
+                        if raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a):
+                            alpha *= a.value / 255
+                        forms.append((obj.level, clip, alpha))
                         continue
                     if obj.type not in (raw.FPDF_PAGEOBJ_PATH, raw.FPDF_PAGEOBJ_IMAGE):
                         continue
@@ -100,9 +103,9 @@ def read(pdf: Path) -> list[Drawing]:
                         continue
                     fill = stroke_colour = None
                     if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
-                        fill = (r.value, g.value, b.value)
+                        fill = _on_paper(r.value, g.value, b.value, a.value * alpha)
                     if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
-                        stroke_colour = (r.value, g.value, b.value)
+                        stroke_colour = _on_paper(r.value, g.value, b.value, a.value * alpha)
                     box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom)
                     if stroke_colour and _is_frame(obj, box):
                         if fill:
@@ -119,6 +122,13 @@ def read(pdf: Path) -> list[Drawing]:
         finally:
             doc.close()
     return out
+
+
+def _on_paper(r: int, g: int, b: int, a: float) -> tuple[int, int, int]:
+    """A translucent colour as it shows on white paper, the way a writer that
+    cannot write transparency flattens it. The alpha is the object's own times
+    that of each transparency group it is drawn in."""
+    return tuple(round(255 - a / 255 * (255 - c)) for c in (r, g, b))
 
 
 def _points(segments) -> list[tuple[int, float, float]]:
