@@ -215,6 +215,8 @@ def rescore(run_dir: Path, progress=print) -> dict:
                 ed |= editability.gaps(out_doc, extract.read(d / "inline.pdf"))
             if ed:
                 res["editability"] = ed
+            (d / "pages").mkdir(exist_ok=True)
+            overlay.draw(ref_pdf, out_pdf, ref_doc, out_doc, d / "pages")
         except Exception as e:  # noqa: BLE001
             _fail(res, e, d / "log.txt", "score")
         res["scores"] = summarize(res)
