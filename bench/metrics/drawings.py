@@ -40,6 +40,7 @@ MIN_WEIGHT = 2.0
 STACK_GAP_PT = 1.0
 RULE_GAP_PT = 2.0
 RULE_MAX_PT = 3.0
+RULE_MIN_PT = 10.0
 STACK_SHARE = 0.9
 SLAB_RATIO = 4.0
 PATTERN_MIN_PT = 20.0
@@ -133,7 +134,7 @@ def read(pdf: Path) -> list[Drawing]:
                         fill = _on_paper(*tile[:3], tile[3] * alpha)
                     box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom, graded=bool(tile))
                     rules = subpaths(obj, (left, bottom, right, top)) if box.colour else []
-                    if len(rules) > 1 and all(min(r[2] - r[0], r[3] - r[1]) <= RULE_MAX_PT for r in rules):
+                    if len(rules) > 1:
                         out.extend(Drawing(p, "vector", box.colour, r[0], h - r[3], r[2], h - r[1]) for r in rules
                                    if Drawing(p, "vector", None, r[0], h - r[3], r[2], h - r[1]).weight >= MIN_WEIGHT)
                         continue
@@ -184,8 +185,9 @@ def _pattern_colour(doc, obj) -> tuple[int, int, int, float] | None:
 
 def subpaths(obj, bounds: tuple) -> list[tuple]:
     """A level-0 path object's subpaths, each bounded on its own in page
-    space as (left, bottom, right, top): Word writes several border
-    segments as one stroked path, whose bounds are their union."""
+    space as (left, bottom, right, top), when every one is a rule: Word
+    writes several border segments as one stroked path, whose bounds are
+    their union. Any other path, such as a figure's strokes, stays whole."""
     if obj.level != 0:
         return [bounds]
     n = raw.FPDFPath_CountSegments(obj.raw)
@@ -212,7 +214,14 @@ def subpaths(obj, bounds: tuple) -> list[tuple]:
                min(bounds[2], max(xs) + half), min(bounds[3], max(ys) + half))
         if box[2] >= box[0] and box[3] >= box[1]:
             boxes.append(box)
-    return boxes or [bounds]
+    if not boxes or not all(_rule_box(*box) for box in boxes):
+        return [bounds]
+    return boxes
+
+
+def _rule_box(left: float, bottom: float, right: float, top: float) -> bool:
+    short, long = sorted((right - left, top - bottom))
+    return short <= RULE_MAX_PT and long >= RULE_MIN_PT and long >= SLAB_RATIO * short
 
 
 def _is_rect(obj) -> bool:
