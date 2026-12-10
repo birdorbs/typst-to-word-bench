@@ -140,7 +140,40 @@ def insert_paragraphs(src: Path, dst: Path) -> None:
 
 
 def drawings(pdf: Path) -> list[tuple[int, str, tuple[float, float, float, float]]]:
-    """(page, kind, (x0, y0, x1, y1) top-down) of every path and image."""
+    """(page, kind, (x0, y0, x1, y1) top-down) of every drawing, where the
+    paths and images that touch or overlap on a page make one drawing: a
+    figure printed as many paths moves as one."""
+    return _group(_objects(pdf))
+
+
+def _group(items):
+    t = TOUCH_PT
+    parent = list(range(len(items)))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    for a in range(len(items)):
+        pa, _, (ax0, ay0, ax1, ay1) = items[a]
+        for b in range(a + 1, len(items)):
+            pb, _, (bx0, by0, bx1, by1) = items[b]
+            if pa == pb and ax0 - t <= bx1 and bx0 - t <= ax1 and ay0 - t <= by1 and by0 - t <= ay1:
+                parent[find(a)] = find(b)
+    groups: dict[int, list] = {}
+    for i, it in enumerate(items):
+        groups.setdefault(find(i), []).append(it)
+    out = []
+    for g in groups.values():
+        kind = "image" if any(k == "image" for _, k, _ in g) else "path"
+        out.append((g[0][0], kind, (min(b[0] for _, _, b in g), min(b[1] for _, _, b in g),
+                                    max(b[2] for _, _, b in g), max(b[3] for _, _, b in g))))
+    return out
+
+
+def _objects(pdf: Path) -> list[tuple[int, str, tuple[float, float, float, float]]]:
     out = []
     with PDFIUM:
         doc = pdfium.PdfDocument(str(pdf))
@@ -157,6 +190,9 @@ def drawings(pdf: Path) -> list[tuple[int, str, tuple[float, float, float, float
         finally:
             doc.close()
     return out
+
+
+TOUCH_PT = 0.5
 
 
 def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc) -> dict:
