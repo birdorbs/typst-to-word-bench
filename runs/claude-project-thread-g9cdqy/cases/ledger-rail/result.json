@@ -10,22 +10,22 @@
  "layout": {
   "words_ref": 388,
   "words_out": 389,
-  "words_matched": 347,
+  "words_matched": 341,
   "pages_ref": 1,
   "pages_out": 1,
-  "content": 89.31,
-  "order": 81.84,
-  "recall": 89.43,
-  "precision": 89.2,
-  "strict": 89.18,
-  "placement": 99.71,
-  "spacing": 82.06,
+  "content": 87.77,
+  "order": 86.22,
+  "recall": 87.89,
+  "precision": 87.66,
+  "strict": 87.63,
+  "placement": 99.7,
+  "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 9.3,
-   "p90": 11.1
+   "median": 0.2,
+   "p90": 1.0
   },
-  "first_line_offset_pt": 9.0,
+  "first_line_offset_pt": -0.1,
   "page_ratio": 1.0
  },
  "structure": {
@@ -59,9 +59,9 @@
   }
  },
  "visual": {
-  "paint": 91.43,
+  "paint": 93.45,
   "painted_cells_ref": 357,
-  "painted_cells_out": 329
+  "painted_cells_out": 357
  },
  "drawings": {
   "shapes": 99.01,
@@ -80,11 +80,11 @@
    "p1 vector #15233b 72\u00d70 at (492, 50)",
    "p1 vector #15233b 72\u00d70 at (492, 32)",
    "p1 vector #15233b 72\u00d70 at (492, 32)",
-   "p1 vector #b8892b 33\u00d71 at (531, 127)",
-   "p1 vector #b8892b 33\u00d71 at (531, 127)",
+   "p1 vector #b8892b 33\u00d71 at (531, 103)",
+   "p1 vector #b8892b 33\u00d71 at (531, 118)",
    "p1 vector #15233b 0\u00d719 at (492, 31)",
-   "p1 vector #b8892b 1\u00d716 at (531, 111)",
-   "p1 vector #b8892b 1\u00d716 at (563, 111)"
+   "p1 vector #b8892b 1\u00d716 at (531, 102)",
+   "p1 vector #b8892b 1\u00d716 at (563, 102)"
   ]
  },
  "fonts": {
@@ -108,13 +108,13 @@
  },
  "status": "ok",
  "scores": {
-  "content": 89.31,
-  "placement": 99.71,
-  "spacing": 82.06,
+  "content": 87.77,
+  "placement": 99.7,
+  "spacing": 100.0,
   "breaks": 100.0,
-  "strict": 89.18,
+  "strict": 87.63,
   "structure": 100.0,
-  "paint": 91.43,
+  "paint": 93.45,
   "shapes": 99.01,
   "follow": null,
   "gaps": 100.0,
