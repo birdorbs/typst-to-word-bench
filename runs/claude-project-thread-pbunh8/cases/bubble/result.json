@@ -5,7 +5,7 @@
   2710
  ],
  "warnings": {
-  "docx::list_marker_replaced": 2,
+  "docx::list_marker_replaced": 1,
   "docx::spacing_dropped": 1,
   "typst::compile": 4
  },
@@ -21,7 +21,7 @@
   "precision": 100.0,
   "strict": 91.74,
   "placement": 99.53,
-  "spacing": 75.06,
+  "spacing": 74.19,
   "breaks": 97.24,
   "drift_pt": {
    "median": 0.9,
@@ -41,27 +41,27 @@
    "figures": 1
   },
   "converted": {
-   "paragraphs": 24,
+   "paragraphs": 23,
    "headings": 5,
-   "list_items": 3,
+   "list_items": 6,
    "tables": 0,
    "equations": 0,
    "links": 1,
    "footnotes": 0,
    "line_breaks": 5,
    "pictures": 1,
-   "shapes": 6,
-   "text_boxes": 3,
+   "shapes": 5,
+   "text_boxes": 2,
    "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 1,
     "NUMPAGES": 1
    }
   },
-  "structure": 83.33,
+  "structure": 100.0,
   "kinds": {
    "headings": 100.0,
-   "list_items": 50.0,
+   "list_items": 100.0,
    "links": 100.0
   }
  },
@@ -108,10 +108,10 @@
  "scores": {
   "content": 100.0,
   "placement": 99.53,
-  "spacing": 75.06,
+  "spacing": 74.19,
   "breaks": 97.24,
   "strict": 91.74,
-  "structure": 83.33,
+  "structure": 100.0,
   "paint": 100.0,
   "shapes": 61.88,
   "follow": 100.0,
