@@ -21,7 +21,7 @@
   "breaks": 100.0,
   "drift_pt": {
    "median": 2.6,
-   "p90": 4.4
+   "p90": 8.8
   },
   "first_line_offset_pt": 4.4,
   "page_ratio": 1.0
@@ -59,6 +59,14 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": null,
+  "drawings_ref": 0,
+  "drawings_out": 0,
+  "lost": [],
+  "changed": [],
+  "extra": []
+ },
  "editability": {
   "follow": null,
   "drawings": 0,
@@ -76,6 +84,7 @@
   "strict": 100.0,
   "structure": 100.0,
   "paint": 100.0,
+  "shapes": null,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0

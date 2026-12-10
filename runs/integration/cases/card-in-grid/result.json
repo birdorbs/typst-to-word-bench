@@ -58,6 +58,22 @@
   "painted_cells_ref": 18,
   "painted_cells_out": 18
  },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 10,
+  "drawings_out": 17,
+  "lost": [],
+  "changed": [],
+  "extra": [
+   "p1 vector #ebebeb 238\u00d773 at (57, 63)",
+   "p1 vector #ebebeb 239\u00d70 at (56, 63)",
+   "p1 vector #ebebeb 239\u00d70 at (56, 63)",
+   "p1 vector #ebebeb 239\u00d70 at (56, 135)",
+   "p1 vector #ebebeb 239\u00d70 at (56, 135)",
+   "p1 vector #ebebeb 0\u00d773 at (56, 62)",
+   "p1 vector #ebebeb 0\u00d773 at (295, 62)"
+  ]
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 17,
@@ -75,6 +91,7 @@
   "strict": 94.87,
   "structure": 100.0,
   "paint": 100.0,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

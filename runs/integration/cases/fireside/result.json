@@ -47,7 +47,7 @@
    "footnotes": 0,
    "line_breaks": 14,
    "pictures": 0,
-   "shapes": 0,
+   "shapes": 1,
    "text_boxes": 0,
    "fields": {}
   },
@@ -55,9 +55,17 @@
   "kinds": {}
  },
  "visual": {
-  "paint": 0.0,
+  "paint": 100.0,
   "painted_cells_ref": 840,
-  "painted_cells_out": 0
+  "painted_cells_out": 840
+ },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 1,
+  "drawings_out": 1,
+  "lost": [],
+  "changed": [],
+  "extra": []
  },
  "editability": {
   "follow": null,
@@ -75,7 +83,8 @@
   "breaks": 94.58,
   "strict": 25.32,
   "structure": null,
-  "paint": 0.0,
+  "paint": 100.0,
+  "shapes": 100.0,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0
