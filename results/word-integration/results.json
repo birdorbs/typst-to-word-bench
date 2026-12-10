@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 34,
+  "metrics_version": 35,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "b7e00d2e666aeb46721dc0e901ea6d1b45ed1185",
   "started": "2026-12-10T10:05:20+00:00",
   "finished": "2026-12-10T10:08:55+00:00",
-  "rescored": "2026-12-10T10:30:16+00:00"
+  "rescored": "2026-12-10T10:52:57+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -2188,7 +2188,7 @@
     "structure": 81.82,
     "paint": 99.92,
     "shapes": 83.32,
-    "follow": 98.28,
+    "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -2314,7 +2314,7 @@
     "ok": false
    },
    "editability": {
-    "follow": 98.28,
+    "follow": 100.0,
     "drawings": 58,
     "gaps": 100.0,
     "gap_pairs": 139,
@@ -4827,7 +4827,7 @@
     "structure": 51.52,
     "paint": 99.38,
     "shapes": 96.72,
-    "follow": 91.67,
+    "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -4927,7 +4927,7 @@
     "ok": false
    },
    "editability": {
-    "follow": 91.67,
+    "follow": 100.0,
     "drawings": 12,
     "gaps": 100.0,
     "gap_pairs": 269,
@@ -5503,7 +5503,7 @@
     "strict": 41.86,
     "structure": 87.5,
     "paint": 99.76,
-    "shapes": 65.23,
+    "shapes": 55.38,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -5567,11 +5567,11 @@
     "painted_cells_out": 2520
    },
    "drawings": {
-    "shapes": 65.23,
-    "shapes_by_size": 77.12,
-    "shapes_by_count": 53.35,
-    "drawings_ref": 19,
-    "drawings_out": 16,
+    "shapes": 55.38,
+    "shapes_by_size": 66.15,
+    "shapes_by_count": 44.61,
+    "drawings_ref": 16,
+    "drawings_out": 13,
     "lost": [
      "p1 vector #231f1a 199\u00d70 at (183, 137)",
      "p3 vector #231f1a 7\u00d71 at (245, 85)",
@@ -5582,9 +5582,9 @@
      "p3 vector #ffffff 408\u00d7104 at (78, 420)"
     ],
     "changed": [
-     "p1 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized",
-     "p2 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized",
-     "p3 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized"
+     "p1 vector #e3dacc 595\u00d7842 at (0, 0) rasterized",
+     "p2 vector #e7decf 595\u00d7842 at (0, 0) rasterized",
+     "p3 vector #e4dbcd 595\u00d7842 at (0, 0) rasterized"
     ],
     "extra": [
      "p1 vector #231f1a 78\u00d71 at (183, 133)",
