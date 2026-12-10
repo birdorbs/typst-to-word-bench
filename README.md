@@ -120,6 +120,10 @@ so no converter's reading of the page decides them.
 - `pdfdir:<dir>`: reads `<dir>/<case>.pdf` printed elsewhere, so `.docx`
   files made in one place can be printed on a machine that has Word.
 
+Margin line numbers (Typst's line numbering or Word's own) leave every layer, in both documents: a column of at least five digit-only words outside the page's text, beside at least 60% of its lines. Row numbers beside a few table rows stay as content.
+
+`bench rescore RUN --edits libreoffice` makes the edit pass again from each case's out.docx and prints it before scoring, so a hand-changed out.docx rescores `follow` and `gaps` too.
+
 A case can mark layers that judge the renderer rather than Quillmark, per renderer, with `renderer_limited` in corpus.toml (equations on LibreOffice, whose math renderer draws its own fraction bars); compare.md marks them † and the gate skips them.
 
 A Universe adopt that fails is retried twice; if it still fails the case is marked `failed_at: infra`, and `compare` lists it under Infrastructure failures, outside the medians and the gate, instead of as a drop to 0.
