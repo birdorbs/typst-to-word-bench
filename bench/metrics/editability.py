@@ -28,6 +28,7 @@ import pypdfium2.raw as pdfium_c
 from lxml import etree
 
 from bench.extract import PDFIUM, Doc
+from bench.metrics.drawings import subpaths
 from bench.metrics.layout import align
 
 INSERTED = ["Inserted line one for the edit test.", "Inserted line two.", "Inserted line three."]
@@ -216,9 +217,12 @@ def _objects(pdf: Path) -> list[tuple[int, str, tuple[float, float, float, float
                 for obj in page.get_objects(
                     filter=[pdfium_c.FPDF_PAGEOBJ_PATH, pdfium_c.FPDF_PAGEOBJ_IMAGE], max_depth=4
                 ):
-                    left, bottom, right, top = obj.get_bounds()
-                    kind = "image" if obj.type == pdfium_c.FPDF_PAGEOBJ_IMAGE else "path"
-                    out.append((p, kind, (left, h - top, right, h - bottom)))
+                    bounds = obj.get_bounds()
+                    if obj.type == pdfium_c.FPDF_PAGEOBJ_IMAGE:
+                        out.append((p, "image", (bounds[0], h - bounds[3], bounds[2], h - bounds[1])))
+                        continue
+                    for left, bottom, right, top in subpaths(obj, bounds):
+                        out.append((p, "path", (left, h - top, right, h - bottom)))
         finally:
             doc.close()
     return out
@@ -254,24 +258,31 @@ def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc, footnotes:
         w, h = before.pages[page].width, before.pages[page].height
         if (x1 - x0) * (y1 - y0) > 0.5 * w * h or y1 < BAND * h or y0 > (1 - BAND) * h:
             continue
-        i = _nearest(before, pairs, page, (x0 + x1) / 2, (y0 + y1) / 2)
-        if i is None:
+        cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+        near = {i for i in (_nearest(before, pairs, page, cx, cy), _nearest(before, pairs, page, cx, cy, -1),
+                            _nearest(before, pairs, page, cx, cy, 1)) if i is not None}
+        if not near:
             continue
-        a = after.words[pairs[i]]
-        dy = a.cy - before.words[i].cy
         total += 1
-        moved = sum(
-            any(
-                p2 == a.page and k2 == mk and abs(b[0] - m[0]) <= POSITION_PT
-                and _close(b[2] - b[0], m[2] - m[0]) and _close(b[3] - b[1], m[3] - m[1])
-                and abs(b[1] - (m[1] + dy)) <= TOLERANCE_PT
-                for p2, k2, b in da
-            )
-            for _, mk, m in members
-        )
-        if moved >= len(members) / 2:
+        if any(_follows(members, da, after.words[pairs[i]], before.words[i]) for i in near):
             ok += 1
     return {"follow": None if total == 0 else round(100.0 * ok / total, 2), "drawings": total}
+
+
+def _follows(members, da, a, b) -> bool:
+    """Whether most of a group's members stand in the edited PDF where the
+    word `b`, now `a`, carried them."""
+    dy = a.cy - b.cy
+    moved = sum(
+        any(
+            p2 == a.page and k2 == mk and abs(box[0] - m[0]) <= POSITION_PT
+            and _close(box[2] - box[0], m[2] - m[0]) and _close(box[3] - box[1], m[3] - m[1])
+            and abs(box[1] - (m[1] + dy)) <= TOLERANCE_PT
+            for p2, k2, box in da
+        )
+        for _, mk, m in members
+    )
+    return moved >= len(members) / 2
 
 
 def _close(a: float, b: float) -> bool:
@@ -346,11 +357,14 @@ def _furniture(db, doc: Doc, footnotes: bool = False, placed=()) -> set[int]:
     return out
 
 
-def _nearest(doc: Doc, pairs: dict, page: int, x: float, y: float) -> int | None:
+def _nearest(doc: Doc, pairs: dict, page: int, x: float, y: float, side: int = 0) -> int | None:
+    """The aligned word nearest a point, or nearest above it (side -1) or
+    below it (side 1): a drawing at a page break may go with the text on
+    either side of it."""
     best, dist = None, None
     for i in pairs:
         w = doc.words[i]
-        if w.page != page:
+        if w.page != page or (side and (w.cy - y) * side <= 0):
             continue
         d = abs(w.cy - y) * 3 + abs(w.cx - x)
         if dist is None or d < dist:

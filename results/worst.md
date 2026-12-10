@@ -1,93 +1,54 @@
 # Worst templates
 
-Ranked by the lowest layer under Word 16.115.3 (16.115.26112915) (metrics v26, Quillmark ae26c90), then mean, over 53 cases. Layers below 80 are listed.
-The Word integration (10f7900) column is the same case under Word 16.115.3 (16.115.26112915) (metrics v26, Quillmark 10f7900).
-The LibreOffice baseline column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metrics v25, Quillmark ae26c90).
-The integration (LibreOffice) column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metrics v25, Quillmark 10f7900).
+Word columns are held until Word runs that restart Word per case arrive; the earlier Word runs are session-contaminated (see README, Renderers).
 
-| # | Template | Weak layers | Likely cause | Issues | Quillmark warnings | Word integration (10f7900) | LibreOffice baseline | integration (LibreOffice) |
-|---|---|---|---|---|---|---|---|---|
-| 1 | margin-grid-heading (probe) | failed | failed at render: Word's PDF export rejected the document (AppleScript -1708; the file opens, but Save As PDF fails): 66:158: execution error: Microsoft Word got an error: docume | #2656 | — | not run | strict 23, structure 25 | — |
-| 2 | quick-minutes (tuning) | failed | failed at render: Word's PDF export rejected the document (AppleScript -1708; the file opens, but Save As PDF fails): 66:158: execution error: Microsoft Word got an error: docume | #2656 | rasterized, link_internal, unstructured_text | structure 52, strict 77 | shapes 3, strict 17, structure 18, content 58, spacing 73 | structure 52 |
-| 3 | fireside (tuning) | shapes 0, paint 0, strict 27 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); text reflows (drift median 26pt, p90 32pt); drawings: p1 vector #f4f1eb 595×842 at (0, 0); fills lost (840 painted cells in Typst, 0 in Word) | #2653 | spacing_dropped | not run | shapes 0, paint 0, strict 25, spacing 60 | strict 25, spacing 60 |
-| 4 | sepia-memo (tuning) | paint 0, shapes 23, strict 42 | FONTS: substituted NewCMMath; synthesized LibertinusSerif Italic, LibertinusSerif Bold (stroked) (layout layers likely affected); text reflows (drift median 65pt, p90 85pt); structure lost: links 50%; drawings: p2 vector #ffffff 595×842 at (0, 0); p3 vector #bfbfbf 595×842 at (0, 0) (+13); fills lost (2520 painted cells in Typst, 66 in Word) | #2658 | probes_disabled, margins_assumed, rasterized, link_internal | not run | paint 0, strict 40, shapes 50, spacing 61 | strict 40, shapes 50, spacing 61 |
-| 5 | paragraphs-in-cell (probe) | shapes 0, paint 0 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); drawings: p1 vector #fbf4e6 612×792 at (0, 0); fills lost (825 painted cells in Typst, 0 in Word) | #2653 | — | not run | shapes 0, paint 0, spacing 43 | spacing 37 |
-| 6 | page-tint (probe) | shapes 0, paint 0 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); drawings: p1 vector #f3ead7 612×792 at (0, 0); fills lost (825 painted cells in Typst, 0 in Word) | #2658, #2653 | — | not run | shapes 0, paint 0, spacing 67 | spacing 67 |
-| 7 | inline-box-gaps (probe) | gaps 0, strict 27 | text reflows (drift median 4pt, p90 19pt); inline gaps break on edit (ragged lines 6 → 9; verify by eye, the ragged count is coarse) | #2710 | — | not run | gaps 0, shapes 65, spacing 75 | shapes 65 |
-| 8 | repeat-leaders (probe) | shapes 0 | drawings: p1 vector #000000 113×0 at (108, 79) | — | — | not run | shapes 0 | — |
-| 9 | rule-under-heading (probe) | shapes 0 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); drawings: p1 vector #000000 243×1 at (54, 89); p1 vector #000000 243×1 at (54, 160) (+1) | #2678 | — | not run | shapes 0, spacing 70 | spacing 70 |
-| 10 | page-anchored-shapes (probe) | follow 0 | drawings stay put when text above them grows (2 drawings) | #2610 | — | not run | follow 0, spacing 75 | spacing 75 |
-| 11 | minimal-cv (tuning) | strict 2, shapes 79 | FONTS: substituted NewCM10; synthesized LibertinusSerif Italic, LibertinusSerif Bold (stroked) (layout layers likely affected); pages 1 → 5; text reflows (drift median 1562pt, p90 2185pt); drawings: p1 vector #99b9d6 188×2 at (366, 567); p1 vector #99b9d6 188×2 at (366, 708) (+11) | — | rasterized | not run | strict 17, spacing 65, shapes 74 | strict 17, spacing 65, shapes 75 |
-| 12 | fine-lncs (tuning) | shapes 2, strict 16 | FONTS: substituted NewCMMath; synthesized NewCM10 Italic, NewCM10 Bold (stroked) (layout layers likely affected); text reflows (drift median 79pt, p90 384pt); drawings: p2 vector #ffffff 333×127 at (151, 226); p2 vector #231f20 333×116 at (151, 238) (+11) | #2675 | rasterized, unstructured_text | not run | shapes 2, strict 11 | strict 11 |
-| 13 | check-six (tuning) | strict 3, shapes 61, content 77 | FONTS: synthesized LibertinusSerif Italic, LibertinusSerif Bold (stroked) (layout layers likely affected); words lost 20%, extra 25%; text reflows (drift median 51pt, p90 590pt); drawings: 4 vectors p1 527×1 at (34, 76) rasterized as one picture; p1 vector #fff2a8 254×11 at (34, 611) resized to 261×15 (+6) | #2678 | rasterized, page_number_frozen | not run | strict 3, spacing 54, shapes 62 | spacing 53, strict 65 |
-| 14 | bloated-neurips (tuning) | strict 7 | FONTS: substituted NewCMMath, TeXGyreTermes (layout layers likely affected); pages 13 → 22; text reflows (drift median 1585pt, p90 1586pt) | — | unstructured_text | not run | strict 7 | strict 7 |
-| 15 | modern-cv (tuning) | strict 9, follow 25, structure 62 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); text reflows (drift median 67pt, p90 98pt); structure lost: headings 0%; drawings stay put when text above them grows (4 drawings) | #2644 | ink_dropped | not run | strict 12, follow 25, spacing 52, structure 62 | strict 16, spacing 52 |
-| 16 | definitely-not-isec-thesis (tuning) | structure 9, strict 15, shapes 69 | FONTS: synthesized NewCM10 Bold (stroked) (layout layers likely affected); pages 18 → 21; text reflows (drift median 801pt, p90 2482pt); structure lost: headings 19%, links 0%; drawings: 2 vectors p1 91×31 at (252, 50) rasterized as one picture | — | rasterized, font_not_embedded | not run | structure 9, strict 15, shapes 69 | strict 15, shapes 69, structure 78 |
-| 17 | pro-letter (tuning) | follow 10 | FONTS: synthesized LibertinusSerif Italic, LibertinusSerif Bold (stroked) (layout layers likely affected); drawings stay put when text above them grows (10 drawings) | #2677 | spacing_dropped | not run | follow 10, spacing 74 | spacing 77 |
-| 18 | chapter-heading (probe) | structure 12 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); structure lost: headings 25%, links 0% | #2642 | — | not run | structure 12, spacing 65 | spacing 65 |
-| 19 | brilliant-cv (tuning) | strict 21 | FONTS: synthesized LibertinusSerif Italic, LibertinusSerif Bold (stroked) (layout layers likely affected); text reflows (drift median 80pt, p90 178pt) | — | rasterized, link_internal | strict 25 | gaps 0, strict 42, spacing 70, follow 79 | spacing 67, gaps 75 |
-| 20 | ledger-rail (tuning) | shapes 24, strict 43, content 76 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); pages 1 → 2; 34% of Word's words are extra (repeated or shown twice); text reflows (drift median 32pt, p90 848pt); drawings: p1 vector #f4f5f7 595×842 at (0, 0); p1 vector #b8892b 1×17 at (530, 102) (+5) | #2655 | rasterized | not run | strict 15, shapes 21, content 63, follow 75 | strict 35, content 73 |
-| 21 | bubble (tuning) | shapes 28 | FONTS: synthesized LibertinusSerif Italic, LibertinusSerif Bold (stroked) (layout layers likely affected); structure lost: list_items 50%; drawings: p1 vector #f6b6b5 300×300 at (406, 681) rasterized; p1 vector #e94845 300×300 at (-88, -125) rasterized (+2) | #2710 | list_marker_replaced, rasterized, spacing_dropped | not run | shapes 28, spacing 76 | shapes 49, spacing 75 |
-| 22 | basic-report (tuning) | strict 29 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); text reflows (drift median 21pt, p90 37pt) | — | — | not run | strict 32, spacing 53 | strict 32, spacing 53 |
-| 23 | elsearticle (tuning) | shapes 30, strict 36 | FONTS: substituted NewCMMath; synthesized NewCM10 Italic, NewCM10 Bold (stroked) (layout layers likely affected); text reflows (drift median 25pt, p90 142pt); structure lost: equations 27%; drawings: p5 vector #1cc6b5 72×72 at (264, 150); p5 vector #ffffff 72×72 at (267, 145) (+16) | — | rasterized | not run | shapes 19, strict 27 | strict 35 |
-| 24 | yagenda (tuning) | strict 36 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); pages 3 → 4; text reflows (drift median 37pt, p90 598pt) | #2657 | — | not run | strict 38, spacing 74 | spacing 75, strict 78 |
-| 25 | runin-heading (probe) | strict 42 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); text reflows (drift median 28pt, p90 56pt) | #2675 | — | not run | spacing 25, strict 69 | spacing 50, strict 70 |
-| 26 | inline-gap-tabs (probe) | shapes 42, gaps 75 | drawings: p1 vector #e6e6e6 9×11 at (237, 69) resized to 5×14; inline gaps break on edit (ragged lines 0 → 1; verify by eye, the ragged count is coarse) | #2710 | — | not run | shapes 56, gaps 75 | shapes 56 |
-| 27 | dashing-dept-news (tuning) | strict 50 | FONTS: synthesized LibertinusSerif Bold (stroked) (layout layers likely affected); text reflows (drift median 26pt, p90 52pt) | — | rasterized, spacing_dropped | not run | strict 48, spacing 57 | strict 48, spacing 55 |
-| 28 | qm-status-report (tuning) | shapes 50 | drawings: p1 vector #e6e6e6 52×20 at (72, 72) rasterized | — | rasterized | not run | shapes 50 | — |
-| 29 | curves (probe) | shapes 50 | drawings: p1 vector #cfe3f5 114×58 at (240, 186) rasterized; p1 vector #dcdcdc 114×58 at (240, 271) rasterized (+1) | #2660 | rasterized | not run | shapes 50 | — |
-| 30 | clean-dhbw (tuning) | shapes 53, strict 54, structure 78 | FONTS: substituted NewCMMath; synthesized LibertinusSerif Italic, LibertinusSerif Bold (stroked), LibertinusSerif Bold Italic (stroked) (layout layers likely affected); text reflows (drift median 5pt, p90 173pt); structure lost: headings 56%, links 32%; drawings: 5 vectors p1 115×48 at (254, 65) rasterized as one picture; 2 vectors p5 113×113 at (255, 267) rasterized as one picture (+3) | — | rasterized | not run | strict 5, spacing 68, structure 78 | strict 5, spacing 68 |
+Ranked by the lowest layer under LibreOffice 24.2.7.2 420(Build:2) (metrics v36, Quillmark ae26c90), then mean, over 53 cases. Layers below 80 are listed.
+The integration (LibreOffice) column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metrics v35, Quillmark 8028ca2).
+
+| # | Template | Weak layers | Likely cause | Issues | Quillmark warnings | integration (LibreOffice) |
+|---|---|---|---|---|---|---|
+| 1 | fireside (tuning) | shapes 0, paint 0, strict 25, spacing 59 | text reflows (drift median 26pt, p90 41pt); line spacing differs; drawings: p1 vector #f4f1eb 595×842 at (0, 0); fills lost (840 painted cells in Typst, 0 in Word) | #2653 | spacing_dropped | strict 25, spacing 59 |
+| 2 | sepia-memo (tuning) | paint 0, strict 40, shapes 52, spacing 62 | FONTS: substituted NewCMMath (layout layers likely affected); text reflows (drift median 36pt, p90 65pt); structure lost: links 50%; drawings: p1 vector #231f1a 199×0 at (183, 137); p3 vector #231f1a 7×1 at (245, 85) (+4); fills lost (2520 painted cells in Typst, 102 in Word) | #2658 | probes_disabled, margins_assumed, rasterized, link_internal | strict 40, spacing 62, shapes 63 |
+| 3 | paragraphs-in-cell (probe) | shapes 0, paint 0, spacing 67 | drawings: p1 vector #fbf4e6 612×792 at (0, 0); fills lost (825 painted cells in Typst, 0 in Word) | #2653 | — | spacing 67 |
+| 4 | page-tint (probe) | shapes 0, paint 0, spacing 60 | drawings: p1 vector #f3ead7 612×792 at (0, 0); fills lost (825 painted cells in Typst, 0 in Word) | #2658, #2653 | — | spacing 60 |
+| 5 | inline-box-gaps (probe) | gaps 0, shapes 71 | drawings: p1 vector #e6e6e6 54×13 at (280, 83) resized to 49×10; p1 vector #e6e6e6 43×13 at (107, 68) resized to 38×10 (+4); inline gaps break on edit (ragged lines 2 → 10; verify by eye, the ragged count is coarse) | #2710 | — | shapes 71 |
+| 6 | repeat-leaders (probe) | shapes 0 | drawings: p1 vector #000000 113×0 at (108, 79) | — | — | — |
+| 7 | rule-under-heading (probe) | shapes 0, spacing 70 | drawings: p1 vector #000000 243×1 at (54, 89); p1 vector #000000 243×1 at (54, 160) (+1) | #2678 | — | spacing 70 |
+| 8 | page-anchored-shapes (probe) | follow 0 | drawings stay put when text above them grows (2 drawings) | #2610 | — | — |
+| 9 | check-six (tuning) | strict 3, spacing 56, shapes 71 | text reflows (drift median 51pt, p90 590pt); line spacing differs; drawings: p1 vector #c0202a 1×24 at (33, 378) resized to 1×29; p1 vector #c0202a 1×24 at (288, 378) resized to 1×29 (+10) | #2678 | rasterized, page_number_frozen | spacing 53, strict 65 |
+| 10 | clean-dhbw (tuning) | strict 5, spacing 70 | FONTS: substituted NewCMMath (layout layers likely affected); text reflows (drift median 173pt, p90 189pt); structure lost: links 32% | — | rasterized | strict 5, spacing 70 |
+| 11 | bloated-neurips (tuning) | strict 7 | FONTS: substituted NewCMMath, TeXGyreTermes (layout layers likely affected); pages 13 → 22; text reflows (drift median 1586pt, p90 1638pt) | — | unstructured_text | strict 7 |
+| 12 | pro-letter (tuning) | follow 10, spacing 79 | drawings stay put when text above them grows (10 drawings) | #2677 | spacing_dropped | — |
+| 13 | fine-lncs (tuning) | strict 11, shapes 24 | FONTS: substituted NewCMMath (layout layers likely affected); text reflows (drift median 79pt, p90 385pt); drawings: p2 vector #231f20 8×5 at (135, 223); p2 vector #231f20 8×5 at (135, 236) (+13) | #2675 | rasterized, unstructured_text | strict 11 |
+| 14 | modern-cv (tuning) | strict 12, follow 25, spacing 50 | text reflows (drift median 67pt, p90 98pt); line spacing differs; drawings stay put when text above them grows (4 drawings) | #2644 | ink_dropped | spacing 58 |
+| 15 | chapter-heading (probe) | structure 12, spacing 73 | structure lost: headings 25%, links 0% | #2642 | — | spacing 73 |
+| 16 | quick-minutes (tuning) | shapes 14, strict 17, structure 50, content 58, spacing 75 | FONTS: synthesized LibertinusSerif Italic (layout layers likely affected); pages 4 → 16; 50% of Word's words are extra (repeated or shown twice); text reflows (drift median 3378pt, p90 10112pt); structure lost: links 0%; drawings: p2 vector #000000 313×0 at (225, 547); p2 vector #ff4136 192×1 at (230, 161) (+10) | #2656 | rasterized, link_internal, unstructured_text | structure 52 |
+| 17 | runin-heading (probe) | spacing 14, strict 69 | text reflows (drift median 28pt, p90 56pt); line spacing differs | #2675 | — | spacing 44, strict 70 |
+| 18 | ledger-rail (tuning) | strict 15, shapes 50, content 63, follow 75 | pages 1 → 2; 46% of Word's words are extra (repeated or shown twice); text reflows (drift median 53pt, p90 848pt); drawings: p1 vector #f4f5f7 595×842 at (0, 0); p1 vector #b8892b 38×38 at (22, 30) resized to 44×25 (+11); drawings stay put when text above them grows (12 drawings) | #2655 | rasterized | strict 36, content 74 |
+| 19 | definitely-not-isec-thesis (tuning) | strict 15, structure 31, shapes 68 | pages 18 → 21; text reflows (drift median 800pt, p90 2482pt); structure lost: headings 62%, links 0%; drawings: 2 vectors p1 91×31 at (252, 50) rasterized as one picture | — | rasterized, font_not_embedded | strict 15, shapes 68, structure 78 |
+| 20 | minimal-cv (tuning) | strict 17, spacing 66, shapes 76 | FONTS: substituted NewCM10 (layout layers likely affected); pages 1 → 4; text reflows (drift median 1036pt, p90 2256pt); drawings: p1 vector #99b9d6 4×4 at (66, 433); p1 vector #99b9d6 1×35 at (67, 455) (+11) | — | rasterized | strict 17, spacing 60 |
+| 21 | margin-grid-heading (probe) | strict 23, structure 25 | text reflows (drift median 188pt, p90 433pt); structure lost: headings 25% | #2656 | — | — |
+| 22 | charged-ieee (tuning) | strict 26 | FONTS: substituted NewCMMath, TeXGyreTermes (layout layers likely affected); text reflows (drift median 35pt, p90 48pt) | #2660 | rasterized | strict 26 |
+| 23 | elsearticle (tuning) | strict 27, shapes 52 | FONTS: substituted NewCMMath (layout layers likely affected); text reflows (drift median 15pt, p90 84pt); structure lost: equations 27%; drawings: 37 vectors p4 193×109 at (201, 145) rasterized as one picture; 37 vectors p5 193×109 at (201, 145) rasterized as one picture (+4) | — | rasterized | strict 21 |
+| 24 | basic-report (tuning) | strict 32, spacing 55 | text reflows (drift median 20pt, p90 29pt); line spacing differs | — | — | strict 32, spacing 55 |
+| 25 | yagenda (tuning) | strict 38, spacing 77 | pages 3 → 4; text reflows (drift median 40pt, p90 595pt) | #2657 | — | spacing 69 |
 
 ## Lowest per layer
 
-| Layer | Lowest three | Word integration (10f7900) | LibreOffice baseline | integration (LibreOffice) |
-|---|---|---|---|---|
-| content | equations 67, ledger-rail 76, check-six 77 | quick-minutes 86, clean-math-thesis 97, brilliant-cv 99 | quick-minutes 58, ledger-rail 63, equations 68 | equations 61, ledger-rail 73, minimal-cv 86 |
-| placement | yagenda 85, equations 94, brilliant-cv 97 | brilliant-cv 97, quick-minutes 98, ttuile 99 | equations 68, yagenda 95, article-two-column 96 | equations 68, yagenda 95, article-two-column 96 |
-| spacing | modern-cv 87, equations 87, card-in-grid 88 | brilliant-cv 87, quick-minutes 97, clean-math-thesis 98 | runin-heading 25, equations 39, paragraphs-in-cell 43 | paragraphs-in-cell 37, imprecv 49, runin-heading 50 |
-| breaks | inline-box-gaps 85, article-two-column 85, basic-report 88 | ttuile 95, brilliant-cv 97, clean-math-thesis 100 | basic-report 88, elsearticle 89, article-two-column 91 | basic-report 88, elsearticle 89, article-two-column 91 |
-| strict | minimal-cv 2, check-six 3, bloated-neurips 7 | brilliant-cv 25, quick-minutes 77, clean-math-thesis 84 | check-six 3, clean-dhbw 5, bloated-neurips 7 | clean-dhbw 5, bloated-neurips 7, fine-lncs 11 |
-| structure | definitely-not-isec-thesis 9, chapter-heading 12, modern-cv 62 | quick-minutes 52, clean-math-thesis 78, ttuile 88 | definitely-not-isec-thesis 9, chapter-heading 12, quick-minutes 18 | quick-minutes 52, clean-math-thesis 78, definitely-not-isec-thesis 78 |
-| shapes | fireside 0, page-tint 0, paragraphs-in-cell 0 | brilliant-cv 91, clean-math-thesis 95, ttuile 98 | fireside 0, page-tint 0, paragraphs-in-cell 0 | bubble 49, sepia-memo 50, inline-gap-tabs 56 |
-| paint | fireside 0, page-tint 0, paragraphs-in-cell 0 | quick-minutes 99, ttuile 100, brilliant-cv 100 | fireside 0, page-tint 0, paragraphs-in-cell 0 | ledger-rail 86, dashing-dept-news 93, ttuile 98 |
-| follow | page-anchored-shapes 0, pro-letter 10, modern-cv 25 | quick-minutes 92, brilliant-cv 100, clean-math-thesis 100 | page-anchored-shapes 0, pro-letter 10, modern-cv 25 | rubber-article 75, classy-german-invoice 86, tonguetoquill-usaf-memo 89 |
-| gaps | inline-box-gaps 0, inline-gap-tabs 75, tonguetoquill-usaf-memo 75 | brilliant-cv 100, clean-math-thesis 100, quick-minutes 100 | brilliant-cv 0, charged-ieee 0, inline-box-gaps 0 | charged-ieee 0, qm-roster-form 25, brilliant-cv 75 |
+| Layer | Lowest three | integration (LibreOffice) |
+|---|---|---|
+| content | quick-minutes 58, ledger-rail 63, equations 68 | equations 61, ledger-rail 74, definitely-not-isec-thesis 88 |
+| placement | equations 68, yagenda 95, article-two-column 96 | equations 67, yagenda 95, article-two-column 96 |
+| spacing | runin-heading 14, equations 39, modern-cv 50 | runin-heading 44, equations 50, imprecv 51 |
+| breaks | basic-report 88, elsearticle 89, article-two-column 91 | basic-report 88, elsearticle 89, article-two-column 91 |
+| strict | check-six 3, clean-dhbw 5, bloated-neurips 7 | clean-dhbw 5, bloated-neurips 7, fine-lncs 11 |
+| structure | chapter-heading 12, margin-grid-heading 25, definitely-not-isec-thesis 31 | quick-minutes 52, definitely-not-isec-thesis 78, clean-math-thesis 80 |
+| shapes | fireside 0, page-tint 0, paragraphs-in-cell 0 | inline-gap-tabs 56, bubble 62, sepia-memo 63 |
+| paint | fireside 0, page-tint 0, paragraphs-in-cell 0 | ledger-rail 87, dashing-dept-news 93, ttuile 98 |
+| follow | page-anchored-shapes 0, pro-letter 10, modern-cv 25 | tonguetoquill-usaf-memo 89, article-two-column 100, auto-columns 100 |
+| gaps | inline-box-gaps 0, brilliant-cv 50, inline-gap-tabs 75 | appreciated-letter 100, article-two-column 100, auto-columns 100 |
 
-## Largest moves, Word integration (10f7900) against the ranked run
-
-| Template | Layer | From | To |
-|---|---|---|---|
-| clean-math-thesis | shapes | 57 | 95 |
-| clean-math-thesis | strict | 64 | 84 |
-| ttuile | structure | 70 | 88 |
-| clean-math-thesis | structure | 67 | 78 |
-
-## Largest moves, LibreOffice baseline against the ranked run
-
-| Template | Layer | From | To |
-|---|---|---|---|
-| brilliant-cv | gaps | 100 | 0 |
-| charged-ieee | gaps | 100 | 0 |
-| qm-roster-form | gaps | 100 | 25 |
-| runin-heading | spacing | 98 | 25 |
-| inline-box-gaps | strict | 27 | 96 |
-| paragraphs-in-cell | spacing | 100 | 43 |
-| imprecv | spacing | 100 | 49 |
-| clean-dhbw | strict | 54 | 5 |
-| equations | spacing | 87 | 39 |
-| appreciated-letter | spacing | 100 | 56 |
-| basic-report | spacing | 95 | 53 |
-| graceful-genetics | spacing | 100 | 60 |
-| article-two-column | spacing | 95 | 55 |
-| dashing-dept-news | spacing | 96 | 57 |
-| check-six | spacing | 92 | 54 |
-| sepia-memo | spacing | 98 | 61 |
-| charged-ieee | strict | 61 | 26 |
-| unequivocal-ams | strict | 96 | 62 |
-| modern-cv | spacing | 87 | 52 |
-| chapter-heading | spacing | 99 | 65 |
-
-## Largest moves, integration (LibreOffice) against LibreOffice baseline
+## Largest moves, integration (LibreOffice) against the ranked run
 
 | Template | Layer | From | To |
 |---|---|---|---|
@@ -102,12 +63,12 @@ The integration (LibreOffice) column is the same case under LibreOffice 24.2.7.2
 | repeat-leaders | shapes | 0 | 100 |
 | rule-under-heading | shapes | 0 | 100 |
 | sepia-memo | paint | 0 | 100 |
-| fine-lncs | shapes | 2 | 100 |
-| quick-minutes | shapes | 3 | 100 |
 | pro-letter | follow | 10 | 100 |
-| elsearticle | shapes | 19 | 99 |
+| modern-cv | strict | 12 | 98 |
+| quick-minutes | shapes | 14 | 100 |
 | margin-grid-heading | strict | 23 | 100 |
-| brilliant-cv | gaps | 0 | 75 |
 | chapter-heading | structure | 12 | 88 |
 | margin-grid-heading | structure | 25 | 100 |
 | modern-cv | follow | 25 | 100 |
+| fine-lncs | shapes | 24 | 98 |
+| quick-minutes | strict | 17 | 87 |

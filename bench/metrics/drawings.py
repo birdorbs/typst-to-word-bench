@@ -39,12 +39,20 @@ UNDERLINE_GAP_PT = 6.0
 MIN_WEIGHT = 2.0
 STACK_GAP_PT = 1.0
 RULE_GAP_PT = 2.0
+RULE_MAX_PT = 3.0
+RULE_MIN_PT = 10.0
+FAINT_ALPHA = 0.06
 STACK_SHARE = 0.9
 SLAB_RATIO = 4.0
 PATTERN_MIN_PT = 20.0
 SHOWN_SCALE = 0.5
 GRADIENT_STEP = 12
 GRADIENT_MIN = 3
+COUNT_SHARE = 0.5
+INK_SCALE = 2.0
+INK_RING_PT = 3.0
+INK_CONTRAST_MIN = 16.0
+INK_SHARE = 0.5
 
 
 @dataclass
@@ -118,12 +126,23 @@ def read(pdf: Path) -> list[Drawing]:
                     if stroke.value and obj.level == 0:
                         left, bottom, right, top = _stroked_bounds(obj, (left, bottom, right, top))
                     fill = stroke_colour = None
-                    if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
+                    if (fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a)
+                            and a.value * alpha >= FAINT_ALPHA * 255):
                         fill = _on_paper(r.value, g.value, b.value, a.value * alpha)
                     if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
                         stroke_colour = _on_paper(r.value, g.value, b.value, a.value * alpha)
-                    box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom)
-                    if fill == (255, 255, 255) and min(box.w, box.h) >= PATTERN_MIN_PT and _is_rect(obj):
+                    tile = _pattern_colour(doc, obj) if fillmode.value else None
+                    if tile:
+                        if tile[3] * alpha < FAINT_ALPHA * 255:
+                            continue
+                        fill = _on_paper(*tile[:3], tile[3] * alpha)
+                    box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom, graded=bool(tile))
+                    rules = subpaths(obj, (left, bottom, right, top)) if box.colour else []
+                    if len(rules) > 1:
+                        out.extend(Drawing(p, "vector", box.colour, r[0], h - r[3], r[2], h - r[1]) for r in rules
+                                   if Drawing(p, "vector", None, r[0], h - r[3], r[2], h - r[1]).weight >= MIN_WEIGHT)
+                        continue
+                    if not tile and fill == (255, 255, 255) and min(box.w, box.h) >= PATTERN_MIN_PT and _is_rect(obj):
                         seen = shown.colour(box)
                         if any(abs(x - y) > COLOUR_TOLERANCE for x, y in zip(seen, fill)):
                             box.colour, box.graded = seen, True
@@ -144,6 +163,73 @@ def read(pdf: Path) -> list[Drawing]:
     return out
 
 
+def _pattern_colour(doc, obj) -> tuple[int, int, int, float] | None:
+    """The mean colour and coverage of a tiling pattern's tile, when the path
+    is filled with one: pdfium reports such a fill as a flat grey. A tile of
+    sparse specks, as Word writes paper grain, covers too little of the page
+    to count as a drawing."""
+    import numpy as np
+
+    bitmap = raw.FPDFPageObj_GetRenderedFillPattern(doc.raw, obj.raw)
+    if not bitmap:
+        return None
+    try:
+        w, h = raw.FPDFBitmap_GetWidth(bitmap), raw.FPDFBitmap_GetHeight(bitmap)
+        stride = raw.FPDFBitmap_GetStride(bitmap)
+        if w <= 0 or h <= 0 or raw.FPDFBitmap_GetFormat(bitmap) != raw.FPDFBitmap_BGRA:
+            return None
+        buf = ctypes.string_at(raw.FPDFBitmap_GetBuffer(bitmap), stride * h)
+        px = np.frombuffer(buf, dtype=np.uint8).reshape(h, stride)[:, : w * 4].reshape(-1, 4).astype(float)
+    finally:
+        raw.FPDFBitmap_Destroy(bitmap)
+    a = px[:, 3] / 255
+    if not a.any():
+        return None
+    b, g, r = ((px[:, c] * a).sum() / a.sum() for c in range(3))
+    return round(r), round(g), round(b), 255 * float(a.mean())
+
+
+def subpaths(obj, bounds: tuple) -> list[tuple]:
+    """A level-0 path object's subpaths, each bounded on its own in page
+    space as (left, bottom, right, top), when every one is a rule: Word
+    writes several border segments as one stroked path, whose bounds are
+    their union. Any other path, such as a figure's strokes, stays whole."""
+    if obj.level != 0:
+        return [bounds]
+    n = raw.FPDFPath_CountSegments(obj.raw)
+    pts = _points(raw.FPDFPath_GetPathSegment(obj.raw, i) for i in range(n))
+    runs: list[list[tuple[float, float]]] = []
+    for kind, x, y in pts:
+        if kind == raw.FPDF_SEGMENT_MOVETO or not runs:
+            runs.append([])
+        runs[-1].append((x, y))
+    if len(runs) < 2:
+        return [bounds]
+    a, b, c, d, e, f = obj.get_matrix().get()
+    fillmode, stroke = ctypes.c_int(), ctypes.c_int()
+    w = ctypes.c_float()
+    half = 0.0
+    if (raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke) and stroke.value
+            and raw.FPDFPageObj_GetStrokeWidth(obj.raw, w)):
+        half = w.value * abs(a * d - b * c) ** 0.5 / 2
+    boxes = []
+    for run in runs:
+        xs = [a * x + c * y + e for x, y in run]
+        ys = [b * x + d * y + f for x, y in run]
+        box = (max(bounds[0], min(xs) - half), max(bounds[1], min(ys) - half),
+               min(bounds[2], max(xs) + half), min(bounds[3], max(ys) + half))
+        if box[2] >= box[0] and box[3] >= box[1]:
+            boxes.append(box)
+    if not boxes or not all(_rule_box(*box) for box in boxes):
+        return [bounds]
+    return boxes
+
+
+def _rule_box(left: float, bottom: float, right: float, top: float) -> bool:
+    short, long = sorted((right - left, top - bottom))
+    return short <= RULE_MAX_PT and long >= RULE_MIN_PT and long >= SLAB_RATIO * short
+
+
 def _is_rect(obj) -> bool:
     """A path of axis-aligned straight sides only."""
     n = raw.FPDFPath_CountSegments(obj.raw)
@@ -156,7 +242,7 @@ def _is_rect(obj) -> bool:
 
 class _Shown:
     """The page as printed, rendered once on first use, to read the colour a
-    gradient shows: pdfium reports a pattern fill as white and a shading
+    gradient shows: pdfium reports a shading pattern fill as white and a shading
     without a colour of its own."""
 
     def __init__(self, page):
@@ -487,18 +573,125 @@ def _moved_rasters(ref, out, skip: set[int], used: set[int]):
     return found
 
 
+def _fills(ref: list[Drawing], group: list[int], o: Drawing) -> bool:
+    """Whether a group of reference vectors spans at least half a picture
+    one way: a few stray vectors where a moved figure's picture now lies do
+    not make that picture theirs."""
+    w = max(ref[i].x1 for i in group) - min(ref[i].x0 for i in group)
+    h = max(ref[i].y1 for i in group) - min(ref[i].y0 for i in group)
+    return max(w / max(o.w, 1e-6), h / max(o.h, 1e-6)) >= RASTER_FILL
+
+
+def _most_of_clusters(group: list[int], cluster_of: dict[int, list[int]]) -> bool:
+    """Whether the group holds most of each touching cluster it draws from:
+    two axis lines of a chart that moved do not make a picture theirs."""
+    seen = {id(cluster_of[i]): cluster_of[i] for i in group if i in cluster_of}
+    inside = set(group)
+    return all(sum(1 for i in c if i in inside) * 2 > len(c) for c in seen.values())
+
+
+class _Ink:
+    """A PDF's pages as printed, rendered on first use."""
+
+    def __init__(self, pdf: Path):
+        self.pdf, self.pages = pdf, {}
+
+    def crop(self, page: int, box: tuple):
+        """The pixels of `box` on `page`, 2-D, or None."""
+        import numpy as np
+
+        if page not in self.pages:
+            with PDFIUM:
+                doc = pdfium.PdfDocument(str(self.pdf))
+                try:
+                    pixels = None
+                    if page < len(doc):
+                        pixels = np.asarray(doc[page].render(scale=INK_SCALE).to_pil().convert("RGB"), dtype=float)
+                finally:
+                    doc.close()
+            self.pages[page] = pixels
+        pixels = self.pages[page]
+        if pixels is None:
+            return None
+        h, w = pixels.shape[:2]
+        x0, y0 = max(0, round(box[0] * INK_SCALE)), max(0, round(box[1] * INK_SCALE))
+        x1, y1 = min(w, max(x0 + 1, round(box[2] * INK_SCALE))), min(h, max(y0 + 1, round(box[3] * INK_SCALE)))
+        return pixels[y0:y1, x0:x1] if x1 > x0 and y1 > y0 else None
+
+
+def _contrast(ink: _Ink, d: Drawing):
+    """The mean colour inside a drawing's box, and how far it stands from
+    the mean of a ring around the box."""
+    import numpy as np
+
+    t = INK_RING_PT
+    outer = ink.crop(d.page, (d.x0 - t, d.y0 - t, d.x1 + t, d.y1 + t))
+    if outer is None:
+        return None, 0.0
+    ox0, oy0 = max(0, round((d.x0 - t) * INK_SCALE)), max(0, round((d.y0 - t) * INK_SCALE))
+    ix0, iy0 = max(0, round(d.x0 * INK_SCALE)) - ox0, max(0, round(d.y0 * INK_SCALE)) - oy0
+    ix1 = max(ix0 + 1, round(d.x1 * INK_SCALE) - ox0)
+    iy1 = max(iy0 + 1, round(d.y1 * INK_SCALE) - oy0)
+    mask = np.zeros(outer.shape[:2], dtype=bool)
+    mask[iy0:iy1, ix0:ix1] = True
+    inner, ring = outer[mask], outer[~mask]
+    if not len(inner):
+        return None, 0.0
+    mean = inner.mean(axis=0)
+    return mean, (float(abs(mean - ring.mean(axis=0)).max()) if len(ring) else 0.0)
+
+
+def _shows(ref_ink: _Ink, out_ink: _Ink, d: Drawing) -> bool:
+    """Whether the export prints a reference vector where it stood: the box
+    stands out from its surroundings in the export at least half as much as
+    in the reference, in much the same colour. A picture laid over a
+    vector's place does not stand for it unless it shows it; a vector the
+    reference itself barely shows cannot be judged and passes."""
+    ref_mean, ref_contrast = _contrast(ref_ink, d)
+    if ref_mean is None or ref_contrast < INK_CONTRAST_MIN:
+        return True
+    out_mean, out_contrast = _contrast(out_ink, d)
+    if out_mean is None:
+        return False
+    return out_contrast >= INK_SHARE * ref_contrast and float(abs(out_mean - ref_mean).max()) <= 2 * COLOUR_TOLERANCE
+
+
+def _hue_gap(d: Drawing, o: Drawing) -> int:
+    if not d.colour or not o.colour:
+        return 0
+    return max(abs(x - y) for x, y in zip(d.colour, o.colour))
+
+
+def _cx(d: Drawing) -> float:
+    return (d.x0 + d.x1) / 2
+
+
+def _cy(d: Drawing) -> float:
+    return (d.y0 + d.y1) / 2
+
+
+def _union(ref: list[Drawing], group: list[int]) -> Drawing:
+    return Drawing(ref[group[0]].page, "vector", ref[group[0]].colour, min(ref[i].x0 for i in group),
+                   min(ref[i].y0 for i in group), max(ref[i].x1 for i in group), max(ref[i].y1 for i in group))
+
+
 def _pieces_of(ref, out, lost: list[int], used: set[int]):
     """Reference vectors drawn as one path apiece that the export draws as
     one path of many subpaths, as Word draws a word of outlined letters:
-    two or more lost ones of one colour inside one unmatched drawing."""
+    two or more lost ones of one colour inside one unmatched drawing, or
+    near it and together its size, when the export moved the word."""
     taken: set[int] = set()
     found = []
     for k, o in sorted(enumerate(out), key=lambda kv: -kv[1].weight):
         if k in used or o.kind != "vector":
             continue
-        group = [i for i in lost if i not in taken and ref[i].kind == "vector" and _inside(ref[i], o)
+        alike = [i for i in lost if i not in taken and ref[i].kind == "vector" and ref[i].page == o.page
                  and ref[i].colour and o.colour
                  and all(abs(x - y) <= COLOUR_TOLERANCE for x, y in zip(ref[i].colour, o.colour))]
+        group = [i for i in alike if _inside(ref[i], o)]
+        near = [i for i in alike if abs(_cx(ref[i]) - _cx(o)) <= o.w and abs(_cy(ref[i]) - _cy(o)) <= o.h]
+        if len(near) > len(group) and credit(_union(ref, near), o) >= 1:
+            group = near
         if len(group) >= 2:
             taken.update(group)
             found.append((k, group))
@@ -509,60 +702,92 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     ref, out = merge(read(ref_pdf)), merge(read(out_pdf))
     used: set[int] = set()
     found = total = 0.0
-    lost: list[Drawing] = []
     changed: list[str] = []
     rasterized: set[int] = set()
+    ref_ink, out_ink = _Ink(ref_pdf), _Ink(out_pdf)
+    cluster_of = {i: g for g in _clusters(ref, set()) for i in g}
+    drawn = {i for i, d in enumerate(ref) if d.kind == "vector" and any(
+        o.kind == "vector" and o.page == d.page and abs(o.x0 - d.x0) + abs(o.y0 - d.y0) <= NEAR_PT
+        and credit(d, o) >= 1 for o in out)}
     for k, o in enumerate(out):
         if o.kind != "picture":
             continue
-        group = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in rasterized and _inside(d, o)]
-        if len(group) >= 2:
+        group = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in rasterized and i not in drawn
+                 and _inside(d, o)
+                 and _shows(ref_ink, out_ink, d)]
+        if len(group) >= 2 and _fills(ref, group, o) and _most_of_clusters(group, cluster_of):
             rasterized.update(group)
             used.add(k)
             changed.append(f"{len(group)} vectors {_describe(o).replace('picture ', '')} rasterized as one picture")
+    got_of: dict[int, float] = {}
     for i in rasterized:
         total += ref[i].weight
         found += ref[i].weight * RASTERIZED_CREDIT
-    for i, d in sorted(enumerate(ref), key=lambda kv: -kv[1].weight):
+        got_of[i] = RASTERIZED_CREDIT
+    exact: dict[int, int] = {}
+    candidates = sorted(
+        (abs(o.x0 - d.x0) + abs(o.y0 - d.y0), _hue_gap(d, o), i, k)
+        for i, d in enumerate(ref) if i not in rasterized
+        for k, o in enumerate(out)
+        if k not in used and o.page == d.page and abs(o.x0 - d.x0) + abs(o.y0 - d.y0) <= NEAR_PT and credit(d, o) >= 1
+    )
+    taken: set[int] = set()
+    for _, _, i, k in candidates:
+        if i not in exact and k not in taken:
+            exact[i] = k
+            taken.add(k)
+    near: list[tuple[float, int, int, float]] = []
+    for i, d in enumerate(ref):
         if i in rasterized:
             continue
         total += d.weight
-        best, key, got = None, None, 0.0
+        if i in exact:
+            used.add(exact[i])
+            found += d.weight
+            got_of[i] = 1.0
+            continue
         for k, o in enumerate(out):
-            if k in used:
+            if k in taken:
                 continue
             c = credit(d, o)
-            if c <= 0:
-                continue
-            e = -c + abs(o.page - d.page) + (abs(o.x0 - d.x0) + abs(o.y0 - d.y0)) / NEAR_PT
-            if key is None or e < key:
-                best, key, got = k, e, c
-        if best is None:
-            lost.append(i)
+            if c > 0:
+                near.append((-c + abs(o.page - d.page) + (abs(o.x0 - d.x0) + abs(o.y0 - d.y0)) / NEAR_PT, i, k, c))
+    near.sort(key=lambda t: (t[3] < 1, t[0], _hue_gap(ref[t[1]], out[t[2]]), -ref[t[1]].weight))
+    paired: set[int] = set(exact)
+    for _, i, k, got in near:
+        if i in paired or k in used:
             continue
-        used.add(best)
+        paired.add(i)
+        used.add(k)
+        d = ref[i]
         found += d.weight * got
+        got_of[i] = got
         if got < 1:
-            o = out[best]
+            o = out[k]
             how = "rasterized" if o.kind != d.kind else f"resized to {o.w:.0f}×{o.h:.0f}"
             changed.append(f"{_describe(d)} {how}")
+    lost = [i for i in range(len(ref)) if i not in rasterized and i not in paired]
     moved = _moved_rasters(ref, out, set(range(len(ref))) - set(lost), used)
     for k, group in moved:
         used.add(k)
         found += sum(ref[i].weight for i in group) * RASTERIZED_CREDIT
+        got_of.update((i, RASTERIZED_CREDIT) for i in group)
         lost = [i for i in lost if i not in group]
         changed.append(f"{len(group)} vectors rasterized as one picture, moved to {_describe(out[k]).replace('picture ', '')}")
     for k, group in _pieces_of(ref, out, lost, used):
         used.add(k)
         o = out[k]
-        union = Drawing(o.page, "vector", ref[group[0]].colour, min(ref[i].x0 for i in group),
-                        min(ref[i].y0 for i in group), max(ref[i].x1 for i in group), max(ref[i].y1 for i in group))
+        union = _union(ref, group)
         found += sum(ref[i].weight for i in group) * credit(union, o)
+        got_of.update((i, credit(union, o)) for i in group)
         lost = [i for i in lost if i not in group]
     lost = [ref[i] for i in lost]
     extra = [o for k, o in enumerate(out) if k not in used]
     return {
-        "shapes": None if total == 0 else round(100.0 * found / total, 2),
+        "shapes": None if total == 0 else round(
+            100.0 * ((1 - COUNT_SHARE) * found / total + COUNT_SHARE * sum(got_of.values()) / len(ref)), 2),
+        "shapes_by_size": None if total == 0 else round(100.0 * found / total, 2),
+        "shapes_by_count": None if not ref else round(100.0 * sum(got_of.values()) / len(ref), 2),
         "drawings_ref": len(ref),
         "drawings_out": len(out),
         "lost": [_describe(d) for d in lost[:12]],
