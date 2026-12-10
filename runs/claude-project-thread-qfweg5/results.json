@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "d6d50850359aa49acc794639847c9713858177aa",
-  "started": "2026-12-10T04:18:34+00:00",
-  "finished": "2026-12-10T04:21:47+00:00"
+  "quillmark_commit": "8818ddff207c357f61fbafe56b3f29ec7c2f1226",
+  "started": "2026-12-10T04:37:50+00:00",
+  "finished": "2026-12-10T04:41:18+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -1831,7 +1831,7 @@
      "headings": 9,
      "tables": 2,
      "equations": 0,
-     "links": 0,
+     "links": 9,
      "footnotes": 0,
      "line_breaks": 3,
      "pictures": 1,
@@ -1842,10 +1842,10 @@
       "PAGE": 1
      }
     },
-    "structure": 28.12,
+    "structure": 78.12,
     "kinds": {
      "headings": 56.25,
-     "links": 0.0
+     "links": 100.0
     }
    },
    "visual": {
@@ -1883,7 +1883,7 @@
     "spacing": 89.55,
     "breaks": 99.32,
     "strict": 14.74,
-    "structure": 28.12,
+    "structure": 78.12,
     "paint": 100.0,
     "shapes": 0.17,
     "follow": 100.0,
@@ -2457,7 +2457,7 @@
     },
     "converted": {
      "paragraphs": 23,
-     "headings": 4,
+     "headings": 5,
      "list_items": 3,
      "tables": 0,
      "equations": 1,
@@ -2469,9 +2469,9 @@
      "text_boxes": 0,
      "fields": {}
     },
-    "structure": 95.0,
+    "structure": 100.0,
     "kinds": {
-     "headings": 80.0,
+     "headings": 100.0,
      "list_items": 100.0,
      "equations": 100.0,
      "links": 100.0
@@ -2507,7 +2507,7 @@
     "spacing": 59.7,
     "breaks": 91.68,
     "strict": 80.3,
-    "structure": 95.0,
+    "structure": 100.0,
     "paint": 99.17,
     "shapes": 73.85,
     "follow": 100.0,
@@ -3288,6 +3288,7 @@
     },
     "converted": {
      "paragraphs": 53,
+     "headings": 15,
      "list_items": 13,
      "tables": 4,
      "equations": 0,
@@ -3299,9 +3300,9 @@
      "text_boxes": 0,
      "fields": {}
     },
-    "structure": 62.5,
+    "structure": 95.83,
     "kinds": {
-     "headings": 0.0,
+     "headings": 100.0,
      "list_items": 100.0,
      "links": 87.5
     }
@@ -3334,7 +3335,7 @@
     "spacing": 44.74,
     "breaks": 98.94,
     "strict": 12.47,
-    "structure": 62.5,
+    "structure": 95.83,
     "paint": 99.58,
     "shapes": 100.0,
     "follow": 100.0,
