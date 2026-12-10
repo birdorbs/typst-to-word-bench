@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 38,
+  "metrics_version": 39,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "3fa0a809c5ac0e8af86476beecffede4b6c9e7b3",
   "started": "2026-12-10T12:10:22+00:00",
   "finished": "2026-12-10T12:19:40+00:00",
-  "rescored": "2026-12-10T12:46:15+00:00",
+  "rescored": "2026-12-10T13:04:41+00:00",
   "restart_per_case": true,
   "session_contaminated": false
  },
@@ -1500,7 +1500,7 @@
     "placement": 99.82,
     "spacing": 99.17,
     "breaks": 93.72,
-    "strict": 62.85,
+    "strict": 63.02,
     "structure": 97.27,
     "paint": 99.94,
     "shapes": 89.65,
@@ -1518,12 +1518,12 @@
     "order": 99.32,
     "recall": 98.91,
     "precision": 99.41,
-    "strict": 62.85,
+    "strict": 63.02,
     "placement": 99.82,
     "spacing": 99.17,
     "breaks": 93.72,
     "drift_pt": {
-     "median": 5.0,
+     "median": 4.9,
      "p90": 173.1
     },
     "first_line_offset_pt": 0.1,
@@ -5925,7 +5925,7 @@
    "scores": {
     "content": 98.91,
     "placement": 99.61,
-    "spacing": 98.66,
+    "spacing": 99.47,
     "breaks": 94.77,
     "strict": 41.67,
     "structure": 87.5,
@@ -5947,7 +5947,7 @@
     "precision": 99.0,
     "strict": 41.67,
     "placement": 99.61,
-    "spacing": 98.66,
+    "spacing": 99.47,
     "breaks": 94.77,
     "drift_pt": {
      "median": 62.4,

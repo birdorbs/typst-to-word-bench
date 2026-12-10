@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 38,
+  "metrics_version": 39,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "77d375f6e51d02add9b8c0fbf59408304477ab22",
   "started": "2026-12-10T12:20:07+00:00",
   "finished": "2026-12-10T12:28:55+00:00",
-  "rescored": "2026-12-10T12:46:41+00:00",
+  "rescored": "2026-12-10T13:05:08+00:00",
   "restart_per_case": true,
   "session_contaminated": false
  },
@@ -830,7 +830,7 @@
    "scores": {
     "content": 98.63,
     "placement": 99.52,
-    "spacing": 95.54,
+    "spacing": 94.52,
     "breaks": 96.24,
     "strict": 90.37,
     "structure": 100.0,
@@ -852,11 +852,11 @@
     "precision": 98.18,
     "strict": 90.37,
     "placement": 99.52,
-    "spacing": 95.54,
+    "spacing": 94.52,
     "breaks": 96.24,
     "drift_pt": {
      "median": 0.1,
-     "p90": 3.2
+     "p90": 5.0
     },
     "first_line_offset_pt": 0.1,
     "page_ratio": 1.0
@@ -1524,7 +1524,7 @@
     "placement": 99.82,
     "spacing": 99.98,
     "breaks": 93.99,
-    "strict": 64.02,
+    "strict": 64.19,
     "structure": 97.27,
     "paint": 99.98,
     "shapes": 63.76,
@@ -1542,7 +1542,7 @@
     "order": 98.41,
     "recall": 99.75,
     "precision": 99.75,
-    "strict": 64.02,
+    "strict": 64.19,
     "placement": 99.82,
     "spacing": 99.98,
     "breaks": 93.99,
@@ -6008,7 +6008,7 @@
    "scores": {
     "content": 98.91,
     "placement": 99.61,
-    "spacing": 98.28,
+    "spacing": 99.08,
     "breaks": 94.96,
     "strict": 41.67,
     "structure": 87.5,
@@ -6030,7 +6030,7 @@
     "precision": 99.0,
     "strict": 41.67,
     "placement": 99.61,
-    "spacing": 98.28,
+    "spacing": 99.08,
     "breaks": 94.96,
     "drift_pt": {
      "median": 61.2,

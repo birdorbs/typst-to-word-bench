@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 38,
+  "metrics_version": 39,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T11:49:51+00:00",
   "finished": "2026-12-10T11:58:58+00:00",
-  "rescored": "2026-12-10T12:45:14+00:00",
+  "rescored": "2026-12-10T13:04:08+00:00",
   "restart_per_case": true,
   "session_contaminated": false
  },
@@ -845,7 +845,7 @@
    "scores": {
     "content": 98.63,
     "placement": 99.52,
-    "spacing": 96.15,
+    "spacing": 95.97,
     "breaks": 96.71,
     "strict": 90.83,
     "structure": 83.33,
@@ -867,7 +867,7 @@
     "precision": 98.18,
     "strict": 90.83,
     "placement": 99.52,
-    "spacing": 96.15,
+    "spacing": 95.97,
     "breaks": 96.71,
     "drift_pt": {
      "median": 0.9,
@@ -1560,9 +1560,9 @@
    "scores": {
     "content": 99.21,
     "placement": 99.91,
-    "spacing": 97.69,
+    "spacing": 98.38,
     "breaks": 93.99,
-    "strict": 56.51,
+    "strict": 56.68,
     "structure": 82.61,
     "paint": 99.97,
     "shapes": 70.46,
@@ -1580,9 +1580,9 @@
     "order": 98.82,
     "recall": 99.42,
     "precision": 99.0,
-    "strict": 56.51,
+    "strict": 56.68,
     "placement": 99.91,
-    "spacing": 97.69,
+    "spacing": 98.38,
     "breaks": 93.99,
     "drift_pt": {
      "median": 4.8,
@@ -5942,7 +5942,7 @@
    "scores": {
     "content": 98.82,
     "placement": 99.52,
-    "spacing": 98.3,
+    "spacing": 99.09,
     "breaks": 94.96,
     "strict": 41.86,
     "structure": 87.5,
@@ -5964,7 +5964,7 @@
     "precision": 98.82,
     "strict": 41.86,
     "placement": 99.52,
-    "spacing": 98.3,
+    "spacing": 99.09,
     "breaks": 94.96,
     "drift_pt": {
      "median": 65.2,
@@ -6687,7 +6687,7 @@
    "status": "ok",
    "scores": {
     "content": 98.42,
-    "placement": 99.38,
+    "placement": 99.69,
     "spacing": 96.63,
     "breaks": 99.52,
     "strict": 96.22,
@@ -6709,7 +6709,7 @@
     "recall": 98.64,
     "precision": 98.2,
     "strict": 96.22,
-    "placement": 99.38,
+    "placement": 99.69,
     "spacing": 96.63,
     "breaks": 99.52,
     "drift_pt": {
