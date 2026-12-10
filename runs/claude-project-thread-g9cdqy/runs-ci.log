@@ -1,6 +1,6 @@
 quick-minutes                    ok     content=99.53 placement=98.07 spacing=97.41 breaks=100.0 strict=88.44 structure=83.34 shapes=92.97 paint=99.35 follow=100.0 gaps=100.0
 fine-lncs                        ok     content=96.76 placement=98.51 spacing=97.3 breaks=95.03 strict=12.48 structure=98.46 shapes=96.71 paint=100.0 follow=100.0 gaps=100.0
-check-six                        ok     content=96.73 placement=98.72 spacing=100.0 breaks=99.64 strict=68.53 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
+check-six                        ok     content=99.47 placement=98.75 spacing=100.0 breaks=99.64 strict=70.63 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 pro-letter                       ok     content=100.0 placement=100.0 spacing=96.73 breaks=100.0 strict=100.0 structure=100.0 shapes=97.43 paint=100.0 follow=100.0 gaps=100.0
 sepia-memo                       ok     content=92.81 placement=99.6 spacing=95.31 breaks=97.19 strict=84.71 structure=100.0 shapes=73.27 paint=100.0 follow=- gaps=100.0
 fireside                         ok     content=92.41 placement=100.0 spacing=87.88 breaks=94.91 strict=22.73 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
@@ -9,7 +9,7 @@ yagenda                          ok     content=100.0 placement=100.0 spacing=10
 classy-german-invoice            ok     content=99.01 placement=100.0 spacing=100.0 breaks=100.0 strict=99.01 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 dashing-dept-news                ok     content=99.71 placement=100.0 spacing=98.11 breaks=96.47 strict=87.14 structure=100.0 shapes=64.8 paint=93.21 follow=100.0 gaps=100.0
 tonguetoquill-usaf-memo          ok     content=98.67 placement=99.93 spacing=97.73 breaks=98.84 strict=77.69 structure=100.0 shapes=94.4 paint=100.0 follow=88.89 gaps=100.0
-charged-ieee                     ok     content=99.88 placement=99.75 spacing=98.32 breaks=96.06 strict=89.88 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
+charged-ieee                     ok     content=99.88 placement=99.59 spacing=98.61 breaks=96.06 strict=49.65 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 modern-cv                        ok     content=99.04 placement=100.0 spacing=95.04 breaks=100.0 strict=98.32 structure=100.0 shapes=100.0 paint=99.58 follow=100.0 gaps=100.0
 bubble                           ok     content=100.0 placement=100.0 spacing=96.97 breaks=98.16 strict=92.2 structure=100.0 shapes=61.88 paint=100.0 follow=100.0 gaps=100.0
 clean-math-thesis                ok     content=97.3 placement=99.57 spacing=98.18 breaks=99.5 strict=86.99 structure=91.93 shapes=95.16 paint=100.0 follow=100.0 gaps=100.0
@@ -22,7 +22,7 @@ unequivocal-ams                  ok     content=94.9 placement=98.32 spacing=94.
 ttuile                           ok     content=99.44 placement=98.99 spacing=100.0 breaks=99.57 strict=97.47 structure=90.0 shapes=95.02 paint=99.01 follow=100.0 gaps=100.0
 rubber-article                   ok     content=99.05 placement=97.17 spacing=98.32 breaks=98.16 strict=41.29 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 definitely-not-isec-thesis       ok     content=99.67 placement=100.0 spacing=100.0 breaks=99.33 strict=41.25 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
-graceful-genetics                ok     content=99.32 placement=98.71 spacing=98.48 breaks=94.79 strict=92.42 structure=100.0 shapes=100.0 paint=99.23 follow=100.0 gaps=100.0
+graceful-genetics                ok     content=99.32 placement=98.71 spacing=100.0 breaks=94.79 strict=93.64 structure=100.0 shapes=100.0 paint=99.23 follow=100.0 gaps=100.0
 appreciated-letter               ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=- shapes=- paint=100.0 follow=- gaps=100.0
 elsearticle                      ok     content=97.51 placement=99.36 spacing=98.86 breaks=96.7 strict=83.04 structure=81.82 shapes=99.17 paint=99.92 follow=100.0 gaps=100.0
 basic-report                     ok     content=99.67 placement=99.75 spacing=100.0 breaks=87.5 strict=34.03 structure=100.0 shapes=100.0 paint=100.0 follow=- gaps=100.0
@@ -70,8 +70,8 @@ report: runs/ci/report.html
 | bubble | 100 | 100 (+0.47) | 96.97 (+0.09) | 98.16 (+0.46) | 92.2 | 100 (+16.67) | 61.88 (+19.07) | 100 (+0.2) | 100 | 100 | 1 |
 | card-in-grid | 94.87 | 100 | 100 (+16.79) | 96.55 | 94.87 | 100 | 100 (+11.89) | 100 | 100 | 100 | 1 |
 | chapter-heading | 100 | 100 | 100 | 100 | 96.84 | 100 (+87.5) | – | 100 | – | 100 | 1 |
-| charged-ieee ‡ | 99.88 (+1.18) | 99.75 (+0.09) | 98.32 (+1.04) | 96.06 (+2.71) | 89.88 (+63.76) | 100 | 100 (+6.41) | 100 | 100 | 100 | 1 |
-| check-six | 96.73 (+16.1) | 98.72 (+2.24) | 100 (+4.87) | 99.64 (+0.24) | 68.53 (+65.73) | – | 100 (+28.79) | 100 (+0.12) | 100 | 100 | 2 |
+| charged-ieee ‡ | 99.88 (+1.18) | 99.59 (-0.07) | 98.61 (+1.33) | 96.06 (+2.71) | 49.65 (+23.53) | 100 | 100 (+6.41) | 100 | 100 | 100 | 1 |
+| check-six | 99.47 (+18.84) | 98.75 (+2.27) | 100 (+4.87) | 99.64 (+0.24) | 70.63 (+67.83) | – | 100 (+28.79) | 100 (+0.12) | 100 | 100 | 1 |
 | classy-german-invoice | 99.01 | 100 | 100 | 100 | 99.01 | 100 | 100 (+6.82) | 100 (+0.12) | 100 (+14.29) | 100 | 1 |
 | clean-dhbw ‡ | 98.16 (-0.08) | 99.82 (+0.09) | 98.1 (-0.06) | 95.45 (+0.18) | 5.43 (-0.16) | 97.27 (+14.66) | 89.65 (+21.34) | 99.82 (+0.01) | 100 | 100 | 1 |
 | clean-math-thesis ‡ | 97.3 (+0.24) | 99.57 (+0.12) | 98.18 (+1.29) | 99.5 (+0.06) | 86.99 (+23.2) | 91.93 (+14.27) | 95.16 (+41.74) | 100 | 100 | 100 | 1 |
@@ -84,7 +84,7 @@ report: runs/ci/report.html
 | fill-in-lines | 100 | 100 | 100 (+0.92) | 100 | 100 | – | 100 (+30.93) | 100 | 100 | 100 | 1 |
 | fine-lncs ‡ | 96.76 (-0.17) | 98.51 (-0.93) | 97.3 (-0.07) | 95.03 (-0.16) | 12.48 (+1.03) | 98.46 | 96.71 (+74.05) | 100 | 100 | 100 | 1 |
 | fireside | 92.41 (-0.46) | 100 | 87.88 | 94.91 (+0.33) | 22.73 (-4.22) | – | 100 (+100) | 100 (+100) | – | 100 | 1 |
-| graceful-genetics ‡ | 99.32 (+0.31) | 98.71 (+0.89) | 98.48 | 94.79 (+3.11) | 92.42 (+8.94) | 100 | 100 | 99.23 (-0.41) | 100 | 100 | 1 |
+| graceful-genetics ‡ | 99.32 (+0.31) | 98.71 (+0.89) | 100 (+1.52) | 94.79 (+3.11) | 93.64 (+10.16) | 100 | 100 | 99.23 (-0.41) | 100 | 100 | 1 |
 | gradient-sidebar | 100 (+0.64) | 100 (+0.69) | 97.33 (-1.3) | 92.36 (+0.15) | 75.95 (+1.9) | 100 | 100 (+37.11) | 99.52 (+1.42) | – | 100 | 1 |
 | half-point-column | 100 (+1.49) | 100 | 100 | 92.71 (+0.08) | 73 (+1) | – | 100 (+9.17) | 96.67 | – | 100 | 1 |
 | inline-box-gaps | 100 | 100 (+2.15) | – | 95.79 (-1.05) | 84.38 (-11.45) | – | 71.32 | 100 | 100 | 100 (+100) | 1 |

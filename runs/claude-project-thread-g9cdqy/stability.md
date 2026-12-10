@@ -4,8 +4,8 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 
 | Layer | Cases moved | Mean change |
 |---|---|---|
-| spacing | 36 | +22.45 |
-| strict | 8 | +0.16 |
+| spacing | 36 | +22.41 |
+| strict | 7 | +0.12 |
 | shapes | 1 | +0.06 |
 | follow | 1 | +0.88 |
 
@@ -14,17 +14,17 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 | tiled-background | spacing | 41.76 | 98.40 |
 | runin-heading | spacing | 44.44 | 100.00 |
 | translucent-rounded-box | spacing | 45.38 | 100.00 |
-| check-six | spacing | 46.67 | 100.00 |
 | gradient-sidebar | spacing | 44.44 | 97.33 |
+| check-six | spacing | 47.54 | 100.00 |
 | cover-svg | spacing | 52.49 | 100.00 |
 | page-own-callout | spacing | 51.84 | 99.32 |
 | half-point-column | spacing | 55.56 | 100.00 |
 | rounded-pills | spacing | 56.05 | 100.00 |
 | dashing-dept-news | spacing | 54.72 | 98.11 |
 | imprecv | spacing | 57.83 | 100.00 |
-| graceful-genetics | spacing | 57.58 | 98.48 |
 | basic-report | spacing | 59.76 | 100.00 |
 | page-tint | spacing | 60.00 | 100.00 |
+| graceful-genetics | spacing | 60.61 | 100.00 |
 | right-column-dates | spacing | 58.41 | 96.75 |
 | modern-cv | spacing | 58.47 | 95.04 |
 | appreciated-letter | spacing | 64.71 | 100.00 |
@@ -49,7 +49,6 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 | classy-german-invoice | spacing | 88.24 | 100.00 |
 | dashing-dept-news | strict | 83.14 | 87.14 |
 | ledger-rail | shapes | 96.05 | 99.01 |
-| graceful-genetics | strict | 89.70 | 92.42 |
 | quick-minutes | strict | 86.56 | 88.44 |
 | minimal-cv | strict | 45.71 | 43.93 |
 | ledger-rail | spacing | 80.34 | 82.06 |
