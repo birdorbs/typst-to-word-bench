@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/unequivocal-ams/0.1.2/quill/main.typ",
+    "work/cases/unequivocal-ams/0.1.2/quill/refs.bib",
+    "work/cases/unequivocal-ams/0.1.2/quill/Quill.yaml",
+    "work/cases/unequivocal-ams/0.1.2/quill/packages/unequivocal-ams-0.1.2/LICENSE",
+    "work/cases/unequivocal-ams/0.1.2/quill/packages/unequivocal-ams-0.1.2/README.md",
+    "work/cases/unequivocal-ams/0.1.2/quill/packages/unequivocal-ams-0.1.2/lib.typ",
+    "work/cases/unequivocal-ams/0.1.2/quill/packages/unequivocal-ams-0.1.2/template/main.typ",
+    "work/cases/unequivocal-ams/0.1.2/quill/packages/unequivocal-ams-0.1.2/template/refs.bib",
+    "work/cases/unequivocal-ams/0.1.2/quill/packages/unequivocal-ams-0.1.2/typst.toml",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/NewCM10-Bold.ttf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/NewCM10-BoldItalic.ttf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/NewCM10-Italic.ttf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/NewCM10-Regular.ttf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/unequivocal-ams/0.1.2/quill/assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: new computer modern mono",
+      "code": "typst::compile",
+      "file": "@preview/unequivocal-ams:0.1.2/lib.typ",
+      "line": 130,
+      "col": 29,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/unequivocal-ams/0.1.2/quill -f docx",
+  "quill": {
+    "name": "unequivocal_ams",
+    "version": "0.0.1",
+    "path": "work/cases/unequivocal-ams/0.1.2/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/unequivocal-ams:0.1.2",
+  "packages": [
+    {
+      "spec": "@preview/unequivocal-ams:0.1.2",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "New Computer Modern",
+    "NewComputerModern Math"
+  ]
+}

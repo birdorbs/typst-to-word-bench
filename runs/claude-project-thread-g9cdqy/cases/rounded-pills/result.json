@@ -1,0 +1,116 @@
+{
+ "split": "probe",
+ "spec": "cases/rounded-pills",
+ "issues": [],
+ "warnings": {},
+ "layout": {
+  "words_ref": 164,
+  "words_out": 164,
+  "words_matched": 164,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 100.0,
+  "order": 100.0,
+  "recall": 100.0,
+  "precision": 100.0,
+  "strict": 100.0,
+  "placement": 100.0,
+  "spacing": 56.05,
+  "breaks": 100.0,
+  "drift_pt": {
+   "median": 0.1,
+   "p90": 14.3
+  },
+  "first_line_offset_pt": 1.4,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 4,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 1,
+   "text_boxes": 0,
+   "anchors_in_text_boxes": 0,
+   "fields": {}
+  },
+  "structure": null,
+  "kinds": {}
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 76,
+  "painted_cells_out": 76
+ },
+ "drawings": {
+  "shapes": 95.23,
+  "shapes_by_size": 99.9,
+  "shapes_by_count": 90.56,
+  "drawings_ref": 10,
+  "drawings_out": 21,
+  "lost": [],
+  "changed": [
+   "p1 vector #1565c0 55\u00d71 at (224, 64) resized to 29\u00d71",
+   "p1 vector #1565c0 55\u00d71 at (224, 76) resized to 29\u00d71"
+  ],
+  "extra": [
+   "p1 vector #fff6e6 467\u00d7103 at (64, 139)",
+   "p1 vector #cc8400 468\u00d71 at (64, 139)",
+   "p1 vector #cc8400 468\u00d71 at (64, 242)",
+   "p1 vector #cc8400 1\u00d7104 at (64, 139)",
+   "p1 vector #cc8400 1\u00d7104 at (530, 139)",
+   "p1 vector #1565c0 13\u00d71 at (262, 65)",
+   "p1 vector #1565c0 13\u00d71 at (262, 78)",
+   "p1 vector #1565c0 6\u00d71 at (225, 65)",
+   "p1 vector #1565c0 6\u00d71 at (225, 78)",
+   "p1 vector #1565c0 4\u00d71 at (258, 65)",
+   "p1 vector #1565c0 4\u00d71 at (258, 78)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
+ "editability": {
+  "follow": 66.67,
+  "drawings": 3,
+  "gaps": 100.0,
+  "gap_pairs": 38,
+  "ragged_before": 0,
+  "ragged_after": 0
+ },
+ "status": "ok",
+ "scores": {
+  "content": 100.0,
+  "placement": 100.0,
+  "spacing": 56.05,
+  "breaks": 100.0,
+  "strict": 100.0,
+  "structure": null,
+  "paint": 100.0,
+  "shapes": 95.23,
+  "follow": 66.67,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
