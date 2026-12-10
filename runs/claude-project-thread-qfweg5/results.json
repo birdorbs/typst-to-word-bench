@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "39967c72dee6a2fd658356abba6c37a9337f9b71",
-  "started": "2026-12-10T08:22:18+00:00",
-  "finished": "2026-12-10T08:24:29+00:00"
+  "quillmark_commit": "31371c4fa73901cca893e39fb06d1fe745f7f7f3",
+  "started": "2026-12-10T08:33:33+00:00",
+  "finished": "2026-12-10T08:36:14+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -1617,20 +1617,20 @@
    "layout": {
     "words_ref": 1737,
     "words_out": 1671,
-    "words_matched": 1658,
+    "words_matched": 1657,
     "pages_ref": 13,
     "pages_out": 13,
-    "content": 97.3,
+    "content": 97.24,
     "order": 99.22,
-    "recall": 95.45,
-    "precision": 99.22,
+    "recall": 95.39,
+    "precision": 99.16,
     "strict": 70.64,
-    "placement": 99.51,
-    "spacing": 66.84,
+    "placement": 99.57,
+    "spacing": 66.79,
     "breaks": 99.44,
     "drift_pt": {
      "median": 12.6,
-     "p90": 69.4
+     "p90": 128.1
     },
     "first_line_offset_pt": 0.2,
     "page_ratio": 1.0
@@ -1646,15 +1646,15 @@
      "figures": 7
     },
     "converted": {
-     "paragraphs": 143,
+     "paragraphs": 144,
      "headings": 10,
      "list_items": 7,
      "tables": 7,
      "equations": 21,
-     "links": 27,
+     "links": 26,
      "footnotes": 0,
      "line_breaks": 2,
-     "pictures": 8,
+     "pictures": 5,
      "shapes": 12,
      "text_boxes": 4,
      "fields": {
@@ -1662,13 +1662,13 @@
       "PAGE": 3
      }
     },
-    "structure": 80.62,
+    "structure": 79.93,
     "kinds": {
      "headings": 40.0,
      "list_items": 100.0,
      "tables": 100.0,
      "equations": 70.0,
-     "links": 93.1
+     "links": 89.66
     }
    },
    "visual": {
@@ -1747,18 +1747,18 @@
     "follow": 100.0,
     "drawings": 70,
     "gaps": 100.0,
-    "gap_pairs": 1145,
+    "gap_pairs": 1144,
     "ragged_before": 10,
     "ragged_after": 10
    },
    "status": "ok",
    "scores": {
-    "content": 97.3,
-    "placement": 99.51,
-    "spacing": 66.84,
+    "content": 97.24,
+    "placement": 99.57,
+    "spacing": 66.79,
     "breaks": 99.44,
     "strict": 70.64,
-    "structure": 80.62,
+    "structure": 79.93,
     "paint": 98.78,
     "shapes": 84.89,
     "follow": 100.0,
@@ -2135,13 +2135,13 @@
     "order": 97.68,
     "recall": 96.28,
     "precision": 98.78,
-    "strict": 43.45,
+    "strict": 35.27,
     "placement": 99.31,
-    "spacing": 95.64,
+    "spacing": 93.94,
     "breaks": 89.32,
     "drift_pt": {
      "median": 15.3,
-     "p90": 25.2
+     "p90": 67.3
     },
     "first_line_offset_pt": -0.0,
     "page_ratio": 1.0
@@ -2157,14 +2157,14 @@
      "figures": 8
     },
     "converted": {
-     "paragraphs": 75,
+     "paragraphs": 77,
      "headings": 13,
      "tables": 6,
      "equations": 3,
      "links": 16,
      "footnotes": 0,
      "line_breaks": 1,
-     "pictures": 10,
+     "pictures": 8,
      "shapes": 4,
      "text_boxes": 3,
      "fields": {
@@ -2187,7 +2187,7 @@
    "drawings": {
     "shapes": 99.32,
     "drawings_ref": 241,
-    "drawings_out": 291,
+    "drawings_out": 292,
     "lost": [],
     "changed": [
      "p4 vector #ffffff 24\u00d734 at (291, 164) resized to 17\u00d730",
@@ -2200,16 +2200,16 @@
     "extra": [
      "p1 vector #000000 387\u00d70 at (104, 283)",
      "p2 vector #000000 387\u00d70 at (104, 219)",
-     "p3 vector #000000 11\u00d726 at (210, 238)",
-     "p3 vector #000000 12\u00d78 at (400, 274)",
-     "p6 vector #000000 8\u00d79 at (376, 345)",
-     "p6 vector #000000 8\u00d79 at (377, 327)",
+     "p3 vector #000000 11\u00d727 at (219, 238)",
+     "p6 vector #000000 8\u00d79 at (377, 282)",
+     "p6 vector #000000 8\u00d79 at (378, 264)",
+     "p6 vector #000000 6\u00d711 at (213, 264)",
      "p3 vector #000000 12\u00d75 at (183, 277)",
-     "p6 vector #000000 6\u00d711 at (212, 327)",
-     "p3 vector #000000 8\u00d78 at (240, 275)",
-     "p6 vector #000000 6\u00d78 at (394, 345)",
-     "p3 vector #000000 6\u00d78 at (230, 246)",
-     "p6 vector #000000 6\u00d78 at (190, 330)"
+     "p3 vector #000000 8\u00d78 at (241, 275)",
+     "p3 vector #000000 6\u00d78 at (406, 273)",
+     "p6 vector #000000 6\u00d78 at (395, 282)",
+     "p3 vector #000000 6\u00d78 at (239, 246)",
+     "p6 vector #000000 6\u00d78 at (191, 285)"
     ]
    },
    "fonts": {
@@ -2240,9 +2240,9 @@
    "scores": {
     "content": 97.51,
     "placement": 99.31,
-    "spacing": 95.64,
+    "spacing": 93.94,
     "breaks": 89.32,
-    "strict": 43.45,
+    "strict": 35.27,
     "structure": 81.82,
     "paint": 99.92,
     "shapes": 99.32,
