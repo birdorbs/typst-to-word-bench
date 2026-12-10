@@ -1,0 +1,22 @@
+{
+ "split": "tuning",
+ "spec": "@preview/quick-minutes:1.2.5",
+ "issues": [
+  2656
+ ],
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "quick-minutes: adopt failed: npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/quillmark/starter'\nsh: 1: quillmark: not found",
+ "scores": {
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
+ }
+}

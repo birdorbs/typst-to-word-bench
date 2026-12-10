@@ -1,0 +1,19 @@
+npm warn cleanup Failed to remove some directories [
+npm warn cleanup   [
+npm warn cleanup     '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules',
+npm warn cleanup     [Error: ENOTEMPTY: directory not empty, rmdir '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules'] {
+npm warn cleanup       errno: -39,
+npm warn cleanup       code: 'ENOTEMPTY',
+npm warn cleanup       syscall: 'rmdir',
+npm warn cleanup       path: '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules'
+npm warn cleanup     }
+npm warn cleanup   ]
+npm warn cleanup ]
+npm error code ENOENT
+npm error syscall readlink
+npm error path /home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/.bin/quillmark
+npm error errno -2
+npm error enoent ENOENT: no such file or directory, readlink '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/.bin/quillmark'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T02_42_39_728Z-debug-0.log

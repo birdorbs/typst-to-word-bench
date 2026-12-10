@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/typst-to-word-bench/typst-to-word-bench/bench/run.py", line 71, in convert
+    quill = corpus.prepare(case, work, quillmark_repo)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/typst-to-word-bench/typst-to-word-bench/bench/corpus.py", line 101, in prepare
+    raise RuntimeError(f"{case.id}: adopt failed: {proc.stderr.strip()[-400:]}")
+RuntimeError: quick-minutes: adopt failed: npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/quillmark/starter'
+sh: 1: quillmark: not found

@@ -1,0 +1,22 @@
+{
+ "split": "tuning",
+ "spec": "@preview/pro-letter:0.1.1",
+ "issues": [
+  2677
+ ],
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "pro-letter: adopt failed: px/f9eda0618c9e20d0/node_modules/.bin/quillmark\nnpm error errno -2\nnpm error enoent ENOENT: no such file or directory, readlink '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/.bin/quillmark'\nnpm error enoent This is related to npm not being able to find a file.\nnpm error enoent\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T02_42_39_728Z-debug-0.log",
+ "scores": {
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
+ }
+}

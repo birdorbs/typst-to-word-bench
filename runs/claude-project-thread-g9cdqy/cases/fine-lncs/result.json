@@ -1,0 +1,22 @@
+{
+ "split": "tuning",
+ "spec": "@preview/fine-lncs:0.6.5",
+ "issues": [
+  2675
+ ],
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "fine-lncs: adopt failed: sh: 1: quillmark: not found",
+ "scores": {
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
+ }
+}
