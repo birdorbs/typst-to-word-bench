@@ -153,6 +153,7 @@ A Word reference machine must have all of them installed (all styles) before its
 
 `METRICS_VERSION` in `bench/run.py` changes whenever a score can change; runs at different versions are not compared. Earlier versions are in the git log.
 
+- v32: vectors inside a picture count as rasterized only if together they span at least half the picture one way, so a few strays where a reflowed figure's picture now lies leave the picture free for the figure that moved there (fine-lncs).
 - v31: the v30 check compares contrast, not colour coverage: the vector's box must stand out from a 3 pt ring around it in the export at least half as much as in the reference, in much the same colour. Thin and translucent shapes on a gradient no longer pass on its variation.
 - v30: a picture counts a reference vector inside it as rasterized only if its pixels show that vector's colour over at least half the share of the vector's box the reference shows; before, a large picture absorbed every vector within its bounds, drawn or not. `structure.converted.anchors_in_text_boxes` counts drawings anchored inside a text box, which Word for Mac does not draw; report.html and worst.md flag them.
 - v29: `shapes` blends the size-weighted share with the per-drawing match rate, half each, and records both (`drawings.shapes_by_size`, `drawings.shapes_by_count`). Before, one large found drawing hid many small lost ones (ledger-rail's sidebar beside its monogram, dividers and timeline dots).

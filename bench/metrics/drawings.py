@@ -492,6 +492,15 @@ def _moved_rasters(ref, out, skip: set[int], used: set[int]):
     return found
 
 
+def _fills(ref: list[Drawing], group: list[int], o: Drawing) -> bool:
+    """Whether a group of reference vectors spans at least half a picture
+    one way: a few stray vectors where a moved figure's picture now lies do
+    not make that picture theirs."""
+    w = max(ref[i].x1 for i in group) - min(ref[i].x0 for i in group)
+    h = max(ref[i].y1 for i in group) - min(ref[i].y0 for i in group)
+    return max(w / max(o.w, 1e-6), h / max(o.h, 1e-6)) >= RASTER_FILL
+
+
 class _Ink:
     """A PDF's pages as printed, rendered on first use."""
 
@@ -589,7 +598,7 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
             continue
         group = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in rasterized and _inside(d, o)
                  and _shows(ref_ink, out_ink, d)]
-        if len(group) >= 2:
+        if len(group) >= 2 and _fills(ref, group, o):
             rasterized.update(group)
             used.add(k)
             changed.append(f"{len(group)} vectors {_describe(o).replace('picture ', '')} rasterized as one picture")
