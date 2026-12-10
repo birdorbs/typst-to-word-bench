@@ -1,0 +1,117 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/ilm/3.1.0/quill/main.typ",
+    "work/cases/ilm/3.1.0/quill/refs.bib",
+    "work/cases/ilm/3.1.0/quill/Quill.yaml",
+    "work/cases/ilm/3.1.0/quill/packages/ilm-3.1.0/LICENSE",
+    "work/cases/ilm/3.1.0/quill/packages/ilm-3.1.0/README.md",
+    "work/cases/ilm/3.1.0/quill/packages/ilm-3.1.0/lib.typ",
+    "work/cases/ilm/3.1.0/quill/packages/ilm-3.1.0/template/main.typ",
+    "work/cases/ilm/3.1.0/quill/packages/ilm-3.1.0/template/refs.bib",
+    "work/cases/ilm/3.1.0/quill/packages/ilm-3.1.0/typst.toml",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/DejaVuSansMono-Bold.ttf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/DejaVuSansMono.ttf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/ilm/3.1.0/quill/assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: noto nastaliq urdu",
+      "code": "typst::compile",
+      "file": "main.typ",
+      "line": 13,
+      "col": 41,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: noto naskh arabic",
+      "code": "typst::compile",
+      "file": "main.typ",
+      "line": 13,
+      "col": 41,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: ibm plex mono",
+      "code": "typst::compile",
+      "file": "main.typ",
+      "line": 342,
+      "col": 27,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: ibm plex mono",
+      "code": "typst::compile",
+      "file": "main.typ",
+      "line": 362,
+      "col": 29,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: lato",
+      "code": "typst::compile",
+      "file": "@preview/ilm:3.1.0/lib.typ",
+      "line": 378,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: ibm plex mono",
+      "code": "typst::compile",
+      "file": "@preview/ilm:3.1.0/lib.typ",
+      "line": 432,
+      "col": 11,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: ibm plex mono",
+      "code": "typst::compile",
+      "file": "@preview/ilm:3.1.0/lib.typ",
+      "line": 539,
+      "col": 41,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "no loaded font has a glyph for `🔥` (U+1F525), `😄` (U+1F604); the page draws an empty box in its place",
+      "code": "typst::missing_glyph",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ],
+  "next": "npx quillmark render work/cases/ilm/3.1.0/quill -f docx",
+  "quill": {
+    "name": "ilm",
+    "version": "0.0.1",
+    "path": "work/cases/ilm/3.1.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/ilm:3.1.0",
+  "packages": [
+    {
+      "spec": "@preview/ilm:3.1.0",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "DejaVu Sans Mono",
+    "NewComputerModern Math"
+  ]
+}

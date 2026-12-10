@@ -1,0 +1,80 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/ilm/3.1.0/quill --today 2026-01-01 -o runs/ci/cases/ilm/ref.pdf
+[exit 0]
+runs/ci/cases/ilm/ref.pdf
+
+[WARN] not PDF/UA-1: the text `"😄"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:24:122
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🔥"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:111:2
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🔥"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:153:2
+  hint: try using a different font
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:305:14
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:306:12
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:307:12
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:308:24
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:309:19
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:310:27
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:311:26
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:379:5
+  hint: make sure your images and equations have alt text
+[WARN] unknown font family: noto nastaliq urdu (typst::compile)
+  --> main.typ:13:41
+[WARN] unknown font family: noto naskh arabic (typst::compile)
+  --> main.typ:13:41
+[WARN] unknown font family: ibm plex mono (typst::compile)
+  --> main.typ:342:27
+[WARN] unknown font family: ibm plex mono (typst::compile)
+  --> main.typ:362:29
+[WARN] unknown font family: lato (typst::compile)
+  --> @preview/ilm:3.1.0/lib.typ:378:32
+[WARN] unknown font family: ibm plex mono (typst::compile)
+  --> @preview/ilm:3.1.0/lib.typ:432:11
+[WARN] unknown font family: ibm plex mono (typst::compile)
+  --> @preview/ilm:3.1.0/lib.typ:539:41
+[WARN] no loaded font has a glyph for `🔥` (U+1F525), `😄` (U+1F604); the page draws an empty box in its place (typst::missing_glyph)
+  hint: bundle a font that covers these characters under the quill's `assets/fonts/`
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/ilm/3.1.0/quill --today 2026-01-01 -o runs/ci/cases/ilm/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-kcikm3rw --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ilm/lo runs/ci/cases/ilm/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ilm/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ilm/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+Fontconfig error: No writable cache directories
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-kcikm3rw --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ilm/lo runs/ci/cases/ilm/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ilm/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ilm/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-kcikm3rw --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ilm/lo runs/ci/cases/ilm/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ilm/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ilm/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
