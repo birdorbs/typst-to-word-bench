@@ -49,6 +49,7 @@
    "pictures": 0,
    "shapes": 1,
    "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": null,
@@ -61,6 +62,8 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 18,
   "drawings_out": 48,
   "lost": [],
@@ -73,11 +76,11 @@
    "p1 vector #fff2a8 258\u00d70 at (34, 614)",
    "p1 vector #fff2a8 258\u00d70 at (34, 625)",
    "p1 vector #fff2a8 258\u00d70 at (34, 625)",
-   "p1 vector #c0202a 258\u00d71 at (307, 131)",
-   "p1 vector #c0202a 258\u00d71 at (307, 131)",
    "p1 vector #fff2a8 257\u00d70 at (307, 106)",
    "p1 vector #fff2a8 257\u00d70 at (307, 106)",
-   "p1 vector #fff2a8 257\u00d70 at (307, 118)"
+   "p1 vector #fff2a8 257\u00d70 at (307, 118)",
+   "p1 vector #fff2a8 257\u00d70 at (307, 118)",
+   "p1 vector #1b3a6b 254\u00d71 at (34, 87)"
   ]
  },
  "fonts": {

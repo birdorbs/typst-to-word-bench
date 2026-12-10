@@ -36,7 +36,7 @@
   },
   "converted": {
    "paragraphs": 49,
-   "headings": 7,
+   "headings": 9,
    "tables": 2,
    "equations": 2,
    "links": 2,
@@ -45,14 +45,15 @@
    "pictures": 0,
    "shapes": 6,
    "text_boxes": 5,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "TOC": 2,
     "PAGE": 2
    }
   },
-  "structure": 94.44,
+  "structure": 100.0,
   "kinds": {
-   "headings": 77.78,
+   "headings": 100.0,
    "tables": 100.0,
    "equations": 100.0,
    "links": 100.0
@@ -65,6 +66,8 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 13,
   "drawings_out": 13,
   "lost": [],
@@ -88,7 +91,7 @@
   "ok": false
  },
  "editability": {
-  "follow": 75.0,
+  "follow": 100.0,
   "drawings": 4,
   "gaps": 100.0,
   "gap_pairs": 107,
@@ -102,10 +105,10 @@
   "spacing": 100.0,
   "breaks": 92.13,
   "strict": 65.58,
-  "structure": 94.44,
+  "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
-  "follow": 75.0,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }
