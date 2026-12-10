@@ -13,21 +13,21 @@
   "words_out": 2665,
   "words_matched": 2535,
   "pages_ref": 31,
-  "pages_out": 23,
+  "pages_out": 31,
   "content": 94.68,
   "order": 91.95,
   "recall": 94.24,
   "precision": 95.12,
-  "strict": 2.38,
+  "strict": 5.46,
   "placement": 97.09,
   "spacing": 82.4,
   "breaks": 96.67,
   "drift_pt": {
-   "median": 512.5,
-   "p90": 3796.0
+   "median": 1683.8,
+   "p90": 1923.8
   },
   "first_line_offset_pt": -0.0,
-  "page_ratio": 0.742
+  "page_ratio": 1.0
  },
  "structure": {
   "reference": {
@@ -68,16 +68,16 @@
   }
  },
  "visual": {
-  "paint": 82.23,
-  "painted_cells_ref": 3940,
+  "paint": 82.05,
+  "painted_cells_ref": 4468,
   "painted_cells_out": 4263
  },
  "drawings": {
-  "shapes": 43.01,
-  "shapes_by_size": 56.13,
-  "shapes_by_count": 29.88,
+  "shapes": 55.3,
+  "shapes_by_size": 52.6,
+  "shapes_by_count": 58.0,
   "drawings_ref": 100,
-  "drawings_out": 148,
+  "drawings_out": 153,
   "lost": [
    "p3 vector #f36619 513\u00d748 at (82, 185)",
    "p3 vector #fac2a3 391\u00d720 at (119, 323)",
@@ -86,39 +86,28 @@
    "p5 vector #f36619 513\u00d748 at (82, 185)",
    "p5 vector #ffffff 512\u00d746 at (83, 186)",
    "p7 vector #f36619 513\u00d748 at (82, 185)",
+   "p9 vector #fbd1ba 595\u00d7842 at (0, 0)",
+   "p11 vector #000000 128\u00d70 at (85, 750)",
    "p11 vector #f36619 513\u00d748 at (82, 185)",
-   "p15 vector #f36619 513\u00d748 at (82, 185)",
-   "p16 vector #000000 425\u00d70 at (85, 59)",
-   "p17 vector #fbd1ba 595\u00d7842 at (0, 0)",
-   "p19 picture 595\u00d7266 at (0, 0)"
+   "p11 vector #ffffff 512\u00d746 at (83, 186)",
+   "p12 vector #000000 425\u00d70 at (85, 59)"
   ],
   "changed": [
-   "2 vectors p19 595\u00d7266 at (0, 0) rasterized as one picture",
-   "2 vectors p23 595\u00d7266 at (0, 0) rasterized as one picture",
-   "p11 vector #000000 128\u00d70 at (85, 750) resized to 106\u00d71",
-   "p21 vector #fef0e8 425\u00d731 at (85, 110) resized to 441\u00d756",
-   "p21 vector #f36619 4\u00d731 at (83, 110) resized to 2\u00d758",
-   "p19 vector #f36619 426\u00d70 at (85, 386) resized to 514\u00d72, stroked 2 pt, not 0.5 pt",
-   "p20 vector #f2f2f2 425\u00d743 at (85, 274) resized to 441\u00d756",
-   "p19 vector #f36619 0\u00d785 at (85, 386) resized to 2\u00d764, stroked 2 pt, not 0.5 pt",
-   "p19 vector #f2f2f2 426\u00d721 at (85, 527) resized to 426\u00d732",
-   "p19 vector #f36619 426\u00d70 at (85, 470) resized to 514\u00d72, stroked 2 pt, not 0.5 pt",
-   "p19 vector #f36619 0\u00d721 at (85, 527) resized to 4\u00d736",
-   "p19 vector #f2f2f2 426\u00d785 at (85, 386) rasterized"
+   "2 vectors p23 595\u00d7266 at (0, 0) rasterized as one picture"
   ],
   "extra": [
-   "p15 vector #fbd1ba 595\u00d7842 at (0, 0)",
-   "p8 picture 595\u00d7266 at (0, 0)",
+   "p11 vector #fbd1ba 595\u00d7842 at (0, 0)",
+   "p19 vector #fbd1ba 595\u00d7842 at (0, 0)",
+   "p9 picture 595\u00d7266 at (0, 0)",
+   "p13 picture 595\u00d7266 at (0, 0)",
    "p17 picture 595\u00d7266 at (0, 0)",
-   "p17 vector #f2f2f2 426\u00d784 at (85, 140)",
-   "p19 vector #e5ddd9 512\u00d762 at (83, 171)",
-   "p8 vector #ffffff 512\u00d746 at (83, 186)",
-   "p17 vector #ffffff 512\u00d746 at (83, 186)",
-   "p22 vector #ffffff 512\u00d746 at (83, 186)",
-   "p17 vector #f2f2f2 425\u00d743 at (85, 712)",
-   "p19 picture 212\u00d743 at (192, 433)",
-   "p22 picture 212\u00d743 at (192, 155)",
-   "p17 vector #f2f2f2 426\u00d720 at (85, 303)"
+   "p21 picture 595\u00d7266 at (0, 0)",
+   "p8 picture 595\u00d7266 at (-595, 0)",
+   "p30 picture 595\u00d7266 at (-595, 0)",
+   "p21 vector #f2f2f2 426\u00d784 at (85, 140)",
+   "p23 vector #e5ddd9 512\u00d762 at (83, 171)",
+   "p25 vector #f6e7df 441\u00d756 at (85, 73)",
+   "p27 vector #faece3 441\u00d756 at (85, 73)"
   ]
  },
  "fonts": {
@@ -156,12 +145,12 @@
   "placement": 97.09,
   "spacing": 82.4,
   "breaks": 96.67,
-  "strict": 2.38,
+  "strict": 5.46,
   "structure": 92.37,
-  "paint": 82.23,
-  "shapes": 43.01,
+  "paint": 82.05,
+  "shapes": 55.3,
   "follow": 100.0,
   "gaps": 100.0,
-  "page_ratio": 0.742
+  "page_ratio": 1.0
  }
 }
