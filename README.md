@@ -79,8 +79,9 @@ no fix is shaped to one of its templates.
   `npx quillmark adopt @preview/<name>:<version>`, at pinned versions.
   Split into **tuning** and **heldout**. The held-out ten were drawn by hash
   before any fix was measured, and no converter is tuned on them.
-  Fifteen tuning templates were added once the first set was partly spent,
-  chosen for variety of document type rather than difficulty.
+  Eleven tuning templates were added once the first set was partly spent,
+  chosen for variety of document type rather than difficulty (four more
+  candidates did not adopt and are excluded).
 - **probe**: projects in [`cases/`](cases), written for this benchmark, each
   isolating a pattern a Word export issue names. They run with no network.
 - **quillmark-fixture**: Quillmark's own fixture quills.
