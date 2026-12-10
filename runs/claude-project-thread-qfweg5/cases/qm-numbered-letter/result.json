@@ -45,6 +45,7 @@
    "pictures": 0,
    "shapes": 1,
    "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": null,
@@ -57,6 +58,8 @@
  },
  "drawings": {
   "shapes": null,
+  "shapes_by_size": null,
+  "shapes_by_count": null,
   "drawings_ref": 0,
   "drawings_out": 0,
   "lost": [],

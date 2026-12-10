@@ -47,6 +47,7 @@
    "pictures": 0,
    "shapes": 2,
    "text_boxes": 2,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 2
    }
@@ -65,7 +66,9 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 94.07,
+  "shapes": 89.57,
+  "shapes_by_size": 94.07,
+  "shapes_by_count": 85.06,
   "drawings_ref": 20,
   "drawings_out": 20,
   "lost": [],
@@ -104,7 +107,7 @@
  "editability": {
   "follow": 100.0,
   "drawings": 13,
-  "gaps": 75.0,
+  "gaps": 100.0,
   "gap_pairs": 206,
   "ragged_before": 5,
   "ragged_after": 6
@@ -118,9 +121,9 @@
   "strict": 61.78,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 94.07,
+  "shapes": 89.57,
   "follow": 100.0,
-  "gaps": 75.0,
+  "gaps": 100.0,
   "page_ratio": 1.0
  }
 }

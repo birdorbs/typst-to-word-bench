@@ -46,6 +46,7 @@
    "pictures": 0,
    "shapes": 3,
    "text_boxes": 0,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": null,
@@ -58,13 +59,15 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 3,
   "drawings_out": 5,
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 116\u00d759 at (240, 270)",
-   "p1 vector #000000 114\u00d758 at (240, 186)"
+   "p1 vector #000000 114\u00d758 at (240, 186)",
+   "p1 vector #000000 114\u00d758 at (240, 271)"
   ]
  },
  "fonts": {

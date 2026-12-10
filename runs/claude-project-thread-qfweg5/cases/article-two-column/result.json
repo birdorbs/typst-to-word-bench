@@ -48,6 +48,7 @@
    "pictures": 0,
    "shapes": 1,
    "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 1
    }
@@ -68,6 +69,8 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 9,
   "drawings_out": 10,
   "lost": [],
