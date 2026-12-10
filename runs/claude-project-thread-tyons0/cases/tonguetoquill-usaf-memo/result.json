@@ -1,0 +1,19 @@
+{
+ "split": "tuning",
+ "spec": "@preview/tonguetoquill-usaf-memo:3.0.0",
+ "issues": [],
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "tonguetoquill-usaf-memo: adopt failed: ",
+ "scores": {
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "page_ratio": null
+ }
+}

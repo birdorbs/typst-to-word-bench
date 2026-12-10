@@ -1,0 +1,84 @@
+{
+ "split": "heldout",
+ "spec": "@preview/scholarly-epfl-thesis:0.2.0",
+ "issues": [],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::spacing_dropped": 1,
+  "typst::compile": 4
+ },
+ "layout": {
+  "words_ref": 3467,
+  "words_out": 3431,
+  "words_matched": 3345,
+  "pages_ref": 30,
+  "pages_out": 31,
+  "content": 96.98,
+  "order": 96.62,
+  "recall": 96.48,
+  "precision": 97.49,
+  "strict": 5.68,
+  "placement": 98.41,
+  "spacing": 94.31,
+  "breaks": 92.94,
+  "drift_pt": {
+   "median": 729.1,
+   "p90": 1624.2
+  },
+  "page_ratio": 1.033
+ },
+ "structure": {
+  "reference": {
+   "headings": 20,
+   "list_items": 6,
+   "tables": 1,
+   "equations": 3,
+   "links": 42,
+   "footnotes": 2,
+   "figures": 8
+  },
+  "converted": {
+   "paragraphs": 187,
+   "headings": 12,
+   "list_items": 3,
+   "tables": 4,
+   "equations": 3,
+   "links": 14,
+   "footnotes": 2,
+   "line_breaks": 16,
+   "pictures": 15,
+   "shapes": 56,
+   "text_boxes": 29,
+   "fields": {
+    "TOC": 3,
+    "PAGE": 11
+   }
+  },
+  "structure": 73.89,
+  "kinds": {
+   "headings": 60.0,
+   "list_items": 50.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 33.33,
+   "footnotes": 100.0
+  }
+ },
+ "visual": {
+  "paint": 98.35,
+  "painted_cells_ref": 288,
+  "painted_cells_out": 291
+ },
+ "status": "ok",
+ "scores": {
+  "content": 96.98,
+  "placement": 98.41,
+  "spacing": 94.31,
+  "breaks": 92.94,
+  "strict": 5.68,
+  "structure": 73.89,
+  "paint": 98.35,
+  "follow": null,
+  "page_ratio": 1.033
+ }
+}

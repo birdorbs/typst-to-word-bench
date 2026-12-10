@@ -1,0 +1,70 @@
+{
+ "split": "probe",
+ "spec": "cases/inline-box-gaps",
+ "issues": [
+  2710
+ ],
+ "warnings": {},
+ "layout": {
+  "words_ref": 96,
+  "words_out": 96,
+  "words_matched": 96,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 100.0,
+  "order": 100.0,
+  "recall": 100.0,
+  "precision": 100.0,
+  "strict": 95.83,
+  "placement": 97.85,
+  "spacing": 75.0,
+  "breaks": 96.84,
+  "drift_pt": {
+   "median": 0.3,
+   "p90": 0.3
+  },
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 1,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 0,
+   "text_boxes": 0,
+   "fields": {}
+  },
+  "structure": null,
+  "kinds": {}
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "status": "ok",
+ "scores": {
+  "content": 100.0,
+  "placement": 97.85,
+  "spacing": 75.0,
+  "breaks": 96.84,
+  "strict": 95.83,
+  "structure": null,
+  "paint": 100.0,
+  "follow": null,
+  "page_ratio": 1.0
+ }
+}

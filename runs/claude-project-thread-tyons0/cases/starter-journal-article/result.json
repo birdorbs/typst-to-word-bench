@@ -1,0 +1,76 @@
+{
+ "split": "heldout",
+ "spec": "@preview/starter-journal-article:0.5.1",
+ "issues": [],
+ "warnings": {},
+ "layout": {
+  "words_ref": 352,
+  "words_out": 354,
+  "words_matched": 350,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 99.15,
+  "order": 99.71,
+  "recall": 99.43,
+  "precision": 98.87,
+  "strict": 99.15,
+  "placement": 100.0,
+  "spacing": 96.97,
+  "breaks": 99.42,
+  "drift_pt": {
+   "median": 3.4,
+   "p90": 3.6
+  },
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 5,
+   "list_items": 1,
+   "tables": 0,
+   "equations": 0,
+   "links": 5,
+   "footnotes": 2,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 14,
+   "headings": 4,
+   "tables": 0,
+   "equations": 0,
+   "links": 1,
+   "footnotes": 2,
+   "line_breaks": 1,
+   "pictures": 0,
+   "shapes": 0,
+   "text_boxes": 0,
+   "fields": {
+    "NOTEREF": 1
+   }
+  },
+  "structure": 50.0,
+  "kinds": {
+   "headings": 80.0,
+   "list_items": 0.0,
+   "links": 20.0,
+   "footnotes": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.15,
+  "placement": 100.0,
+  "spacing": 96.97,
+  "breaks": 99.42,
+  "strict": 99.15,
+  "structure": 50.0,
+  "paint": 100.0,
+  "follow": null,
+  "page_ratio": 1.0
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "split": "tuning",
+ "spec": "@preview/quick-minutes:1.2.5",
+ "issues": [
+  2656
+ ],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::link_internal": 1,
+  "docx::unstructured_text": 1,
+  "typst::compile": 1
+ },
+ "layout": {
+  "words_ref": 424,
+  "words_out": 591,
+  "words_matched": 293,
+  "pages_ref": 4,
+  "pages_out": 16,
+  "content": 57.73,
+  "order": 99.66,
+  "recall": 69.1,
+  "precision": 49.58,
+  "strict": 17.45,
+  "placement": 95.73,
+  "spacing": 81.82,
+  "breaks": 100.0,
+  "drift_pt": {
+   "median": 3373.4,
+   "p90": 10107.7
+  },
+  "page_ratio": 4.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 22,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 12,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 111,
+   "headings": 8,
+   "tables": 26,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 6,
+   "pictures": 3,
+   "shapes": 15,
+   "text_boxes": 10,
+   "fields": {
+    "TOC": 1,
+    "PAGE": 1,
+    "SECTIONPAGES": 1
+   }
+  },
+  "structure": 18.18,
+  "kinds": {
+   "headings": 36.36,
+   "links": 0.0
+  }
+ },
+ "visual": {
+  "paint": 99.26,
+  "painted_cells_ref": 25,
+  "painted_cells_out": 0
+ },
+ "status": "ok",
+ "scores": {
+  "content": 57.73,
+  "placement": 95.73,
+  "spacing": 81.82,
+  "breaks": 100.0,
+  "strict": 17.45,
+  "structure": 18.18,
+  "paint": 99.26,
+  "follow": null,
+  "page_ratio": 4.0
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "split": "tuning",
+ "spec": "@preview/crisp-invoice:1.2.0",
+ "issues": [],
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "crisp-invoice: adopt failed: ",
+ "scores": {
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "page_ratio": null
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "split": "heldout",
+ "spec": "@preview/silky-report-insa:0.5.3",
+ "issues": [],
+ "warnings": {
+  "typst::compile": 12
+ },
+ "layout": {
+  "words_ref": 27,
+  "words_out": 27,
+  "words_matched": 27,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 100.0,
+  "order": 100.0,
+  "recall": 100.0,
+  "precision": 100.0,
+  "strict": 100.0,
+  "placement": 100.0,
+  "spacing": 100.0,
+  "breaks": 100.0,
+  "drift_pt": {
+   "median": 11.6,
+   "p90": 13.8
+  },
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 1
+  },
+  "converted": {
+   "paragraphs": 8,
+   "tables": 0,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 1,
+   "pictures": 2,
+   "shapes": 7,
+   "text_boxes": 6,
+   "fields": {
+    "PAGE": 1
+   }
+  },
+  "structure": null,
+  "kinds": {}
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 57,
+  "painted_cells_out": 59
+ },
+ "status": "ok",
+ "scores": {
+  "content": 100.0,
+  "placement": 100.0,
+  "spacing": 100.0,
+  "breaks": 100.0,
+  "strict": 100.0,
+  "structure": null,
+  "paint": 100.0,
+  "follow": null,
+  "page_ratio": 1.0
+ }
+}
