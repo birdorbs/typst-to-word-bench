@@ -1,0 +1,142 @@
+{
+ "split": "tuning",
+ "spec": "@preview/clean-math-thesis:0.4.0",
+ "issues": [
+  2642
+ ],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::spacing_dropped": 1
+ },
+ "layout": {
+  "words_ref": 1737,
+  "words_out": 1657,
+  "words_matched": 1645,
+  "pages_ref": 13,
+  "pages_out": 13,
+  "content": 96.94,
+  "order": 99.39,
+  "recall": 94.7,
+  "precision": 99.28,
+  "strict": 83.48,
+  "placement": 99.63,
+  "spacing": 65.38,
+  "breaks": 99.44,
+  "drift_pt": {
+   "median": 1.7,
+   "p90": 89.7
+  },
+  "first_line_offset_pt": 0.2,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 25,
+   "list_items": 8,
+   "tables": 3,
+   "equations": 30,
+   "links": 30,
+   "footnotes": 0,
+   "figures": 7
+  },
+  "converted": {
+   "paragraphs": 144,
+   "headings": 10,
+   "list_items": 7,
+   "tables": 7,
+   "equations": 18,
+   "links": 26,
+   "footnotes": 0,
+   "line_breaks": 2,
+   "pictures": 8,
+   "shapes": 12,
+   "text_boxes": 4,
+   "fields": {
+    "TOC": 3,
+    "PAGE": 3
+   }
+  },
+  "structure": 74.83,
+  "kinds": {
+   "headings": 40.0,
+   "list_items": 87.5,
+   "tables": 100.0,
+   "equations": 60.0,
+   "links": 86.67
+  }
+ },
+ "visual": {
+  "paint": 99.83,
+  "painted_cells_ref": 76,
+  "painted_cells_out": 95
+ },
+ "drawings": {
+  "shapes": 81.52,
+  "drawings_ref": 131,
+  "drawings_out": 264,
+  "lost": [
+   "p3 vector #000000 395\u00d72 at (122, 240)",
+   "p3 vector #000000 379\u00d72 at (138, 290)",
+   "p3 vector #000000 374\u00d72 at (144, 254)",
+   "p3 vector #000000 370\u00d72 at (147, 131)",
+   "p3 vector #000000 350\u00d72 at (167, 269)",
+   "p3 vector #000000 346\u00d72 at (171, 153)",
+   "p3 vector #000000 329\u00d72 at (188, 182)",
+   "p3 vector #000000 307\u00d72 at (210, 218)",
+   "p4 vector #000000 289\u00d72 at (228, 131)",
+   "p5 vector #000000 276\u00d72 at (241, 131)",
+   "p3 vector #000000 229\u00d72 at (289, 196)",
+   "p3 vector #000000 224\u00d72 at (294, 167)"
+  ],
+  "changed": [
+   "p7 vector #f2e6f2 454\u00d754 at (71, 517) resized to 454\u00d763",
+   "p9 vector #008002 63\u00d763 at (397, 77) resized to 40\u00d747",
+   "p9 vector #008002 63\u00d763 at (334, 130) resized to 43\u00d747",
+   "p9 vector #008002 63\u00d763 at (167, 77) resized to 40\u00d747",
+   "p9 vector #008002 63\u00d763 at (105, 130) resized to 43\u00d747",
+   "p9 vector #008002 63\u00d763 at (366, 103) resized to 47\u00d749",
+   "p9 vector #008002 63\u00d763 at (136, 103) resized to 47\u00d749",
+   "p9 vector #008002 54\u00d757 at (312, 157) resized to 52\u00d745",
+   "p9 vector #008002 54\u00d757 at (82, 157) resized to 52\u00d745",
+   "p9 vector #800080 47\u00d749 at (201, 131) resized to 30\u00d735",
+   "p9 vector #800080 47\u00d749 at (431, 131) resized to 30\u00d735",
+   "p9 vector #800080 42\u00d743 at (394, 173) resized to 40\u00d731"
+  ],
+  "extra": [
+   "p7 vector #f2e6f2 454\u00d763 at (71, 511)",
+   "p9 vector #fd0202 133\u00d7120 at (85, 89)",
+   "p9 vector #fd0202 133\u00d7120 at (309, 89)",
+   "p1 vector #fd0202 58\u00d753 at (393, 79)",
+   "p1 vector #fd0202 58\u00d753 at (116, 79)",
+   "p9 vector #008002 39\u00d739 at (116, 142)",
+   "p9 vector #008002 39\u00d739 at (340, 142)",
+   "p9 vector #008002 38\u00d739 at (403, 89)",
+   "p9 vector #008002 38\u00d739 at (179, 89)",
+   "p9 vector #2ecc40 71\u00d718 at (275, 422)",
+   "p7 vector #660066 456\u00d72 at (70, 511)",
+   "p7 vector #660066 456\u00d72 at (70, 573)"
+  ]
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 87,
+  "gaps": 100.0,
+  "gap_pairs": 1138,
+  "ragged_before": 6,
+  "ragged_after": 6
+ },
+ "status": "ok",
+ "scores": {
+  "content": 96.94,
+  "placement": 99.63,
+  "spacing": 65.38,
+  "breaks": 99.44,
+  "strict": 83.48,
+  "structure": 74.83,
+  "paint": 99.83,
+  "shapes": 81.52,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
