@@ -15,7 +15,7 @@ on:
         default: main
       cases:
         description: cases to run (see `bench run --help`)
-        default: all
+        default: tuning,probe,quillmark-fixture
 
 permissions:
   contents: write
@@ -42,7 +42,7 @@ jobs:
           ref="${{ github.event.inputs.quillmark_ref }}"
           if [ -z "$ref" ] && [ -f QUILLMARK_REF ]; then ref="$(tr -d '[:space:]' < QUILLMARK_REF)"; fi
           echo "ref=${ref:-main}" >> "$GITHUB_OUTPUT"
-          echo "cases=${{ github.event.inputs.cases || 'all' }}" >> "$GITHUB_OUTPUT"
+          echo "cases=${{ github.event.inputs.cases || 'tuning,probe,quillmark-fixture' }}" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v4
         with:
@@ -77,12 +77,12 @@ jobs:
         run: uv venv && uv pip install -e .
 
       - name: Pin unpinned Universe cases
-        run: .venv/bin/bench lock
+        run: .venv/bin/bench lock | tee lock.json
 
       - name: Run
         run: |
           .venv/bin/bench run --cases "${{ steps.ref.outputs.cases }}" \
-            --quillmark-repo quillmark --out runs/ci --jobs 4 --no-gate | tee runs-ci.log
+            --quillmark-repo quillmark --out runs/ci --jobs 4 --edit --no-gate | tee runs-ci.log
 
       - name: Gate
         id: gate
@@ -107,12 +107,13 @@ jobs:
           export GIT_AUTHOR_NAME=bench-ci GIT_COMMITTER_NAME=bench-ci
           export GIT_AUTHOR_EMAIL=bench-ci@users.noreply.github.com GIT_COMMITTER_EMAIL=bench-ci@users.noreply.github.com
           mkdir -p /tmp/pub/"$dest"
-          cp runs/ci/results.json runs/ci/report.html corpus/corpus.lock.toml runs-ci.log /tmp/pub/"$dest"/ 2>/dev/null || true
+          cp runs/ci/results.json runs/ci/report.html corpus/corpus.lock.toml runs-ci.log lock.json /tmp/pub/"$dest"/ 2>/dev/null || true
           [ -f runs/ci/compare.md ] && cp runs/ci/compare.md /tmp/pub/"$dest"/ || true
           for d in runs/ci/cases/*/; do
             id="$(basename "$d")"
             mkdir -p /tmp/pub/"$dest"/cases/"$id"
             cp "$d"/result.json "$d"/log.txt /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
+            cp work/cases/"$id"/*/adopt.* /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
             cp -r "$d"/pages /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
           done
           echo "${{ github.sha }} quillmark=${{ steps.ref.outputs.ref }}" > /tmp/pub/"$dest"/SOURCE
