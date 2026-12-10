@@ -17,8 +17,8 @@
   "order": 99.86,
   "recall": 99.44,
   "precision": 99.44,
-  "strict": 97.47,
-  "placement": 98.99,
+  "strict": 96.35,
+  "placement": 98.85,
   "spacing": 65.33,
   "breaks": 99.57,
   "drift_pt": {
@@ -71,9 +71,9 @@
   "painted_cells_out": 35
  },
  "drawings": {
-  "shapes": 97.59,
+  "shapes": 97.57,
   "drawings_ref": 113,
-  "drawings_out": 119,
+  "drawings_out": 117,
   "lost": [
    "p3 vector #000000 483\u00d71 at (56, 70)",
    "p3 vector #000000 483\u00d71 at (56, 99)",
@@ -86,20 +86,19 @@
    "p2 vector #00a933 317\u00d71 at (75, 80) resized to 400\u00d71",
    "p1 vector #000000 146\u00d71 at (56, 748) resized to 121\u00d71",
    "p2 vector #00a933 75\u00d71 at (401, 80) resized to 46\u00d71",
+   "p1 vector #000000 1\u00d748 at (56, 70) resized to 2\u00d736",
    "p3 vector #000000 30\u00d71 at (225, 314) resized to 52\u00d71",
    "p3 vector #000000 30\u00d71 at (271, 314) resized to 52\u00d71",
    "p3 vector #000000 30\u00d71 at (318, 314) resized to 52\u00d71"
   ],
   "extra": [
-   "p1 vector #000000 503\u00d72 at (41, 105)",
-   "p1 vector #000000 503\u00d72 at (41, 105)",
-   "p1 vector #000000 503\u00d72 at (41, 144)",
-   "p1 vector #000000 503\u00d72 at (41, 144)",
+   "p1 vector #000000 544\u00d72 at (0, 105)",
+   "p1 vector #000000 544\u00d72 at (0, 105)",
+   "p1 vector #000000 544\u00d72 at (0, 144)",
+   "p1 vector #000000 544\u00d72 at (0, 144)",
    "p1 vector #000000 488\u00d72 at (56, 70)",
    "p1 vector #000000 488\u00d72 at (56, 104)",
-   "p1 vector #000000 2\u00d741 at (42, 105)",
    "p1 vector #000000 2\u00d741 at (542, 105)",
-   "p1 vector #000000 2\u00d736 at (57, 70)",
    "p1 vector #000000 2\u00d736 at (57, 70)",
    "p1 vector #000000 2\u00d736 at (542, 70)",
    "p1 vector #000000 2\u00d736 at (542, 70)"
@@ -116,13 +115,13 @@
  "status": "ok",
  "scores": {
   "content": 99.44,
-  "placement": 98.99,
+  "placement": 98.85,
   "spacing": 65.33,
   "breaks": 99.57,
-  "strict": 97.47,
+  "strict": 96.35,
   "structure": 84.0,
   "paint": 98.85,
-  "shapes": 97.59,
+  "shapes": 97.57,
   "follow": 93.55,
   "gaps": 100.0,
   "page_ratio": 1.0

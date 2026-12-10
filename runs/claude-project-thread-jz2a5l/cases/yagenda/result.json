@@ -9,24 +9,24 @@
  },
  "layout": {
   "words_ref": 678,
-  "words_out": 678,
-  "words_matched": 658,
+  "words_out": 667,
+  "words_matched": 667,
   "pages_ref": 3,
-  "pages_out": 4,
-  "content": 97.05,
-  "order": 83.43,
-  "recall": 97.05,
-  "precision": 97.05,
-  "strict": 78.02,
-  "placement": 94.9,
-  "spacing": 74.67,
-  "breaks": 100.0,
+  "pages_out": 3,
+  "content": 99.18,
+  "order": 100.0,
+  "recall": 98.38,
+  "precision": 100.0,
+  "strict": 60.47,
+  "placement": 85.47,
+  "spacing": 63.27,
+  "breaks": 99.69,
   "drift_pt": {
-   "median": 9.1,
-   "p90": 595.3
+   "median": 3.0,
+   "p90": 13.9
   },
-  "first_line_offset_pt": 2.7,
-  "page_ratio": 1.333
+  "first_line_offset_pt": 3.8,
+  "page_ratio": 1.0
  },
  "structure": {
   "reference": {
@@ -70,7 +70,7 @@
  "drawings": {
   "shapes": 89.25,
   "drawings_ref": 68,
-  "drawings_out": 75,
+  "drawings_out": 69,
   "lost": [
    "p2 vector #aaaaaa 1\u00d7473 at (70, 56)",
    "p2 vector #aaaaaa 1\u00d7473 at (210, 56)",
@@ -81,40 +81,35 @@
   ],
   "changed": [],
   "extra": [
-   "p2 vector #000000 2\u00d7476 at (72, 56)",
-   "p2 vector #000000 2\u00d7476 at (212, 56)",
-   "p2 vector #000000 2\u00d7476 at (447, 56)",
-   "p3 vector #000000 716\u00d71 at (70, 83)",
-   "p1 vector #000000 716\u00d71 at (70, 530)",
-   "p1 vector #000000 2\u00d7419 at (72, 113)",
-   "p1 vector #000000 2\u00d7419 at (212, 113)",
-   "p1 vector #000000 2\u00d7419 at (447, 113)",
-   "p3 vector #aaaaaa 715\u00d71 at (71, 555)",
-   "p3 vector #f0f0f0 101\u00d72 at (82, 89)",
-   "p3 vector #000000 2\u00d760 at (72, 56)",
-   "p3 vector #000000 2\u00d760 at (212, 56)"
+   "p2 vector #000000 2\u00d7469 at (74, 56)",
+   "p2 vector #000000 2\u00d7469 at (227, 56)",
+   "p2 vector #000000 2\u00d7469 at (486, 56)",
+   "p1 vector #000000 716\u00d71 at (70, 510)",
+   "p1 vector #000000 2\u00d7401 at (74, 111)",
+   "p1 vector #000000 2\u00d7401 at (227, 111)",
+   "p1 vector #000000 2\u00d7401 at (486, 111)"
   ]
  },
  "editability": {
-  "follow": 87.32,
-  "drawings": 71,
+  "follow": 89.39,
+  "drawings": 66,
   "gaps": 100.0,
-  "gap_pairs": 378,
-  "ragged_before": 1,
-  "ragged_after": 1
+  "gap_pairs": 368,
+  "ragged_before": 18,
+  "ragged_after": 18
  },
  "status": "ok",
  "scores": {
-  "content": 97.05,
-  "placement": 94.9,
-  "spacing": 74.67,
-  "breaks": 100.0,
-  "strict": 78.02,
+  "content": 99.18,
+  "placement": 85.47,
+  "spacing": 63.27,
+  "breaks": 99.69,
+  "strict": 60.47,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 89.25,
-  "follow": 87.32,
+  "follow": 89.39,
   "gaps": 100.0,
-  "page_ratio": 1.333
+  "page_ratio": 1.0
  }
 }

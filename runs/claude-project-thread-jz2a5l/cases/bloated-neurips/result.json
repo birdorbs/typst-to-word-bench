@@ -6,24 +6,24 @@
   "typst::compile": 2
  },
  "layout": {
-  "words_ref": 5728,
-  "words_out": 5723,
-  "words_matched": 5581,
+  "words_ref": 5215,
+  "words_out": 5200,
+  "words_matched": 5165,
   "pages_ref": 13,
   "pages_out": 13,
-  "content": 97.47,
-  "order": 94.77,
-  "recall": 97.43,
-  "precision": 97.52,
-  "strict": 46.93,
-  "placement": 99.93,
-  "spacing": 89.78,
-  "breaks": 97.49,
+  "content": 99.18,
+  "order": 98.92,
+  "recall": 99.04,
+  "precision": 99.33,
+  "strict": 50.37,
+  "placement": 99.84,
+  "spacing": 99.27,
+  "breaks": 97.44,
   "drift_pt": {
-   "median": 27.8,
+   "median": 27.6,
    "p90": 239.6
   },
-  "first_line_offset_pt": 67.0,
+  "first_line_offset_pt": 2.5,
   "page_ratio": 1.0
  },
  "structure": {
@@ -68,7 +68,7 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 94.93,
+  "shapes": 94.66,
   "drawings_ref": 15,
   "drawings_out": 17,
   "lost": [],
@@ -76,8 +76,8 @@
    "p4 vector #000000 172\u00d72 at (220, 99) resized to 122\u00d70",
    "p4 vector #000000 172\u00d72 at (220, 183) resized to 122\u00d70",
    "p3 vector #000000 145\u00d71 at (108, 698) resized to 99\u00d71",
-   "p3 vector #000000 121\u00d70 at (245, 192) resized to 174\u00d71",
-   "p4 vector #000000 120\u00d71 at (221, 116) resized to 175\u00d72"
+   "p3 vector #000000 121\u00d70 at (245, 192) resized to 191\u00d71",
+   "p4 vector #000000 120\u00d71 at (221, 116) resized to 192\u00d72"
   ],
   "extra": [
    "p1 vector #000000 404\u00d78 at (104, 78)",
@@ -87,23 +87,23 @@
  "editability": {
   "follow": 90.0,
   "drawings": 10,
-  "gaps": 100.0,
-  "gap_pairs": 1350,
+  "gaps": 75.0,
+  "gap_pairs": 1363,
   "ragged_before": 28,
-  "ragged_after": 28
+  "ragged_after": 29
  },
  "status": "ok",
  "scores": {
-  "content": 97.47,
-  "placement": 99.93,
-  "spacing": 89.78,
-  "breaks": 97.49,
-  "strict": 46.93,
+  "content": 99.18,
+  "placement": 99.84,
+  "spacing": 99.27,
+  "breaks": 97.44,
+  "strict": 50.37,
   "structure": 96.54,
   "paint": 100.0,
-  "shapes": 94.93,
+  "shapes": 94.66,
   "follow": 90.0,
-  "gaps": 100.0,
+  "gaps": 75.0,
   "page_ratio": 1.0
  }
 }
