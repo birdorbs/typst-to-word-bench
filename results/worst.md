@@ -1,7 +1,7 @@
 # Worst templates
 
-Ranked by the lowest layer under Word 16.115.3 (16.115.26112915) (metrics v6, Quillmark ae26c90), then mean, over 53 cases. Layers below 80 are listed.
-The last column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metrics v6).
+Ranked by the lowest layer under Word 16.115.3 (16.115.26112915) (metrics v8, Quillmark ae26c90), then mean, over 53 cases. Layers below 80 are listed.
+The last column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metrics v8).
 
 | # | Template | Weak layers | Likely cause | Issues | Quillmark warnings | libreoffice weak layers |
 |---|---|---|---|---|---|---|
@@ -17,9 +17,9 @@ The last column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metric
 | 10 | page-anchored-shapes (probe) | follow 0 | drawings stay put when text above them grows (2 drawings) | #2610 | — | follow 0, spacing 75 |
 | 11 | definitely-not-isec-thesis (tuning) | shapes 0, structure 9, strict 14 | pages 18 → 21; text reflows (drift median 801pt, p90 2482pt); structure lost: headings 19%, links 0%; drawings: p1 vector #f70146 768×284 at (21, 509); p1 vector #000000 27×16 at (308, 57) (+1) | — | rasterized, font_not_embedded | shapes 0, structure 9, strict 15 |
 | 12 | elsearticle (tuning) | shapes 2, strict 36, structure 64 | text reflows (drift median 25pt, p90 142pt); structure lost: list_items 0%, equations 27%; drawings: p4 vector #ffffff 72×72 at (267, 144); p5 vector #ffffff 72×72 at (267, 144) (+10) | — | rasterized | shapes 2, strict 27, structure 64 |
-| 13 | minimal-cv (tuning) | strict 2 | pages 1 → 5; text reflows (drift median 1562pt, p90 2185pt) | — | rasterized | strict 17, spacing 62 |
+| 13 | minimal-cv (tuning) | strict 2, shapes 79 | pages 1 → 5; text reflows (drift median 1562pt, p90 2185pt); drawings: p1 vector #99b9d6 188×2 at (366, 567); p1 vector #99b9d6 188×2 at (366, 708) (+12) | — | rasterized | strict 17, spacing 62, shapes 74 |
 | 14 | check-six (tuning) | strict 3, shapes 30, content 77, spacing 79 | words lost 20%, extra 25%; text reflows (drift median 51pt, p90 590pt); drawings: p1 vector #c0202a 255×24 at (33, 378); p1 vector #c0202a 255×15 at (307, 90) (+9) | #2678 | rasterized, page_number_frozen | strict 3, shapes 30, spacing 49 |
-| 15 | bloated-neurips (tuning) | strict 7 | pages 13 → 22; text reflows (drift median 1585pt, p90 1596pt) | — | unstructured_text | strict 7 |
+| 15 | bloated-neurips (tuning) | strict 7, shapes 41 | pages 13 → 22; text reflows (drift median 1585pt, p90 1596pt); drawings: p1 vector #000000 404×8 at (104, 77) | — | unstructured_text | strict 7 |
 | 16 | modern-cv (tuning) | strict 9, follow 25, structure 62 | text reflows (drift median 67pt, p90 98pt); structure lost: headings 0%; drawings stay put when text above them grows (4 drawings) | #2644 | ink_dropped | strict 12, follow 25, spacing 50, structure 62 |
 | 17 | pro-letter (tuning) | follow 10 | drawings stay put when text above them grows (10 drawings) | #2677 | spacing_dropped | follow 10, spacing 69 |
 | 18 | chapter-heading (probe) | structure 12 | structure lost: headings 25%, links 0% | #2642 | — | structure 12, spacing 65 |
@@ -33,8 +33,8 @@ The last column is the same case under LibreOffice 24.2.7.2 420(Build:2) (metric
 | 26 | yagenda (tuning) | strict 36 | pages 3 → 4; text reflows (drift median 37pt, p90 598pt) | #2657 | — | strict 38, spacing 74 |
 | 27 | runin-heading (probe) | strict 42 | text reflows (drift median 28pt, p90 56pt) | #2675 | — | spacing 25, strict 69 |
 | 28 | inline-gap-tabs (probe) | shapes 42, gaps 75 | drawings: p1 vector #e6e6e6 9×11 at (237, 69) resized to 5×14; inline gaps break on edit (ragged lines 0 → 1; verify by eye, the ragged count is coarse) | #2710 | — | shapes 56, gaps 75 |
-| 29 | dashing-dept-news (tuning) | strict 50 | text reflows (drift median 26pt, p90 52pt) | — | rasterized, spacing_dropped | strict 48, spacing 57, follow 67 |
-| 30 | qm-status-report (tuning) | shapes 50 | drawings: p1 vector #e6e6e6 52×20 at (72, 72) rasterized | — | rasterized | shapes 50 |
+| 29 | curves (probe) | shapes 49 | drawings: p1 vector #000000 117×1 at (240, 270); p1 vector #000000 117×1 at (240, 328) (+5) | #2660 | rasterized | shapes 49 |
+| 30 | dashing-dept-news (tuning) | strict 50 | text reflows (drift median 26pt, p90 52pt) | — | rasterized, spacing_dropped | strict 48, spacing 57, follow 67 |
 
 ## Lowest per layer
 
