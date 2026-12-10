@@ -41,7 +41,7 @@
    "headings": 3,
    "tables": 0,
    "equations": 0,
-   "links": 0,
+   "links": 3,
    "footnotes": 0,
    "line_breaks": 0,
    "pictures": 0,
@@ -51,10 +51,10 @@
     "TOC": 1
    }
   },
-  "structure": 37.5,
+  "structure": 87.5,
   "kinds": {
    "headings": 75.0,
-   "links": 0.0
+   "links": 100.0
   }
  },
  "visual": {
@@ -85,7 +85,7 @@
   "spacing": 65.22,
   "breaks": 100.0,
   "strict": 96.32,
-  "structure": 37.5,
+  "structure": 87.5,
   "paint": 100.0,
   "shapes": null,
   "follow": null,
