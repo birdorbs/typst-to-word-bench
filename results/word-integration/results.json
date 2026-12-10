@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 26,
+  "metrics_version": 27,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "8fe48615c48897b0b57ded4cf49aac97c2b17589",
   "started": "2026-12-10T06:03:31+00:00",
   "finished": "2026-12-10T06:15:54+00:00",
-  "rescored": "2026-12-10T08:32:07+00:00"
+  "rescored": "2026-12-10T08:36:49+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -5657,7 +5657,7 @@
     "paint": 100.0,
     "shapes": 97.88,
     "follow": 100.0,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "page_ratio": 0.833
    },
    "layout": {
@@ -5760,7 +5760,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 8,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "gap_pairs": 670,
     "ragged_before": 24,
     "ragged_after": 19
