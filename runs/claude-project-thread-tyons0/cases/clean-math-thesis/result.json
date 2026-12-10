@@ -32,10 +32,10 @@
  "structure": {
   "reference": {
    "headings": 25,
-   "list_items": 8,
+   "list_items": 7,
    "tables": 3,
    "equations": 30,
-   "links": 30,
+   "links": 29,
    "footnotes": 0,
    "figures": 7
   },
@@ -56,13 +56,13 @@
     "PAGE": 3
    }
   },
-  "structure": 64.43,
+  "structure": 67.26,
   "kinds": {
    "headings": 28.0,
-   "list_items": 87.5,
+   "list_items": 100.0,
    "tables": 100.0,
    "equations": 60.0,
-   "links": 46.67
+   "links": 48.28
   }
  },
  "visual": {
@@ -71,22 +71,22 @@
   "painted_cells_out": 73
  },
  "drawings": {
-  "shapes": 53.51,
+  "shapes": 54.62,
   "drawings_ref": 131,
   "drawings_out": 82,
   "lost": [
-   "p9 vector #008002 63\u00d763 at (167, 77)",
-   "p9 vector #008002 63\u00d763 at (105, 130)",
-   "p9 vector #008002 63\u00d763 at (136, 103)",
-   "p9 vector #008002 54\u00d757 at (82, 157)",
-   "p9 vector #800080 47\u00d749 at (201, 131)",
-   "p9 vector #800080 42\u00d743 at (165, 173)",
-   "p9 vector #800080 40\u00d738 at (97, 234)",
-   "p9 vector #800080 34\u00d735 at (128, 218)",
-   "p9 vector #800080 33\u00d735 at (198, 151)",
-   "p9 vector #800080 33\u00d735 at (114, 225)",
-   "p9 vector #800080 33\u00d733 at (189, 167)",
-   "p9 vector #800080 31\u00d732 at (230, 134)"
+   "p9 vector #008002 60\u00d760 at (169, 79)",
+   "p9 vector #008002 60\u00d760 at (106, 132)",
+   "p9 vector #008002 60\u00d760 at (138, 105)",
+   "p9 vector #008002 51\u00d754 at (84, 159)",
+   "p9 vector #800080 45\u00d747 at (202, 132)",
+   "p9 vector #800080 40\u00d741 at (166, 174)",
+   "p9 vector #800080 32\u00d733 at (129, 219)",
+   "p9 vector #800080 31\u00d733 at (199, 153)",
+   "p9 vector #800080 31\u00d733 at (115, 226)",
+   "p9 vector #800080 31\u00d731 at (190, 168)",
+   "p9 vector #800080 29\u00d730 at (231, 135)",
+   "p9 vector #800080 29\u00d730 at (159, 197)"
   ],
   "changed": [
    "11 vectors p1 88\u00d788 at (115, 71) rasterized as one picture",
@@ -95,12 +95,12 @@
    "7 vectors p7 454\u00d768 at (71, 422) rasterized as one picture",
    "5 vectors p7 454\u00d726 at (71, 534) rasterized as one picture",
    "7 vectors p7 454\u00d754 at (71, 588) rasterized as one picture",
-   "2 vectors p9 202\u00d7201 at (82, 245) rasterized as one picture",
-   "p3 vector #000000 395\u00d72 at (122, 240) resized to 395\u00d73",
-   "p3 vector #000000 379\u00d72 at (138, 290) resized to 379\u00d73",
-   "p3 vector #000000 374\u00d72 at (144, 254) resized to 374\u00d73",
-   "p3 vector #000000 370\u00d72 at (147, 131) resized to 370\u00d73",
-   "p3 vector #000000 350\u00d72 at (167, 269) resized to 350\u00d73"
+   "3 vectors p9 202\u00d7201 at (82, 245) rasterized as one picture",
+   "p8 vector #000000 159\u00d72 at (218, 454) resized to 97\u00d71",
+   "p9 vector #000000 96\u00d71 at (249, 387) resized to 157\u00d72",
+   "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d735",
+   "p8 vector #000000 8\u00d71 at (228, 386) resized to 10\u00d71",
+   "15 vectors rasterized as one picture, moved to p9 201\u00d7201 at (306, 245)"
   ],
   "extra": [
    "p7 vector #fff2f2 454\u00d781 at (71, 283)",
@@ -113,8 +113,8 @@
    "p7 picture 50\u00d728 at (71, 393)",
    "p8 picture 117\u00d712 at (71, 562)",
    "p9 vector #2ecc40 71\u00d718 at (275, 596)",
-   "p1 vector #800080 456\u00d72 at (70, 184)",
-   "p1 vector #800080 365\u00d72 at (115, 370)"
+   "p1 vector #800080 455\u00d71 at (70, 184)",
+   "p3 vector #0000ff 454\u00d71 at (71, 71)"
   ]
  },
  "fonts": {
@@ -152,9 +152,9 @@
   "spacing": 62.7,
   "breaks": 99.44,
   "strict": 63.79,
-  "structure": 64.43,
+  "structure": 67.26,
   "paint": 100.0,
-  "shapes": 53.51,
+  "shapes": 54.62,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

@@ -32,10 +32,10 @@
  "structure": {
   "reference": {
    "headings": 0,
-   "list_items": 31,
+   "list_items": 28,
    "tables": 48,
    "equations": 0,
-   "links": 15,
+   "links": 12,
    "footnotes": 0,
    "figures": 6
   },
@@ -52,9 +52,9 @@
    "text_boxes": 1,
    "fields": {}
   },
-  "structure": 96.77,
+  "structure": 100.0,
   "kinds": {
-   "list_items": 90.32,
+   "list_items": 100.0,
    "tables": 100.0,
    "links": 100.0
   }
@@ -65,7 +65,7 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 81.59,
+  "shapes": 84.56,
   "drawings_ref": 31,
   "drawings_out": 31,
   "lost": [
@@ -76,14 +76,14 @@
    "p2 vector #ededee 77\u00d716 at (299, 453) resized to 68\u00d711",
    "p2 vector #ededee 68\u00d716 at (137, 453) resized to 59\u00d711",
    "p2 vector #ededee 66\u00d716 at (384, 453) resized to 57\u00d711",
-   "p2 vector #000000 473\u00d72 at (83, 383) resized to 473\u00d73",
-   "p1 vector #000000 440\u00d72 at (116, 152) resized to 440\u00d73",
-   "p2 vector #000000 423\u00d72 at (133, 299) resized to 423\u00d73",
-   "p2 vector #000000 356\u00d72 at (201, 211) resized to 356\u00d73",
    "p1 vector #ededee 64\u00d710 at (40, 303) rasterized",
-   "p1 vector #000000 344\u00d72 at (212, 704) resized to 345\u00d73",
-   "p1 vector #000000 338\u00d72 at (218, 400) resized to 338\u00d73",
-   "p1 vector #ededee 57\u00d710 at (40, 796) rasterized"
+   "p1 vector #ededee 57\u00d710 at (40, 796) rasterized",
+   "p1 vector #ededee 48\u00d710 at (146, 796) resized to 34\u00d79",
+   "p2 vector #ededee 46\u00d710 at (40, 96) rasterized",
+   "p1 vector #ededee 39\u00d710 at (101, 796) resized to 32\u00d79",
+   "p1 vector #ededee 39\u00d710 at (75, 501) resized to 29\u00d79",
+   "p1 vector #ededee 37\u00d710 at (119, 501) rasterized",
+   "p2 vector #ededee 34\u00d710 at (40, 183) resized to 24\u00d79"
   ],
   "extra": [
    "p2 picture 57\u00d710 at (40, 44)"
@@ -117,9 +117,9 @@
   "spacing": 70.28,
   "breaks": 99.13,
   "strict": 41.8,
-  "structure": 96.77,
+  "structure": 100.0,
   "paint": 99.52,
-  "shapes": 81.59,
+  "shapes": 84.56,
   "follow": 78.57,
   "gaps": 0.0,
   "page_ratio": 1.0

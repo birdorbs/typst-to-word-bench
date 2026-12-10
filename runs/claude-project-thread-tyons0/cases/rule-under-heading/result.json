@@ -64,21 +64,14 @@
  "drawings": {
   "shapes": 0.0,
   "drawings_ref": 3,
-  "drawings_out": 6,
+  "drawings_out": 0,
   "lost": [
-   "p1 vector #000000 244\u00d72 at (53, 89)",
-   "p1 vector #000000 244\u00d72 at (53, 159)",
-   "p1 vector #000000 244\u00d72 at (53, 229)"
+   "p1 vector #000000 243\u00d71 at (54, 89)",
+   "p1 vector #000000 243\u00d71 at (54, 160)",
+   "p1 vector #000000 243\u00d71 at (54, 230)"
   ],
   "changed": [],
-  "extra": [
-   "p1 vector #000000 3\u00d72 at (53, 90)",
-   "p1 vector #000000 3\u00d72 at (53, 90)",
-   "p1 vector #000000 3\u00d72 at (53, 160)",
-   "p1 vector #000000 3\u00d72 at (53, 160)",
-   "p1 vector #000000 3\u00d72 at (53, 230)",
-   "p1 vector #000000 3\u00d72 at (53, 230)"
-  ]
+  "extra": []
  },
  "fonts": {
   "ref": [

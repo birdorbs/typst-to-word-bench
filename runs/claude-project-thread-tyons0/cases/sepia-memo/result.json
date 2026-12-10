@@ -70,11 +70,11 @@
  },
  "drawings": {
   "shapes": 50.0,
-  "drawings_ref": 24,
+  "drawings_ref": 22,
   "drawings_out": 16,
   "lost": [],
   "changed": [
-   "7 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
+   "5 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
    "7 vectors p2 595\u00d7842 at (0, 0) rasterized as one picture",
    "10 vectors p3 595\u00d7842 at (0, 0) rasterized as one picture"
   ],
@@ -85,12 +85,12 @@
    "p2 picture 595\u00d7842 at (0, 0)",
    "p3 picture 595\u00d7842 at (0, 0)",
    "p3 picture 595\u00d7842 at (0, 0)",
-   "p2 vector #000000 422\u00d71 at (76, 504)",
    "p2 vector #000000 422\u00d71 at (76, 104)",
-   "p2 vector #000000 422\u00d70 at (76, 169)",
-   "p1 vector #231f1a 33\u00d73 at (266, 132)",
-   "p1 vector #231f1a 79\u00d71 at (303, 133)",
-   "p1 vector #231f1a 79\u00d71 at (182, 133)"
+   "p2 vector #000000 422\u00d71 at (76, 505)",
+   "p2 vector #000000 421\u00d70 at (76, 169)",
+   "p1 vector #231f1a 78\u00d71 at (303, 133)",
+   "p1 vector #231f1a 78\u00d71 at (183, 133)",
+   "p1 vector #231f1a 32\u00d72 at (266, 133)"
   ]
  },
  "fonts": {
