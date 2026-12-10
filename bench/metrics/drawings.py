@@ -398,6 +398,24 @@ def _moved_rasters(ref, out, skip: set[int], used: set[int]):
     return found
 
 
+def _pieces_of(ref, out, lost: list[int], used: set[int]):
+    """Reference vectors drawn as one path apiece that the export draws as
+    one path of many subpaths, as Word draws a word of outlined letters:
+    two or more lost ones of one colour inside one unmatched drawing."""
+    taken: set[int] = set()
+    found = []
+    for k, o in sorted(enumerate(out), key=lambda kv: -kv[1].weight):
+        if k in used or o.kind != "vector":
+            continue
+        group = [i for i in lost if i not in taken and ref[i].kind == "vector" and _inside(ref[i], o)
+                 and ref[i].colour and o.colour
+                 and all(abs(x - y) <= COLOUR_TOLERANCE for x, y in zip(ref[i].colour, o.colour))]
+        if len(group) >= 2:
+            taken.update(group)
+            found.append((k, group))
+    return found
+
+
 def score(ref_pdf: Path, out_pdf: Path) -> dict:
     ref, out = merge(read(ref_pdf)), merge(read(out_pdf))
     used: set[int] = set()
@@ -445,6 +463,13 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
         found += sum(ref[i].weight for i in group) * RASTERIZED_CREDIT
         lost = [i for i in lost if i not in group]
         changed.append(f"{len(group)} vectors rasterized as one picture, moved to {_describe(out[k]).replace('picture ', '')}")
+    for k, group in _pieces_of(ref, out, lost, used):
+        used.add(k)
+        o = out[k]
+        union = Drawing(o.page, "vector", ref[group[0]].colour, min(ref[i].x0 for i in group),
+                        min(ref[i].y0 for i in group), max(ref[i].x1 for i in group), max(ref[i].y1 for i in group))
+        found += sum(ref[i].weight for i in group) * credit(union, o)
+        lost = [i for i in lost if i not in group]
     lost = [ref[i] for i in lost]
     extra = [o for k, o in enumerate(out) if k not in used]
     return {

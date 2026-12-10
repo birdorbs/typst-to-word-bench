@@ -264,6 +264,16 @@ def test_libreoffice_rounded_box_is_a_frame_and_bounded_by_its_points(tmp_path):
     assert min(e.y0 for e in edges) > 95 and max(e.y1 for e in edges) < 117
 
 
+def test_outlined_letters_drawn_as_one_word_path_are_found():
+    from bench.metrics.drawings import Drawing, _pieces_of
+
+    green, purple = (0, 128, 2), (128, 0, 128)
+    ref = [Drawing(8, "vector", green, 84, 169, 132, 211), Drawing(8, "vector", green, 115, 140, 157, 183),
+           Drawing(8, "vector", purple, 120, 150, 157, 179), Drawing(8, "vector", green, 400, 400, 440, 440)]
+    out = [Drawing(8, "vector", green, 83, 87, 219, 210), Drawing(8, "vector", purple, 99, 126, 268, 272)]
+    assert _pieces_of(ref, out, [0, 1, 2, 3], set()) == [(0, [0, 1])]
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 
