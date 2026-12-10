@@ -121,15 +121,30 @@ def read(pdf: Path) -> Doc:
     return doc
 
 
+def _counting_run(col: list[int], doc: Doc) -> list[int]:
+    """The longest stretch of `col`, top to bottom, counting up by one fixed
+    step, so a page number below the column does not hide it."""
+    v = [int(doc.words[k].token) for k in col]
+    best, start = col[:1], 0
+    for i in range(1, len(v) + 1):
+        if i < len(v) and v[i] > v[i - 1] and (i == start + 1 or v[i] - v[i - 1] == v[start + 1] - v[start]):
+            continue
+        if i - start > len(best):
+            best = col[start:i]
+        start = i - 1 if i < len(v) and v[i] > v[i - 1] else i
+    return best
+
+
 def _drop_line_numbers(doc: Doc) -> None:
     """Margin line numbers, Typst's or Word's own line numbering, leave every
     layer: the two writers number lines differently and renumber after an
     edit, so counting them would score the numbering, not the text. A margin
     number is a word of digits alone that starts or ends its line, outside the
     page's text column, in a column of at least five such numbers that runs
-    beside most of the page's lines and counts up by a fixed step (row
+    beside most of the page's lines and counts up by a fixed step for that stretch (row
     numbers beside a few table rows, or a column of figures, are content
-    and stay)."""
+    and stay). A column is numbers sharing a left or a right edge, since one
+    writer sets them flush left and another flush right."""
     from collections import defaultdict
     by_page = defaultdict(list)
     for k, w in enumerate(doc.words):
@@ -145,22 +160,19 @@ def _drop_line_numbers(doc: Doc) -> None:
             w = doc.words[k]
             if not w.token.isdigit() or len(w.token) > 4:
                 continue
-            if w.x1 < left - LINE_NUMBER_GAP_PT:
-                columns[("l", round(w.x1))].append(k)
-            elif w.x0 > right + LINE_NUMBER_GAP_PT:
-                columns[("r", round(w.x0))].append(k)
+            side = "l" if w.x1 < left - LINE_NUMBER_GAP_PT else "r" if w.x0 > right + LINE_NUMBER_GAP_PT else None
+            if side:
+                columns[(side, "x0", round(w.x0))].append(k)
+                columns[(side, "x1", round(w.x1))].append(k)
         merged = defaultdict(list)
-        for (side, x), col in sorted(columns.items()):
-            key = next((m for m in merged if m[0] == side and abs(m[1] - x) <= 2), (side, x))
+        for (side, edge, x), col in sorted(columns.items()):
+            key = next((m for m in merged if m[:2] == (side, edge) and abs(m[2] - x) <= 2), (side, edge, x))
             merged[key].extend(col)
         text_lines = len({w.line for w in others})
         for col in merged.values():
-            if len(col) < max(LINE_NUMBER_MIN, LINE_NUMBER_DENSITY * text_lines):
-                continue
-            values = [int(doc.words[k].token) for k in sorted(col, key=lambda k: doc.words[k].y0)]
-            steps = {b - a for a, b in zip(values, values[1:])}
-            if len(steps) == 1 and steps.pop() > 0:
-                drop.update(col)
+            run = _counting_run(sorted(set(col), key=lambda k: doc.words[k].y0), doc)
+            if len(run) >= max(LINE_NUMBER_MIN, LINE_NUMBER_DENSITY * text_lines):
+                drop.update(run)
     if not drop:
         return
     doc.words = [w for k, w in enumerate(doc.words) if k not in drop]
