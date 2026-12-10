@@ -1,0 +1,116 @@
+{
+ "split": "tuning",
+ "spec": "@preview/yagenda:0.1.0",
+ "issues": [
+  2657
+ ],
+ "warnings": {
+  "typst::compile": 2
+ },
+ "layout": {
+  "words_ref": 678,
+  "words_out": 667,
+  "words_matched": 667,
+  "pages_ref": 3,
+  "pages_out": 3,
+  "content": 99.18,
+  "order": 100.0,
+  "recall": 98.38,
+  "precision": 100.0,
+  "strict": 98.38,
+  "placement": 94.97,
+  "spacing": 67.01,
+  "breaks": 100.0,
+  "drift_pt": {
+   "median": 2.8,
+   "p90": 13.9
+  },
+  "first_line_offset_pt": 3.8,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 1,
+   "list_items": 55,
+   "tables": 1,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 137,
+   "list_items": 55,
+   "headings": 1,
+   "tables": 15,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 4,
+   "text_boxes": 2,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "PAGE": 2,
+    "NUMPAGES": 2
+   }
+  },
+  "structure": 100.0,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 100.0,
+   "tables": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
+  "drawings_ref": 68,
+  "drawings_out": 69,
+  "lost": [],
+  "changed": [],
+  "extra": [
+   "p1 vector #000000 716\u00d71 at (71, 511)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 40,
+  "gaps": 100.0,
+  "gap_pairs": 360,
+  "ragged_before": 18,
+  "ragged_after": 18
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.18,
+  "placement": 94.97,
+  "spacing": 67.01,
+  "breaks": 100.0,
+  "strict": 98.38,
+  "structure": 100.0,
+  "paint": 100.0,
+  "shapes": 100.0,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
