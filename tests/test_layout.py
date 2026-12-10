@@ -499,3 +499,12 @@ def test_square_corners_and_a_thicker_stroke_cost_part_of_a_match(tmp_path):
     page("0 G 0.4 w 100 500 m 400 500 l S", "ref.pdf")
     page("0 G 1.2 w 100 500 m 400 500 l S", "out.pdf")
     assert score(tmp_path / "ref.pdf", tmp_path / "out.pdf")["shapes"] == 80
+
+
+def test_overlapping_row_pieces_of_one_colour_are_one_box():
+    from bench.metrics.drawings import Drawing, merge
+
+    rows = [Drawing(0, "vector", (250, 250, 250), 72, 100 + 13 * k, 540, 116 + 13 * k) for k in range(6)]
+    assert [(d.y0, d.y1) for d in merge(rows)] == [(100, 181)]
+    apart = [Drawing(0, "vector", (250, 250, 250), 72, 100 + 30 * k, 540, 116 + 30 * k) for k in range(3)]
+    assert len(merge(apart)) == 3
