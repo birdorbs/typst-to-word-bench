@@ -1,31 +1,49 @@
 ## Metric stability
 
-The same PDFs scored by metrics v25 (base) and v32 (this commit).
+The same PDFs scored by metrics v32 (base) and v34 (this commit).
 
 | Layer | Cases moved | Mean change |
 |---|---|---|
-| shapes | 16 | -0.39 |
-| gaps | 4 | +4.25 |
+| spacing | 30 | +1.98 |
+| shapes | 6 | +0.50 |
 
 | Template | Layer | Base | This commit |
 |---|---|---|---|
-| charged-ieee | gaps | 0.00 | 100.00 |
-| qm-roster-form | gaps | 25.00 | 100.00 |
-| brilliant-cv | gaps | 75.00 | 100.00 |
-| unequivocal-ams | gaps | 75.00 | 100.00 |
-| dashing-dept-news | shapes | 86.97 | 62.30 |
-| ledger-rail | shapes | 77.42 | 94.66 |
-| bubble | shapes | 48.76 | 61.88 |
-| tonguetoquill-usaf-memo | shapes | 97.98 | 93.14 |
-| unequivocal-ams | shapes | 94.07 | 89.57 |
-| clean-math-thesis | shapes | 97.71 | 93.61 |
-| yagenda | shapes | 84.97 | 88.07 |
-| qm-sample-memo | shapes | 99.93 | 97.44 |
-| ttuile | shapes | 97.64 | 95.27 |
-| fine-lncs | shapes | 99.83 | 97.62 |
-| brilliant-cv | shapes | 89.14 | 86.95 |
-| definitely-not-isec-thesis | shapes | 68.96 | 67.81 |
-| minimal-cv | shapes | 74.94 | 73.91 |
-| pro-letter | shapes | 98.34 | 97.43 |
-| inline-box-gaps | shapes | 65.42 | 64.82 |
-| equations | shapes | 78.33 | 78.83 |
+| curves | spacing | 100.00 | – |
+| inline-box-gaps | spacing | 100.00 | – |
+| paragraphs-in-cell | spacing | 37.10 | 66.67 |
+| page-anchored-shapes | spacing | 75.00 | 100.00 |
+| card-in-grid | spacing | 60.71 | 78.57 |
+| appreciated-letter | spacing | 55.56 | 64.71 |
+| margin-row-numbers | spacing | 91.84 | 100.00 |
+| chapter-heading | spacing | 65.22 | 72.73 |
+| page-tint | spacing | 66.67 | 60.00 |
+| inline-box-gaps | shapes | 64.82 | 71.32 |
+| fill-in-lines | spacing | 74.63 | 68.28 |
+| brilliant-cv | shapes | 86.95 | 93.10 |
+| minimal-cv | shapes | 82.65 | 88.47 |
+| runin-heading | spacing | 50.00 | 44.44 |
+| pro-letter | spacing | 76.92 | 81.58 |
+| yagenda | spacing | 63.00 | 67.01 |
+| qm-roster-form | spacing | 96.42 | 100.00 |
+| elsearticle | spacing | 96.14 | 98.84 |
+| basic-report | spacing | 52.53 | 55.10 |
+| margin-grid-heading | spacing | 98.08 | 100.00 |
+| ledger-rail | spacing | 91.59 | 93.46 |
+| fireside | spacing | 60.37 | 58.71 |
+| fine-lncs | shapes | 97.62 | 99.21 |
+| sepia-memo | spacing | 60.79 | 62.10 |
+| clean-dhbw | spacing | 68.26 | 69.53 |
+| tonguetoquill-usaf-memo | shapes | 93.14 | 94.40 |
+| definitely-not-isec-thesis | spacing | 97.12 | 95.87 |
+| imprecv | spacing | 49.41 | 50.60 |
+| article-two-column | spacing | 55.32 | 54.35 |
+| ttuile | spacing | 70.99 | 70.04 |
+| graceful-genetics | spacing | 59.70 | 60.61 |
+| bubble | spacing | 75.06 | 74.19 |
+| dashing-dept-news | spacing | 54.72 | 53.85 |
+| right-column-dates | spacing | 77.37 | 76.59 |
+| classy-german-invoice | spacing | 88.89 | 88.24 |
+| dashing-dept-news | shapes | 62.30 | 62.90 |
+| charged-ieee | spacing | 96.77 | 97.28 |
+| rule-under-heading | spacing | 70.50 | 70.00 |

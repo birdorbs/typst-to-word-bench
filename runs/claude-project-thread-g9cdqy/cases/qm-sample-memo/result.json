@@ -18,7 +18,7 @@
   "precision": 100.0,
   "strict": 78.85,
   "placement": 100.0,
-  "spacing": 98.83,
+  "spacing": 98.75,
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.9,
@@ -71,8 +71,8 @@
   "drawings_out": 6,
   "lost": [],
   "changed": [
-   "p2 vector #000000 0\u00d713 at (72, 169) resized to 0\u00d715",
-   "p2 vector #000000 0\u00d713 at (117, 169) resized to 0\u00d715"
+   "p2 vector #000000 0\u00d713 at (117, 169) resized to 0\u00d715",
+   "p2 vector #000000 0\u00d713 at (72, 169) resized to 0\u00d715"
   ],
   "extra": []
  },
@@ -103,7 +103,7 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 98.83,
+  "spacing": 98.75,
   "breaks": 100.0,
   "strict": 78.85,
   "structure": 100.0,
