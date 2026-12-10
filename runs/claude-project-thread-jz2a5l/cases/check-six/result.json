@@ -71,15 +71,15 @@
    "p1 vector #fff2a8 258\u00d712 at (34, 611)",
    "p1 vector #fff2a8 257\u00d712 at (307, 83)",
    "p1 vector #1b3a6b 530\u00d72 at (33, 68)",
-   "p1 vector #c0202a 258\u00d72 at (307, 95)",
-   "p1 vector #c0202a 258\u00d72 at (307, 107)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 84)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 201)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 275)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 426)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 541)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 758)",
-   "p1 vector #c0202a 255\u00d72 at (33, 673)"
+   "p1 vector #c0202a 255\u00d72 at (33, 673)",
+   "p1 vector #c0202a 255\u00d72 at (307, 95)",
+   "p1 vector #c0202a 255\u00d72 at (307, 107)"
   ]
  },
  "editability": {

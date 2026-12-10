@@ -50,9 +50,9 @@
    "links": 1,
    "footnotes": 0,
    "line_breaks": 1,
-   "pictures": 12,
+   "pictures": 5,
    "shapes": 24,
-   "text_boxes": 16,
+   "text_boxes": 9,
    "fields": {}
   },
   "structure": 87.5,
@@ -71,7 +71,7 @@
  "drawings": {
   "shapes": 50.0,
   "drawings_ref": 24,
-  "drawings_out": 19,
+  "drawings_out": 1309,
   "lost": [],
   "changed": [
    "7 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
@@ -79,18 +79,18 @@
    "10 vectors p3 595\u00d7842 at (0, 0) rasterized as one picture"
   ],
   "extra": [
-   "p1 picture 595\u00d7842 at (0, 0)",
-   "p1 picture 595\u00d7842 at (0, 0)",
-   "p2 picture 595\u00d7842 at (0, 0)",
-   "p2 picture 595\u00d7842 at (0, 0)",
-   "p3 picture 595\u00d7842 at (0, 0)",
-   "p3 picture 595\u00d7842 at (0, 0)",
    "p1 vector #f4ebdd 595\u00d7842 at (0, 0)",
    "p2 vector #f4ebdd 595\u00d7842 at (0, 0)",
    "p3 vector #f4ebdd 595\u00d7842 at (0, 0)",
-   "p2 vector #000000 422\u00d71 at (76, 504)",
-   "p2 vector #000000 422\u00d71 at (76, 104)",
-   "p2 vector #000000 422\u00d70 at (76, 169)"
+   "p1 picture 67\u00d767 at (0, 67)",
+   "p1 picture 67\u00d767 at (67, 67)",
+   "p1 picture 67\u00d767 at (134, 67)",
+   "p1 picture 67\u00d767 at (201, 67)",
+   "p1 picture 67\u00d767 at (268, 67)",
+   "p1 picture 67\u00d767 at (335, 67)",
+   "p1 picture 67\u00d767 at (402, 67)",
+   "p1 picture 67\u00d767 at (469, 67)",
+   "p1 picture 67\u00d767 at (0, 134)"
   ]
  },
  "editability": {

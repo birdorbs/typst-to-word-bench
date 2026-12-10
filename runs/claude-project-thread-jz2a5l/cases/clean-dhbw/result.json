@@ -38,7 +38,7 @@
    "figures": 13
   },
   "converted": {
-   "paragraphs": 136,
+   "paragraphs": 138,
    "headings": 12,
    "list_items": 15,
    "tables": 4,
@@ -47,7 +47,7 @@
    "footnotes": 0,
    "line_breaks": 0,
    "pictures": 2,
-   "shapes": 26,
+   "shapes": 24,
    "text_boxes": 15,
    "fields": {
     "TOC": 1,
@@ -71,7 +71,7 @@
  "drawings": {
   "shapes": 34.09,
   "drawings_ref": 32,
-  "drawings_out": 67,
+  "drawings_out": 69,
   "lost": [
    "p6 vector #fafafa 397\u00d7148 at (113, 172)"
   ],

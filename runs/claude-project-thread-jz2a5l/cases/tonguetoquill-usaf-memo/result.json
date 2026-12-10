@@ -3,7 +3,6 @@
  "spec": "@preview/tonguetoquill-usaf-memo:5.2.0",
  "issues": [],
  "warnings": {
-  "docx::rasterized": 1,
   "typst::compile": 2
  },
  "layout": {
@@ -45,8 +44,8 @@
    "links": 1,
    "footnotes": 0,
    "line_breaks": 8,
-   "pictures": 2,
-   "shapes": 3,
+   "pictures": 1,
+   "shapes": 4,
    "text_boxes": 3,
    "fields": {
     "PAGE": 1
@@ -82,11 +81,11 @@
   "extra": [
    "p3 vector #000000 471\u00d72 at (71, 710)",
    "p3 vector #000000 469\u00d72 at (72, 692)",
+   "p4 vector #000000 73\u00d72 at (476, 432)",
    "p4 vector #000000 2\u00d753 at (72, 71)",
    "p4 vector #000000 2\u00d753 at (540, 71)",
    "p4 vector #000000 2\u00d751 at (228, 72)",
-   "p4 vector #000000 2\u00d751 at (384, 72)",
-   "p4 vector #000000 71\u00d70 at (477, 432)"
+   "p4 vector #000000 2\u00d751 at (384, 72)"
   ]
  },
  "editability": {
