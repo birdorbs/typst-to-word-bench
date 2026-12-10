@@ -2,12 +2,13 @@
 the converted PDF by kind, colour and size.
 
 Each drawing weighs its area, or its length for a rule. A reference drawing
-is found when the converted PDF has one of the same kind (vector or picture),
-of a colour within 24 levels on every channel, and of a size within 15% (2 pt
-at least), on the same page or the one before or after, since text reflows.
+is found in full when the converted PDF has one of the same kind (vector or
+picture), of a colour within 24 levels on every channel, and of a size within
+15% (2 pt at least), on the same page or the one before or after, since text
+reflows. One at least half as wide and as tall gives back the product of the
+two size ratios; a vector the converter rasterizes gives back half of that.
 Where it sits is left to the other layers. `shapes` is the found share of the
-reference's weight. A curve the converter rasterizes is a picture where the
-reference has a vector, and counts as lost."""
+reference's weight."""
 
 from __future__ import annotations
 
@@ -23,6 +24,9 @@ from bench.extract import PDFIUM
 COLOUR_TOLERANCE = 24
 SIZE_SHARE = 0.15
 SIZE_MIN_PT = 2.0
+MIN_SIZE_RATIO = 0.5
+RASTERIZED_CREDIT = 0.5
+NEAR_PT = 200.0
 MIN_WEIGHT = 2.0
 
 
@@ -106,16 +110,24 @@ def merge(ds: list[Drawing]) -> list[Drawing]:
     return out
 
 
-def _close(a: float, b: float) -> bool:
-    return abs(a - b) <= max(SIZE_MIN_PT, SIZE_SHARE * max(a, b))
+def _ratio(a: float, b: float) -> float:
+    a, b = max(a, SIZE_MIN_PT), max(b, SIZE_MIN_PT)
+    return min(a, b) / max(a, b)
 
 
-def _same(ref: Drawing, out: Drawing) -> bool:
-    if ref.kind != out.kind or abs(ref.page - out.page) > 1:
-        return False
+def credit(ref: Drawing, out: Drawing) -> float:
+    """How much of `ref` the converted drawing `out` gives back, 0 to 1."""
+    if abs(ref.page - out.page) > 1:
+        return 0.0
+    rw, rh = _ratio(ref.w, out.w), _ratio(ref.h, out.h)
+    if min(rw, rh) < MIN_SIZE_RATIO:
+        return 0.0
+    size = 1.0 if min(rw, rh) >= 1 - SIZE_SHARE else rw * rh
+    if ref.kind != out.kind:
+        return size * RASTERIZED_CREDIT
     if ref.colour and out.colour and any(abs(x - y) > COLOUR_TOLERANCE for x, y in zip(ref.colour, out.colour)):
-        return False
-    return _close(ref.w, out.w) and _close(ref.h, out.h)
+        return 0.0
+    return size
 
 
 def score(ref_pdf: Path, out_pdf: Path) -> dict:
@@ -123,26 +135,35 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     used: set[int] = set()
     found = total = 0.0
     lost: list[Drawing] = []
+    changed: list[str] = []
     for d in sorted(ref, key=lambda d: -d.weight):
         total += d.weight
-        best, dist = None, None
+        best, key, got = None, None, 0.0
         for k, o in enumerate(out):
-            if k in used or not _same(d, o):
+            if k in used:
                 continue
-            e = abs(o.page - d.page) * 10000 + abs(o.x0 - d.x0) + abs(o.y0 - d.y0)
-            if dist is None or e < dist:
-                best, dist = k, e
+            c = credit(d, o)
+            if c <= 0:
+                continue
+            e = -c + abs(o.page - d.page) + (abs(o.x0 - d.x0) + abs(o.y0 - d.y0)) / NEAR_PT
+            if key is None or e < key:
+                best, key, got = k, e, c
         if best is None:
             lost.append(d)
-        else:
-            used.add(best)
-            found += d.weight
+            continue
+        used.add(best)
+        found += d.weight * got
+        if got < 1:
+            o = out[best]
+            how = "rasterized" if o.kind != d.kind else f"resized to {o.w:.0f}×{o.h:.0f}"
+            changed.append(f"{_describe(d)} {how}")
     extra = [o for k, o in enumerate(out) if k not in used]
     return {
         "shapes": None if total == 0 else round(100.0 * found / total, 2),
         "drawings_ref": len(ref),
         "drawings_out": len(out),
         "lost": [_describe(d) for d in lost[:12]],
+        "changed": changed[:12],
         "extra": [_describe(d) for d in sorted(extra, key=lambda d: -d.weight)[:12]],
     }
 

@@ -110,9 +110,10 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
             f"matched, {lay.get('order')}% in order</p>"
         )
         dr = c.get("drawings") or {}
-        if dr.get("lost") or dr.get("extra"):
+        if dr.get("lost") or dr.get("changed") or dr.get("extra"):
             out.append(
                 "<p class=muted>Drawings lost: " + html.escape("; ".join(dr.get("lost", [])) or "none")
+                + " · changed: " + html.escape("; ".join(dr.get("changed", [])) or "none")
                 + " · extra: " + html.escape("; ".join(dr.get("extra", [])) or "none") + "</p>"
             )
         if c.get("editability"):
