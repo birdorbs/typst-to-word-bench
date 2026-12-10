@@ -16,9 +16,9 @@
   "order": 71.89,
   "recall": 88.93,
   "precision": 88.3,
-  "strict": 42.86,
+  "strict": 40.71,
   "placement": 97.84,
-  "spacing": 77.78,
+  "spacing": 97.22,
   "breaks": 94.06,
   "drift_pt": {
    "median": 27.0,
@@ -107,9 +107,9 @@
  "scores": {
   "content": 88.61,
   "placement": 97.84,
-  "spacing": 77.78,
+  "spacing": 97.22,
   "breaks": 94.06,
-  "strict": 42.86,
+  "strict": 40.71,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 98.84,

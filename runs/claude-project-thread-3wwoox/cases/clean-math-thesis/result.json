@@ -18,12 +18,12 @@
   "order": 99.22,
   "recall": 95.45,
   "precision": 99.22,
-  "strict": 87.05,
+  "strict": 86.99,
   "placement": 99.57,
-  "spacing": 68.14,
+  "spacing": 98.18,
   "breaks": 99.5,
   "drift_pt": {
-   "median": 1.7,
+   "median": 0.4,
    "p90": 26.9
   },
   "first_line_offset_pt": 0.2,
@@ -72,21 +72,29 @@
   "painted_cells_out": 76
  },
  "drawings": {
-  "shapes": 99.39,
-  "shapes_by_size": 99.99,
-  "shapes_by_count": 98.79,
+  "shapes": 95.16,
+  "shapes_by_size": 95.65,
+  "shapes_by_count": 94.68,
   "drawings_ref": 131,
-  "drawings_out": 222,
+  "drawings_out": 220,
   "lost": [
    "p8 vector #aaaaaa 2\u00d71 at (234, 547)"
   ],
   "changed": [
-   "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d735",
-   "p8 vector #000000 8\u00d71 at (228, 386) resized to 7\u00d73"
+   "p7 vector #cc0000 1\u00d783 at (524, 282) with square corners",
+   "p7 vector #660066 1\u00d727 at (524, 457) with square corners",
+   "p7 vector #cc0000 456\u00d71 at (70, 282) with square corners",
+   "p7 vector #cc0000 1\u00d783 at (70, 282) with square corners",
+   "p7 vector #0000cc 1\u00d769 at (524, 376) with square corners",
+   "p7 vector #660066 456\u00d71 at (70, 457) with square corners",
+   "p7 vector #660066 1\u00d727 at (70, 457) with square corners",
+   "p7 vector #cc0000 456\u00d71 at (70, 364) with square corners",
+   "p7 vector #0000cc 456\u00d71 at (70, 376) with square corners",
+   "p7 vector #0000cc 1\u00d769 at (70, 376) with square corners",
+   "p7 vector #660066 456\u00d71 at (70, 483) with square corners",
+   "p7 vector #cc8400 1\u00d727 at (524, 582) with square corners"
   ],
   "extra": [
-   "p7 vector #f2e6f2 454\u00d754 at (71, 516)",
-   "p9 vector #2ecc40 72\u00d718 at (275, 422)",
    "p9 vector #008002 35\u00d735 at (119, 144)",
    "p9 vector #008002 35\u00d735 at (343, 144)",
    "p9 vector #008002 34\u00d735 at (405, 91)",
@@ -96,7 +104,9 @@
    "p1 vector #800080 455\u00d71 at (70, 207)",
    "p3 vector #0000ff 454\u00d71 at (71, 71)",
    "p3 vector #0000ff 454\u00d71 at (71, 110)",
-   "p4 vector #0000ff 454\u00d71 at (71, 71)"
+   "p4 vector #0000ff 454\u00d71 at (71, 71)",
+   "p4 vector #0000ff 454\u00d71 at (71, 110)",
+   "p5 vector #0000ff 454\u00d71 at (71, 71)"
   ]
  },
  "fonts": {
@@ -131,12 +141,12 @@
  "scores": {
   "content": 97.3,
   "placement": 99.57,
-  "spacing": 68.14,
+  "spacing": 98.18,
   "breaks": 99.5,
-  "strict": 87.05,
+  "strict": 86.99,
   "structure": 91.93,
   "paint": 100.0,
-  "shapes": 99.39,
+  "shapes": 95.16,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
