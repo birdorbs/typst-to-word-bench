@@ -20,11 +20,11 @@
   "precision": 100.0,
   "strict": 70.98,
   "placement": 98.76,
-  "spacing": 44.26,
+  "spacing": 42.62,
   "breaks": 99.64,
   "drift_pt": {
    "median": 5.4,
-   "p90": 11.6
+   "p90": 10.6
   },
   "first_line_offset_pt": 5.4,
   "page_ratio": 1.0
@@ -60,23 +60,19 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 80.15,
+  "shapes": 98.6,
   "drawings_ref": 18,
   "drawings_out": 46,
   "lost": [],
   "changed": [
-   "p1 vector #fff2a8 254\u00d711 at (34, 611) resized to 258\u00d716",
-   "p1 vector #fff2a8 254\u00d711 at (308, 76) resized to 257\u00d716",
-   "p1 vector #1b3a6b 527\u00d71 at (34, 67) resized to 530\u00d72",
-   "p1 vector #c0202a 1\u00d715 at (307, 90) resized to 2\u00d718",
-   "p1 vector #c0202a 1\u00d715 at (561, 90) resized to 2\u00d718"
+   "p1 vector #1b3a6b 527\u00d71 at (34, 67) resized to 530\u00d72"
   ],
   "extra": [
-   "p1 vector #fff2a8 257\u00d716 at (307, 85)",
-   "p1 vector #fff2a8 258\u00d716 at (34, 612)",
+   "p1 vector #fff2a8 258\u00d712 at (34, 614)",
+   "p1 vector #fff2a8 257\u00d712 at (307, 85)",
    "p1 vector #1b3a6b 530\u00d72 at (33, 69)",
-   "p1 vector #c0202a 258\u00d72 at (307, 117)",
-   "p1 vector #c0202a 258\u00d72 at (307, 117)",
+   "p1 vector #c0202a 258\u00d72 at (307, 97)",
+   "p1 vector #c0202a 258\u00d72 at (307, 110)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 86)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 204)",
    "p1 vector #1b3a6b 255\u00d72 at (33, 277)",
@@ -98,12 +94,12 @@
  "scores": {
   "content": 100.0,
   "placement": 98.76,
-  "spacing": 44.26,
+  "spacing": 42.62,
   "breaks": 99.64,
   "strict": 70.98,
   "structure": null,
   "paint": 100.0,
-  "shapes": 80.15,
+  "shapes": 98.6,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

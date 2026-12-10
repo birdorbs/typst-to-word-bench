@@ -4,9 +4,7 @@
  "issues": [
   2660
  ],
- "warnings": {
-  "docx::rasterized": 1
- },
+ "warnings": {},
  "layout": {
   "words_ref": 1275,
   "words_out": 1274,
@@ -22,7 +20,7 @@
   "spacing": 95.97,
   "breaks": 93.35,
   "drift_pt": {
-   "median": 34.9,
+   "median": 34.6,
    "p90": 48.1
   },
   "first_line_offset_pt": 4.3,
@@ -39,15 +37,15 @@
    "figures": 1
   },
   "converted": {
-   "paragraphs": 46,
+   "paragraphs": 45,
    "headings": 4,
    "tables": 2,
    "equations": 1,
    "links": 8,
    "footnotes": 0,
    "line_breaks": 9,
-   "pictures": 1,
-   "shapes": 0,
+   "pictures": 0,
+   "shapes": 1,
    "text_boxes": 0,
    "fields": {}
   },
@@ -66,13 +64,11 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 94.0,
+  "shapes": 100.0,
   "drawings_ref": 7,
   "drawings_out": 15,
   "lost": [],
-  "changed": [
-   "p1 vector #000000 32\u00d732 at (421, 500) rasterized"
-  ],
+  "changed": [],
   "extra": [
    "p2 vector #efefef 89\u00d713 at (154, 110)",
    "p2 vector #efefef 89\u00d713 at (154, 136)",
@@ -101,7 +97,7 @@
   "strict": 26.12,
   "structure": 76.0,
   "paint": 100.0,
-  "shapes": 94.0,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 0.0,
   "page_ratio": 1.0

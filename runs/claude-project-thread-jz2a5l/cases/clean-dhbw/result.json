@@ -16,7 +16,7 @@
   "order": 98.55,
   "recall": 97.75,
   "precision": 98.57,
-  "strict": 5.43,
+  "strict": 5.26,
   "placement": 99.82,
   "spacing": 66.93,
   "breaks": 95.45,
@@ -38,7 +38,7 @@
    "figures": 13
   },
   "converted": {
-   "paragraphs": 138,
+   "paragraphs": 136,
    "headings": 12,
    "list_items": 15,
    "tables": 4,
@@ -46,7 +46,7 @@
    "links": 19,
    "footnotes": 0,
    "line_breaks": 0,
-   "pictures": 4,
+   "pictures": 2,
    "shapes": 26,
    "text_boxes": 15,
    "fields": {
@@ -69,19 +69,27 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 84.22,
+  "shapes": 34.09,
   "drawings_ref": 32,
-  "drawings_out": 27,
+  "drawings_out": 67,
   "lost": [
-   "p5 vector #ffffff 86\u00d757 at (273, 309)"
+   "p6 vector #fafafa 397\u00d7148 at (113, 172)"
   ],
-  "changed": [
-   "5 vectors p1 115\u00d748 at (255, 65) rasterized as one picture",
-   "p5 vector #3178c6 113\u00d7113 at (255, 261) rasterized",
-   "p10 vector #000000 159\u00d71 at (113, 337) rasterized",
-   "p12 vector #000000 159\u00d71 at (113, 369) rasterized"
-  ],
-  "extra": []
+  "changed": [],
+  "extra": [
+   "p6 vector #fafafa 389\u00d721 at (122, 113)",
+   "p6 vector #fafafa 379\u00d721 at (132, 113)",
+   "p6 vector #fafafa 389\u00d721 at (122, 241)",
+   "p6 vector #fafafa 379\u00d721 at (132, 241)",
+   "p6 vector #fafafa 389\u00d715 at (122, 135)",
+   "p6 vector #fafafa 389\u00d715 at (122, 150)",
+   "p6 vector #fafafa 389\u00d715 at (122, 165)",
+   "p6 vector #fafafa 389\u00d715 at (122, 180)",
+   "p6 vector #fafafa 389\u00d715 at (122, 196)",
+   "p6 vector #fafafa 389\u00d715 at (122, 211)",
+   "p6 vector #fafafa 389\u00d715 at (122, 226)",
+   "p6 vector #fafafa 379\u00d715 at (132, 135)"
+  ]
  },
  "editability": {
   "follow": 100.0,
@@ -97,10 +105,10 @@
   "placement": 99.82,
   "spacing": 66.93,
   "breaks": 95.45,
-  "strict": 5.43,
+  "strict": 5.26,
   "structure": 91.52,
   "paint": 99.81,
-  "shapes": 84.22,
+  "shapes": 34.09,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

@@ -46,9 +46,9 @@
    "links": 0,
    "footnotes": 0,
    "line_breaks": 9,
-   "pictures": 5,
-   "shapes": 31,
-   "text_boxes": 8,
+   "pictures": 1,
+   "shapes": 28,
+   "text_boxes": 4,
    "fields": {
     "PAGE": 2
    }
@@ -66,7 +66,7 @@
  "drawings": {
   "shapes": 87.42,
   "drawings_ref": 50,
-  "drawings_out": 81,
+  "drawings_out": 87,
   "lost": [],
   "changed": [
    "19 vectors p1 177\u00d7842 at (0, 0) rasterized as one picture",
@@ -77,18 +77,18 @@
    "p1 vector #15233b 357\u00d718 at (207, 216) resized to 235\u00d718"
   ],
   "extra": [
+   "p1 vector #e9edf2 268\u00d765 at (208, 154)",
+   "p1 vector #15233b 180\u00d768 at (384, 575)",
+   "p1 vector #15233b 177\u00d768 at (207, 575)",
    "p1 vector #e9edf2 202\u00d735 at (207, 357)",
    "p1 vector #e9edf2 202\u00d735 at (207, 427)",
    "p1 vector #e9edf2 202\u00d735 at (207, 496)",
    "p1 vector #e9edf2 202\u00d735 at (207, 287)",
+   "p1 vector #e9edf2 89\u00d765 at (476, 154)",
    "p1 vector #e9edf2 121\u00d735 at (442, 357)",
    "p1 vector #e9edf2 121\u00d735 at (442, 427)",
    "p1 vector #e9edf2 121\u00d735 at (442, 496)",
-   "p1 vector #e9edf2 121\u00d735 at (442, 287)",
-   "p1 vector #15233b 202\u00d718 at (207, 234)",
-   "p1 vector #e9edf2 91\u00d735 at (409, 357)",
-   "p1 vector #e9edf2 91\u00d735 at (409, 427)",
-   "p1 vector #e9edf2 91\u00d735 at (409, 496)"
+   "p1 vector #e9edf2 121\u00d735 at (442, 287)"
   ]
  },
  "editability": {

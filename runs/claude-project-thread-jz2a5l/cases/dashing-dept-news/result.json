@@ -58,14 +58,14 @@
   }
  },
  "visual": {
-  "paint": 92.62,
+  "paint": 93.04,
   "painted_cells_ref": 715,
   "painted_cells_out": 716
  },
  "drawings": {
-  "shapes": 86.82,
+  "shapes": 86.83,
   "drawings_ref": 18,
-  "drawings_out": 9,
+  "drawings_out": 27,
   "lost": [
    "p2 vector #ffffff 287\u00d782 at (70, 224)",
    "p2 vector #ff7d79 285\u00d780 at (62, 236)",
@@ -73,7 +73,6 @@
    "p1 vector #ffffff 145\u00d74 at (390, 540)",
    "p2 vector #ffffff 96\u00d74 at (390, 85)",
    "p2 vector #000000 287\u00d71 at (70, 305)",
-   "p2 vector #ffffff 22\u00d74 at (390, 275)",
    "p2 vector #000000 1\u00d782 at (70, 224)",
    "p2 vector #000000 1\u00d782 at (356, 224)",
    "p1 vector #ffffff 46\u00d71 at (457, 725)"
@@ -82,10 +81,22 @@
    "p1 picture 397\u00d7284 at (71, 147) resized to 321\u00d7284",
    "p2 vector #ffffff 87\u00d74 at (416, 275) resized to 46\u00d71",
    "p1 vector #ffffff 6\u00d750 at (481, 384) resized to 9\u00d750",
-   "p2 vector #000000 287\u00d71 at (70, 224) resized to 229\u00d71"
+   "p2 vector #000000 287\u00d71 at (70, 224) resized to 229\u00d71",
+   "p2 vector #ffffff 22\u00d74 at (390, 275) resized to 16\u00d76"
   ],
   "extra": [
-   "p1 picture 23\u00d7227 at (472, 148)"
+   "p1 vector #ffffff 16\u00d717 at (478, 148)",
+   "p1 vector #ffffff 18\u00d712 at (478, 203)",
+   "p1 vector #ffffff 11\u00d718 at (478, 163)",
+   "p1 vector #ffffff 11\u00d718 at (478, 224)",
+   "p1 vector #ffffff 17\u00d711 at (472, 284)",
+   "p1 vector #ffffff 11\u00d713 at (478, 270)",
+   "p1 vector #ffffff 11\u00d713 at (478, 341)",
+   "p1 vector #ffffff 11\u00d713 at (478, 250)",
+   "p1 vector #ffffff 11\u00d710 at (478, 183)",
+   "p1 vector #ffffff 11\u00d79 at (478, 330)",
+   "p1 vector #ffffff 11\u00d79 at (478, 365)",
+   "p1 vector #ffffff 11\u00d79 at (478, 312)"
   ]
  },
  "editability": {
@@ -104,8 +115,8 @@
   "breaks": 93.77,
   "strict": 48.29,
   "structure": 100.0,
-  "paint": 92.62,
-  "shapes": 86.82,
+  "paint": 93.04,
+  "shapes": 86.83,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

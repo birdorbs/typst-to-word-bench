@@ -19,11 +19,11 @@
   "precision": 99.44,
   "strict": 97.47,
   "placement": 98.99,
-  "spacing": 65.33,
+  "spacing": 68.0,
   "breaks": 99.57,
   "drift_pt": {
-   "median": 4.5,
-   "p90": 19.1
+   "median": 4.3,
+   "p90": 15.6
   },
   "first_line_offset_pt": -0.1,
   "page_ratio": 1.0
@@ -66,12 +66,12 @@
   }
  },
  "visual": {
-  "paint": 98.85,
+  "paint": 98.93,
   "painted_cells_ref": 35,
-  "painted_cells_out": 35
+  "painted_cells_out": 33
  },
  "drawings": {
-  "shapes": 97.59,
+  "shapes": 97.51,
   "drawings_ref": 113,
   "drawings_out": 119,
   "lost": [
@@ -86,23 +86,25 @@
    "p2 vector #00a933 317\u00d71 at (75, 80) resized to 400\u00d71",
    "p1 vector #000000 146\u00d71 at (56, 748) resized to 121\u00d71",
    "p2 vector #00a933 75\u00d71 at (401, 80) resized to 46\u00d71",
+   "p1 vector #000000 1\u00d748 at (56, 70) resized to 2\u00d728",
+   "p1 vector #000000 1\u00d748 at (539, 70) resized to 2\u00d728",
    "p3 vector #000000 30\u00d71 at (225, 314) resized to 52\u00d71",
    "p3 vector #000000 30\u00d71 at (271, 314) resized to 52\u00d71",
    "p3 vector #000000 30\u00d71 at (318, 314) resized to 52\u00d71"
   ],
   "extra": [
-   "p1 vector #000000 503\u00d72 at (41, 105)",
-   "p1 vector #000000 503\u00d72 at (41, 105)",
-   "p1 vector #000000 503\u00d72 at (41, 144)",
-   "p1 vector #000000 503\u00d72 at (41, 144)",
+   "p1 vector #000000 503\u00d72 at (41, 97)",
+   "p1 vector #000000 503\u00d72 at (41, 97)",
+   "p1 vector #000000 503\u00d72 at (41, 128)",
+   "p1 vector #000000 503\u00d72 at (41, 128)",
    "p1 vector #000000 488\u00d72 at (56, 70)",
-   "p1 vector #000000 488\u00d72 at (56, 104)",
-   "p1 vector #000000 2\u00d741 at (42, 105)",
-   "p1 vector #000000 2\u00d741 at (542, 105)",
-   "p1 vector #000000 2\u00d736 at (57, 70)",
-   "p1 vector #000000 2\u00d736 at (57, 70)",
-   "p1 vector #000000 2\u00d736 at (542, 70)",
-   "p1 vector #000000 2\u00d736 at (542, 70)"
+   "p1 vector #000000 488\u00d72 at (56, 96)",
+   "p1 vector #000000 2\u00d733 at (42, 97)",
+   "p1 vector #000000 2\u00d733 at (42, 97)",
+   "p1 vector #000000 2\u00d733 at (542, 97)",
+   "p1 vector #000000 2\u00d733 at (542, 97)",
+   "p1 vector #000000 2\u00d728 at (57, 70)",
+   "p1 vector #000000 2\u00d728 at (542, 70)"
   ]
  },
  "editability": {
@@ -117,12 +119,12 @@
  "scores": {
   "content": 99.44,
   "placement": 98.99,
-  "spacing": 65.33,
+  "spacing": 68.0,
   "breaks": 99.57,
   "strict": 97.47,
   "structure": 84.0,
-  "paint": 98.85,
-  "shapes": 97.59,
+  "paint": 98.93,
+  "shapes": 97.51,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
