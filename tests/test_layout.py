@@ -473,3 +473,38 @@ def test_dotted_rule_matches_leader_dots_but_a_solid_rule_does_not(tmp_path):
     assert score(tmp_path / "ref.pdf", tmp_path / "out.pdf")["lost"] == []
     page("0 G 1 w 200 701 m 400 701 l S", "ref.pdf")
     assert len(score(tmp_path / "ref.pdf", tmp_path / "out.pdf")["lost"]) == 1
+
+
+def test_square_corners_and_a_thicker_stroke_cost_part_of_a_match(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, name: str):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pdf.pages[0].Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    k = 8 * 0.552
+    rounded = (f"1 0.9 0.8 rg 108 600 m 292 600 l {292 + k} 600 300 {608 - k} 300 608 c 300 692 l "
+               f"300 {692 + k} {292 + k} 700 292 700 c 108 700 l {108 - k} 700 100 {692 + k} 100 692 c "
+               f"100 608 l 100 {608 - k} {108 - k} 600 108 600 c f")
+    page(rounded, "ref.pdf")
+    page("1 0.9 0.8 rg 100 600 200 100 re f", "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["shapes"] == 75 and r["changed"][0].endswith("with square corners")
+    page(rounded, "out.pdf")
+    assert score(tmp_path / "ref.pdf", tmp_path / "out.pdf")["shapes"] == 100
+    page("0 G 0.4 w 100 500 m 400 500 l S", "ref.pdf")
+    page("0 G 1.2 w 100 500 m 400 500 l S", "out.pdf")
+    assert score(tmp_path / "ref.pdf", tmp_path / "out.pdf")["shapes"] == 80
+
+
+def test_overlapping_row_pieces_of_one_colour_are_one_box():
+    from bench.metrics.drawings import Drawing, merge
+
+    rows = [Drawing(0, "vector", (250, 250, 250), 72, 100 + 13 * k, 540, 116 + 13 * k) for k in range(6)]
+    assert [(d.y0, d.y1) for d in merge(rows)] == [(100, 181)]
+    apart = [Drawing(0, "vector", (250, 250, 250), 72, 100 + 30 * k, 540, 116 + 30 * k) for k in range(3)]
+    assert len(merge(apart)) == 3
