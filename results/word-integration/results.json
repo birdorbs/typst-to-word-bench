@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 30,
+  "metrics_version": 31,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "de57dd8e17bcee4af974315163c4e53d3dd43cc2",
   "started": "2026-12-10T08:44:06+00:00",
   "finished": "2026-12-10T09:00:10+00:00",
-  "rescored": "2026-12-10T09:17:06+00:00"
+  "rescored": "2026-12-10T09:22:49+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -5558,7 +5558,7 @@
     "strict": 41.77,
     "structure": 87.5,
     "paint": 99.76,
-    "shapes": 70.33,
+    "shapes": 71.08,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -5622,25 +5622,25 @@
     "painted_cells_out": 2520
    },
    "drawings": {
-    "shapes": 70.33,
-    "shapes_by_size": 77.56,
-    "shapes_by_count": 63.09,
+    "shapes": 71.08,
+    "shapes_by_size": 79.63,
+    "shapes_by_count": 62.54,
     "drawings_ref": 22,
     "drawings_out": 19,
     "lost": [
-     "p3 vector #e4dbcd 595\u00d7842 at (0, 0)",
      "p3 vector #f4ebdd 595\u00d7842 at (0, 0)",
-     "p1 vector #231f1a 199\u00d70 at (183, 137)"
+     "p3 vector #e9e8e6 408\u00d7104 at (79, 422)",
+     "p3 vector #f1f0ef 408\u00d7104 at (78, 421)",
+     "p3 vector #ffffff 408\u00d7104 at (78, 420)",
+     "p1 vector #231f1a 199\u00d70 at (183, 137)",
+     "p3 vector #231f1a 7\u00d71 at (245, 85)"
     ],
     "changed": [
-     "3 vectors p2 451\u00d7842 at (0, 0) rasterized as one picture",
-     "6 vectors p3 451\u00d7842 at (0, 0) rasterized as one picture",
-     "p1 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized"
+     "2 vectors p3 451\u00d7842 at (0, 0) rasterized as one picture",
+     "p1 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized",
+     "p2 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized"
     ],
     "extra": [
-     "p2 vector #000000 422\u00d70 at (76, 508)",
-     "p2 vector #000000 422\u00d70 at (76, 104)",
-     "p2 vector #000000 422\u00d70 at (76, 169)",
      "p1 vector #231f1a 78\u00d71 at (183, 133)",
      "p1 vector #231f1a 78\u00d71 at (303, 133)",
      "p1 vector #231f1a 32\u00d72 at (266, 133)",
