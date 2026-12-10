@@ -2,87 +2,19 @@
  "split": "tuning",
  "spec": "@preview/brilliant-cv:4.1.1",
  "issues": [],
- "warnings": {
-  "docx::rasterized": 1,
-  "docx::link_internal": 1,
-  "typst::compile": 6,
-  "typst::missing_glyph": 1
- },
- "layout": {
-  "words_ref": 610,
-  "words_out": 610,
-  "words_matched": 606,
-  "pages_ref": 2,
-  "pages_out": 2,
-  "content": 99.34,
-  "order": 93.56,
-  "recall": 99.34,
-  "precision": 99.34,
-  "strict": 17.54,
-  "placement": 97.65,
-  "spacing": 60.0,
-  "breaks": 98.59,
-  "drift_pt": {
-   "median": 47.6,
-   "p90": 76.5
-  },
-  "first_line_offset_pt": 27.6,
-  "page_ratio": 1.0
- },
- "structure": {
-  "reference": {
-   "headings": 0,
-   "list_items": 31,
-   "tables": 48,
-   "equations": 0,
-   "links": 15,
-   "footnotes": 0,
-   "figures": 6
-  },
-  "converted": {
-   "paragraphs": 157,
-   "list_items": 28,
-   "tables": 48,
-   "equations": 0,
-   "links": 21,
-   "footnotes": 0,
-   "line_breaks": 1,
-   "pictures": 11,
-   "shapes": 1,
-   "text_boxes": 1,
-   "fields": {}
-  },
-  "structure": 96.77,
-  "kinds": {
-   "list_items": 90.32,
-   "tables": 100.0,
-   "links": 100.0
-  }
- },
- "visual": {
-  "paint": 99.52,
-  "painted_cells_ref": 10,
-  "painted_cells_out": 10
- },
- "editability": {
-  "follow": 100.0,
-  "drawings": 43,
-  "gaps": 0.0,
-  "gap_pairs": 434,
-  "ragged_before": 5,
-  "ragged_after": 11
- },
- "status": "ok",
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "brilliant-cv: adopt failed: nal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)\n    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {\n  code: 'ERR_MODULE_NOT_FOUND',\n  url: 'file:///home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/quillmark/dist/adopt.js'\n}\n\nNode.js v22.23.5",
  "scores": {
-  "content": 99.34,
-  "placement": 97.65,
-  "spacing": 60.0,
-  "breaks": 98.59,
-  "strict": 17.54,
-  "structure": 96.77,
-  "paint": 99.52,
-  "follow": 100.0,
-  "gaps": 0.0,
-  "page_ratio": 1.0
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
  }
 }

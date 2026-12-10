@@ -1,0 +1,7 @@
+npm warn tar TAR_ENTRY_ERROR ENOENT: no such file or directory, lstat '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/fflate/esm'
+npm error code ENOTEMPTY
+npm error syscall rmdir
+npm error path /home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/yaml/dist
+npm error errno -39
+npm error ENOTEMPTY: directory not empty, rmdir '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/yaml/dist'
+npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T03_10_52_613Z-debug-0.log
