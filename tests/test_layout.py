@@ -193,3 +193,11 @@ def test_follow_leaves_out_page_furniture():
     db = [(0, "path", (72, 85, 540, 86)), (1, "path", (72, 85, 540, 86)),
           (0, "path", (10, 10, 40, 40)), (0, "path", (0, 0, 221, 792)), (0, "path", (100, 300, 300, 301))]
     assert _furniture(db, d) == {0, 1, 2, 3}
+
+
+def test_font_face_names():
+    from bench.metrics.fonts import _face
+
+    assert _face("AQIPOK+LibertinusSerif-BoldItalic") == ("libertinusserif", True, True)
+    assert _face("TimesNewRomanPSMT") == ("timesnewroman", False, False)
+    assert _face("NewCMMath-Book") == ("newcmmath", False, False)

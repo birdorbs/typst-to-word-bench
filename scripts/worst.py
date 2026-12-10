@@ -16,10 +16,20 @@ def _v(s: dict, k: str) -> float:
 
 
 def causes(c: dict) -> list[str]:
+    fo = c.get("fonts") or {}
+    font = []
+    if fo and not fo.get("ok", True):
+        bits = []
+        if fo.get("substituted"):
+            bits.append("substituted " + ", ".join(fo["substituted"]))
+        if fo.get("synthesized"):
+            bits.append("synthesized " + ", ".join(fo["synthesized"]))
+        font = ["FONTS: " + "; ".join(bits) + " (layout layers likely affected)"]
     if c.get("status") != "ok":
         return [f"failed at {c.get('failed_at')}: {str(c.get('error', ''))[:160]}"]
+    out_font = font
     s, lay = c["scores"], c.get("layout") or {}
-    out = []
+    out = list(out_font)
     pr, pages = lay.get("page_ratio"), (lay.get("pages_ref"), lay.get("pages_out"))
     if pr and (pr > 1.15 or pr < 0.87):
         out.append(f"pages {pages[0]} → {pages[1]}")
