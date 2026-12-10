@@ -20,8 +20,8 @@
   "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 0.5,
-   "p90": 0.5
+   "median": 0.2,
+   "p90": 0.4
   },
   "first_line_offset_pt": 4.4,
   "page_ratio": 1.0
@@ -83,8 +83,8 @@
   "drawings": 0,
   "gaps": 100.0,
   "gap_pairs": 17,
-  "ragged_before": 0,
-  "ragged_after": 0
+  "ragged_before": 1,
+  "ragged_after": 1
  },
  "status": "ok",
  "scores": {
