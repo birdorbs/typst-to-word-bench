@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 28,
+  "metrics_version": 29,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "10f79003326fe3348e078fa4e7b59809c541ba40",
   "started": "2026-12-10T07:57:46+00:00",
   "finished": "2026-12-10T07:59:25+00:00",
-  "rescored": "2026-12-10T09:02:04+00:00"
+  "rescored": "2026-12-10T09:04:58+00:00"
  },
  "cases": {
   "brilliant-cv": {
@@ -30,7 +30,7 @@
     "strict": 25.25,
     "structure": 100.0,
     "paint": 99.76,
-    "shapes": 90.61,
+    "shapes": 88.22,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -92,7 +92,9 @@
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 90.61,
+    "shapes": 88.22,
+    "shapes_by_size": 90.61,
+    "shapes_by_count": 85.82,
     "drawings_ref": 31,
     "drawings_out": 31,
     "lost": [
@@ -161,7 +163,7 @@
     "strict": 83.94,
     "structure": 77.93,
     "paint": 100.0,
-    "shapes": 95.02,
+    "shapes": 83.64,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -229,7 +231,9 @@
     "painted_cells_out": 76
    },
    "drawings": {
-    "shapes": 95.02,
+    "shapes": 83.64,
+    "shapes_by_size": 95.02,
+    "shapes_by_count": 72.27,
     "drawings_ref": 131,
     "drawings_out": 156,
     "lost": [
@@ -316,7 +320,7 @@
     "strict": 77.12,
     "structure": 51.52,
     "paint": 99.38,
-    "shapes": 99.02,
+    "shapes": 96.72,
     "follow": 91.67,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -381,7 +385,9 @@
     "painted_cells_out": 32
    },
    "drawings": {
-    "shapes": 99.02,
+    "shapes": 96.72,
+    "shapes_by_size": 99.02,
+    "shapes_by_count": 94.42,
     "drawings_ref": 24,
     "drawings_out": 27,
     "lost": [
@@ -494,6 +500,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 7,
     "drawings_out": 9,
     "lost": [],
@@ -541,7 +549,7 @@
     "strict": 97.47,
     "structure": 88.0,
     "paint": 99.56,
-    "shapes": 97.68,
+    "shapes": 95.17,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -610,7 +618,9 @@
     "painted_cells_out": 36
    },
    "drawings": {
-    "shapes": 97.68,
+    "shapes": 95.17,
+    "shapes_by_size": 97.68,
+    "shapes_by_count": 92.65,
     "drawings_ref": 113,
     "drawings_out": 118,
     "lost": [
