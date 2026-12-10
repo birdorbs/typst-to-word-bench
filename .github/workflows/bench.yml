@@ -73,8 +73,11 @@ jobs:
 
       - uses: astral-sh/setup-uv@v5
 
-      - name: Install the bench
-        run: uv venv && uv pip install -e .
+      - name: Install the bench and the quillmark CLI
+        run: |
+          uv venv && uv pip install -e .
+          npm install -g quillmark@0.201.0
+          echo "BENCH_QUILLMARK_CMD=quillmark" >> "$GITHUB_ENV"
 
       - name: Pin unpinned Universe cases
         run: .venv/bin/bench lock | tee lock.json
