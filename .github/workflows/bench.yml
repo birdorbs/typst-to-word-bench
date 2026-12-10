@@ -54,7 +54,9 @@ jobs:
             ref="$full"
           fi
           echo "ref=$ref" >> "$GITHUB_OUTPUT"
-          echo "cases=${{ github.event.inputs.cases || 'tuning,probe,quillmark-fixture' }}" >> "$GITHUB_OUTPUT"
+          cases="${{ github.event.inputs.cases }}"
+          if [ -z "$cases" ] && [ -f BENCH_CASES ]; then cases="$(tr -d '[:space:]' < BENCH_CASES)"; fi
+          echo "cases=${cases:-tuning,probe,quillmark-fixture}" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v4
         with:

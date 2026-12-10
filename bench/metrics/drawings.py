@@ -43,6 +43,7 @@ RULE_MAX_PT = 3.0
 RULE_MIN_PT = 10.0
 FAINT_ALPHA = 0.06
 CORNER_PT = 1.0
+SEAM_PT = 0.5
 CORNER_CREDIT = 0.75
 THIN_MIN_PT = 0.25
 STROKE_RATIO = 0.6
@@ -506,7 +507,42 @@ def merge(ds: list[Drawing]) -> list[Drawing]:
             p.x1 = max(p.x1, d.x1)
             continue
         out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge, d.graded, d.dashed, d.rounded))
-    return _gradients(_stack(out))
+    return _gradients(_seamless(_stack(out)))
+
+
+def _seamless(ds: list[Drawing]) -> list[Drawing]:
+    """Fills of one colour that share one span and overlap or abut along the
+    other way read as one box, as Word paints a shaded table's rows as
+    overlapping row-height pieces."""
+    out = list(ds)
+
+    def fill(d: Drawing) -> bool:
+        return d.kind == "vector" and not d.edge and not d.graded and bool(d.colour) and min(d.w, d.h) > RULE_MAX_PT
+
+    merged = True
+    while merged:
+        merged = False
+        a = 0
+        while a < len(out):
+            d = out[a]
+            b = a + 1
+            while fill(d) and b < len(out):
+                e = out[b]
+                columns = abs(d.x0 - e.x0) <= SEAM_PT and abs(d.x1 - e.x1) <= SEAM_PT
+                rows = abs(d.y0 - e.y0) <= SEAM_PT and abs(d.y1 - e.y1) <= SEAM_PT
+                if fill(e) and e.page == d.page and e.colour == d.colour and (
+                        (columns and e.y0 <= d.y1 + SEAM_PT and d.y0 <= e.y1 + SEAM_PT)
+                        or (rows and e.x0 <= d.x1 + SEAM_PT and d.x0 <= e.x1 + SEAM_PT)):
+                    d = out[a] = Drawing(d.page, "vector", d.colour, min(d.x0, e.x0), min(d.y0, e.y0),
+                                         max(d.x1, e.x1), max(d.y1, e.y1),
+                                         rounded=d.rounded if d.rounded == e.rounded else None)
+                    del out[b]
+                    merged = True
+                    b = a + 1
+                    continue
+                b += 1
+            a += 1
+    return out
 
 
 def _gradients(ds: list[Drawing]) -> list[Drawing]:
