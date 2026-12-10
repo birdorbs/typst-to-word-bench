@@ -8,27 +8,22 @@ runs/ci/cases/article-two-column/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/article-two-column/fixture/quill --today 2026-01-01 -o runs/ci/cases/article-two-column/out.docx --json
 [exit 0]
-QMDBG table 27 start=106.03 next=147.83 cols=[106.02699999999999, 147.828, 180.37800000000001, 243.89300000000003] sizing=[Auto, Auto, Auto]
-QMDBG  row=0 span=1 inset=5.0/5.0 lines=[(111.02699999999999, 142.82799999999997)] nodes=3 frames=Some((111.02699999999999, 142.82799999999997))
-QMDBG  row=1 span=1 inset=5.0/5.0 lines=[(111.92349999999999, 141.9315)] nodes=3 frames=Some((111.92349999999999, 141.9315))
-QMDBG  row=2 span=1 inset=5.0/5.0 lines=[(115.47099999999999, 138.384)] nodes=3 frames=Some((115.47099999999999, 138.384))
-QMDBG  row=3 span=1 inset=5.0/5.0 lines=[(116.34549999999999, 137.50949999999997)] nodes=3 frames=Some((116.34549999999999, 137.50949999999997))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-arwfg0pk --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/article-two-column/lo runs/ci/cases/article-two-column/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e93a5lod --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/article-two-column/lo runs/ci/cases/article-two-column/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/article-two-column/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/article-two-column/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-arwfg0pk --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/article-two-column/lo runs/ci/cases/article-two-column/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e93a5lod --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/article-two-column/lo runs/ci/cases/article-two-column/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/article-two-column/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/article-two-column/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-arwfg0pk --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/article-two-column/lo runs/ci/cases/article-two-column/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e93a5lod --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/article-two-column/lo runs/ci/cases/article-two-column/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/article-two-column/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/article-two-column/lo/inline.pdf using filter : writer_pdf_Export
 

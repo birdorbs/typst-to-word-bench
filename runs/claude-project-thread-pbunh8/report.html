@@ -7,10 +7,10 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark 924c11c2de · metrics v32 · 2026-12-10T10:04:28+00:00</p>
+<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark 3e813ccce9 · metrics v32 · 2026-12-10T10:18:09+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
-<p><b>tuning</b>: 34 cases, 0 failed · medians content 99.12, placement 99.74, spacing 76.92, breaks 99.1, strict 79.57, structure 100.0, shapes 99.17, paint 100.0, follow 100.0, gaps 100.0</p>
-<p class=down>Regressions: brilliant-cv: spacing 70.28 -&gt; 66.91; fill-in-lines: spacing 80.0 -&gt; 74.63; inline-box-gaps: strict 95.83 -&gt; 83.33; minimal-cv: spacing 64.64 -&gt; 60.02; paragraphs-in-cell: spacing 42.86 -&gt; 37.1; right-column-dates: spacing 81.3 -&gt; 77.37; ttuile: shapes 98.02 -&gt; 95.27; yagenda: spacing 73.97 -&gt; 63.0</p>
+<p><b>tuning</b>: 34 cases, 0 failed · medians content 99.12, placement 99.74, spacing 76.92, breaks 98.9, strict 79.57, structure 100.0, shapes 99.17, paint 100.0, follow 100.0, gaps 100.0</p>
+<p class=down>Regressions: brilliant-cv: spacing 70.28 -&gt; 66.91; fill-in-lines: spacing 80.0 -&gt; 74.63; inline-box-gaps: strict 95.83 -&gt; 83.33; minimal-cv: spacing 64.64 -&gt; 60.02; paragraphs-in-cell: spacing 42.86 -&gt; 37.1; right-column-dates: spacing 81.3 -&gt; 77.37; ttuile: shapes 98.02 -&gt; 95.27; yagenda: spacing 73.97 -&gt; 65.13</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
 <tr><td><a href='#clean-dhbw'>clean-dhbw</a></td><td class=>98.24</td><td class=>99.73</td><td class=mid>68.26 <span class=down>-0.24</span></td><td class=>95.27</td><td class=bad>5.26 <span class=down>-0.17</span></td><td class=>92.27 <span class=up>+14.66</span></td><td class=>100 <span class=up>+19.13</span></td><td class=>99.81</td><td class=>100</td><td class=>100</td><td>12/12</td><td>tuning</td></tr>
 <tr><td><a href='#bloated-neurips'>bloated-neurips</a></td><td class=>96.52</td><td class=>99.92 <span class=down>-0.02</span></td><td class=>100</td><td class=>97.41</td><td class=bad>7.38</td><td class=>100</td><td class=>98.26</td><td class=>100</td><td class=>100</td><td class=>100</td><td>22/13</td><td>tuning</td></tr>
@@ -38,8 +38,8 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#card-in-grid'>card-in-grid</a></td><td class=>94.87</td><td class=>100</td><td class=mid>60.71 <span class=up>+5.82</span></td><td class=>96.55</td><td class=>94.87</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#unequivocal-ams'>unequivocal-ams</a></td><td class=>95.05</td><td class=>98.32</td><td class=>95.44 <span class=up>+0.87</span></td><td class=>96.21</td><td class=mid>61.78</td><td class=>100</td><td class=>89.57 <span class=up>+0.55</span></td><td class=>100</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#bubble'>bubble</a></td><td class=>100</td><td class=>99.53</td><td class=mid>75.06 <span class=down>-0.71</span></td><td class=>97.24 <span class=down>-0.46</span></td><td class=>91.74 <span class=down>-0.46</span></td><td class=mid>83.33</td><td class=mid>61.88 <span class=up>+19.07</span></td><td class=>100 <span class=up>+0.2</span></td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
-<tr><td><a href='#yagenda'>yagenda</a></td><td class=>99.18 <span class=up>+3.01</span></td><td class=>94.97 <span class=down>-0.19</span></td><td class=mid>63 <span class=down>-10.97</span></td><td class=>100 <span class=up>+0.16</span></td><td class=>98.38 <span class=up>+60.03</span></td><td class=>100</td><td class=>100 <span class=up>+13.56</span></td><td class=>100</td><td class=>100 <span class=up>+7.89</span></td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#inline-box-gaps'>inline-box-gaps</a></td><td class=>100</td><td class=>100 <span class=up>+2.15</span></td><td class=>100 <span class=up>+25</span></td><td class=>95.79 <span class=down>-1.05</span></td><td class=mid>83.33 <span class=down>-12.5</span></td><td class=>–</td><td class=mid>64.82</td><td class=>100</td><td class=>100</td><td class=>100 <span class=up>+100</span></td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#yagenda'>yagenda</a></td><td class=>100 <span class=up>+3.83</span></td><td class=>95.05 <span class=down>-0.11</span></td><td class=mid>65.13 <span class=down>-8.84</span></td><td class=>98.38 <span class=down>-1.46</span></td><td class=>100 <span class=up>+61.65</span></td><td class=>100</td><td class=>100 <span class=up>+13.56</span></td><td class=>100</td><td class=>100 <span class=up>+7.89</span></td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#chapter-heading'>chapter-heading</a></td><td class=>100</td><td class=>100</td><td class=mid>65.22</td><td class=>100</td><td class=>96.32</td><td class=>87.5 <span class=up>+75</span></td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#rubber-article'>rubber-article</a></td><td class=>99.16</td><td class=>97.11</td><td class=>100</td><td class=>92.13</td><td class=mid>65.58</td><td class=>94.44 <span class=up>+25</span></td><td class=>100</td><td class=>100</td><td class=mid>75 <span class=up>+25</span></td><td class=>100</td><td>4/4</td><td>tuning</td></tr>
 <tr><td><a href='#page-tint'>page-tint</a></td><td class=>100</td><td class=>100</td><td class=mid>66.67</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100 <span class=up>+100</span></td><td class=>100 <span class=up>+100</span></td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
@@ -302,16 +302,6 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/bubble/pages/ref-1.png' loading=lazy><img src='cases/bubble/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/bubble/pages/ref-2.png' loading=lazy><img src='cases/bubble/pages/out-2.png' loading=lazy></div>
 <div class=pair><img src='cases/bubble/pages/ref-3.png' loading=lazy><img src='cases/bubble/pages/out-3.png' loading=lazy></div>
-<h2 id='yagenda'>yagenda <span class=muted>@preview/yagenda:0.1.0</span></h2>
-<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2657'>#2657</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 55→55, tables 1→15, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 4, text boxes 2, line breaks 0</p>
-<p class=muted>Pages 3/3 · first line offset 3.8 pt · drift {'median': 2.8, 'p90': 13.9} · words 667/678 matched, 100.0% in order</p>
-<p class=muted>Drawings lost: none · changed: none · extra: p1 vector #000000 716×1 at (71, 511)</p>
-<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 40, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 360, &quot;ragged_before&quot;: 18, &quot;ragged_after&quot;: 18}</p>
-<p class=muted>Warnings: typst::compile×2</p>
-<div class=pair><img src='cases/yagenda/pages/ref-1.png' loading=lazy><img src='cases/yagenda/pages/out-1.png' loading=lazy></div>
-<div class=pair><img src='cases/yagenda/pages/ref-2.png' loading=lazy><img src='cases/yagenda/pages/out-2.png' loading=lazy></div>
-<div class=pair><img src='cases/yagenda/pages/ref-3.png' loading=lazy><img src='cases/yagenda/pages/out-3.png' loading=lazy></div>
 <h2 id='inline-box-gaps'>inline-box-gaps <span class=muted>cases/inline-box-gaps</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2710'>#2710</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
@@ -319,6 +309,16 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p class=muted>Drawings lost: none · changed: p1 vector #e6e6e6 54×13 at (280, 83) resized to 49×10; p1 vector #e6e6e6 43×13 at (333, 68) resized to 38×10; p1 vector #e6e6e6 43×13 at (71, 112) resized to 38×10; p1 vector #e6e6e6 43×13 at (107, 68) resized to 27×10; p1 vector #e6e6e6 32×13 at (250, 97) resized to 22×10; p1 vector #e6e6e6 27×13 at (407, 83) resized to 38×10 · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 6, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 3, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/inline-box-gaps/pages/ref-1.png' loading=lazy><img src='cases/inline-box-gaps/pages/out-1.png' loading=lazy></div>
+<h2 id='yagenda'>yagenda <span class=muted>@preview/yagenda:0.1.0</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2657'>#2657</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 55→55, tables 1→15, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 4, text boxes 2, line breaks 0</p>
+<p class=muted>Pages 3/3 · first line offset 3.8 pt · drift {'median': 2.7, 'p90': 13.9} · words 678/678 matched, 100.0% in order</p>
+<p class=muted>Drawings lost: none · changed: none · extra: p1 vector #000000 744×1 at (42, 511)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 40, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 360, &quot;ragged_before&quot;: 18, &quot;ragged_after&quot;: 18}</p>
+<p class=muted>Warnings: typst::compile×2</p>
+<div class=pair><img src='cases/yagenda/pages/ref-1.png' loading=lazy><img src='cases/yagenda/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/yagenda/pages/ref-2.png' loading=lazy><img src='cases/yagenda/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/yagenda/pages/ref-3.png' loading=lazy><img src='cases/yagenda/pages/out-3.png' loading=lazy></div>
 <h2 id='chapter-heading'>chapter-heading <span class=muted>cases/chapter-heading</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2642'>#2642</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 4→3, list_items 0→0, tables 0→0, equations 0→0, links 3→3, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>

@@ -12,27 +12,22 @@ runs/ci/cases/fireside/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/fireside/1.0.0/quill --today 2026-01-01 -o runs/ci/cases/fireside/out.docx --json
 [exit 0]
-QMDBG table 3 start=59.53 next=537.54 cols=[59.52755905511811, 537.543231496063] sizing=[]
-QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(59.52755905511811, 209.69955905511813), (59.52755905511811, 271.9595590551181), (504.607431496063, 537.543231496063), (495.458031496063, 537.543231496063), (499.06883149606296, 535.7480314960629), (443.79503149606296, 535.7480314960629), (475.313031496063, 535.748031496063), (59.52755905511811, 119.12515905511812), (59.52755905511811, 113.45795905511811), (59.52755905511811, 202.08155905511808), (59.52755905511811, 109.8055590551181), (59.52755905511811, 98.0387590551181)] nodes=10 frames=Some((59.52755905511811, 537.543231496063))
-QMDBG  row=1 span=1 inset=0.0/0.0 lines=[(59.52755905511811, 124.9555590551181), (59.52755905511811, 530.833559055118), (59.52755905511811, 512.5075590551179), (59.52755905511811, 511.96855905511785), (59.52755905511811, 522.473559055118), (59.52755905511811, 511.60555905511785), (59.52755905511811, 511.77055905511793), (59.52755905511811, 520.1085590551179), (59.52755905511811, 152.98355905511812), (59.52755905511811, 518.6235590551179), (59.52755905511811, 531.240559055118), (59.52755905511811, 514.9165590551179), (59.52755905511811, 484.13855905511804), (59.52755905511811, 532.9125590551179), (59.52755905511811, 243.97555905511805), (59.52755905511811, 518.6235590551179), (59.52755905511811, 531.240559055118), (59.52755905511811, 514.9165590551179), (59.52755905511811, 484.13855905511804), (59.52755905511811, 532.9125590551179), (59.52755905511811, 521.1975590551181), (59.52755905511811, 256.5155590551181), (59.52755905511811, 102.69155905511812), (59.52755905511811, 124.9555590551181)] nodes=3 frames=Some((59.52755905511811, 532.9125590551179))
-QMDBG table 6 start=59.53 next=443.80 cols=[59.52755905511811, 443.79503149606296, 537.543231496063] sizing=[Fr(1.0fr), Auto]
-QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(59.52755905511811, 209.69955905511813), (59.52755905511811, 271.9595590551181)] nodes=2 frames=Some((59.52755905511811, 271.9595590551181))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fireside/lo runs/ci/cases/fireside/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fireside/lo/inline.pdf using filter : writer_pdf_Export
 

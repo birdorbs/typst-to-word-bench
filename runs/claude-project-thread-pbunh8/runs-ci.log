@@ -5,7 +5,7 @@ pro-letter                       ok     content=100.0 placement=100.0 spacing=76
 sepia-memo                       ok     content=92.31 placement=99.28 spacing=60.79 breaks=96.78 strict=40.31 structure=87.5 shapes=50.0 paint=100.0 follow=- gaps=100.0
 fireside                         ok     content=92.87 placement=100.0 spacing=60.37 breaks=94.58 strict=25.32 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
 ledger-rail                      ok     content=73.74 placement=100.0 spacing=91.59 breaks=98.89 strict=36.08 structure=100.0 shapes=94.76 paint=86.67 follow=- gaps=100.0
-yagenda                          ok     content=99.18 placement=94.97 spacing=63.0 breaks=100.0 strict=98.38 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
+yagenda                          ok     content=100.0 placement=95.05 spacing=65.13 breaks=98.38 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 classy-german-invoice            ok     content=99.01 placement=100.0 spacing=88.89 breaks=100.0 strict=99.01 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 dashing-dept-news                ok     content=98.85 placement=98.45 spacing=54.72 breaks=93.77 strict=48.29 structure=100.0 shapes=62.3 paint=93.04 follow=100.0 gaps=100.0
 tonguetoquill-usaf-memo          ok     content=98.67 placement=99.93 spacing=98.54 breaks=98.91 strict=77.69 structure=100.0 shapes=93.14 paint=100.0 follow=88.89 gaps=100.0
@@ -55,7 +55,7 @@ repeat-leaders                   ok     content=100.0 placement=100.0 spacing=- 
 report: runs/ci/report.html
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **median** | 100 (+0.66) | 100 | 75.03 (+0.36) | 99.57 (+0.13) | 94.87 (+14.57) | 100 | 100 (+19.27) | 100 | 100 | 100 | |
+| **median** | 100 (+0.66) | 100 | 75.03 (+0.36) | 99.56 (+0.12) | 94.87 (+14.57) | 100 | 100 (+19.27) | 100 | 100 | 100 | |
 | bloated-neurips ‡ | 96.52 | 99.92 (-0.02) | 100 | 97.41 | 7.38 | 100 | 98.26 | 100 | 100 | 100 | 1.692 |
 | brilliant-cv | 99.67 (+0.33) | 97.68 (+0.01) | 66.91 (-3.37) | 99.48 (+0.35) | 92.62 (+50.82) | 100 | 86.95 (+6.22) | 99.76 (+0.24) | 100 (+21.43) | 100 (+50.18) | 1 |
 | bubble | 100 | 99.53 | 75.06 (-0.71) | 97.24 (-0.46) | 91.74 (-0.46) | 83.33 | 61.88 (+19.07) | 100 (+0.2) | 100 | 100 | 1 |
@@ -95,7 +95,7 @@ report: runs/ci/report.html
 | sepia-memo ‡ | 92.31 | 99.28 | 60.79 | 96.78 | 40.31 | 87.5 | 50 | 100 (+100) | – | 100 | 1 |
 | ttuile ‡ | 99.44 | 98.99 | 70.99 (-0.75) | 99.57 | 97.47 | 88 (+17.5) | 95.27 (-2.75) | 97.7 (-1.31) | 100 (+3.45) | 100 | 1 |
 | unequivocal-ams ‡ | 95.05 | 98.32 | 95.44 (+0.87) | 96.21 | 61.78 | 100 | 89.57 (+0.55) | 100 | 100 | 100 | 1 |
-| yagenda | 99.18 (+3.01) | 94.97 (-0.19) | 63 (-10.97) | 100 (+0.16) | 98.38 (+60.03) | 100 | 100 (+13.56) | 100 | 100 (+7.89) | 100 | 1 |
+| yagenda | 100 (+3.83) | 95.05 (-0.11) | 65.13 (-8.84) | 98.38 (-1.46) | 100 (+61.65) | 100 | 100 (+13.56) | 100 | 100 (+7.89) | 100 | 1 |
 
 ‡ fonts substituted in the renderer (19 cases): widths and breaks there may differ for that reason, not the export.
 - article-two-column: substituted NewCMMath
@@ -128,4 +128,4 @@ report: runs/ci/report.html
 - paragraphs-in-cell: spacing 42.86 -> 37.1
 - right-column-dates: spacing 81.3 -> 77.37
 - ttuile: shapes 98.02 -> 95.27
-- yagenda: spacing 73.97 -> 63.0
+- yagenda: spacing 73.97 -> 65.13

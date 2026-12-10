@@ -11,34 +11,22 @@ runs/ci/cases/charged-ieee/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/charged-ieee/0.1.4/quill --today 2026-01-01 -o runs/ci/cases/charged-ieee/out.docx --json
 [exit 0]
-QMDBG table 4 start=49.98 next=312.00 cols=[49.97685185185186, 312.0, 562.0231481481482] sizing=[Fr(1.0fr), Fr(1.0fr)]
-QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(146.04192592592594, 203.93492592592594), (150.66842592592593, 199.30842592592592), (149.47342592592594, 200.50342592592594), (141.03342592592594, 208.94342592592594), (142.54342592592593, 207.43342592592595)] nodes=6 frames=Some((141.03342592592594, 208.94342592592594))
-QMDBG table 52 start=106.92 next=154.92 cols=[106.91642592592592, 154.91642592592592, 243.06042592592593] sizing=[Rel(6.0em), Auto]
-QMDBG  row=0 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 134.91642592592592)] nodes=3 frames=Some((114.91642592592592, 134.91642592592592))
-QMDBG  row=1 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 142.62042592592593)] nodes=3 frames=Some((114.91642592592592, 142.62042592592593))
-QMDBG  row=2 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 134.6764259259259)] nodes=3 frames=Some((114.91642592592592, 134.6764259259259))
-QMDBG  row=3 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 132.4444259259259)] nodes=3 frames=Some((114.91642592592592, 132.4444259259259))
-QMDBG  row=4 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 131.35642592592592)] nodes=3 frames=Some((114.91642592592592, 131.35642592592592))
-QMDBG  row=5 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 136.69242592592593)] nodes=3 frames=Some((114.91642592592592, 136.69242592592593))
-QMDBG  row=6 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 135.96442592592592)] nodes=3 frames=Some((114.91642592592592, 135.96442592592592))
-QMDBG  row=7 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 137.82042592592592)] nodes=3 frames=Some((114.91642592592592, 137.82042592592592))
-QMDBG  row=8 span=1 inset=8.0/8.0 lines=[(114.91642592592592, 141.90042592592593)] nodes=3 frames=Some((114.91642592592592, 141.90042592592593))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/charged-ieee/lo runs/ci/cases/charged-ieee/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/charged-ieee/lo runs/ci/cases/charged-ieee/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/charged-ieee/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/charged-ieee/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/charged-ieee/lo runs/ci/cases/charged-ieee/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/charged-ieee/lo runs/ci/cases/charged-ieee/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/charged-ieee/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/charged-ieee/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/charged-ieee/lo runs/ci/cases/charged-ieee/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/charged-ieee/lo runs/ci/cases/charged-ieee/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/charged-ieee/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/charged-ieee/lo/inline.pdf using filter : writer_pdf_Export
 

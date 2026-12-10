@@ -11,33 +11,22 @@ runs/ci/cases/classy-german-invoice/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/classy-german-invoice/0.3.2/quill --today 2026-01-01 -o runs/ci/cases/classy-german-invoice/out.docx --json
 [exit 0]
-QMDBG table 6 start=119.06 next=297.64 cols=[119.05511811023622, 297.6377952755906, 476.22047244094495] sizing=[Fr(1.0fr), Fr(1.0fr)]
-QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(119.05511811023622, 263.1683181102362)] nodes=3 frames=Some((119.05511811023622, 263.1683181102362))
-QMDBG table 13 start=119.06 next=149.25 cols=[119.05511811023622, 149.2511181102362, 429.6124724409449, 476.22047244094495] sizing=[Auto, Fr(10.0fr), Auto]
-QMDBG  row=0 span=1 inset=5.0/5.0 lines=[(126.20231811023622, 146.39831811023623)] nodes=4 frames=Some((126.20231811023622, 146.39831811023623))
-QMDBG  row=1 span=1 inset=5.0/5.0 lines=[(138.65211811023622, 146.1871181102362)] nodes=3 frames=Some((138.65211811023622, 146.1871181102362))
-QMDBG  row=2 span=1 inset=5.0/5.0 lines=[(138.65211811023622, 146.1871181102362)] nodes=3 frames=Some((138.65211811023622, 146.1871181102362))
-QMDBG  row=3 span=1 inset=5.0/5.0 lines=[] nodes=2 frames=None
-QMDBG  row=4 span=1 inset=5.0/5.0 lines=[] nodes=2 frames=None
-QMDBG  row=5 span=1 inset=5.0/5.0 lines=[] nodes=2 frames=None
-QMDBG table 57 start=119.06 next=303.14 cols=[119.05511811023622, 303.1377952755906, 476.22047244094495] sizing=[Fr(1.0fr), Fr(1.0fr)]
-QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(119.05511811023622, 246.78711811023624), (119.05511811023622, 288.3011181102362), (119.05511811023622, 291.0731181102362), (119.05511811023622, 192.8651181102362)] nodes=3 frames=Some((119.05511811023622, 291.0731181102362))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/classy-german-invoice/lo runs/ci/cases/classy-german-invoice/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/classy-german-invoice/lo runs/ci/cases/classy-german-invoice/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/classy-german-invoice/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/classy-german-invoice/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/classy-german-invoice/lo runs/ci/cases/classy-german-invoice/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/classy-german-invoice/lo runs/ci/cases/classy-german-invoice/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/classy-german-invoice/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/classy-german-invoice/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/classy-german-invoice/lo runs/ci/cases/classy-german-invoice/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-i0dy_wkp --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/classy-german-invoice/lo runs/ci/cases/classy-german-invoice/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/classy-german-invoice/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/classy-german-invoice/lo/inline.pdf using filter : writer_pdf_Export
 

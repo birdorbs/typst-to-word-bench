@@ -5,24 +5,22 @@ runs/ci/cases/paragraphs-in-cell/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/paragraphs-in-cell/fixture/quill --today 2026-01-01 -o runs/ci/cases/paragraphs-in-cell/out.docx --json
 [exit 0]
-QMDBG table 2 start=72.00 next=201.60 cols=[72.0, 201.6, 540.0] sizing=[Rel(108.0pt), Fr(1.0fr)]
-QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(72.0, 111.32499999999999), (72.0, 130.421)] nodes=3 frames=Some((72.0, 130.421))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/paragraphs-in-cell/lo runs/ci/cases/paragraphs-in-cell/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e7dpxuwq --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/paragraphs-in-cell/lo runs/ci/cases/paragraphs-in-cell/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/paragraphs-in-cell/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/paragraphs-in-cell/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/paragraphs-in-cell/lo runs/ci/cases/paragraphs-in-cell/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e7dpxuwq --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/paragraphs-in-cell/lo runs/ci/cases/paragraphs-in-cell/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/paragraphs-in-cell/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/paragraphs-in-cell/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/paragraphs-in-cell/lo runs/ci/cases/paragraphs-in-cell/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e7dpxuwq --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/paragraphs-in-cell/lo runs/ci/cases/paragraphs-in-cell/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/paragraphs-in-cell/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/paragraphs-in-cell/lo/inline.pdf using filter : writer_pdf_Export
 
