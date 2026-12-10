@@ -66,9 +66,9 @@
   }
  },
  "visual": {
-  "paint": 98.78,
+  "paint": 99.83,
   "painted_cells_ref": 76,
-  "painted_cells_out": 152
+  "painted_cells_out": 95
  },
  "editability": {
   "follow": 100.0,
@@ -86,7 +86,7 @@
   "breaks": 99.44,
   "strict": 83.48,
   "structure": 64.43,
-  "paint": 98.78,
+  "paint": 99.83,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

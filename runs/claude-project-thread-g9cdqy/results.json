@@ -5,89 +5,29 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "8973f8437cf143320e791c7caf4a7591d5814f19",
-  "started": "2026-12-10T03:02:28+00:00",
-  "finished": "2026-12-10T03:05:12+00:00"
+  "quillmark_commit": "6916af5b33d0fe93efb351140871adf31aadf8d2",
+  "started": "2026-12-10T03:20:47+00:00",
+  "finished": "2026-12-10T03:22:38+00:00"
  },
  "cases": {
   "appreciated-letter": {
    "split": "tuning",
    "spec": "@preview/appreciated-letter:0.1.0",
    "issues": [],
-   "warnings": {
-    "typst::compile": 1
-   },
-   "layout": {
-    "words_ref": 137,
-    "words_out": 137,
-    "words_matched": 137,
-    "pages_ref": 1,
-    "pages_out": 1,
-    "content": 100.0,
-    "order": 100.0,
-    "recall": 100.0,
-    "precision": 100.0,
-    "strict": 100.0,
-    "placement": 100.0,
-    "spacing": 55.56,
-    "breaks": 100.0,
-    "drift_pt": {
-     "median": 0.5,
-     "p90": 14.8
-    },
-    "first_line_offset_pt": 3.5,
-    "page_ratio": 1.0
-   },
-   "structure": {
-    "reference": {
-     "headings": 0,
-     "list_items": 0,
-     "tables": 0,
-     "equations": 0,
-     "links": 0,
-     "footnotes": 0,
-     "figures": 0
-    },
-    "converted": {
-     "paragraphs": 8,
-     "tables": 0,
-     "equations": 0,
-     "links": 0,
-     "footnotes": 0,
-     "line_breaks": 4,
-     "pictures": 0,
-     "shapes": 0,
-     "text_boxes": 0,
-     "fields": {}
-    },
-    "structure": null,
-    "kinds": {}
-   },
-   "visual": {
-    "paint": 100.0,
-    "painted_cells_ref": 0,
-    "painted_cells_out": 0
-   },
-   "editability": {
-    "follow": null,
-    "drawings": 0,
-    "gaps": 100.0,
-    "gap_pairs": 109,
-    "ragged_before": 2,
-    "ragged_after": 2
-   },
-   "status": "ok",
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "appreciated-letter: adopt failed: ",
    "scores": {
-    "content": 100.0,
-    "placement": 100.0,
-    "spacing": 55.56,
-    "breaks": 100.0,
-    "strict": 100.0,
-    "structure": null,
-    "paint": 100.0,
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "paint": 0.0,
     "follow": null,
-    "gaps": 100.0,
-    "page_ratio": 1.0
+    "gaps": null,
+    "page_ratio": null
    }
   },
   "article-two-column": {
@@ -1195,9 +1135,9 @@
     }
    },
    "visual": {
-    "paint": 98.98,
+    "paint": 99.81,
     "painted_cells_ref": 10,
-    "painted_cells_out": 94
+    "painted_cells_out": 10
    },
    "editability": {
     "follow": 95.83,
@@ -1215,7 +1155,7 @@
     "breaks": 95.27,
     "strict": 5.43,
     "structure": 76.0,
-    "paint": 98.98,
+    "paint": 99.81,
     "follow": 95.83,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1289,9 +1229,9 @@
     }
    },
    "visual": {
-    "paint": 98.78,
+    "paint": 99.83,
     "painted_cells_ref": 76,
-    "painted_cells_out": 152
+    "painted_cells_out": 95
    },
    "editability": {
     "follow": 100.0,
@@ -1309,7 +1249,7 @@
     "breaks": 99.44,
     "strict": 83.48,
     "structure": 64.43,
-    "paint": 98.78,
+    "paint": 99.83,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2390,7 +2330,7 @@
      "footnotes": 0,
      "line_breaks": 9,
      "pictures": 5,
-     "shapes": 34,
+     "shapes": 31,
      "text_boxes": 8,
      "fields": {
       "PAGE": 2
@@ -2734,7 +2674,7 @@
      "footnotes": 0,
      "line_breaks": 0,
      "pictures": 1,
-     "shapes": 6,
+     "shapes": 5,
      "text_boxes": 0,
      "fields": {}
     },
@@ -2751,8 +2691,8 @@
     "painted_cells_out": 16
    },
    "editability": {
-    "follow": 40.0,
-    "drawings": 5,
+    "follow": 25.0,
+    "drawings": 4,
     "gaps": 100.0,
     "gap_pairs": 332,
     "ragged_before": 4,
@@ -2767,7 +2707,7 @@
     "strict": 12.23,
     "structure": 62.5,
     "paint": 99.58,
-    "follow": 40.0,
+    "follow": 25.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    }

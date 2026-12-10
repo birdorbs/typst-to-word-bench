@@ -49,7 +49,7 @@
    "footnotes": 0,
    "line_breaks": 0,
    "pictures": 1,
-   "shapes": 6,
+   "shapes": 5,
    "text_boxes": 0,
    "fields": {}
   },
@@ -66,8 +66,8 @@
   "painted_cells_out": 16
  },
  "editability": {
-  "follow": 40.0,
-  "drawings": 5,
+  "follow": 25.0,
+  "drawings": 4,
   "gaps": 100.0,
   "gap_pairs": 332,
   "ragged_before": 4,
@@ -82,7 +82,7 @@
   "strict": 12.23,
   "structure": 62.5,
   "paint": 99.58,
-  "follow": 40.0,
+  "follow": 25.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }
