@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 25,
+  "metrics_version": 26,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T03:04:41+00:00",
   "finished": "2026-12-10T03:06:37+00:00",
-  "rescored": "2026-12-10T08:28:24+00:00"
+  "rescored": "2026-12-10T08:31:47+00:00"
  },
  "cases": {
   "arkheion": {
@@ -663,7 +663,7 @@
     "paint": 98.37,
     "shapes": 65.86,
     "follow": 100.0,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "page_ratio": 1.033
    },
    "layout": {
@@ -802,7 +802,7 @@
    "editability": {
     "follow": 100.0,
     "drawings": 30,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "gap_pairs": 532,
     "ragged_before": 61,
     "ragged_after": 62
@@ -1039,7 +1039,7 @@
     "paint": 100.0,
     "shapes": 100.0,
     "follow": null,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "page_ratio": 1.0
    },
    "layout": {
@@ -1126,7 +1126,7 @@
    "editability": {
     "follow": null,
     "drawings": 0,
-    "gaps": 75.0,
+    "gaps": 100.0,
     "gap_pairs": 210,
     "ragged_before": 2,
     "ragged_after": 3
