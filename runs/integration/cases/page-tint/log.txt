@@ -6,21 +6,21 @@ runs/ci/cases/page-tint/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/page-tint/fixture/quill --today 2026-01-01 -o runs/ci/cases/page-tint/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-wq44h451 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/page-tint/lo runs/ci/cases/page-tint/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-noa4bu1t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/page-tint/lo runs/ci/cases/page-tint/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/page-tint/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/page-tint/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-wq44h451 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/page-tint/lo runs/ci/cases/page-tint/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-noa4bu1t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/page-tint/lo runs/ci/cases/page-tint/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/page-tint/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/page-tint/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-wq44h451 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/page-tint/lo runs/ci/cases/page-tint/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-noa4bu1t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/page-tint/lo runs/ci/cases/page-tint/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/page-tint/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/page-tint/lo/inline.pdf using filter : writer_pdf_Export
 
