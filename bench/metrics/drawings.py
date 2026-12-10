@@ -1,0 +1,249 @@
+"""Shapes: the reference PDF's vector drawings and pictures, found again in
+the converted PDF by kind, colour and size.
+
+Each drawing weighs its area, or its length for a rule. A reference drawing
+is found in full when the converted PDF has one of the same kind (vector or
+picture), of a colour within 24 levels on every channel, and of a size within
+15% (2 pt at least), on the same page or the one before or after, since text
+reflows. One at least half as wide and as tall gives back the product of the
+two size ratios; a vector the converter rasterizes gives back half of that.
+Where it sits is left to the other layers. `shapes` is the found share of the
+reference's weight."""
+
+from __future__ import annotations
+
+import ctypes
+from dataclasses import dataclass
+from pathlib import Path
+
+import pypdfium2 as pdfium
+import pypdfium2.raw as raw
+
+from bench.extract import PDFIUM
+
+COLOUR_TOLERANCE = 24
+SIZE_SHARE = 0.15
+SIZE_MIN_PT = 2.0
+MIN_SIZE_RATIO = 0.5
+RASTERIZED_CREDIT = 0.5
+NEAR_PT = 200.0
+FRAME_MIN_PT = 6.0
+THIN_PT = 2.0
+UNDERLINE_GAP_PT = 6.0
+MIN_WEIGHT = 2.0
+
+
+@dataclass
+class Drawing:
+    page: int
+    kind: str
+    colour: tuple[int, int, int] | None
+    x0: float
+    y0: float
+    x1: float
+    y1: float
+    edge: bool = False
+
+    @property
+    def w(self) -> float:
+        return self.x1 - self.x0
+
+    @property
+    def h(self) -> float:
+        return self.y1 - self.y0
+
+    @property
+    def weight(self) -> float:
+        if self.w > 1 and self.h > 1:
+            return self.w * self.h
+        return max(self.w, self.h)
+
+
+def read(pdf: Path) -> list[Drawing]:
+    out = []
+    r, g, b, a = (ctypes.c_uint() for _ in range(4))
+    fillmode, stroke = ctypes.c_int(), ctypes.c_int()
+    with PDFIUM:
+        doc = pdfium.PdfDocument(str(pdf))
+        try:
+            for p in range(len(doc)):
+                page = doc[p]
+                h = page.get_height()
+                for obj in page.get_objects(
+                    filter=[raw.FPDF_PAGEOBJ_PATH, raw.FPDF_PAGEOBJ_IMAGE], max_depth=4
+                ):
+                    left, bottom, right, top = obj.get_bounds()
+                    if obj.type == raw.FPDF_PAGEOBJ_IMAGE:
+                        out.append(Drawing(p, "picture", None, left, h - top, right, h - bottom))
+                        continue
+                    if not raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke):
+                        continue
+                    fill = stroke_colour = None
+                    if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
+                        fill = (r.value, g.value, b.value)
+                    if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
+                        stroke_colour = (r.value, g.value, b.value)
+                    box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom)
+                    if stroke_colour and _is_frame(obj, box):
+                        if fill:
+                            out.append(box)
+                        out.extend(_edges(box, stroke_colour, _stroke_width(obj, box)))
+                    elif box.colour and box.weight >= MIN_WEIGHT:
+                        out.append(box)
+                out.extend(_underscore_rules(page, p, h))
+        finally:
+            doc.close()
+    return out
+
+
+def _is_frame(obj, box: Drawing) -> bool:
+    """A stroked rectangle: straight segments only, big enough in both
+    directions to read as a frame rather than a rule."""
+    if box.w < FRAME_MIN_PT or box.h < FRAME_MIN_PT:
+        return False
+    n = raw.FPDFPath_CountSegments(obj.raw)
+    if not 4 <= n <= 6:
+        return False
+    return all(
+        raw.FPDFPathSegment_GetType(raw.FPDFPath_GetPathSegment(obj.raw, i)) != raw.FPDF_SEGMENT_BEZIERTO
+        for i in range(n)
+    )
+
+
+def _stroke_width(obj, box: Drawing) -> float:
+    """The stroke width on the page: the width a writer gives is in the
+    path's own units, which the object's matrix scales (Word writes EMU)."""
+    w = ctypes.c_float()
+    if not raw.FPDFPageObj_GetStrokeWidth(obj.raw, w) or w.value <= 0:
+        return 1.0
+    a, b, c, d, _, _ = obj.get_matrix().get()
+    width = w.value * abs(a * d - b * c) ** 0.5
+    return min(max(width, 0.1), min(box.w, box.h) / 2)
+
+
+def _edges(box: Drawing, colour: tuple, sw: float) -> list[Drawing]:
+    """A frame drawn as one stroked rectangle and one drawn as four border
+    lines, as Word draws paragraph borders, both become their four edges."""
+    p, x0, y0, x1, y1 = box.page, box.x0, box.y0, box.x1, box.y1
+    return [
+        Drawing(p, "vector", colour, x0, y0, x1, y0 + sw, True),
+        Drawing(p, "vector", colour, x0, y1 - sw, x1, y1, True),
+        Drawing(p, "vector", colour, x0, y0, x0 + sw, y1, True),
+        Drawing(p, "vector", colour, x1 - sw, y0, x1, y1, True),
+    ]
+
+
+def _underscore_rules(page, p: int, h: float) -> list[Drawing]:
+    """A run of underscore glyphs, as a tab leader or a typed fill-in line,
+    shows as a rule and stands in for one."""
+    tp = page.get_textpage()
+    rules: list[Drawing] = []
+    l, r, b, t = (ctypes.c_double() for _ in range(4))
+    cr, cg, cb, ca = (ctypes.c_uint() for _ in range(4))
+    run: list[float] | None = None
+    try:
+        for i in range(tp.count_chars()):
+            if raw.FPDFText_GetUnicode(tp.raw, i) != ord("_") or not raw.FPDFText_GetCharBox(tp.raw, i, l, r, b, t):
+                if run:
+                    rules.append(Drawing(p, "vector", run[4], run[0], h - run[3], run[1], h - run[2]))
+                run = None
+                continue
+            colour = (cr.value, cg.value, cb.value) if raw.FPDFText_GetFillColor(tp.raw, i, cr, cg, cb, ca) else None
+            if run and abs(b.value - run[2]) < 1.0 and -1.0 <= l.value - run[1] <= 1.0:
+                run[1] = max(run[1], r.value)
+                run[3] = max(run[3], t.value)
+            else:
+                if run:
+                    rules.append(Drawing(p, "vector", run[4], run[0], h - run[3], run[1], h - run[2]))
+                run = [l.value, r.value, b.value, t.value, colour]
+        if run:
+            rules.append(Drawing(p, "vector", run[4], run[0], h - run[3], run[1], h - run[2]))
+    finally:
+        tp.close()
+    return [d for d in rules if d.w >= 4 * max(d.h, 0.5) and d.weight >= MIN_WEIGHT]
+
+
+def merge(ds: list[Drawing]) -> list[Drawing]:
+    """Pieces of one rule a writer draws in segments, same colour on one
+    row and touching, are one drawing. Thin rules also join across a word
+    space, since Typst underlines word by word where Word draws one line."""
+    ds = sorted(ds, key=lambda d: (d.page, d.kind, d.colour or (), round(d.y0, 0), round(d.y1, 0), d.x0))
+    out: list[Drawing] = []
+    for d in ds:
+        p = out[-1] if out else None
+        if (
+            p is not None
+            and d.kind == "vector"
+            and p.kind == "vector"
+            and (p.page, p.colour) == (d.page, d.colour)
+            and abs(p.y0 - d.y0) <= 0.5
+            and abs(p.y1 - d.y1) <= 0.5
+            and -0.5 <= d.x0 - p.x1 <= (UNDERLINE_GAP_PT if max(p.h, d.h) <= THIN_PT and not (p.edge or d.edge) else 1.0)
+        ):
+            p.x1 = max(p.x1, d.x1)
+            continue
+        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge))
+    return out
+
+
+def _ratio(a: float, b: float) -> float:
+    a, b = max(a, SIZE_MIN_PT), max(b, SIZE_MIN_PT)
+    return min(a, b) / max(a, b)
+
+
+def credit(ref: Drawing, out: Drawing) -> float:
+    """How much of `ref` the converted drawing `out` gives back, 0 to 1."""
+    if abs(ref.page - out.page) > 1:
+        return 0.0
+    rw, rh = _ratio(ref.w, out.w), _ratio(ref.h, out.h)
+    if min(rw, rh) < MIN_SIZE_RATIO:
+        return 0.0
+    size = 1.0 if min(rw, rh) >= 1 - SIZE_SHARE else rw * rh
+    if ref.kind != out.kind:
+        return size * RASTERIZED_CREDIT
+    if ref.colour and out.colour and any(abs(x - y) > COLOUR_TOLERANCE for x, y in zip(ref.colour, out.colour)):
+        return 0.0
+    return size
+
+
+def score(ref_pdf: Path, out_pdf: Path) -> dict:
+    ref, out = merge(read(ref_pdf)), merge(read(out_pdf))
+    used: set[int] = set()
+    found = total = 0.0
+    lost: list[Drawing] = []
+    changed: list[str] = []
+    for d in sorted(ref, key=lambda d: -d.weight):
+        total += d.weight
+        best, key, got = None, None, 0.0
+        for k, o in enumerate(out):
+            if k in used:
+                continue
+            c = credit(d, o)
+            if c <= 0:
+                continue
+            e = -c + abs(o.page - d.page) + (abs(o.x0 - d.x0) + abs(o.y0 - d.y0)) / NEAR_PT
+            if key is None or e < key:
+                best, key, got = k, e, c
+        if best is None:
+            lost.append(d)
+            continue
+        used.add(best)
+        found += d.weight * got
+        if got < 1:
+            o = out[best]
+            how = "rasterized" if o.kind != d.kind else f"resized to {o.w:.0f}×{o.h:.0f}"
+            changed.append(f"{_describe(d)} {how}")
+    extra = [o for k, o in enumerate(out) if k not in used]
+    return {
+        "shapes": None if total == 0 else round(100.0 * found / total, 2),
+        "drawings_ref": len(ref),
+        "drawings_out": len(out),
+        "lost": [_describe(d) for d in lost[:12]],
+        "changed": changed[:12],
+        "extra": [_describe(d) for d in sorted(extra, key=lambda d: -d.weight)[:12]],
+    }
+
+
+def _describe(d: Drawing) -> str:
+    colour = "" if d.colour is None else "#%02x%02x%02x " % d.colour
+    return f"p{d.page + 1} {d.kind} {colour}{d.w:.0f}×{d.h:.0f} at ({d.x0:.0f}, {d.y0:.0f})"

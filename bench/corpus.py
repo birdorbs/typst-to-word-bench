@@ -8,6 +8,8 @@ import os
 import re
 import shutil
 import subprocess
+import threading
+import time
 import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -72,9 +74,37 @@ def filter_cases(cases: list[Case], select: str | None) -> list[Case]:
     return picked
 
 
+ADOPT = threading.Lock()
+"""npx installs its package on first use, and two installs at once break each
+other, so adopt runs one at a time."""
+
+
 def quillmark_cli() -> list[str]:
-    """The `quillmark` npm CLI that adopts a Universe template, pinned."""
+    """The `quillmark` npm CLI that adopts a Universe template, pinned.
+    BENCH_QUILLMARK_CMD names an installed one instead."""
+    cmd = os.environ.get("BENCH_QUILLMARK_CMD")
+    if cmd:
+        return cmd.split()
     return ["npx", "-y", f"quillmark@{os.environ.get('BENCH_QUILLMARK_NPM', '0.201.0')}"]
+
+
+ADOPT_TRIES = 3
+
+
+class InfraError(RuntimeError):
+    """The tooling around the case failed (fetching, npm), not the export
+    under test; compare leaves such a case out instead of scoring it 0."""
+
+
+def _adopt(case_id: str, args: list[str], **kw) -> subprocess.CompletedProcess:
+    for attempt in range(ADOPT_TRIES):
+        if attempt:
+            time.sleep(5 * 3**attempt)
+        with ADOPT:
+            proc = subprocess.run([*quillmark_cli(), "adopt", *args], capture_output=True, text=True, **kw)
+        if proc.returncode == 0:
+            return proc
+    raise InfraError(f"{case_id}: adopt failed {ADOPT_TRIES} times: {proc.stderr.strip()[-400:]}")
 
 
 def prepare(case: Case, work: Path, quillmark_repo: Path | None) -> Path:
@@ -90,23 +120,13 @@ def prepare(case: Case, work: Path, quillmark_repo: Path | None) -> Path:
     if case.source == "universe":
         if not case.version:
             raise RuntimeError(f"{case.id}: no pinned version; run `bench lock` first")
-        proc = subprocess.run(
-            [*quillmark_cli(), "adopt", case.spec, "-o", str(quill), "--json"],
-            capture_output=True,
-            text=True,
-        )
+        proc = _adopt(case.id, [case.spec, "-o", str(quill), "--json"])
         (dest / "adopt.json").write_text(proc.stdout)
         (dest / "adopt.stderr").write_text(proc.stderr)
-        if proc.returncode != 0:
-            raise RuntimeError(f"{case.id}: adopt failed: {proc.stderr.strip()[-400:]}")
     elif case.source == "local":
         shutil.copytree(ROOT / case.path, quill)
-        proc = subprocess.run(
-            [*quillmark_cli(), "adopt", "main.typ", "--json"], cwd=quill, capture_output=True, text=True
-        )
+        proc = _adopt(case.id, ["main.typ", "--json"], cwd=quill)
         (dest / "adopt.json").write_text(proc.stdout)
-        if proc.returncode != 0:
-            raise RuntimeError(f"{case.id}: adopt failed: {proc.stderr.strip()[-400:]}")
     elif case.source == "quillmark-fixture":
         if quillmark_repo is None:
             raise RuntimeError(f"{case.id}: needs --quillmark-repo")
@@ -132,14 +152,12 @@ def lock(work: Path) -> dict:
         if tmp.exists():
             shutil.rmtree(tmp)
         tmp.parent.mkdir(parents=True, exist_ok=True)
-        proc = subprocess.run(
-            [*quillmark_cli(), "adopt", c.spec, "-o", str(tmp), "--json"],
-            capture_output=True,
-            text=True,
-        )
-        version = None
-        if proc.returncode == 0:
-            version = _version_from(tmp, proc.stdout, c.package)
+        try:
+            proc = _adopt(c.id, [c.spec, "-o", str(tmp), "--json"])
+        except InfraError as e:
+            failed[c.id] = str(e)[-300:]
+            continue
+        version = _version_from(tmp, proc.stdout, c.package)
         if version:
             pinned[c.id] = version
         else:

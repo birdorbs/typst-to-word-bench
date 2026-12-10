@@ -14,6 +14,7 @@ from bench.extract import PDFIUM, Doc
 from bench.metrics.layout import STRICT_DIAGONAL, align
 
 DPI = 60
+CLEAN_DPI = 100
 MAX_PAGES = 6
 
 
@@ -25,7 +26,7 @@ def _render(pdf: Path, n: int):
 def _render_locked(pdf: Path, n: int):
     doc = pdfium.PdfDocument(str(pdf))
     try:
-        return [doc[i].render(scale=DPI / 72).to_pil().convert("RGB") for i in range(min(n, len(doc)))]
+        return [doc[i].render(scale=CLEAN_DPI / 72).to_pil().convert("RGB") for i in range(min(n, len(doc)))]
     finally:
         doc.close()
 
@@ -46,7 +47,10 @@ def draw(ref_pdf: Path, out_pdf: Path, ref: Doc, out: Doc, dest: Path) -> None:
         ("ref", ref_pdf, ref, [k for k in range(len(ref.words)) if k not in matched_ref], (220, 30, 30)),
         ("out", out_pdf, out, sorted(moved_out), (240, 140, 0)),
     ):
-        images = _render(pdf, MAX_PAGES)
+        clean = _render(pdf, MAX_PAGES)
+        for i, im in enumerate(clean):
+            im.save(dest / f"clean-{name}-{i + 1}.png", optimize=True)
+        images = [im.resize((round(im.width * DPI / CLEAN_DPI), round(im.height * DPI / CLEAN_DPI))) for im in clean]
         draws = [ImageDraw.Draw(im) for im in images]
         for k in marks:
             w = doc.words[k]
