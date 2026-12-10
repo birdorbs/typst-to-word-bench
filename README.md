@@ -111,9 +111,10 @@ so no converter's reading of the page decides them.
 
 - `libreoffice`: `soffice --convert-to pdf`, with the case's own fonts added
   through fontconfig.
-  CI installs the English and German hyphenation dictionaries, since Word
-  hyphenates a docx that turns automatic hyphenation on (basic-report: 31
-  line-end hyphens in Word, 7 in Typst, none in a LibreOffice without them).
+  CI's LibreOffice has no hyphenation dictionaries, so it does not hyphenate
+  where Word does (basic-report: 31 line-end hyphens in Word, 7 in Typst).
+  With them installed it hyphenates but, in the corpus fonts, prints no hyphen
+  glyph at the break, which costs `content`; so they stay out.
 - `word`: `renderers/word_mac.py`, Word for Mac, run in one batch.
   On a Mac: Word needs Automation permission for the calling app (macOS
   asks once), and PDFs are staged in one folder Word may write to
@@ -183,7 +184,7 @@ A Word reference machine must have all of them installed (all styles) before its
 
 When a push changes `bench/`, CI rescores its own run twice from the same PDFs, with the pushed metrics and with those of the commit before the push, and lists every case and layer that moves (`scripts/stability.py`; the job summary and `stability.md` on the ci-results branch). A metric change shows its whole effect there before it is merged. Release metric changes in batches: each version moves the numbers fix threads compare against and needs a Word rescore.
 
-- v40: fills of one colour that share one span and overlap or abut the other way are one box, as Word paints a shaded table's rows as overlapping row-height pieces (clean-dhbw's code blocks; ledger-rail 94.5→97.8 on LibreOffice). LibreOffice in CI gains hyphenation dictionaries, so its PDFs move too.
+- v40: fills of one colour that share one span and overlap or abut the other way are one box, as Word paints a shaded table's rows as overlapping row-height pieces (clean-dhbw's code blocks; ledger-rail 94.5→97.8 on LibreOffice).
 - v39: A word's baseline is read from the characters on the baseline nearest the foot of its box: LibreOffice's word boxes are tall enough to hold characters of the line above, so words on one line took alternating baselines and `spacing` lost most of its credit under LibreOffice (imprecv 51→100, tiled-background 34→97, 36 cases up by 22 on average; Word's PDFs barely move).
 - v38: `shapes` can cost points for a match of the right size and colour. A box-like path whose points all stay over 1 pt off its corners has rounded corners; a reference box (or a rounded frame's edges) drawn with the other kind of corner in the export earns three quarters of its credit, and a plain rule counts as square. A rule or edge stroked at under 0.6 of the other's thickness, and at least 0.5 pt apart, earns four fifths. The changed list says which ("with square corners", "stroked 0.4 pt, not 0.9 pt"). Before, rounded-pills scored 100 in Word with square corners and thinner borders.
 - v37: a lost dotted rule of the reference counts as found where the export sets leader dots (five or more `.`, `·` or `…` in a row) of about its length nearby, as a dot-leader tab stands for a template's `box(width: 1fr, line(stroke: dotted))` contents fill (clean-math-thesis 93.8→99.5, check-six). Only dashed reference strokes qualify, so a missing solid rule stays lost.
