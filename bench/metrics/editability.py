@@ -5,11 +5,15 @@ way a user adds a line above the first heading, and is printed again. Text
 below the insertion moves down. A drawing that belongs to the text (a rule
 under a heading, a fill-in line, a chart bar) should move with the text next
 to it; one that stays where it was is anchored to the page, and the edit
-leaves it stranded. Page furniture (anything in the top or bottom margin
-band) and page-sized fills are left out, since they rightly stay.
+leaves it stranded. Page furniture is left out, since it rightly stays:
+anything in the top or bottom margin band, page-sized fills, drawings
+repeated at one place on several pages, ones most of the page tall, and ones
+wholly outside the page's text.
 
 `follow` is the share of the remaining drawings that moved within 4 pt of
-the text nearest them."""
+the text nearest them. A drawing counts as found again at the same left
+edge with its size within 30% (3 pt at least), since a table re-split
+across pages or a reprinted fraction bar changes length."""
 
 from __future__ import annotations
 
@@ -27,6 +31,10 @@ from bench.metrics.layout import align
 INSERTED = ["Inserted line one for the edit test.", "Inserted line two.", "Inserted line three."]
 TOLERANCE_PT = 4.0
 BAND = 0.08
+POSITION_PT = 2.0
+SIZE_PT = 3.0
+SIZE_SHARE = 0.3
+TALL_SHARE = 0.8
 W = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
 
 
@@ -201,9 +209,10 @@ def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc) -> dict:
     if not pairs:
         return {"follow": None, "drawings": 0}
     db, da = drawings(before_pdf), drawings(after_pdf)
+    furniture = _furniture(db, before)
     total = ok = 0
-    for page, kind, (x0, y0, x1, y1) in db:
-        if page >= len(before.pages):
+    for n, (page, kind, (x0, y0, x1, y1)) in enumerate(db):
+        if page >= len(before.pages) or n in furniture:
             continue
         w, h = before.pages[page].width, before.pages[page].height
         if (x1 - x0) * (y1 - y0) > 0.5 * w * h or y1 < BAND * h or y0 > (1 - BAND) * h:
@@ -217,12 +226,42 @@ def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc) -> dict:
         same = [
             b
             for p2, k2, b in da
-            if p2 == want_page and k2 == kind and abs((b[2] - b[0]) - (x1 - x0)) <= 1
-            and abs((b[3] - b[1]) - (y1 - y0)) <= 1 and abs(b[0] - x0) <= 1
+            if p2 == want_page and k2 == kind and abs(b[0] - x0) <= POSITION_PT
+            and _close(b[2] - b[0], x1 - x0) and _close(b[3] - b[1], y1 - y0)
         ]
         if any(abs(b[1] - want_y) <= TOLERANCE_PT for b in same):
             ok += 1
     return {"follow": None if total == 0 else round(100.0 * ok / total, 2), "drawings": total}
+
+
+def _close(a: float, b: float) -> bool:
+    return abs(a - b) <= max(SIZE_PT, SIZE_SHARE * max(abs(a), abs(b)))
+
+
+def _furniture(db, doc: Doc) -> set[int]:
+    """Drawings that belong to the page, not the text, and rightly stay put:
+    ones repeated at the same place on two or more pages (header and footer
+    rules, running sidebars), ones running most of the page's height, and
+    ones wholly outside the page's text (corner ornaments, fold marks)."""
+    seen: dict[tuple, set[int]] = {}
+    for page, _, (x0, y0, x1, y1) in db:
+        seen.setdefault((round(x0), round(y0), round(x1), round(y1)), set()).add(page)
+    text: dict[int, list[float]] = {}
+    for wd in doc.words:
+        t = text.setdefault(wd.page, [wd.x0, wd.y0, wd.x1, wd.y1])
+        t[0], t[1], t[2], t[3] = min(t[0], wd.x0), min(t[1], wd.y0), max(t[2], wd.x1), max(t[3], wd.y1)
+    out = set()
+    for n, (page, _, (x0, y0, x1, y1)) in enumerate(db):
+        if len(seen[(round(x0), round(y0), round(x1), round(y1))]) >= 2:
+            out.add(n)
+            continue
+        if page < len(doc.pages) and y1 - y0 >= TALL_SHARE * doc.pages[page].height:
+            out.add(n)
+            continue
+        t = text.get(page)
+        if t and (x1 <= t[0] or x0 >= t[2] or y1 <= t[1] or y0 >= t[3]):
+            out.add(n)
+    return out
 
 
 def _nearest(doc: Doc, pairs: dict, page: int, x: float, y: float) -> int | None:
