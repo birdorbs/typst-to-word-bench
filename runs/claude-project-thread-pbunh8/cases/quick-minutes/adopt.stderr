@@ -1,6 +1,0 @@
-npm error code ENOTEMPTY
-npm error syscall rmdir
-npm error path /home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/yaml/browser/dist
-npm error errno -39
-npm error ENOTEMPTY: directory not empty, rmdir '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/yaml/browser/dist'
-npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T04_00_29_562Z-debug-0.log
