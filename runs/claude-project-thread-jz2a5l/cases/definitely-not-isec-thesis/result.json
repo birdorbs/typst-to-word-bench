@@ -11,21 +11,21 @@
   "words_out": 303,
   "words_matched": 302,
   "pages_ref": 18,
-  "pages_out": 19,
+  "pages_out": 18,
   "content": 99.67,
   "order": 100.0,
   "recall": 99.67,
   "precision": 99.67,
-  "strict": 15.18,
+  "strict": 41.25,
   "placement": 100.0,
   "spacing": 100.0,
   "breaks": 99.33,
   "drift_pt": {
-   "median": 800.4,
-   "p90": 842.1
+   "median": 43.7,
+   "p90": 43.7
   },
-  "first_line_offset_pt": -0.1,
-  "page_ratio": 1.056
+  "first_line_offset_pt": -43.7,
+  "page_ratio": 1.0
  },
  "structure": {
   "reference": {
@@ -73,7 +73,7 @@
    "2 vectors p1 91\u00d731 at (252, 50) rasterized as one picture"
   ],
   "extra": [
-   "p3 vector #000000 364\u00d71 at (116, 488)"
+   "p2 vector #000000 364\u00d71 at (116, 487)"
   ]
  },
  "editability": {
@@ -90,12 +90,12 @@
   "placement": 100.0,
   "spacing": 100.0,
   "breaks": 99.33,
-  "strict": 15.18,
+  "strict": 41.25,
   "structure": 78.12,
   "paint": 100.0,
   "shapes": 68.97,
   "follow": 100.0,
   "gaps": 100.0,
-  "page_ratio": 1.056
+  "page_ratio": 1.0
  }
 }

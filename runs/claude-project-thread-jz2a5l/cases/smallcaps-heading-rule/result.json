@@ -20,8 +20,8 @@
   "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 0.0,
-   "p90": 0.9
+   "median": 0.4,
+   "p90": 0.4
   },
   "first_line_offset_pt": 7.0,
   "page_ratio": 1.0

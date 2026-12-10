@@ -18,8 +18,8 @@
   "spacing": 98.08,
   "breaks": 99.56,
   "drift_pt": {
-   "median": 1.7,
-   "p90": 27.6
+   "median": 0.6,
+   "p90": 27.7
   },
   "first_line_offset_pt": 5.5,
   "page_ratio": 1.0
@@ -67,11 +67,11 @@
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 542\u00d72 at (35, 97)",
-   "p1 vector #000000 542\u00d72 at (35, 192)",
+   "p1 vector #000000 542\u00d72 at (35, 96)",
+   "p1 vector #000000 542\u00d72 at (35, 191)",
    "p1 vector #000000 542\u00d72 at (35, 503)",
    "p1 vector #000000 542\u00d72 at (35, 597)",
-   "p1 vector #000000 542\u00d72 at (35, 705)"
+   "p1 vector #000000 542\u00d72 at (35, 706)"
   ]
  },
  "editability": {

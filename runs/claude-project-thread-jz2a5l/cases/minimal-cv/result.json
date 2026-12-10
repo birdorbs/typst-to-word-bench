@@ -9,20 +9,20 @@
  "layout": {
   "words_ref": 280,
   "words_out": 282,
-  "words_matched": 260,
+  "words_matched": 261,
   "pages_ref": 1,
   "pages_out": 2,
-  "content": 92.53,
-  "order": 79.23,
-  "recall": 92.86,
-  "precision": 92.2,
-  "strict": 43.93,
-  "placement": 95.92,
-  "spacing": 78.38,
-  "breaks": 93.83,
+  "content": 92.88,
+  "order": 80.84,
+  "recall": 93.21,
+  "precision": 92.55,
+  "strict": 45.71,
+  "placement": 95.53,
+  "spacing": 77.5,
+  "breaks": 94.37,
   "drift_pt": {
-   "median": 30.7,
-   "p90": 253.6
+   "median": 27.0,
+   "p90": 240.1
   },
   "first_line_offset_pt": 10.3,
   "page_ratio": 2.0
@@ -73,13 +73,13 @@
    "p1 vector #99b9d6 6\u00d76 at (64, 588) resized to 4\u00d74"
   ],
   "extra": [
-   "p1 vector #6697c1 6\u00d76 at (64, 157)",
-   "p1 vector #6697c1 6\u00d76 at (64, 655)"
+   "p1 vector #6697c1 6\u00d76 at (64, 154)",
+   "p1 vector #6697c1 6\u00d76 at (64, 651)"
   ]
  },
  "editability": {
-  "follow": 100.0,
-  "drawings": 21,
+  "follow": 94.74,
+  "drawings": 19,
   "gaps": 100.0,
   "gap_pairs": 77,
   "ragged_before": 8,
@@ -87,15 +87,15 @@
  },
  "status": "ok",
  "scores": {
-  "content": 92.53,
-  "placement": 95.92,
-  "spacing": 78.38,
-  "breaks": 93.83,
-  "strict": 43.93,
+  "content": 92.88,
+  "placement": 95.53,
+  "spacing": 77.5,
+  "breaks": 94.37,
+  "strict": 45.71,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 99.2,
-  "follow": 100.0,
+  "follow": 94.74,
   "gaps": 100.0,
   "page_ratio": 2.0
  }

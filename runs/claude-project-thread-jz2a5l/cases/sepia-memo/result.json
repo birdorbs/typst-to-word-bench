@@ -21,13 +21,13 @@
   "order": 90.14,
   "recall": 92.27,
   "precision": 92.35,
-  "strict": 40.31,
+  "strict": 40.49,
   "placement": 99.28,
   "spacing": 60.0,
   "breaks": 96.78,
   "drift_pt": {
-   "median": 36.4,
-   "p90": 65.1
+   "median": 34.3,
+   "p90": 63.1
   },
   "first_line_offset_pt": -0.1,
   "page_ratio": 1.0
@@ -107,7 +107,7 @@
   "placement": 99.28,
   "spacing": 60.0,
   "breaks": 96.78,
-  "strict": 40.31,
+  "strict": 40.49,
   "structure": 87.5,
   "paint": 100.0,
   "shapes": 50.0,

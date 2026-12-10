@@ -18,11 +18,11 @@
   "precision": 100.0,
   "strict": 99.77,
   "placement": 100.0,
-  "spacing": 49.41,
+  "spacing": 56.47,
   "breaks": 99.53,
   "drift_pt": {
-   "median": 3.0,
-   "p90": 11.0
+   "median": 3.3,
+   "p90": 12.1
   },
   "first_line_offset_pt": 2.7,
   "page_ratio": 1.0
@@ -73,15 +73,15 @@
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 543\u00d72 at (34, 120)",
-   "p1 vector #000000 543\u00d72 at (34, 410)",
-   "p1 vector #000000 543\u00d72 at (34, 512)",
-   "p1 vector #000000 543\u00d72 at (34, 683)",
+   "p1 vector #000000 543\u00d72 at (34, 119)",
+   "p1 vector #000000 543\u00d72 at (34, 409)",
+   "p1 vector #000000 543\u00d72 at (34, 511)",
+   "p1 vector #000000 543\u00d72 at (34, 682)",
    "p2 vector #000000 543\u00d72 at (34, 51)",
    "p2 vector #000000 543\u00d72 at (34, 184)",
    "p2 vector #000000 543\u00d72 at (34, 236)",
-   "p2 vector #000000 543\u00d72 at (34, 287)",
-   "p2 vector #000000 543\u00d72 at (34, 402)"
+   "p2 vector #000000 543\u00d72 at (34, 288)",
+   "p2 vector #000000 543\u00d72 at (34, 403)"
   ]
  },
  "editability": {
@@ -96,7 +96,7 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 49.41,
+  "spacing": 56.47,
   "breaks": 99.53,
   "strict": 99.77,
   "structure": 100.0,
