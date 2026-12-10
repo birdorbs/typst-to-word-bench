@@ -63,13 +63,11 @@
   "shapes_by_size": 100.0,
   "shapes_by_count": 100.0,
   "drawings_ref": 3,
-  "drawings_out": 6,
+  "drawings_out": 4,
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 171\u00d70 at (72, 267)",
-   "p1 vector #000000 110\u00d70 at (123, 213)",
-   "p1 vector #000000 110\u00d70 at (112, 198)"
+   "p1 vector #000000 171\u00d70 at (72, 267)"
   ]
  },
  "fonts": {
