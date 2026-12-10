@@ -66,49 +66,51 @@
   }
  },
  "visual": {
-  "paint": 99.83,
+  "paint": 100.0,
   "painted_cells_ref": 76,
-  "painted_cells_out": 95
+  "painted_cells_out": 76
  },
  "drawings": {
-  "shapes": 67.37,
-  "drawings_ref": 116,
-  "drawings_out": 78,
+  "shapes": 79.4,
+  "drawings_ref": 131,
+  "drawings_out": 90,
   "lost": [
-   "p7 vector #660066 456\u00d727 at (70, 457)",
-   "p9 vector #008002 63\u00d763 at (397, 77)",
-   "p9 vector #008002 63\u00d763 at (334, 130)",
-   "p9 vector #008002 63\u00d763 at (167, 77)",
-   "p9 vector #008002 63\u00d763 at (105, 130)",
-   "p9 vector #008002 63\u00d763 at (366, 103)",
-   "p9 vector #008002 63\u00d763 at (136, 103)",
-   "p9 vector #008002 55\u00d757 at (310, 157)",
-   "p9 vector #008002 55\u00d757 at (81, 157)",
-   "p9 vector #800080 47\u00d749 at (201, 131)",
-   "p9 vector #800080 47\u00d749 at (431, 131)",
-   "p9 vector #800080 42\u00d743 at (394, 173)"
+   "p3 vector #000000 395\u00d72 at (122, 240)",
+   "p3 vector #000000 379\u00d72 at (138, 290)",
+   "p3 vector #000000 374\u00d72 at (144, 254)",
+   "p3 vector #000000 370\u00d72 at (147, 131)",
+   "p3 vector #000000 350\u00d72 at (167, 269)",
+   "p3 vector #000000 346\u00d72 at (171, 153)",
+   "p3 vector #000000 329\u00d72 at (188, 182)",
+   "p3 vector #000000 307\u00d72 at (210, 218)",
+   "p4 vector #000000 289\u00d72 at (228, 131)",
+   "p5 vector #000000 276\u00d72 at (241, 131)",
+   "p3 vector #000000 229\u00d72 at (289, 196)",
+   "p3 vector #000000 224\u00d72 at (294, 167)"
   ],
   "changed": [
-   "p7 vector #660066 456\u00d756 at (70, 516) resized to 457\u00d728",
-   "p7 vector #f2e6f2 454\u00d754 at (71, 517) resized to 454\u00d763",
+   "11 vectors p1 88\u00d788 at (115, 71) rasterized as one picture",
+   "11 vectors p1 88\u00d788 at (392, 71) rasterized as one picture",
+   "15 vectors p9 202\u00d7201 at (82, 71) rasterized as one picture",
+   "15 vectors p9 201\u00d7201 at (306, 71) rasterized as one picture",
    "p8 vector #aaaaaa 2\u00d726 at (234, 522) resized to 2\u00d736",
    "p7 vector #000000 12\u00d71 at (311, 420) resized to 7\u00d70",
    "p7 vector #000000 10\u00d71 at (310, 339) resized to 7\u00d70",
    "p11 vector #000000 9\u00d71 at (75, 163) resized to 7\u00d70"
   ],
   "extra": [
-   "p9 picture 202\u00d7202 at (82, 71)",
-   "p9 picture 202\u00d7202 at (306, 71)",
-   "p7 vector #f2e6f2 454\u00d763 at (71, 511)",
-   "p8 picture 288\u00d759 at (71, 246)",
-   "p1 picture 88\u00d788 at (115, 71)",
-   "p1 picture 88\u00d788 at (392, 71)",
+   "p7 vector #f2e6f2 454\u00d759 at (71, 511)",
+   "p8 picture 288\u00d759 at (71, 247)",
    "p7 picture 58\u00d729 at (71, 407)",
    "p7 picture 50\u00d728 at (71, 327)",
    "p8 picture 117\u00d712 at (71, 432)",
    "p9 vector #2ecc40 71\u00d718 at (275, 422)",
    "p7 vector #660066 456\u00d72 at (70, 511)",
-   "p7 vector #660066 456\u00d72 at (70, 511)"
+   "p7 vector #660066 456\u00d72 at (70, 569)",
+   "p1 vector #800080 456\u00d72 at (70, 184)",
+   "p1 vector #800080 365\u00d72 at (115, 370)",
+   "p3 vector #0000ff 455\u00d71 at (70, 71)",
+   "p3 vector #0000ff 455\u00d71 at (70, 110)"
   ]
  },
  "editability": {
@@ -127,8 +129,8 @@
   "breaks": 99.44,
   "strict": 83.48,
   "structure": 74.83,
-  "paint": 99.83,
-  "shapes": 67.37,
+  "paint": 100.0,
+  "shapes": 79.4,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

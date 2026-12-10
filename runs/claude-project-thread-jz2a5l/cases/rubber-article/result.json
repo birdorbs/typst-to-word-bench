@@ -14,7 +14,7 @@
   "recall": 99.37,
   "precision": 98.95,
   "strict": 65.58,
-  "placement": 96.88,
+  "placement": 97.11,
   "spacing": 100.0,
   "breaks": 92.13,
   "drift_pt": {
@@ -65,8 +65,8 @@
  },
  "drawings": {
   "shapes": 100.0,
-  "drawings_ref": 10,
-  "drawings_out": 10,
+  "drawings_ref": 13,
+  "drawings_out": 13,
   "lost": [],
   "changed": [],
   "extra": []
@@ -82,7 +82,7 @@
  "status": "ok",
  "scores": {
   "content": 99.16,
-  "placement": 96.88,
+  "placement": 97.11,
   "spacing": 100.0,
   "breaks": 92.13,
   "strict": 65.58,

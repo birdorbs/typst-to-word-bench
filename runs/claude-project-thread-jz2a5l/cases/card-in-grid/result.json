@@ -61,17 +61,16 @@
  "drawings": {
   "shapes": 100.0,
   "drawings_ref": 10,
-  "drawings_out": 17,
+  "drawings_out": 16,
   "lost": [],
   "changed": [],
   "extra": [
    "p1 vector #ebebeb 238\u00d773 at (57, 57)",
-   "p1 vector #ebebeb 239\u00d70 at (56, 57)",
-   "p1 vector #ebebeb 239\u00d70 at (56, 57)",
-   "p1 vector #ebebeb 239\u00d70 at (56, 129)",
-   "p1 vector #ebebeb 239\u00d70 at (56, 129)",
-   "p1 vector #ebebeb 0\u00d773 at (56, 56)",
-   "p1 vector #ebebeb 0\u00d773 at (295, 56)"
+   "p1 vector #ebebeb 235\u00d70 at (57, 57)",
+   "p1 vector #ebebeb 235\u00d70 at (57, 57)",
+   "p1 vector #ebebeb 235\u00d70 at (57, 129)",
+   "p1 vector #ebebeb 235\u00d70 at (57, 129)",
+   "p1 vector #ebebeb 0\u00d773 at (57, 57)"
   ]
  },
  "editability": {

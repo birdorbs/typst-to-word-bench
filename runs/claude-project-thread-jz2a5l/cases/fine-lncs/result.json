@@ -71,25 +71,25 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 23.35,
+  "shapes": 2.34,
   "drawings_ref": 37,
   "drawings_out": 10,
   "lost": [
-   "p2 vector #231f20 334\u00d7116 at (150, 238)",
-   "p2 vector #bf4c49 334\u00d734 at (150, 289)",
-   "p2 vector #87898c 333\u00d73 at (150, 353)",
+   "p2 vector #ffffff 333\u00d7127 at (151, 226)",
+   "p2 vector #231f20 333\u00d7116 at (151, 238)",
+   "p2 vector #bf4c49 333\u00d734 at (151, 289)",
    "p2 vector #87898c 3\u00d7128 at (148, 226)",
-   "p2 vector #87898c 333\u00d71 at (151, 353)",
-   "p2 vector #231f20 59\u00d75 at (149, 361)",
    "p2 vector #87898c 1\u00d7127 at (150, 226)",
    "p2 vector #231f20 22\u00d75 at (223, 247)",
    "p2 vector #231f20 21\u00d75 at (223, 260)",
    "p2 vector #231f20 8\u00d75 at (135, 249)",
    "p2 vector #231f20 8\u00d75 at (135, 223)",
-   "p2 vector #231f20 8\u00d75 at (480, 361)"
+   "p2 vector #231f20 8\u00d75 at (135, 274)",
+   "p2 vector #231f20 8\u00d75 at (135, 299)",
+   "p2 vector #231f20 8\u00d75 at (135, 236)"
   ],
   "changed": [
-   "p2 vector #ffffff 333\u00d7127 at (151, 226) rasterized",
+   "10 vectors p2 353\u00d7143 at (135, 343) rasterized as one picture",
    "p1 vector #000000 58\u00d71 at (134, 653) resized to 88\u00d71",
    "p2 vector #000000 58\u00d71 at (134, 642) resized to 88\u00d71"
   ],
@@ -112,7 +112,7 @@
   "strict": 11.45,
   "structure": 75.76,
   "paint": 100.0,
-  "shapes": 23.35,
+  "shapes": 2.34,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

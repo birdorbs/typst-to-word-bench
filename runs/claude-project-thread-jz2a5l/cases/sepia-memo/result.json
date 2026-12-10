@@ -22,7 +22,7 @@
   "recall": 92.27,
   "precision": 92.35,
   "strict": 40.31,
-  "placement": 99.29,
+  "placement": 99.28,
   "spacing": 60.0,
   "breaks": 96.78,
   "drift_pt": {
@@ -69,31 +69,28 @@
   "painted_cells_out": 2520
  },
  "drawings": {
-  "shapes": 61.21,
+  "shapes": 50.0,
   "drawings_ref": 24,
   "drawings_out": 19,
-  "lost": [
-   "p3 vector #65594c 408\u00d7104 at (79, 422)",
-   "p3 vector #65594c 408\u00d7104 at (78, 421)",
-   "p3 vector #ffffff 408\u00d7104 at (78, 420)",
-   "p3 vector #9b8c72 33\u00d711 at (190, 417)",
-   "p3 vector #9b8c72 30\u00d711 at (394, 417)",
-   "p3 vector #231f1a 8\u00d71 at (244, 84)"
-  ],
+  "lost": [],
   "changed": [
-   "p1 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-   "p1 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-   "p1 vector #ffffff 595\u00d7842 at (0, 0) rasterized",
-   "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-   "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-   "p2 vector #ffffff 595\u00d7842 at (0, 0) rasterized",
-   "p3 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-   "p3 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-   "p3 vector #ffffff 595\u00d7842 at (0, 0) rasterized",
-   "p1 vector #231f1a 33\u00d72 at (266, 136) resized to 33\u00d73"
+   "7 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
+   "7 vectors p2 595\u00d7842 at (0, 0) rasterized as one picture",
+   "10 vectors p3 595\u00d7842 at (0, 0) rasterized as one picture"
   ],
   "extra": [
-   "p3 vector #000000 7\u00d71 at (266, 119)"
+   "p1 picture 595\u00d7842 at (0, 0)",
+   "p1 picture 595\u00d7842 at (0, 0)",
+   "p2 picture 595\u00d7842 at (0, 0)",
+   "p2 picture 595\u00d7842 at (0, 0)",
+   "p3 picture 595\u00d7842 at (0, 0)",
+   "p3 picture 595\u00d7842 at (0, 0)",
+   "p1 vector #f4ebdd 595\u00d7842 at (0, 0)",
+   "p2 vector #f4ebdd 595\u00d7842 at (0, 0)",
+   "p3 vector #f4ebdd 595\u00d7842 at (0, 0)",
+   "p2 vector #000000 422\u00d71 at (76, 504)",
+   "p2 vector #000000 422\u00d71 at (76, 104)",
+   "p2 vector #000000 422\u00d70 at (76, 169)"
   ]
  },
  "editability": {
@@ -107,13 +104,13 @@
  "status": "ok",
  "scores": {
   "content": 92.31,
-  "placement": 99.29,
+  "placement": 99.28,
   "spacing": 60.0,
   "breaks": 96.78,
   "strict": 40.31,
   "structure": 87.5,
   "paint": 100.0,
-  "shapes": 61.21,
+  "shapes": 50.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
