@@ -84,3 +84,76 @@ def test_underscore_run_is_a_rule(tmp_path):
                    check=True, capture_output=True, timeout=120)
     rules = read(tmp_path / "u.pdf")
     assert len(rules) == 1 and rules[0].w > 100 and rules[0].h < 2
+
+
+def test_compare_leaves_out_infra_failures():
+    from bench import compare
+
+    ok = {"split": "t", "status": "ok", "scores": {"content": 100.0}}
+    base = {"meta": {}, "cases": {"a": ok, "b": ok}}
+    new = {"meta": {}, "cases": {"a": {"split": "t", "status": "failed", "failed_at": "infra", "error": "npm",
+                                       "scores": {"content": 0.0}}, "b": ok}}
+    r = compare.compare(base, new)
+    assert r["regressions"] == [] and list(r["infra"]) == ["a"] and r["summary_new"]["cases"] == 1
+
+
+def test_frame_edges_match_border_lines():
+    from bench.metrics.drawings import Drawing, _edges, credit, merge
+
+    frame = _edges(Drawing(0, "vector", (0, 0, 0), 50, 100, 533, 148), (0, 0, 0), 0.5)
+    borders = merge([
+        Drawing(0, "vector", (0, 0, 0), 50, 100, 300, 100.6), Drawing(0, "vector", (0, 0, 0), 300, 100, 533, 100.6),
+        Drawing(0, "vector", (0, 0, 0), 50, 147.4, 533, 148),
+        Drawing(0, "vector", (0, 0, 0), 50, 100, 50.6, 148), Drawing(0, "vector", (0, 0, 0), 532.4, 100, 533, 148),
+    ])
+    assert len(borders) == 4
+    assert all(max(credit(e, b) for b in borders) == 1.0 for e in frame)
+
+
+def test_underline_pieces_join_but_frames_do_not():
+    from bench.metrics.drawings import Drawing, merge
+
+    words = [Drawing(0, "vector", (0, 169, 51), x, 80, x + 50, 81) for x in (75, 129, 183)]
+    assert len(merge(words)) == 1
+    edges = [Drawing(0, "vector", (0, 0, 0), x, 80, x + 47, 81, True) for x in (60, 113)]
+    assert len(merge(edges)) == 2
+
+
+def test_renderer_limited_layers_are_not_gated():
+    import json
+    from pathlib import Path
+
+    from bench import compare
+
+    base = json.loads(Path("results/baseline/libreoffice/results.json").read_text())
+    new = json.loads(json.dumps(base))
+    new["cases"]["equations"]["scores"]["shapes"] = 0.0
+    assert compare.compare(base, new)["regressions"] == []
+    new["meta"]["renderer"] = "word"
+    assert compare.compare(base, new)["regressions"]
+
+
+def test_gap_across_a_leader_is_not_placement():
+    ref, out = doc(TEXT), doc(TEXT)
+    out.words[2].x0 += 30
+    out.words[2].x1 += 30
+    assert score(ref, out)["placement"] < 100
+    out.words[2].after_leader = True
+    assert score(ref, out)["placement"] == 100.0
+
+
+def test_leader_words_mark_the_next_word(tmp_path):
+    import shutil
+    import subprocess
+
+    import pytest
+
+    from bench.extract import read
+
+    if not shutil.which("soffice"):
+        pytest.skip("needs LibreOffice")
+    (tmp_path / "l.txt").write_text("Mixture . . . . . . . . RICH\nThrottle........OPEN\n")
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(tmp_path), str(tmp_path / "l.txt")],
+                   check=True, capture_output=True, timeout=120)
+    words = {w.token: w for w in read(tmp_path / "l.pdf").words}
+    assert words["rich"].after_leader and words["open"].after_leader and not words["mixture"].after_leader

@@ -7,7 +7,15 @@ import json
 import statistics
 from pathlib import Path
 
+from bench import corpus
 from bench.run import LAYERS
+
+
+def limited_layers(renderer: str | None) -> dict[str, set[str]]:
+    """Layers a case's corpus entry marks as judging the renderer rather than
+    Quillmark under this renderer; the gate skips them."""
+    key = (renderer or "").split(":")[0]
+    return {c.id: set(c.renderer_limited.get(key, ())) for c in corpus.load("all") if c.renderer_limited.get(key)}
 
 
 def load(path: Path) -> dict:
@@ -20,8 +28,12 @@ def median(values):
     return round(statistics.median(v), 2) if v else None
 
 
-def summary(doc: dict, split: str | None = None) -> dict:
-    cases = [c for c in doc["cases"].values() if split is None or c["split"] == split]
+def infra(c: dict | None) -> bool:
+    return c is not None and c.get("failed_at") == "infra"
+
+
+def summary(doc: dict, split: str | None = None, skip: set[str] = frozenset()) -> dict:
+    cases = [c for cid, c in doc["cases"].items() if cid not in skip and (split is None or c["split"] == split)]
     return {
         "cases": len(cases),
         "failed": sum(c["status"] != "ok" for c in cases),
@@ -31,9 +43,13 @@ def summary(doc: dict, split: str | None = None) -> dict:
 
 
 def compare(base: dict, new: dict, threshold: float = 2.0) -> dict:
-    rows, regressions = [], []
+    rows, regressions, infra_failed = [], [], {}
+    limited = limited_layers(new["meta"].get("renderer"))
     for cid in sorted(set(base["cases"]) | set(new["cases"])):
         b, n = base["cases"].get(cid), new["cases"].get(cid)
+        if infra(b) or infra(n):
+            infra_failed[cid] = (n if infra(n) else b).get("error", "")
+            continue
         if b is None or n is None:
             continue
         deltas = {}
@@ -43,18 +59,20 @@ def compare(base: dict, new: dict, threshold: float = 2.0) -> dict:
                 deltas[k] = None
                 continue
             deltas[k] = round(vn - vb, 2)
-            if vn - vb < -threshold:
+            if vn - vb < -threshold and k not in limited.get(cid, ()):
                 regressions.append(f"{cid}: {k} {vb} -> {vn}")
         if b["status"] == "ok" and n["status"] != "ok":
             regressions.append(f"{cid}: stopped converting ({n.get('error', '')})")
-        rows.append({"id": cid, "split": n["split"], "scores": n["scores"], "delta": deltas})
+        rows.append({"id": cid, "split": n["split"], "scores": n["scores"], "delta": deltas,
+                     "limited": sorted(limited.get(cid, ()))})
     return {
         "base": base["meta"],
         "new": new["meta"],
-        "summary_base": summary(base),
-        "summary_new": summary(new),
+        "summary_base": summary(base, skip=set(infra_failed)),
+        "summary_new": summary(new, skip=set(infra_failed)),
         "rows": rows,
         "regressions": regressions,
+        "infra": infra_failed,
     }
 
 
@@ -81,9 +99,15 @@ def markdown(cmp: dict) -> str:
             continue
         lines.append(
             f"| {r['id']} | "
-            + " | ".join(fmt(r["scores"].get(k)) + dfmt(r["delta"].get(k)) for k in LAYERS)
+            + " | ".join(fmt(r["scores"].get(k)) + dfmt(r["delta"].get(k)) + ("†" if k in r.get("limited", ()) else "")
+                         for k in LAYERS)
             + f" | {fmt(r['scores'].get('page_ratio'))} |"
         )
+    if any(r.get("limited") for r in cmp["rows"]):
+        lines += ["", "† limited by this renderer (see `renderer_limited` in corpus.toml); not gated."]
+    if cmp.get("infra"):
+        lines += ["", "**Infrastructure failures** (not scored, left out of medians and the gate; rerun the job)",
+                  *(f"- {cid}: {err[:200]}" for cid, err in cmp["infra"].items())]
     if cmp["regressions"]:
         lines += ["", "**Regressions**", *(f"- {x}" for x in cmp["regressions"])]
     else:

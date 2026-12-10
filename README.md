@@ -75,12 +75,12 @@ Every score is a percentage, per case, and they are never added together.
 | layer | what it measures |
 |---|---|
 | content | the reference's words found in the Word PDF (F1). A block read in another order still counts, through a second alignment pass; `order` reports the share found in order |
-| placement | line edges and the gaps between words where the reference sets them, on lines both documents set alike, so reflow costs nothing here |
+| placement | line edges and the gaps between words where the reference sets them, on lines both documents set alike, so reflow costs nothing here; a gap filled by a leader (dots, underscores) is the writer's tab and is not scored |
 | spacing | the distance between two neighbouring lines, where both documents set them as neighbours; none below three such pairs |
 | breaks | line breaks in the same places |
 | strict | the #2733 metric: words on the same page within 3% of the page diagonal of their reference place |
 | structure | of the headings, list items, tables, equations, links and footnotes the reference PDF's tags hold, the share the `.docx` holds as Word's own |
-| shapes | the reference's vector drawings and pictures, weighted by area (or length for a rule), found again in the Word PDF by kind, colour and size on the same or a neighbouring page. A smaller or larger one gives partial credit, a vector rasterized to a picture half. A run of underscore glyphs, as a tab leader or a typed fill-in line, counts as a rule. Lost, changed and extra drawings are listed per case |
+| shapes | the reference's vector drawings and pictures, weighted by area (or length for a rule), found again in the Word PDF by kind, colour and size on the same or a neighbouring page. A smaller or larger one gives partial credit, a vector rasterized to a picture half. A run of underscore glyphs, as a tab leader or a typed fill-in line, counts as a rule, and a stroked rectangle counts as its four edges, so a frame drawn as one rectangle matches one drawn as four paragraph borders. Thin rules on one row join across a word space, since Typst underlines word by word where Word draws one line. A stroked rectangle with rounded corners counts as its edges too; a drawing's box is cut to its clip path; and two or more reference vectors inside one picture of the export (a logo or chart rasterized whole) count as rasterized, at half credit, and so does a group of touching reference vectors left unmatched that fits one unmatched picture on the same or a neighbouring page, since reflow moves figures. Lost, changed and extra drawings are listed per case |
 | paint | page cells whose paper colour (tints, fills, shading, pictures) agrees |
 | follow | with `--edit`: after three paragraphs are typed at the top of the Word file, the share of drawings that move with the text beside them (margin bands and page-sized fills left out) |
 | gaps | with `--edit`: after a sentence is typed at the start of the first long paragraph, so it rewraps, the share of gaps between neighbouring words that keep their width; a tab to a fixed stop jumps |
@@ -118,6 +118,10 @@ so no converter's reading of the page decides them.
 - `cmd:<command>`: one file per call, `{docx}`, `{pdf}` and `{case}` replaced.
 - `pdfdir:<dir>`: reads `<dir>/<case>.pdf` printed elsewhere, so `.docx`
   files made in one place can be printed on a machine that has Word.
+
+A case can mark layers that judge the renderer rather than Quillmark, per renderer, with `renderer_limited` in corpus.toml (equations on LibreOffice, whose math renderer draws its own fraction bars); compare.md marks them † and the gate skips them.
+
+A Universe adopt that fails is retried twice; if it still fails the case is marked `failed_at: infra`, and `compare` lists it under Infrastructure failures, outside the medians and the gate, instead of as a drop to 0.
 
 ## Limits
 

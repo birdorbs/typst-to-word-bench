@@ -15,7 +15,8 @@ NS = {"x": "http://www.w3.org/1999/xhtml"}
 DASHES = re.compile(r"[\-­‐‑‒–—−]")
 NON_WORD = re.compile(r"^[\W_]+|[\W_]+$")
 TOUCH_PT = 0.6
-LEADER = re.compile(r"\.{3,}|\u2026{2,}|\u00b7{3,}")
+LEADER = re.compile(r"\.{3,}|\u2026{2,}|\u00b7{3,}|_{3,}")
+LEADER_ONLY = re.compile(r"^[.\u2026\u00b7_\s]+$")
 
 
 @dataclass
@@ -30,6 +31,7 @@ class Word:
     y1: float
     base: float = 0.0
     size: float = 0.0
+    after_leader: bool = False
 
     @property
     def cx(self) -> float:
@@ -96,11 +98,18 @@ def read(pdf: Path) -> Doc:
             doc.lines.append(
                 Line(p, li, *(float(line.get(k)) for k in ("xMin", "yMin", "xMax", "yMax")), block=p * 100000 + b)
             )
+            leader = False
             for w in line.iterfind("x:word", NS):
                 box = [float(w.get(k)) for k in ("xMin", "yMin", "xMax", "yMax")]
-                for text in LEADER.split(w.text or ""):
+                raw_text = w.text or ""
+                if LEADER_ONLY.match(raw_text):
+                    leader = True
+                    continue
+                for k, text in enumerate(LEADER.split(raw_text)):
+                    leader = leader or k > 0
                     if text:
-                        doc.words.append(Word(text, normalize(text), p, line_no, *box))
+                        doc.words.append(Word(text, normalize(text), p, line_no, *box, after_leader=leader))
+                        leader = False
     _baselines(pdf, doc)
     _join_touching(doc)
     _join_hyphenated(doc)
