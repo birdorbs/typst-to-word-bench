@@ -1,16 +1,18 @@
 ## Metric stability
 
-The same PDFs scored by metrics v34 (base) and v35 (this commit).
+The same PDFs scored by metrics v35 (base) and v36 (this commit).
 
 | Layer | Cases moved | Mean change |
 |---|---|---|
-| shapes | 2 | +0.17 |
-| follow | 3 | +0.94 |
+| structure | 8 | +2.87 |
 
 | Template | Layer | Base | This commit |
 |---|---|---|---|
-| rubber-article | follow | 50.00 | 75.00 |
-| elsearticle | follow | 90.91 | 100.00 |
-| clean-math-thesis | shapes | 60.69 | 66.55 |
-| yagenda | follow | 92.11 | 94.74 |
-| sepia-memo | shapes | 50.00 | 51.57 |
+| modern-cv | structure | 62.50 | 95.83 |
+| quick-minutes | structure | 18.18 | 50.00 |
+| definitely-not-isec-thesis | structure | 9.38 | 31.25 |
+| clean-math-thesis | structure | 67.26 | 77.66 |
+| rubber-article | structure | 69.44 | 75.00 |
+| clean-dhbw | structure | 77.61 | 82.61 |
+| graceful-genetics | structure | 95.00 | 100.00 |
+| ttuile | structure | 70.50 | 72.50 |

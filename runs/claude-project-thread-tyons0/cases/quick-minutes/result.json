@@ -33,7 +33,7 @@
  },
  "structure": {
   "reference": {
-   "headings": 22,
+   "headings": 11,
    "list_items": 0,
    "tables": 0,
    "equations": 0,
@@ -43,7 +43,7 @@
   },
   "converted": {
    "paragraphs": 111,
-   "headings": 8,
+   "headings": 11,
    "tables": 26,
    "equations": 0,
    "links": 0,
@@ -59,9 +59,9 @@
     "SECTIONPAGES": 1
    }
   },
-  "structure": 18.18,
+  "structure": 50.0,
   "kinds": {
-   "headings": 36.36,
+   "headings": 100.0,
    "links": 0.0
   }
  },
@@ -134,7 +134,7 @@
   "spacing": 74.95,
   "breaks": 100.0,
   "strict": 17.45,
-  "structure": 18.18,
+  "structure": 50.0,
   "paint": 99.26,
   "shapes": 13.93,
   "follow": 100.0,
