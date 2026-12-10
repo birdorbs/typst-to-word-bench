@@ -157,3 +157,18 @@ def test_leader_words_mark_the_next_word(tmp_path):
                    check=True, capture_output=True, timeout=120)
     words = {w.token: w for w in read(tmp_path / "l.pdf").words}
     assert words["rich"].after_leader and words["open"].after_leader and not words["mixture"].after_leader
+
+
+def test_margin_line_numbers_leave_the_words(tmp_path):
+    from bench.extract import Doc, Line, Page, Word, _drop_line_numbers
+
+    d = Doc(pages=[Page(612.0, 792.0)])
+    for li in range(6):
+        y = 72 + 14 * li
+        d.lines.append(Line(0, li, 40, y, 300, y + 10))
+        d.words.append(Word(str(li + 1), str(li + 1), 0, li, 40, y, 48, y + 10))
+        d.words.append(Word("text", "text", 0, li, 72, y, 300, y + 10))
+    d.words.append(Word("12", "12", 0, 5, 280, 160, 300, 170))
+    _drop_line_numbers(d)
+    assert [w.token for w in d.words].count("text") == 6 and "1" not in [w.token for w in d.words]
+    assert "12" in [w.token for w in d.words] and d.lines[0].x0 == 72
