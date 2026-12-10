@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "04bc501a25b4df7125d3fd39154918570b2164f5",
-  "started": "2026-12-10T08:29:01+00:00",
-  "finished": "2026-12-10T08:32:14+00:00"
+  "quillmark_commit": "d448c1c20da9f47a3490c1109cc6fc22d1f484c0",
+  "started": "2026-12-10T08:37:11+00:00",
+  "finished": "2026-12-10T08:39:23+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -1319,11 +1319,11 @@
      "p1 vector #fff2a8 258\u00d70 at (34, 614)",
      "p1 vector #fff2a8 258\u00d70 at (34, 625)",
      "p1 vector #fff2a8 258\u00d70 at (34, 625)",
-     "p1 vector #c0202a 258\u00d71 at (307, 131)",
-     "p1 vector #c0202a 258\u00d71 at (307, 131)",
      "p1 vector #fff2a8 257\u00d70 at (307, 106)",
      "p1 vector #fff2a8 257\u00d70 at (307, 106)",
-     "p1 vector #fff2a8 257\u00d70 at (307, 118)"
+     "p1 vector #fff2a8 257\u00d70 at (307, 118)",
+     "p1 vector #fff2a8 257\u00d70 at (307, 118)",
+     "p1 vector #1b3a6b 254\u00d71 at (34, 87)"
     ]
    },
    "fonts": {
@@ -3198,7 +3198,7 @@
    "drawings": {
     "shapes": 77.42,
     "drawings_ref": 50,
-    "drawings_out": 121,
+    "drawings_out": 122,
     "lost": [
      "p1 vector #ffffff 177\u00d7842 at (0, 0)",
      "p1 vector #15233b 357\u00d71 at (207, 652)"
@@ -5754,14 +5754,14 @@
      "p3 vector #000000 30\u00d71 at (318, 315) resized to 52\u00d71"
     ],
     "extra": [
-     "p1 vector #000000 487\u00d71 at (57, 71)",
-     "p1 vector #000000 487\u00d71 at (57, 143)",
+     "p1 vector #000000 482\u00d71 at (57, 71)",
+     "p1 vector #000000 482\u00d71 at (57, 143)",
      "p1 vector #000000 1\u00d753 at (57, 91)",
-     "p1 vector #000000 1\u00d753 at (543, 91)",
+     "p1 vector #000000 1\u00d753 at (538, 91)",
      "p1 vector #000000 1\u00d722 at (57, 70)",
      "p1 vector #000000 1\u00d722 at (57, 70)",
-     "p1 vector #000000 1\u00d722 at (543, 70)",
-     "p1 vector #000000 1\u00d722 at (543, 70)"
+     "p1 vector #000000 1\u00d722 at (538, 70)",
+     "p1 vector #000000 1\u00d722 at (538, 70)"
     ]
    },
    "fonts": {
