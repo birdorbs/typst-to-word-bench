@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 39,
+  "metrics_version": 40,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "77d375f6e51d02add9b8c0fbf59408304477ab22",
   "started": "2026-12-10T12:20:07+00:00",
   "finished": "2026-12-10T12:28:55+00:00",
-  "rescored": "2026-12-10T13:05:08+00:00",
+  "rescored": "2026-12-10T13:15:45+00:00",
   "restart_per_case": true,
   "session_contaminated": false
  },
@@ -1241,14 +1241,10 @@
     "shapes_by_size": 100.0,
     "shapes_by_count": 100.0,
     "drawings_ref": 7,
-    "drawings_out": 19,
+    "drawings_out": 15,
     "lost": [],
     "changed": [],
     "extra": [
-     "p2 vector #efefef 136\u00d713 at (107, 160)",
-     "p2 vector #efefef 136\u00d713 at (107, 213)",
-     "p2 vector #efefef 136\u00d711 at (107, 188)",
-     "p2 vector #efefef 136\u00d711 at (107, 215)",
      "p2 vector #efefef 31\u00d79 at (115, 188)",
      "p2 vector #efefef 31\u00d79 at (115, 135)",
      "p2 vector #efefef 31\u00d79 at (115, 162)",
@@ -1527,7 +1523,7 @@
     "strict": 64.19,
     "structure": 97.27,
     "paint": 99.98,
-    "shapes": 63.76,
+    "shapes": 89.65,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1596,33 +1592,32 @@
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 63.76,
-    "shapes_by_size": 33.77,
-    "shapes_by_count": 93.75,
+    "shapes": 89.65,
+    "shapes_by_size": 83.21,
+    "shapes_by_count": 96.09,
     "drawings_ref": 32,
-    "drawings_out": 67,
-    "lost": [
-     "p6 vector #fafafa 397\u00d7148 at (113, 172)"
-    ],
+    "drawings_out": 58,
+    "lost": [],
     "changed": [
      "p6 vector #c8c8c8 1\u00d7149 at (510, 172) with square corners",
+     "p6 vector #fafafa 397\u00d7148 at (113, 172) with square corners",
      "p6 vector #c8c8c8 1\u00d7149 at (113, 172) with square corners",
      "p6 vector #c8c8c8 398\u00d71 at (113, 172) with square corners",
      "p6 vector #c8c8c8 398\u00d71 at (113, 320) with square corners"
     ],
     "extra": [
-     "p6 vector #fafafa 396\u00d736 at (114, 176)",
-     "p6 vector #fafafa 397\u00d728 at (114, 199)",
-     "p6 vector #fafafa 397\u00d728 at (114, 214)",
-     "p6 vector #fafafa 397\u00d728 at (114, 229)",
-     "p6 vector #fafafa 397\u00d728 at (114, 245)",
-     "p6 vector #fafafa 397\u00d728 at (114, 260)",
-     "p6 vector #fafafa 397\u00d728 at (114, 275)",
-     "p6 vector #fafafa 397\u00d723 at (114, 301)",
-     "p6 vector #fafafa 397\u00d721 at (114, 176)",
-     "p6 vector #fafafa 397\u00d719 at (114, 305)",
      "p6 vector #fafafa 396\u00d72 at (114, 227)",
-     "p6 vector #fafafa 396\u00d72 at (114, 243)"
+     "p6 vector #fafafa 396\u00d72 at (114, 243)",
+     "p6 vector #fafafa 396\u00d72 at (114, 197)",
+     "p6 vector #fafafa 396\u00d72 at (114, 212)",
+     "p6 vector #fafafa 396\u00d72 at (114, 258)",
+     "p6 vector #fafafa 396\u00d72 at (114, 273)",
+     "p6 vector #fafafa 396\u00d72 at (114, 288)",
+     "p6 vector #fafafa 396\u00d72 at (114, 303)",
+     "p6 vector #fafafa 385\u00d71 at (121, 290)",
+     "p6 vector #fafafa 4\u00d711 at (118, 199)",
+     "p6 vector #fafafa 4\u00d711 at (118, 214)",
+     "p6 vector #fafafa 4\u00d711 at (118, 245)"
     ]
    },
    "fonts": {
@@ -1748,7 +1743,7 @@
     "shapes_by_size": 96.25,
     "shapes_by_count": 98.11,
     "drawings_ref": 131,
-    "drawings_out": 114,
+    "drawings_out": 113,
     "lost": [
      "p8 vector #aaaaaa 2\u00d71 at (234, 547)"
     ],
@@ -1761,7 +1756,6 @@
      "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d733"
     ],
     "extra": [
-     "p9 vector #2ecc40 72\u00d718 at (275, 422)",
      "p8 vector #000000 10\u00d78 at (271, 275)",
      "p8 vector #000000 10\u00d78 at (301, 275)",
      "p8 vector #000000 7\u00d77 at (283, 242)",
@@ -1772,7 +1766,8 @@
      "p8 vector #000000 5\u00d78 at (271, 260)",
      "p8 vector #000000 5\u00d78 at (275, 241)",
      "p8 vector #000000 5\u00d78 at (316, 260)",
-     "p8 vector #000000 4\u00d78 at (240, 241)"
+     "p8 vector #000000 4\u00d78 at (240, 241)",
+     "p8 vector #000000 4\u00d78 at (294, 241)"
     ]
    },
    "fonts": {
@@ -2952,12 +2947,10 @@
     "shapes_by_size": 100.0,
     "shapes_by_count": 100.0,
     "drawings_ref": 3,
-    "drawings_out": 4,
+    "drawings_out": 3,
     "lost": [],
     "changed": [],
-    "extra": [
-     "p1 vector #8c8c8c 103\u00d771 at (45, 10)"
-    ]
+    "extra": []
    },
    "fonts": {
     "ref": [
@@ -3173,11 +3166,10 @@
     "shapes_by_size": 100.0,
     "shapes_by_count": 100.0,
     "drawings_ref": 2,
-    "drawings_out": 7,
+    "drawings_out": 6,
     "lost": [],
     "changed": [],
     "extra": [
-     "p1 vector #e9edf2 357\u00d737 at (207, 79)",
      "p1 vector #e9edf2 329\u00d732 at (221, 64)",
      "p1 vector #15233b 364\u00d70 at (206, 260)",
      "p1 vector #15233b 364\u00d70 at (206, 291)",
@@ -3627,7 +3619,7 @@
     "shapes_by_size": 99.95,
     "shapes_by_count": 98.28,
     "drawings_ref": 50,
-    "drawings_out": 84,
+    "drawings_out": 75,
     "lost": [],
     "changed": [
      "p1 vector #15233b 72\u00d718 at (492, 31) with square corners",
@@ -3636,18 +3628,18 @@
      "p1 vector #b8892b 2\u00d755 at (206, 146) resized to 2\u00d745"
     ],
     "extra": [
-     "p1 vector #15233b 357\u00d767 at (207, 564)",
-     "p1 vector #e9edf2 356\u00d745 at (209, 155)",
      "p1 vector #e9edf2 357\u00d744 at (208, 166)",
-     "p1 vector #e9edf2 357\u00d734 at (207, 279)",
-     "p1 vector #e9edf2 357\u00d734 at (207, 348)",
-     "p1 vector #e9edf2 357\u00d734 at (207, 417)",
-     "p1 vector #e9edf2 357\u00d734 at (207, 486)",
-     "p1 vector #15233b 177\u00d729 at (207, 577)",
-     "p1 vector #15233b 177\u00d729 at (207, 590)",
-     "p1 vector #15233b 357\u00d713 at (207, 231)",
-     "p1 vector #15233b 357\u00d712 at (207, 225)",
-     "p1 vector #15233b 165\u00d710 at (207, 576)"
+     "p1 vector #15233b 177\u00d741 at (207, 577)",
+     "p1 vector #15233b 165\u00d710 at (207, 576)",
+     "p1 vector #15233b 151\u00d79 at (221, 610)",
+     "p1 vector #e9edf2 48\u00d710 at (507, 354)",
+     "p1 vector #e9edf2 48\u00d79 at (507, 492)",
+     "p1 vector #e9edf2 48\u00d79 at (507, 423)",
+     "p1 vector #e9edf2 48\u00d79 at (507, 285)",
+     "p1 vector #e9edf2 42\u00d710 at (450, 354)",
+     "p1 vector #e9edf2 42\u00d79 at (450, 492)",
+     "p1 vector #e9edf2 42\u00d79 at (450, 423)",
+     "p1 vector #e9edf2 42\u00d79 at (450, 285)"
     ]
    },
    "fonts": {
