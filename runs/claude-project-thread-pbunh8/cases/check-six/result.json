@@ -18,13 +18,13 @@
   "order": 92.28,
   "recall": 99.65,
   "precision": 99.3,
-  "strict": 64.69,
+  "strict": 63.99,
   "placement": 97.93,
-  "spacing": 52.59,
+  "spacing": 97.39,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 7.6,
-   "p90": 13.6
+   "median": 2.4,
+   "p90": 5.4
   },
   "first_line_offset_pt": 5.4,
   "page_ratio": 1.0
@@ -106,9 +106,9 @@
  "scores": {
   "content": 99.47,
   "placement": 97.93,
-  "spacing": 52.59,
+  "spacing": 97.39,
   "breaks": 100.0,
-  "strict": 64.69,
+  "strict": 63.99,
   "structure": null,
   "paint": 100.0,
   "shapes": 100.0,

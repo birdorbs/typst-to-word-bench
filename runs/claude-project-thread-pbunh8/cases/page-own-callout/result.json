@@ -15,11 +15,11 @@
   "precision": 100.0,
   "strict": 100.0,
   "placement": 100.0,
-  "spacing": 51.84,
+  "spacing": 99.32,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 4.3,
-   "p90": 14.2
+   "median": 0.4,
+   "p90": 4.3
   },
   "first_line_offset_pt": 0.0,
   "page_ratio": 1.0
@@ -90,7 +90,7 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 51.84,
+  "spacing": 99.32,
   "breaks": 100.0,
   "strict": 100.0,
   "structure": null,
