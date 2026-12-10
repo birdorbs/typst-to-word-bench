@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 28,
+  "metrics_version": 29,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T03:04:41+00:00",
   "finished": "2026-12-10T03:06:37+00:00",
-  "rescored": "2026-12-10T09:01:41+00:00"
+  "rescored": "2026-12-10T09:04:35+00:00"
  },
  "cases": {
   "arkheion": {
@@ -27,7 +27,7 @@
     "strict": 96.63,
     "structure": 97.32,
     "paint": 100.0,
-    "shapes": 97.32,
+    "shapes": 81.99,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -94,7 +94,9 @@
     "painted_cells_out": 15
    },
    "drawings": {
-    "shapes": 97.32,
+    "shapes": 81.99,
+    "shapes_by_size": 97.32,
+    "shapes_by_count": 66.66,
     "drawings_ref": 28,
     "drawings_out": 21,
     "lost": [
@@ -168,7 +170,7 @@
     "strict": 61.78,
     "structure": 68.44,
     "paint": 99.98,
-    "shapes": 87.94,
+    "shapes": 78.12,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -236,7 +238,9 @@
     "painted_cells_out": 1
    },
    "drawings": {
-    "shapes": 87.94,
+    "shapes": 78.12,
+    "shapes_by_size": 87.94,
+    "shapes_by_count": 68.3,
     "drawings_ref": 94,
     "drawings_out": 90,
     "lost": [
@@ -389,6 +393,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 10,
     "drawings_out": 16,
     "lost": [],
@@ -505,6 +511,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
@@ -612,6 +620,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 4,
     "drawings_out": 4,
     "lost": [],
@@ -661,7 +671,7 @@
     "strict": 7.07,
     "structure": 82.81,
     "paint": 98.37,
-    "shapes": 65.86,
+    "shapes": 53.87,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.033
@@ -730,7 +740,9 @@
     "painted_cells_out": 288
    },
    "drawings": {
-    "shapes": 65.86,
+    "shapes": 53.87,
+    "shapes_by_size": 65.86,
+    "shapes_by_count": 41.88,
     "drawings_ref": 176,
     "drawings_out": 65,
     "lost": [
@@ -884,6 +896,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 3,
     "drawings_out": 3,
     "lost": [],
@@ -992,6 +1006,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 8,
     "drawings_out": 8,
     "lost": [],
@@ -1102,6 +1118,8 @@
    },
    "drawings": {
     "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
     "drawings_ref": 1,
     "drawings_out": 1,
     "lost": [],
@@ -1213,6 +1231,8 @@
    },
    "drawings": {
     "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
     "drawings_ref": 0,
     "drawings_out": 0,
     "lost": [],
