@@ -41,6 +41,7 @@ STACK_GAP_PT = 1.0
 RULE_GAP_PT = 2.0
 RULE_MAX_PT = 3.0
 RULE_MIN_PT = 10.0
+FAINT_ALPHA = 0.05
 STACK_SHARE = 0.9
 SLAB_RATIO = 4.0
 PATTERN_MIN_PT = 20.0
@@ -131,6 +132,8 @@ def read(pdf: Path) -> list[Drawing]:
                         stroke_colour = _on_paper(r.value, g.value, b.value, a.value * alpha)
                     tile = _pattern_colour(doc, obj) if fillmode.value else None
                     if tile:
+                        if tile[3] * alpha < FAINT_ALPHA * 255:
+                            continue
                         fill = _on_paper(*tile[:3], tile[3] * alpha)
                     box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom, graded=bool(tile))
                     rules = subpaths(obj, (left, bottom, right, top)) if box.colour else []
@@ -160,8 +163,10 @@ def read(pdf: Path) -> list[Drawing]:
 
 
 def _pattern_colour(doc, obj) -> tuple[int, int, int, float] | None:
-    """The mean colour of a tiling pattern's tile, when the path is filled
-    with one: pdfium reports such a fill as a flat grey."""
+    """The mean colour and coverage of a tiling pattern's tile, when the path
+    is filled with one: pdfium reports such a fill as a flat grey. A tile of
+    sparse specks, as Word writes paper grain, covers too little of the page
+    to count as a drawing."""
     import numpy as np
 
     bitmap = raw.FPDFPageObj_GetRenderedFillPattern(doc.raw, obj.raw)
@@ -650,6 +655,12 @@ def _shows(ref_ink: _Ink, out_ink: _Ink, d: Drawing) -> bool:
     return out_contrast >= INK_SHARE * ref_contrast and float(abs(out_mean - ref_mean).max()) <= 2 * COLOUR_TOLERANCE
 
 
+def _hue_gap(d: Drawing, o: Drawing) -> int:
+    if not d.colour or not o.colour:
+        return 0
+    return max(abs(x - y) for x, y in zip(d.colour, o.colour))
+
+
 def _pieces_of(ref, out, lost: list[int], used: set[int]):
     """Reference vectors drawn as one path apiece that the export draws as
     one path of many subpaths, as Word draws a word of outlined letters:
@@ -676,10 +687,14 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     rasterized: set[int] = set()
     ref_ink, out_ink = _Ink(ref_pdf), _Ink(out_pdf)
     cluster_of = {i: g for g in _clusters(ref, set()) for i in g}
+    drawn = {i for i, d in enumerate(ref) if d.kind == "vector" and any(
+        o.kind == "vector" and o.page == d.page and abs(o.x0 - d.x0) + abs(o.y0 - d.y0) <= NEAR_PT
+        and credit(d, o) >= 1 for o in out)}
     for k, o in enumerate(out):
         if o.kind != "picture":
             continue
-        group = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in rasterized and _inside(d, o)
+        group = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in rasterized and i not in drawn
+                 and _inside(d, o)
                  and _shows(ref_ink, out_ink, d)]
         if len(group) >= 2 and _fills(ref, group, o) and _most_of_clusters(group, cluster_of):
             rasterized.update(group)
@@ -692,13 +707,13 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
         got_of[i] = RASTERIZED_CREDIT
     exact: dict[int, int] = {}
     candidates = sorted(
-        (abs(o.x0 - d.x0) + abs(o.y0 - d.y0), i, k)
+        (abs(o.x0 - d.x0) + abs(o.y0 - d.y0), _hue_gap(d, o), i, k)
         for i, d in enumerate(ref) if i not in rasterized
         for k, o in enumerate(out)
         if k not in used and o.page == d.page and abs(o.x0 - d.x0) + abs(o.y0 - d.y0) <= NEAR_PT and credit(d, o) >= 1
     )
     taken: set[int] = set()
-    for _, i, k in candidates:
+    for _, _, i, k in candidates:
         if i not in exact and k not in taken:
             exact[i] = k
             taken.add(k)
@@ -718,7 +733,7 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
             c = credit(d, o)
             if c > 0:
                 near.append((-c + abs(o.page - d.page) + (abs(o.x0 - d.x0) + abs(o.y0 - d.y0)) / NEAR_PT, i, k, c))
-    near.sort(key=lambda t: (t[3] < 1, t[0], -ref[t[1]].weight))
+    near.sort(key=lambda t: (t[3] < 1, t[0], _hue_gap(ref[t[1]], out[t[2]]), -ref[t[1]].weight))
     paired: set[int] = set(exact)
     for _, i, k, got in near:
         if i in paired or k in used:

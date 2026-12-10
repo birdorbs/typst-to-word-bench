@@ -8,7 +8,7 @@
   "quillmark_commit": "b7e00d2e666aeb46721dc0e901ea6d1b45ed1185",
   "started": "2026-12-10T10:05:20+00:00",
   "finished": "2026-12-10T10:08:55+00:00",
-  "rescored": "2026-12-10T10:10:36+00:00"
+  "rescored": "2026-12-10T10:30:16+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -1750,7 +1750,7 @@
     "shapes_by_size": 95.02,
     "shapes_by_count": 72.27,
     "drawings_ref": 131,
-    "drawings_out": 122,
+    "drawings_out": 118,
     "lost": [
      "p1 vector #008002 18\u00d719 at (129, 124)",
      "p1 vector #008002 18\u00d719 at (406, 124)",
@@ -1808,7 +1808,7 @@
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 75,
+    "drawings": 69,
     "gaps": 100.0,
     "gap_pairs": 1149,
     "ragged_before": 9,
@@ -2188,7 +2188,7 @@
     "structure": 81.82,
     "paint": 99.92,
     "shapes": 83.32,
-    "follow": 98.39,
+    "follow": 98.28,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -2257,7 +2257,7 @@
     "shapes_by_size": 82.82,
     "shapes_by_count": 83.83,
     "drawings_ref": 241,
-    "drawings_out": 293,
+    "drawings_out": 289,
     "lost": [
      "p5 vector #1cc6b5 70\u00d770 at (165, 345)",
      "p5 vector #1cc6b5 42\u00d725 at (424, 361)",
@@ -2314,8 +2314,8 @@
     "ok": false
    },
    "editability": {
-    "follow": 98.39,
-    "drawings": 62,
+    "follow": 98.28,
+    "drawings": 58,
     "gaps": 100.0,
     "gap_pairs": 139,
     "ragged_before": 4,
@@ -2556,7 +2556,7 @@
     "strict": 16.24,
     "structure": 98.46,
     "paint": 100.0,
-    "shapes": 99.35,
+    "shapes": 95.82,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2623,14 +2623,15 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 99.35,
-    "shapes_by_size": 99.8,
-    "shapes_by_count": 98.9,
-    "drawings_ref": 182,
-    "drawings_out": 182,
+    "shapes": 95.82,
+    "shapes_by_size": 99.75,
+    "shapes_by_count": 91.89,
+    "drawings_ref": 37,
+    "drawings_out": 36,
     "lost": [
      "p1 vector #000000 58\u00d70 at (134, 653)",
-     "p2 vector #000000 58\u00d70 at (134, 642)"
+     "p2 vector #000000 58\u00d70 at (134, 642)",
+     "p2 vector #87898c 1\u00d7127 at (150, 226)"
     ],
     "changed": [],
     "extra": [
@@ -2662,7 +2663,7 @@
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 35,
+    "drawings": 20,
     "gaps": 100.0,
     "gap_pairs": 196,
     "ragged_before": 19,
