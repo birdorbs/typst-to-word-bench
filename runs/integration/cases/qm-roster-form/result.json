@@ -76,7 +76,7 @@
  "editability": {
   "follow": 100.0,
   "drawings": 1,
-  "gaps": 25.0,
+  "gaps": 100.0,
   "gap_pairs": 14,
   "ragged_before": 2,
   "ragged_after": 5
@@ -92,7 +92,7 @@
   "paint": 100.0,
   "shapes": 100.0,
   "follow": 100.0,
-  "gaps": 25.0,
+  "gaps": 100.0,
   "page_ratio": 1.0
  }
 }
