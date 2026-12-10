@@ -4,7 +4,7 @@ check-six                        ok     content=99.47 placement=98.75 spacing=99
 pro-letter                       ok     content=100.0 placement=100.0 spacing=96.73 breaks=100.0 strict=100.0 structure=100.0 shapes=97.43 paint=100.0 follow=100.0 gaps=100.0
 sepia-memo                       ok     content=92.81 placement=99.6 spacing=95.31 breaks=97.19 strict=84.71 structure=100.0 shapes=73.27 paint=100.0 follow=- gaps=100.0
 fireside                         ok     content=92.41 placement=100.0 spacing=87.88 breaks=94.91 strict=22.73 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
-ledger-rail                      ok     content=89.31 placement=99.71 spacing=82.06 breaks=100.0 strict=89.18 structure=100.0 shapes=96.05 paint=91.43 follow=- gaps=100.0
+ledger-rail                      ok     content=89.31 placement=99.71 spacing=82.06 breaks=100.0 strict=89.18 structure=100.0 shapes=99.01 paint=91.43 follow=- gaps=100.0
 yagenda                          ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 classy-german-invoice            ok     content=99.01 placement=100.0 spacing=100.0 breaks=100.0 strict=99.01 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 dashing-dept-news                ok     content=99.71 placement=98.47 spacing=98.11 breaks=93.53 strict=74.86 structure=100.0 shapes=64.8 paint=93.21 follow=100.0 gaps=100.0
@@ -89,7 +89,7 @@ report: runs/ci/report.html
 | half-point-column | 100 (+1.49) | 100 | 100 | 92.71 (+0.08) | 73 (+1) | – | 100 (+9.17) | 96.67 | – | 100 | 1 |
 | inline-box-gaps | 100 | 100 (+2.15) | – | 95.79 (-1.05) | 84.38 (-11.45) | – | 71.32 | 100 | 100 | 100 (+100) | 1 |
 | inline-gap-tabs | 100 | 100 | – | 100 | 100 | – | 56.27 | 100 | 100 | 100 (+25) | 1 |
-| ledger-rail | 89.31 (+26.73) | 99.71 (-0.29) | 82.06 (-7.09) | 100 (+1.29) | 89.18 (+74.49) | 100 | 96.05 (+46.48) | 91.43 (+6.79) | – | 100 | 1 |
+| ledger-rail | 89.31 (+26.73) | 99.71 (-0.29) | 82.06 (-7.09) | 100 (+1.29) | 89.18 (+74.49) | 100 | 99.01 (+46.03) | 91.43 (+6.79) | – | 100 | 1 |
 | margin-grid-heading | 100 (+5.13) | 100 | 100 | 100 | 100 (+76.83) | 100 (+75) | – | 100 | – | 100 | 1 |
 | minimal-cv ‡ | 88.61 (+3.09) | 97.84 (-0.04) | 97.22 (+3.37) | 94.06 (+0.13) | 40.71 (+21.07) | 100 | 98.84 (+22.73) | 100 | 94.74 (-5.26) | 100 | 2 |
 | modern-cv | 99.04 (+3.24) | 100 (+0.26) | 95.04 (+11.76) | 100 (+0.8) | 98.32 (+89.45) | 100 (+4.17) | 100 (+9.25) | 99.58 | 100 (+75) | 100 | 1 |

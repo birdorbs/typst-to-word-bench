@@ -74,28 +74,19 @@
   "shapes_by_size": 83.21,
   "shapes_by_count": 96.09,
   "drawings_ref": 32,
-  "drawings_out": 53,
+  "drawings_out": 35,
   "lost": [],
   "changed": [
    "p6 vector #c8c8c8 398\u00d71 at (113, 172) with square corners",
    "p6 vector #c8c8c8 398\u00d71 at (113, 320) with square corners",
    "p6 vector #c8c8c8 1\u00d7149 at (510, 172) with square corners",
-   "p6 vector #c8c8c8 1\u00d7149 at (113, 172) with square corners",
-   "p6 vector #fafafa 397\u00d7148 at (113, 172) with square corners"
+   "p6 vector #fafafa 397\u00d7148 at (113, 172) with square corners",
+   "p6 vector #c8c8c8 1\u00d7149 at (113, 172) with square corners"
   ],
   "extra": [
-   "p6 vector #fafafa 389\u00d7148 at (122, 113)",
-   "p6 vector #fafafa 18\u00d721 at (114, 113)",
-   "p6 vector #fafafa 18\u00d721 at (114, 241)",
-   "p6 vector #fafafa 18\u00d715 at (114, 135)",
-   "p6 vector #fafafa 18\u00d715 at (114, 150)",
-   "p6 vector #fafafa 18\u00d715 at (114, 165)",
-   "p6 vector #fafafa 18\u00d715 at (114, 180)",
-   "p6 vector #fafafa 18\u00d715 at (114, 196)",
-   "p6 vector #fafafa 18\u00d715 at (114, 211)",
-   "p6 vector #fafafa 18\u00d715 at (114, 226)",
-   "p6 vector #fafafa 8\u00d721 at (114, 113)",
-   "p6 vector #fafafa 8\u00d721 at (114, 241)"
+   "p6 vector #fafafa 8\u00d7127 at (114, 135)",
+   "p10 vector #000000 160\u00d71 at (113, 301)",
+   "p12 vector #000000 160\u00d71 at (113, 328)"
   ]
  },
  "fonts": {

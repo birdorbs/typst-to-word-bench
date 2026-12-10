@@ -68,19 +68,10 @@
   "shapes_by_size": 100.0,
   "shapes_by_count": 100.0,
   "drawings_ref": 7,
-  "drawings_out": 15,
+  "drawings_out": 7,
   "lost": [],
   "changed": [],
-  "extra": [
-   "p2 vector #efefef 89\u00d713 at (154, 110)",
-   "p2 vector #efefef 89\u00d713 at (154, 136)",
-   "p2 vector #efefef 89\u00d713 at (154, 163)",
-   "p2 vector #efefef 89\u00d713 at (154, 190)",
-   "p2 vector #efefef 47\u00d713 at (107, 110)",
-   "p2 vector #efefef 47\u00d713 at (107, 136)",
-   "p2 vector #efefef 47\u00d713 at (107, 163)",
-   "p2 vector #efefef 47\u00d713 at (107, 190)"
-  ]
+  "extra": []
  },
  "fonts": {
   "ref": [

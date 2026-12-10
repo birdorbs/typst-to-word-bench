@@ -60,7 +60,7 @@
   "shapes_by_size": 75.17,
   "shapes_by_count": 70.42,
   "drawings_ref": 10,
-  "drawings_out": 21,
+  "drawings_out": 20,
   "lost": [],
   "changed": [
    "p1 vector #fff6e6 467\u00d7103 at (64, 140) with square corners",
@@ -74,7 +74,6 @@
    "p1 vector #1565c0 55\u00d71 at (224, 76) resized to 29\u00d71, with square corners"
   ],
   "extra": [
-   "p1 vector #fff6e6 467\u00d7104 at (64, 139)",
    "p1 vector #cc8400 468\u00d71 at (64, 139)",
    "p1 vector #cc8400 468\u00d71 at (64, 243)",
    "p1 vector #cc8400 1\u00d7105 at (64, 139)",

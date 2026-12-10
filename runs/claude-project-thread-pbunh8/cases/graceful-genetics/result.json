@@ -69,12 +69,10 @@
   "shapes_by_size": 100.0,
   "shapes_by_count": 100.0,
   "drawings_ref": 3,
-  "drawings_out": 4,
+  "drawings_out": 3,
   "lost": [],
   "changed": [],
-  "extra": [
-   "p1 vector #8c8c8c 103\u00d771 at (45, 10)"
-  ]
+  "extra": []
  },
  "fonts": {
   "ref": [
