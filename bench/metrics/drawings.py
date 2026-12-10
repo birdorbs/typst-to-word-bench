@@ -42,6 +42,12 @@ RULE_GAP_PT = 2.0
 RULE_MAX_PT = 3.0
 RULE_MIN_PT = 10.0
 FAINT_ALPHA = 0.06
+CORNER_PT = 1.0
+CORNER_CREDIT = 0.75
+THIN_MIN_PT = 0.25
+STROKE_RATIO = 0.6
+STROKE_CREDIT = 0.8
+STROKE_GAP_PT = 0.5
 STACK_SHARE = 0.9
 SLAB_RATIO = 4.0
 PATTERN_MIN_PT = 20.0
@@ -67,6 +73,7 @@ class Drawing:
     edge: bool = False
     graded: bool = False
     dashed: bool = False
+    rounded: bool | None = None
 
     @property
     def w(self) -> float:
@@ -139,6 +146,7 @@ def read(pdf: Path) -> list[Drawing]:
                         fill = _on_paper(*tile[:3], tile[3] * alpha)
                     box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom, graded=bool(tile))
                     box.dashed = bool(stroke_colour and not fill and raw.FPDFPageObj_GetDashCount(obj.raw) > 0)
+                    box.rounded = _corners_cut(obj) if obj.level == 0 else None
                     rules = subpaths(obj, (left, bottom, right, top)) if box.colour else []
                     if len(rules) > 1:
                         out.extend(Drawing(p, "vector", box.colour, r[0], h - r[3], r[2], h - r[1]) for r in rules
@@ -354,14 +362,37 @@ def _stroke_width(obj, box: Drawing) -> float:
 
 def _edges(box: Drawing, colour: tuple, sw: float) -> list[Drawing]:
     """A frame drawn as one stroked rectangle and one drawn as four border
-    lines, as Word draws paragraph borders, both become their four edges."""
-    p, x0, y0, x1, y1 = box.page, box.x0, box.y0, box.x1, box.y1
+    lines, as Word draws paragraph borders, both become their four edges.
+    The edges of a frame with rounded corners keep that mark."""
+    p, x0, y0, x1, y1, r = box.page, box.x0, box.y0, box.x1, box.y1, box.rounded
     return [
-        Drawing(p, "vector", colour, x0, y0, x1, y0 + sw, True),
-        Drawing(p, "vector", colour, x0, y1 - sw, x1, y1, True),
-        Drawing(p, "vector", colour, x0, y0, x0 + sw, y1, True),
-        Drawing(p, "vector", colour, x1 - sw, y0, x1, y1, True),
+        Drawing(p, "vector", colour, x0, y0, x1, y0 + sw, True, rounded=r),
+        Drawing(p, "vector", colour, x0, y1 - sw, x1, y1, True, rounded=r),
+        Drawing(p, "vector", colour, x0, y0, x0 + sw, y1, True, rounded=r),
+        Drawing(p, "vector", colour, x1 - sw, y0, x1, y1, True, rounded=r),
     ]
+
+
+def _corners_cut(obj) -> bool | None:
+    """Whether a box-like path rounds its corners: none of its points comes
+    near a corner of its bounds. None for a path that is not box-like, made
+    mostly of curves or slanted lines."""
+    n = raw.FPDFPath_CountSegments(obj.raw)
+    if n < 4:
+        return None
+    pts = _points(raw.FPDFPath_GetPathSegment(obj.raw, i) for i in range(n))
+    a, b, c, d, e, f = obj.get_matrix().get()
+    page = [(kind, a * x + c * y + e, b * x + d * y + f) for kind, x, y in pts]
+    xs, ys = [x for _, x, _ in page], [y for _, _, y in page]
+    x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
+    if min(x1 - x0, y1 - y0) < 2 * CORNER_PT:
+        return None
+    straight = sum(abs(xb - xa) + abs(yb - ya) for (_, xa, ya), (k, xb, yb) in zip(page, page[1:])
+                   if k == raw.FPDF_SEGMENT_LINETO and min(abs(xb - xa), abs(yb - ya)) < 1e-3)
+    if straight < 0.5 * 2 * ((x1 - x0) + (y1 - y0)):
+        return None
+    return not any(abs(x - cx) <= CORNER_PT and abs(y - cy) <= CORNER_PT
+                   for _, x, y in page for cx in (x0, x1) for cy in (y0, y1))
 
 
 LEADER_CHARS = {ord("."), ord("\u00b7"), ord("\u2026")}
@@ -474,7 +505,7 @@ def merge(ds: list[Drawing]) -> list[Drawing]:
         ):
             p.x1 = max(p.x1, d.x1)
             continue
-        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge, d.graded, d.dashed))
+        out.append(Drawing(d.page, d.kind, d.colour, d.x0, d.y0, d.x1, d.y1, d.edge, d.graded, d.dashed, d.rounded))
     return _gradients(_stack(out))
 
 
@@ -575,7 +606,33 @@ def credit(ref: Drawing, out: Drawing) -> float:
         return size * RASTERIZED_CREDIT
     if ref.colour and out.colour and any(abs(x - y) > COLOUR_TOLERANCE for x, y in zip(ref.colour, out.colour)):
         return 0.0
+    thin_r, thin_o = min(ref.w, ref.h) <= RULE_MAX_PT, min(out.w, out.h) <= RULE_MAX_PT
+    corners = out.rounded if out.rounded is not None or not thin_o else False
+    if ref.rounded is not None and corners is not None and ref.rounded != corners:
+        size *= CORNER_CREDIT
+    tr, to = min(ref.w, ref.h), min(out.w, out.h)
+    if thin_r and thin_o and _ratio_thin(tr, to) < STROKE_RATIO and abs(tr - to) >= STROKE_GAP_PT:
+        size *= STROKE_CREDIT
     return size
+
+
+def _how(d: Drawing, o: Drawing) -> str:
+    """What a partial match changed, in words."""
+    notes = []
+    if min(_ratio(d.w, o.w), _ratio(d.h, o.h)) < 1 - SIZE_SHARE:
+        notes.append(f"resized to {o.w:.0f}×{o.h:.0f}")
+    corners = o.rounded if o.rounded is not None or min(o.w, o.h) > RULE_MAX_PT else False
+    if d.rounded is not None and corners is not None and d.rounded != corners:
+        notes.append("with square corners" if d.rounded else "with rounded corners")
+    tr, to = min(d.w, d.h), min(o.w, o.h)
+    if tr <= RULE_MAX_PT and to <= RULE_MAX_PT and _ratio_thin(tr, to) < STROKE_RATIO and abs(tr - to) >= STROKE_GAP_PT:
+        notes.append(f"stroked {to:.2g} pt, not {tr:.2g} pt")
+    return ", ".join(notes) or f"resized to {o.w:.0f}×{o.h:.0f}"
+
+
+def _ratio_thin(a: float, b: float) -> float:
+    a, b = max(a, THIN_MIN_PT), max(b, THIN_MIN_PT)
+    return min(a, b) / max(a, b)
 
 
 def _inside(d: Drawing, box: Drawing) -> bool:
@@ -827,7 +884,7 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
         got_of[i] = got
         if got < 1:
             o = out[k]
-            how = "rasterized" if o.kind != d.kind else f"resized to {o.w:.0f}×{o.h:.0f}"
+            how = "rasterized" if o.kind != d.kind else _how(d, o)
             changed.append(f"{_describe(d)} {how}")
     lost = [i for i in range(len(ref)) if i not in rasterized and i not in paired]
     moved = _moved_rasters(ref, out, set(range(len(ref))) - set(lost), used)
