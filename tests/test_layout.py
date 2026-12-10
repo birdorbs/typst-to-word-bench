@@ -117,3 +117,131 @@ def test_underline_pieces_join_but_frames_do_not():
     assert len(merge(words)) == 1
     edges = [Drawing(0, "vector", (0, 0, 0), x, 80, x + 47, 81, True) for x in (60, 113)]
     assert len(merge(edges)) == 2
+
+
+def test_renderer_limited_layers_are_not_gated():
+    import json
+    from pathlib import Path
+
+    from bench import compare
+
+    base = json.loads(Path("results/baseline/libreoffice/results.json").read_text())
+    new = json.loads(json.dumps(base))
+    new["cases"]["equations"]["scores"]["shapes"] = 0.0
+    assert compare.compare(base, new)["regressions"] == []
+    new["meta"]["renderer"] = "word"
+    assert compare.compare(base, new)["regressions"]
+
+
+def test_gap_across_a_leader_is_not_placement():
+    ref, out = doc(TEXT), doc(TEXT)
+    out.words[2].x0 += 30
+    out.words[2].x1 += 30
+    assert score(ref, out)["placement"] < 100
+    out.words[2].after_leader = True
+    assert score(ref, out)["placement"] == 100.0
+
+
+def test_leader_words_mark_the_next_word(tmp_path):
+    import shutil
+    import subprocess
+
+    import pytest
+
+    from bench.extract import read
+
+    if not shutil.which("soffice"):
+        pytest.skip("needs LibreOffice")
+    (tmp_path / "l.txt").write_text("Mixture . . . . . . . . RICH\nThrottle........OPEN\n")
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(tmp_path), str(tmp_path / "l.txt")],
+                   check=True, capture_output=True, timeout=120)
+    words = {w.token: w for w in read(tmp_path / "l.pdf").words}
+    assert words["rich"].after_leader and words["open"].after_leader and not words["mixture"].after_leader
+
+
+def test_margin_line_numbers_leave_the_words(tmp_path):
+    from bench.extract import Doc, Line, Page, Word, _drop_line_numbers
+
+    d = Doc(pages=[Page(612.0, 792.0)])
+    for li in range(6):
+        y = 72 + 14 * li
+        d.lines.append(Line(0, li, 40, y, 300, y + 10))
+        d.words.append(Word(str(li + 1), str(li + 1), 0, li, 40, y, 48, y + 10))
+        d.words.append(Word("text", "text", 0, li, 72, y, 300, y + 10))
+    d.words.append(Word("12", "12", 0, 5, 280, 160, 300, 170))
+    _drop_line_numbers(d)
+    assert [w.token for w in d.words].count("text") == 6 and "1" not in [w.token for w in d.words]
+    assert "12" in [w.token for w in d.words] and d.lines[0].x0 == 72
+
+
+def test_right_aligned_line_numbers_above_a_page_number_leave_the_words():
+    from bench.extract import Doc, Line, Page, Word, _drop_line_numbers
+
+    d = Doc(pages=[Page(612.0, 792.0)])
+    for li in range(12):
+        y, n = 72 + 14 * li, str(li + 1)
+        d.lines.append(Line(0, li, 40, y, 300, y + 10))
+        d.words.append(Word(n, n, 0, li, 97 - 3.5 * len(n), y, 97, y + 10))
+        d.words.append(Word("text", "text", 0, li, 108, y, 300, y + 10))
+    d.lines.append(Line(0, 12, 93, 733, 97, 743))
+    d.words.append(Word("1", "1", 0, 12, 93.5, 733, 97, 743))
+    _drop_line_numbers(d)
+    assert [w.token for w in d.words if w.token != "text"] == ["1"]
+
+
+def test_follow_groups_touching_paths():
+    from bench.metrics.editability import _group
+
+    items = [(0, "path", (10, 10, 20, 20)), (0, "path", (20, 10, 30, 20)), (0, "image", (25, 15, 40, 30)),
+             (0, "path", (100, 100, 110, 110)), (1, "path", (10, 10, 20, 20))]
+    got = sorted((p, k, b) for p, k, b, _ in _group(items))
+    assert len(got) == 3 and (0, "image", (10, 10, 40, 30)) in got
+
+
+def test_follow_leaves_out_page_furniture():
+    from bench.extract import Doc, Page, Word
+    from bench.metrics.editability import _furniture
+
+    d = Doc(pages=[Page(612.0, 792.0), Page(612.0, 792.0)])
+    for p in (0, 1):
+        d.words.append(Word("body", "body", p, 0, 72, 100, 540, 700))
+    db = [(0, "path", (72, 85, 540, 86)), (1, "path", (72, 85, 540, 86)),
+          (0, "path", (10, 10, 40, 40)), (0, "path", (0, 0, 221, 792)), (0, "path", (100, 300, 300, 301))]
+    assert _furniture(db, d) == {0, 1, 2, 3}
+
+
+def test_follow_furniture_edges_logos_and_footnote_separator():
+    from bench.extract import Doc, Page, Word
+    from bench.metrics.editability import _furniture
+
+    d = Doc(pages=[Page(595.0, 842.0)])
+    d.words += [Word("title", "title", 0, 0, 160, 280, 430, 300, size=24),
+                Word("body", "body", 0, 1, 72, 320, 520, 590, size=11),
+                Word("rows", "rows", 0, 2, 72, 610, 520, 700, size=11),
+                Word("logo", "logo", 0, 2, 380, 80, 500, 100, size=9),
+                Word("note", "note", 0, 3, 72, 730, 300, 740, size=8)]
+    db = [(0, "path", (-88, -125, 212, 221)), (0, "path", (45, 0, 148, 71)),
+          (0, "image", (354, 71, 524, 166)), (0, "path", (72, 720, 216, 720.5)),
+          (0, "path", (72, 500, 300, 560)), (0, "path", (72, 600, 520, 600.5))]
+    assert _furniture(db, d, footnotes=True) == {0, 1, 2, 3}
+    assert _furniture(db, d) == {0, 1, 2}
+
+
+def test_word_slabs_and_border_pieces_stack_into_one_box():
+    from bench.metrics.drawings import Drawing, merge
+
+    grey, black = (230, 230, 230), (0, 0, 0)
+    out = merge([Drawing(5, "vector", grey, 113, 172, 509, 188), Drawing(5, "vector", grey, 113, 188, 488, 204),
+                 Drawing(5, "vector", grey, 113, 204, 509, 220), Drawing(5, "vector", black, 113, 172, 114, 200),
+                 Drawing(5, "vector", black, 113, 200, 114, 230), Drawing(5, "vector", black, 300, 50, 320, 70),
+                 Drawing(5, "vector", black, 300, 70, 325, 90)])
+    boxes = sorted((round(d.x0), round(d.y0), round(d.x1), round(d.y1)) for d in out)
+    assert boxes == [(113, 172, 114, 230), (113, 172, 509, 220), (300, 50, 320, 70), (300, 70, 325, 90)]
+
+
+def test_font_face_names():
+    from bench.metrics.fonts import _face
+
+    assert _face("AQIPOK+LibertinusSerif-BoldItalic") == ("libertinusserif", True, True)
+    assert _face("TimesNewRomanPSMT") == ("timesnewroman", False, False)
+    assert _face("NewCMMath-Book") == ("newcmmath", False, False)

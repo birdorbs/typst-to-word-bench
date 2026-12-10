@@ -1,6 +1,8 @@
 """Rank a run's worst templates with the likely cause of each low layer.
 
-python scripts/worst.py RUN_DIR [--n 20] > worst.md
+python scripts/worst.py RUN_DIR [--beside RUN --label NAME]... [--n 20] > worst.md
+
+Each --beside run is compared with the nearest earlier column of the same renderer (else the ranked run).
 """
 import argparse
 import json
@@ -15,11 +17,23 @@ def _v(s: dict, k: str) -> float:
     return 100.0 if s.get(k) is None else s[k]
 
 
-def causes(c: dict) -> list[str]:
+def causes(c: dict, seen: tuple[str, dict] | None = None) -> list[str]:
+    fo, where = c.get("fonts") or {}, ""
+    if "fonts" not in c and seen and seen[1]:
+        where, fo = f" under {seen[0]}; this run predates the font check", seen[1]
+    font = []
+    if fo and not fo.get("ok", True):
+        bits = []
+        if fo.get("substituted"):
+            bits.append("substituted " + ", ".join(fo["substituted"]))
+        if fo.get("synthesized"):
+            bits.append("synthesized " + ", ".join(fo["synthesized"]))
+        font = ["FONTS: " + "; ".join(bits) + f" (layout layers likely affected{where})"]
     if c.get("status") != "ok":
         return [f"failed at {c.get('failed_at')}: {str(c.get('error', ''))[:160]}"]
+    out_font = font
     s, lay = c["scores"], c.get("layout") or {}
-    out = []
+    out = list(out_font)
     pr, pages = lay.get("page_ratio"), (lay.get("pages_ref"), lay.get("pages_out"))
     if pr and (pr > 1.15 or pr < 0.87):
         out.append(f"pages {pages[0]} → {pages[1]}")
@@ -68,7 +82,7 @@ def load(path: str) -> dict:
     return doc
 
 
-def row(cid: str, c: dict) -> dict:
+def row(cid: str, c: dict, seen: tuple[str, dict] | None = None) -> dict:
     s = c["scores"]
     vals = {k: s[k] for k in LAYERS if s.get(k) is not None}
     failed = c.get("status") != "ok"
@@ -77,7 +91,7 @@ def row(cid: str, c: dict) -> dict:
         "id": cid, "split": c.get("split"), "issues": c.get("issues") or [], "failed": failed,
         "mean": statistics.mean(vals.values()) if vals else 0.0, "low": 0.0 if failed or not vals else vals[worst],
         "weak": ["failed"] if failed else [f"{k} {v:.0f}" for k, v in sorted(vals.items(), key=lambda kv: kv[1]) if v < LOW],
-        "causes": causes(c),
+        "causes": causes(c, seen),
         "warnings": [k.split("::")[1] for k in (c.get("warnings") or {}) if k.startswith("docx::")],
     }
 
@@ -85,43 +99,73 @@ def row(cid: str, c: dict) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("run", help="run dir or results.json; ranks by this one")
-    ap.add_argument("--beside", help="a second run (results.json or dir) shown beside it")
+    ap.add_argument("--beside", action="append", default=[],
+                    help="another run (results.json or dir) shown beside it; repeat for more")
+    ap.add_argument("--label", action="append", default=[], help="column label for each --beside, in order")
     ap.add_argument("--n", type=int, default=25)
     a = ap.parse_args()
     doc = load(a.run)
-    other = load(a.beside) if a.beside else None
-    rows = sorted((row(cid, c) for cid, c in doc["cases"].items()), key=lambda r: (r["low"], r["mean"]))
+    others = [load(b) for b in a.beside]
+    labels = [a.label[k] if k < len(a.label) else (o.get("meta", {}).get("renderer") or "other")
+              for k, o in enumerate(others)]
+    def seen(cid: str) -> tuple[str, dict] | None:
+        for lab, o in zip(labels, others):
+            fo = (o["cases"].get(cid) or {}).get("fonts")
+            if fo is not None:
+                return lab, fo
+        return None
+
+    rows = sorted((row(cid, c, seen(cid)) for cid, c in doc["cases"].items()), key=lambda r: (r["low"], r["mean"]))
     meta = doc.get("meta", {})
-    om = other.get("meta", {}) if other else {}
     print(f"# Worst templates\n\nRanked by the lowest layer under {meta.get('renderer_version') or meta.get('renderer')} "
           f"(metrics v{meta.get('metrics_version')}, Quillmark {str(meta.get('quillmark_commit', ''))[:7]}), then mean, "
           f"over {len(rows)} cases. Layers below {LOW:.0f} are listed.")
-    if other:
-        print(f"The last column is the same case under {om.get('renderer_version') or om.get('renderer')} "
-              f"(metrics v{om.get('metrics_version')}).")
+    for lab, o in zip(labels, others):
+        om = o.get("meta", {})
+        print(f"The {lab} column is the same case under {om.get('renderer_version') or om.get('renderer')} "
+              f"(metrics v{om.get('metrics_version')}, Quillmark {str(om.get('quillmark_commit', ''))[:7]}).")
+    if any("predates the font check" in c for r in rows for c in r["causes"]):
+        print("A FONTS cause read from another column means this run predates the font check: "
+              "the faces that column's renderer lacked, which this one likely lacks too.")
     print()
-    head = "| # | Template | Weak layers | Likely cause | Issues | Quillmark warnings |"
-    if other:
-        head += f" {om.get('renderer', 'other')} weak layers |"
-    print(head)
-    print("|---" * (7 if other else 6) + "|")
+    print("| # | Template | Weak layers | Likely cause | Issues | Quillmark warnings |" + "".join(f" {lab} |" for lab in labels))
+    print("|---" * (6 + len(others)) + "|")
     for k, r in enumerate(rows[: a.n], 1):
         line = (f"| {k} | {r['id']} ({r['split']}) | {', '.join(r['weak']) or '—'} | {'; '.join(r['causes']) or '—'} | "
                 f"{', '.join('#' + str(i) for i in r['issues']) or '—'} | {', '.join(r['warnings']) or '—'} |")
-        if other:
-            oc = other["cases"].get(r["id"])
-            line += f" {', '.join(row(r['id'], oc)['weak']) or '—' if oc else 'not run'} |"
+        for o in others:
+            oc = o["cases"].get(r["id"])
+            line += f" {(', '.join(row(r['id'], oc)['weak']) or '—') if oc else 'not run'} |"
         print(line)
     print("\n## Lowest per layer\n")
-    print("| Layer | Lowest three |" + (f" {om.get('renderer')} lowest three |" if other else ""))
-    print("|---|---|" + ("---|" if other else ""))
+    print("| Layer | Lowest three |" + "".join(f" {lab} |" for lab in labels))
+    print("|---|---|" + "---|" * len(others))
     for layer in LAYERS:
         cells = []
-        for d in [doc] + ([other] if other else []):
+        for d in [doc] + others:
             got = sorted((c["scores"][layer], cid) for cid, c in d["cases"].items()
                          if c.get("status") == "ok" and c["scores"].get(layer) is not None)
             cells.append(", ".join(f"{cid} {v:.0f}" for v, cid in got[:3]))
         print(f"| {layer} | " + " | ".join(cells) + " |")
+    runs = [doc] + others
+    for k, (lab, o) in enumerate(zip(labels, others), 1):
+        renderer = o.get("meta", {}).get("renderer")
+        j = next((j for j in range(k - 1, -1, -1) if runs[j].get("meta", {}).get("renderer") == renderer), 0)
+        base, base_label = runs[j], labels[j - 1] if j else "the ranked run"
+        moves = []
+        for cid, c in base["cases"].items():
+            oc = o["cases"].get(cid)
+            if not oc or c.get("status") != "ok" or oc.get("status") != "ok":
+                continue
+            for layer in LAYERS:
+                v, w = c["scores"].get(layer), oc["scores"].get(layer)
+                if v is not None and w is not None and abs(w - v) >= 10:
+                    moves.append((w - v, cid, layer, v, w))
+        if moves:
+            print(f"\n## Largest moves, {lab} against {base_label}\n")
+            print("| Template | Layer | From | To |\n|---|---|---|---|")
+            for dv, cid, layer, v, w in sorted(moves, key=lambda m: -abs(m[0]))[:20]:
+                print(f"| {cid} | {layer} | {v:.0f} | {w:.0f} |")
 
 
 if __name__ == "__main__":
