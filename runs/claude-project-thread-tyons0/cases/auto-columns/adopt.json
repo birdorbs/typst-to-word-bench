@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "assets/fonts/texgyretermes-regular.otf",
+    "assets/fonts/texgyretermes-italic.otf",
+    "assets/fonts/texgyretermes-bold.otf",
+    "assets/fonts/texgyretermes-bolditalic.otf",
+    "assets/fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "quill",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [],
+  "fonts": [
+    "TeX Gyre Termes"
+  ]
+}

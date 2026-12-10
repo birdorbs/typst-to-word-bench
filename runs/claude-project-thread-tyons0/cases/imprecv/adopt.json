@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/imprecv/1.0.1/quill/template.typ",
+    "work/cases/imprecv/1.0.1/quill/template.yml",
+    "work/cases/imprecv/1.0.1/quill/Quill.yaml",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/LICENSE",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/README.md",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/assets/thumbnail.2.png",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/cv.typ",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/cv.typ.schema.json",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/template/template.typ",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/template/template.yml",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/typst.toml",
+    "work/cases/imprecv/1.0.1/quill/packages/imprecv-1.0.1/utils.typ",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/DejaVuSansMono-Bold.ttf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/DejaVuSansMono.ttf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/Typst-LICENSES.txt",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/imprecv/1.0.1/quill/assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: linux libertine",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 106,
+      "col": 21,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: consolas",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 372,
+      "col": 40,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: linux libertine",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 6,
+      "col": 15,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: linux libertine",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 44,
+      "col": 25,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: linux libertine",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 31,
+      "col": 25,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/imprecv/1.0.1/quill -f docx",
+  "quill": {
+    "name": "imprecv",
+    "version": "0.0.1",
+    "path": "work/cases/imprecv/1.0.1/quill",
+    "plate": "template.typ"
+  },
+  "source": "@preview/imprecv:1.0.1",
+  "packages": [
+    {
+      "spec": "@preview/imprecv:1.0.1",
+      "license": "Apache-2.0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "DejaVu Sans Mono",
+    "NewComputerModern Math"
+  ]
+}
