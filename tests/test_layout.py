@@ -274,6 +274,25 @@ def test_outlined_letters_drawn_as_one_word_path_are_found():
     assert _pieces_of(ref, out, [0, 1, 2, 3], set()) == [(0, [0, 1])]
 
 
+def test_forced_break_lines_left_alone_are_not_newly_ragged():
+    from bench.extract import Doc, Line, Page, Word
+    from bench.metrics.editability import gaps
+
+    def roster(first: float, third: float) -> Doc:
+        d = Doc(pages=[Page(612.0, 792.0)])
+        widths = [first, 200.0, third, 120.0, 90.0]
+        for li, w in enumerate(widths):
+            y = 72 + 14 * li
+            d.lines.append(Line(0, li, 72, y, 72 + w, y + 10, 0))
+            names = [f"name{li}", f"role{li}"]
+            d.words.append(Word(names[0], names[0], 0, li, 72, y, 72 + w / 3, y + 10, size=10))
+            d.words.append(Word(names[1], names[1], 0, li, 72 + w / 2, y, 72 + w, y + 10, size=10))
+        return d
+
+    assert gaps(roster(200, 200), roster(400, 200))["gaps"] == 100.0
+    assert gaps(roster(200, 200), roster(200, 100))["gaps"] == 75.0
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 
