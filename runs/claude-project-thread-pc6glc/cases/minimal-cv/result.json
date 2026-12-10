@@ -3,7 +3,6 @@
  "spec": "@preview/minimal-cv:0.2.0",
  "issues": [],
  "warnings": {
-  "docx::rasterized": 1,
   "typst::compile": 1,
   "typst::missing_glyph": 1
  },
@@ -40,16 +39,16 @@
   },
   "converted": {
    "headings": 30,
-   "paragraphs": 138,
+   "paragraphs": 131,
    "list_items": 3,
    "tables": 49,
    "equations": 0,
    "links": 3,
    "footnotes": 0,
    "line_breaks": 2,
-   "pictures": 9,
-   "shapes": 23,
-   "text_boxes": 8,
+   "pictures": 0,
+   "shapes": 25,
+   "text_boxes": 1,
    "fields": {}
   },
   "structure": 100.0,
@@ -65,7 +64,7 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 74.35,
+  "shapes": 74.61,
   "drawings_ref": 36,
   "drawings_out": 38,
   "lost": [
@@ -82,21 +81,20 @@
    "p1 vector #99b9d6 106\u00d76 at (412, 424) resized to 71\u00d76",
    "p1 vector #99b9d6 71\u00d76 at (412, 384) resized to 106\u00d76",
    "p1 vector #99b9d6 6\u00d76 at (64, 159) resized to 4\u00d74",
-   "p1 vector #99b9d6 6\u00d76 at (64, 588) resized to 3\u00d73",
-   "p1 vector #99b9d6 1\u00d735 at (67, 455) resized to 1\u00d721",
-   "p1 vector #cea1b7 4\u00d74 at (66, 377) resized to 3\u00d73"
+   "p1 vector #99b9d6 6\u00d76 at (64, 588) resized to 4\u00d74",
+   "p1 vector #99b9d6 1\u00d735 at (67, 455) resized to 1\u00d721"
   ],
   "extra": [
    "p3 vector #99b9d6 188\u00d72 at (366, 194)",
    "p3 vector #99b9d6 188\u00d72 at (366, 741)",
+   "p1 vector #6697c1 6\u00d76 at (64, 137)",
+   "p4 vector #6697c1 6\u00d76 at (64, 273)",
    "p3 vector #99b9d6 1\u00d735 at (67, 402)",
-   "p1 vector #6697c1 5\u00d75 at (79, 138)",
-   "p4 vector #6697c1 5\u00d75 at (79, 273)",
    "p4 vector #99b9d6 1\u00d717 at (67, 437)",
-   "p4 vector #99b9d6 4\u00d74 at (80, 274)",
-   "p3 vector #99b9d6 3\u00d73 at (68, 450)",
-   "p4 vector #99b9d6 3\u00d73 at (68, 420)",
-   "p4 vector #99b9d6 3\u00d73 at (68, 466)"
+   "p3 vector #99b9d6 4\u00d74 at (66, 449)",
+   "p4 vector #99b9d6 4\u00d74 at (66, 420)",
+   "p4 vector #99b9d6 4\u00d74 at (66, 466)",
+   "p4 vector #99b9d6 4\u00d74 at (66, 274)"
   ]
  },
  "editability": {
@@ -116,7 +114,7 @@
   "strict": 17.14,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 74.35,
+  "shapes": 74.61,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 4.0
