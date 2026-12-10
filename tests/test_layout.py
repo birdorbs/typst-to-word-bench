@@ -179,7 +179,7 @@ def test_follow_groups_touching_paths():
 
     items = [(0, "path", (10, 10, 20, 20)), (0, "path", (20, 10, 30, 20)), (0, "image", (25, 15, 40, 30)),
              (0, "path", (100, 100, 110, 110)), (1, "path", (10, 10, 20, 20))]
-    got = sorted(_group(items))
+    got = sorted((p, k, b) for p, k, b, _ in _group(items))
     assert len(got) == 3 and (0, "image", (10, 10, 40, 30)) in got
 
 

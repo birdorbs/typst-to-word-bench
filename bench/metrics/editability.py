@@ -151,7 +151,7 @@ def drawings(pdf: Path) -> list[tuple[int, str, tuple[float, float, float, float
     """(page, kind, (x0, y0, x1, y1) top-down) of every drawing, where the
     paths and images that touch or overlap on a page make one drawing: a
     figure printed as many paths moves as one."""
-    return _group(_objects(pdf))
+    return [(p, k, b) for p, k, b, _ in _group(_objects(pdf))]
 
 
 def _group(items):
@@ -177,7 +177,7 @@ def _group(items):
     for g in groups.values():
         kind = "image" if any(k == "image" for _, k, _ in g) else "path"
         out.append((g[0][0], kind, (min(b[0] for _, _, b in g), min(b[1] for _, _, b in g),
-                                    max(b[2] for _, _, b in g), max(b[3] for _, _, b in g))))
+                                    max(b[2] for _, _, b in g), max(b[3] for _, _, b in g)), g))
     return out
 
 
@@ -208,10 +208,11 @@ def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc) -> dict:
     pairs = {i: j for i, j in align(before, after) if before.words[i].token not in inserted}
     if not pairs:
         return {"follow": None, "drawings": 0}
-    db, da = drawings(before_pdf), drawings(after_pdf)
+    groups, da = _group(_objects(before_pdf)), _objects(after_pdf)
+    db = [(p, k, b) for p, k, b, _ in groups]
     furniture = _furniture(db, before)
     total = ok = 0
-    for n, (page, kind, (x0, y0, x1, y1)) in enumerate(db):
+    for n, (page, kind, (x0, y0, x1, y1), members) in enumerate(groups):
         if page >= len(before.pages) or n in furniture:
             continue
         w, h = before.pages[page].width, before.pages[page].height
@@ -221,15 +222,18 @@ def score(before_pdf: Path, after_pdf: Path, before: Doc, after: Doc) -> dict:
         if i is None:
             continue
         a = after.words[pairs[i]]
-        want_page, want_y = a.page, a.cy + (y0 - before.words[i].cy)
+        dy = a.cy - before.words[i].cy
         total += 1
-        same = [
-            b
-            for p2, k2, b in da
-            if p2 == want_page and k2 == kind and abs(b[0] - x0) <= POSITION_PT
-            and _close(b[2] - b[0], x1 - x0) and _close(b[3] - b[1], y1 - y0)
-        ]
-        if any(abs(b[1] - want_y) <= TOLERANCE_PT for b in same):
+        moved = sum(
+            any(
+                p2 == a.page and k2 == mk and abs(b[0] - m[0]) <= POSITION_PT
+                and _close(b[2] - b[0], m[2] - m[0]) and _close(b[3] - b[1], m[3] - m[1])
+                and abs(b[1] - (m[1] + dy)) <= TOLERANCE_PT
+                for p2, k2, b in da
+            )
+            for _, mk, m in members
+        )
+        if moved >= len(members) / 2:
             ok += 1
     return {"follow": None if total == 0 else round(100.0 * ok / total, 2), "drawings": total}
 
