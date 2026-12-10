@@ -61,6 +61,8 @@
  },
  "drawings": {
   "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 18,
   "drawings_out": 48,
   "lost": [],
