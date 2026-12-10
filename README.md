@@ -30,6 +30,17 @@ The dev loop for a Quillmark fix: build qmcli on your branch, then
 bench run --cases probe,#2658 --quillmark-repo ../quillmark
 ```
 
+One Universe case against a qmcli you built, without the gate:
+
+```sh
+bench run --cases basic-report --renderer libreoffice --qmcli ../quillmark/target/release/qmcli --out /tmp/one --no-gate
+```
+
+The adopted fixture is cached under `work/cases/<id>`; delete that folder to
+fetch it again. A cloud agent session reaches packages.typst.org only if its
+environment allowed the host when the session started; in an older session the
+adopt fails as an infrastructure failure, and CI (below) remains the way in.
+
 ### Scoring a Quillmark branch in CI
 
 Where packages.typst.org is out of reach, CI fetches the corpus instead:
