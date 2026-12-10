@@ -46,6 +46,9 @@ SHOWN_SCALE = 0.5
 GRADIENT_STEP = 12
 GRADIENT_MIN = 3
 COUNT_SHARE = 0.5
+INK_SCALE = 2.0
+INK_SLACK_PT = 2.0
+INK_SHARE = 0.5
 
 
 @dataclass
@@ -488,6 +491,53 @@ def _moved_rasters(ref, out, skip: set[int], used: set[int]):
     return found
 
 
+class _Ink:
+    """A PDF's pages as printed, rendered on first use."""
+
+    def __init__(self, pdf: Path):
+        self.pdf, self.pages = pdf, {}
+
+    def crop(self, page: int, box: tuple):
+        import numpy as np
+
+        if page not in self.pages:
+            with PDFIUM:
+                doc = pdfium.PdfDocument(str(self.pdf))
+                try:
+                    pixels = None
+                    if page < len(doc):
+                        pixels = np.asarray(doc[page].render(scale=INK_SCALE).to_pil().convert("RGB"), dtype=int)
+                finally:
+                    doc.close()
+            self.pages[page] = pixels
+        pixels = self.pages[page]
+        if pixels is None:
+            return None
+        h, w = pixels.shape[:2]
+        x0, y0, x1, y1 = (round(v * INK_SCALE) for v in box)
+        return pixels[max(0, y0):min(h, y1), max(0, x0):min(w, x1)].reshape(-1, 3)
+
+
+def _shows(ref_ink: _Ink, out_ink: _Ink, d: Drawing) -> bool:
+    """Whether the export prints a reference vector where it stood: its
+    colour covers at least half the share of its box in the export that it
+    covers in the reference. A picture laid over a vector's place does not
+    stand for it unless it shows it."""
+    if not d.colour:
+        return True
+    t = INK_SLACK_PT
+    box = (d.x0 - t, d.y0 - t, d.x1 + t, d.y1 + t)
+    r, o = ref_ink.crop(d.page, box), out_ink.crop(d.page, box)
+    if r is None or o is None or not len(r) or not len(o):
+        return True
+
+    def share(px) -> float:
+        return float((abs(px - d.colour).max(axis=1) <= COLOUR_TOLERANCE).mean())
+
+    want = share(r)
+    return want == 0 or share(o) >= INK_SHARE * want
+
+
 def _pieces_of(ref, out, lost: list[int], used: set[int]):
     """Reference vectors drawn as one path apiece that the export draws as
     one path of many subpaths, as Word draws a word of outlined letters:
@@ -513,10 +563,12 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     lost: list[Drawing] = []
     changed: list[str] = []
     rasterized: set[int] = set()
+    ref_ink, out_ink = _Ink(ref_pdf), _Ink(out_pdf)
     for k, o in enumerate(out):
         if o.kind != "picture":
             continue
-        group = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in rasterized and _inside(d, o)]
+        group = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in rasterized and _inside(d, o)
+                 and _shows(ref_ink, out_ink, d)]
         if len(group) >= 2:
             rasterized.update(group)
             used.add(k)

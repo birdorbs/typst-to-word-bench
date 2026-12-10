@@ -34,6 +34,9 @@ def causes(c: dict, seen: tuple[str, dict] | None = None) -> list[str]:
     out_font = font
     s, lay = c["scores"], c.get("layout") or {}
     out = list(out_font)
+    nested = ((c.get("structure") or {}).get("converted") or {}).get("anchors_in_text_boxes")
+    if nested:
+        out.append(f"{nested} drawings anchored inside a text box (Word for Mac does not draw them)")
     pr, pages = lay.get("page_ratio"), (lay.get("pages_ref"), lay.get("pages_out"))
     if pr and (pr > 1.15 or pr < 0.87):
         out.append(f"pages {pages[0]} → {pages[1]}")
