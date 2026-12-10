@@ -1,6 +1,6 @@
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **median** | 99.01 | 100 | 98.32 | 99.27 | 74.05 | 100 | 74.39 | 100 | 100 | 100 | |
+| **median** | 99.01 | 100 | 98.16 (-0.16) | 99.28 (+0.01) | 75.06 (+1.01) | 100 | 74.6 (+0.21) | 100 | 100 | 100 | |
 
 ‡ fonts substituted in the renderer (26 cases): widths and breaks there may differ for that reason, not the export.
 - abiding-ifacconf: substituted NewCMMath

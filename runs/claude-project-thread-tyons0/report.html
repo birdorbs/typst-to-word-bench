@@ -7,7 +7,7 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · quillmark ae26c90d94 · metrics v40 · 2026-12-10T15:12:23+00:00</p>
+<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · quillmark ae26c90d94 · metrics v40 · 2026-12-10T15:53:43+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 45 cases, 0 failed · medians content 98.64, placement 99.66, spacing 97.75, breaks 98.4, strict 54.17, structure 100.0, shapes 76.25, paint 100.0, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
@@ -70,6 +70,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#card-in-grid'>card-in-grid</a></td><td class=>94.87</td><td class=>100</td><td class=mid>83.21</td><td class=>96.55</td><td class=>94.87</td><td class=>100</td><td class=>88.11</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#graceful-genetics'>graceful-genetics</a></td><td class=>99.01</td><td class=>97.82</td><td class=>98.48</td><td class=>91.68</td><td class=mid>83.48</td><td class=>100</td><td class=>100</td><td class=>99.64</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#classy-german-invoice'>classy-german-invoice</a></td><td class=>99.01</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>99.01</td><td class=>100</td><td class=>93.18</td><td class=>99.88</td><td class=>85.71</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
+<tr><td><a href='#content-sized-cells'>content-sized-cells</a></td><td class=>94.74</td><td class=>100</td><td class=>90.38</td><td class=>100</td><td class=>94.74</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#moderner-cv'>moderner-cv</a></td><td class=>98.7</td><td class=>100</td><td class=>97.75</td><td class=>97.18</td><td class=>92.86</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#qm-numbered-letter'>qm-numbered-letter</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>96.08</td><td class=>98.18</td><td class=>–</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#margin-row-numbers'>margin-row-numbers</a></td><td class=>96.51</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>96.51</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
@@ -627,6 +628,12 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p class=muted>Edits: {&quot;follow&quot;: 85.71, &quot;drawings&quot;: 7, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 44, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <p class=muted>Warnings: docx::rasterized×1</p>
 <div class=pair><img src='cases/classy-german-invoice/pages/ref-1.png' loading=lazy><img src='cases/classy-german-invoice/pages/out-1.png' loading=lazy></div>
+<h2 id='content-sized-cells'>content-sized-cells <span class=muted>cases/content-sized-cells</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2508'>#2508</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 2→2, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 3.9 pt · drift {'median': 0.1, 'p90': 3.9} · words 54/57 matched, 94.44% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 4, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 10, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/content-sized-cells/pages/ref-1.png' loading=lazy><img src='cases/content-sized-cells/pages/out-1.png' loading=lazy></div>
 <h2 id='moderner-cv'>moderner-cv <span class=muted>@preview/moderner-cv:0.2.2</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 5→5, list_items 4→4, tables 14→14, equations 0→0, links 4→4, footnotes 0→0 · pictures 0, shapes 5, text boxes 0, line breaks 5</p>
 <p class=muted>Pages 1/1 · first line offset -0.0 pt · drift {'median': 8.5, 'p90': 17.5} · words 152/154 matched, 95.39% in order</p>

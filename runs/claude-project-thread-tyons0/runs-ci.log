@@ -69,11 +69,12 @@ rounded-pills                    ok     content=100.0 placement=100.0 spacing=90
 translucent-rounded-box          ok     content=100.0 placement=98.73 spacing=83.33 breaks=100.0 strict=56.96 structure=- shapes=78.25 paint=100.0 follow=66.67 gaps=100.0
 cover-svg                        ok     content=100.0 placement=100.0 spacing=100.0 breaks=95.29 strict=91.86 structure=- shapes=50.0 paint=100.0 follow=- gaps=100.0
 half-point-column                ok     content=98.51 placement=100.0 spacing=100.0 breaks=92.63 strict=72.0 structure=- shapes=90.83 paint=96.67 follow=- gaps=100.0
+content-sized-cells              ok     content=94.74 placement=100.0 spacing=90.38 breaks=100.0 strict=94.74 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 
 report: runs/ci/report.html
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **median** | 99.01 | 100 | 98.32 | 99.27 | 74.05 | 100 | 74.39 | 100 | 100 | 100 | |
+| **median** | 99.01 | 100 | 98.16 (-0.16) | 99.28 (+0.01) | 75.06 (+1.01) | 100 | 74.6 (+0.21) | 100 | 100 | 100 | |
 
 ‡ fonts substituted in the renderer (26 cases): widths and breaks there may differ for that reason, not the export.
 - abiding-ifacconf: substituted NewCMMath
