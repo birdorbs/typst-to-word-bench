@@ -1,0 +1,45 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/appreciated-letter/0.1.0/quill/main.typ",
+    "work/cases/appreciated-letter/0.1.0/quill/Quill.yaml",
+    "work/cases/appreciated-letter/0.1.0/quill/packages/appreciated-letter-0.1.0/LICENSE",
+    "work/cases/appreciated-letter/0.1.0/quill/packages/appreciated-letter-0.1.0/README.md",
+    "work/cases/appreciated-letter/0.1.0/quill/packages/appreciated-letter-0.1.0/lib.typ",
+    "work/cases/appreciated-letter/0.1.0/quill/packages/appreciated-letter-0.1.0/template/main.typ",
+    "work/cases/appreciated-letter/0.1.0/quill/packages/appreciated-letter-0.1.0/typst.toml",
+    "work/cases/appreciated-letter/0.1.0/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/appreciated-letter/0.1.0/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/appreciated-letter/0.1.0/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/appreciated-letter/0.1.0/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/appreciated-letter/0.1.0/quill/assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: pt sans",
+      "code": "typst::compile",
+      "file": "@preview/appreciated-letter:0.1.0/lib.typ",
+      "line": 24,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/appreciated-letter/0.1.0/quill -f docx",
+  "quill": {
+    "name": "appreciated_letter",
+    "version": "0.0.1",
+    "path": "work/cases/appreciated-letter/0.1.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/appreciated-letter:0.1.0",
+  "packages": [
+    {
+      "spec": "@preview/appreciated-letter:0.1.0",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}

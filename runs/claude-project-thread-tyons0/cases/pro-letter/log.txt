@@ -1,0 +1,47 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/pro-letter/0.1.1/quill --today 2026-01-01 -o runs/ci/cases/pro-letter/ref.pdf
+[exit 0]
+runs/ci/cases/pro-letter/ref.pdf
+
+[WARN] pagebreak may not occur inside of a paragraph and was ignored (typst::compile)
+  --> @preview/pro-letter:0.1.1/lib.typ:171:10
+[WARN] parbreak may not occur inside of a paragraph and was ignored (typst::compile)
+  --> @preview/pro-letter:0.1.1/lib.typ:171:31
+[WARN] parbreak may not occur inside of a paragraph and was ignored (typst::compile)
+  --> @preview/pro-letter:0.1.1/lib.typ:173:82
+[WARN] parbreak may not occur inside of a paragraph and was ignored (typst::compile)
+  --> @preview/pro-letter:0.1.1/lib.typ:177:37
+[WARN] parbreak may not occur inside of a paragraph and was ignored (typst::compile)
+  --> @preview/pro-letter:0.1.1/lib.typ:183:64
+[WARN] parbreak may not occur inside of a paragraph and was ignored (typst::compile)
+  --> @preview/pro-letter:0.1.1/lib.typ:185:51
+[WARN] v may not occur inside of a paragraph and was ignored (typst::compile)
+  --> @preview/pro-letter:0.1.1/lib.typ:187:26
+[WARN] parbreak may not occur inside of a paragraph and was ignored (typst::compile)
+  --> @preview/pro-letter:0.1.1/lib.typ:187:58
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/pro-letter/0.1.1/quill --today 2026-01-01 -o runs/ci/cases/pro-letter/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hzgqe_br --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+Fontconfig error: No writable cache directories
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hzgqe_br --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hzgqe_br --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/pro-letter/lo runs/ci/cases/pro-letter/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/pro-letter/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+

@@ -1,0 +1,80 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/elsearticle/3.1.0/quill --today 2026-01-01 -o runs/ci/cases/elsearticle/ref.pdf
+[exit 0]
+runs/ci/cases/elsearticle/ref.pdf
+
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> @preview/equate:0.3.2/src/equate.typ:191:6
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:38:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> @preview/equate:0.3.2/src/equate.typ:339:25
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:43:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:80:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:89:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:90:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:105:3
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:114:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:115:8
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:135:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:139:1
+  hint: make sure your images and equations have alt text
+[WARN] not PDF/UA-1: missing alt text (typst::pdf_ua)
+  --> main.typ:143:1
+  hint: make sure your images and equations have alt text
+[WARN] unknown font family: xits (typst::compile)
+  --> @preview/elsearticle:3.1.0/src/elsearticle.typ:52:42
+[WARN] unknown font family: stix two text (typst::compile)
+  --> @preview/elsearticle:3.1.0/src/elsearticle.typ:52:42
+[WARN] unknown font family: xits math (typst::compile)
+  --> @preview/elsearticle:3.1.0/src/elsearticle.typ:100:38
+[WARN] unknown font family: stix two math (typst::compile)
+  --> @preview/elsearticle:3.1.0/src/elsearticle.typ:100:38
+[WARN] unknown font family: xits (typst::compile)
+  --> @preview/elsearticle:3.1.0/src/elsearticle.typ:101:52
+[WARN] unknown font family: stix two text (typst::compile)
+  --> @preview/elsearticle:3.1.0/src/elsearticle.typ:101:52
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/elsearticle/3.1.0/quill --today 2026-01-01 -o runs/ci/cases/elsearticle/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6zk8eiss --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6zk8eiss --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6zk8eiss --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
