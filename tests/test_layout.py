@@ -452,3 +452,24 @@ def test_moved_outlined_word_and_faint_fill(tmp_path):
          " q /Faint gs 1 0 0 rg 100 708 63 20 re f Q", "out.pdf")
     r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
     assert r["lost"] == [] and r["extra"] == []
+
+
+def test_dotted_rule_matches_leader_dots_but_a_solid_rule_does_not(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, name: str):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pdf.pages[0].Resources = pikepdf.Dictionary(Font=pikepdf.Dictionary(F1=pikepdf.Dictionary(
+            Type=pikepdf.Name.Font, Subtype=pikepdf.Name.Type1, BaseFont=pikepdf.Name.Helvetica)))
+        pdf.pages[0].Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    dots = "BT /F1 10 Tf 200 700 Td (" + "." * 72 + ") Tj ET"
+    page("0 G 1 w [0 2] 0 d 1 J 200 701 m 400 701 l S", "ref.pdf")
+    page(dots, "out.pdf")
+    assert score(tmp_path / "ref.pdf", tmp_path / "out.pdf")["lost"] == []
+    page("0 G 1 w 200 701 m 400 701 l S", "ref.pdf")
+    assert len(score(tmp_path / "ref.pdf", tmp_path / "out.pdf")["lost"]) == 1
