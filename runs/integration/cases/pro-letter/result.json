@@ -80,6 +80,17 @@
    "p2 vector #000000 19\u00d71 at (316, 100)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 9,

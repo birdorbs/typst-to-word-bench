@@ -95,6 +95,17 @@
    "p3 vector #000000 2\u00d760 at (211, 56)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 97.37,
   "drawings": 38,

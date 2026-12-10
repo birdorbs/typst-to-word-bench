@@ -99,6 +99,17 @@
    "p1 vector #ffffff 11\u00d79 at (478, 312)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 2,

@@ -66,6 +66,19 @@
   "changed": [],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif"
+  ],
+  "substituted": [
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 1,

@@ -94,6 +94,22 @@
    "p6 vector #000000 6\u00d78 at (191, 285)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "NewCM10",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "NewCM10",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 98.33,
   "drawings": 60,

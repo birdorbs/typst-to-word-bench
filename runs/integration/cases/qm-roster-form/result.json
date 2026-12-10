@@ -62,6 +62,17 @@
   "changed": [],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "Roboto"
+  ],
+  "out": [
+   "Roboto"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 1,

@@ -88,6 +88,19 @@
    "p2 vector #ededee 44\u00d79 at (220, 30)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCM10"
+  ],
+  "out": [
+   "LibertinusSerif",
+   "NewCM10"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 22,

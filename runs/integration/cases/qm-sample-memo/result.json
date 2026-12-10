@@ -73,6 +73,21 @@
   ],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "CopperplateCCBold",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "DejaVuSans",
+   "LiberationSerif"
+  ],
+  "substituted": [
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 3,

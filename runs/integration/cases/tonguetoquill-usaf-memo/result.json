@@ -89,6 +89,19 @@
    "p4 vector #000000 71\u00d70 at (476, 432)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif"
+  ],
+  "substituted": [
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 88.89,
   "drawings": 9,

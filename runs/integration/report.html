@@ -7,7 +7,7 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark 8fe48615c4 · metrics v17 · 2026-12-10T06:01:45+00:00</p>
+<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark dd4041731e · metrics v18 · 2026-12-10T06:18:22+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 34 cases, 0 failed · medians content 99.01, placement 99.73, spacing 74.67, breaks 99.1, strict 77.85, structure 96.66, shapes 99.17, paint 100.0, follow 100.0, gaps 100.0</p>
 <p class=down>Regressions: brilliant-cv: spacing 67.71 -&gt; 64.58; clean-dhbw: shapes 83.0 -&gt; 34.09; inline-box-gaps: strict 95.83 -&gt; 83.33; margin-grid-heading: spacing 100.0 -&gt; 87.5; paragraphs-in-cell: spacing 42.86 -&gt; 28.57</p>
@@ -17,7 +17,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#bloated-neurips'>bloated-neurips</a></td><td class=>96.52</td><td class=>99.92 <span class=down>-0.02</span></td><td class=>100</td><td class=>97.41</td><td class=bad>7.38</td><td class=>96.54</td><td class=>99.17</td><td class=>100</td><td class=>100</td><td class=>100</td><td>22/13</td><td>tuning</td></tr>
 <tr><td><a href='#fine-lncs'>fine-lncs</a></td><td class=>96.93</td><td class=>99.44</td><td class=>97.37</td><td class=>95.19</td><td class=bad>11.45</td><td class=mid>75.76</td><td class=>99.83 <span class=up>+97.49</span></td><td class=>100</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#definitely-not-isec-thesis'>definitely-not-isec-thesis</a></td><td class=>88.06</td><td class=>100</td><td class=>92.86</td><td class=>99.29</td><td class=bad>15.18</td><td class=mid>78.12 <span class=up>+68.74</span></td><td class=mid>68.97</td><td class=>100</td><td class=>100</td><td class=>100</td><td>21/18</td><td>tuning</td></tr>
-<tr><td><a href='#modern-cv'>modern-cv</a></td><td class=>96.53 <span class=up>+0.73</span></td><td class=>99.74</td><td class=bad>52.5 <span class=up>+2.5</span></td><td class=>100 <span class=up>+0.8</span></td><td class=bad>15.59 <span class=up>+3.36</span></td><td class=>95.83 <span class=up>+33.33</span></td><td class=>100 <span class=up>+7.46</span></td><td class=>99.58</td><td class=>100 <span class=up>+100</span></td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
+<tr><td><a href='#modern-cv'>modern-cv</a></td><td class=>96.53 <span class=up>+0.73</span></td><td class=>99.74</td><td class=bad>52.5 <span class=up>+2.5</span></td><td class=>100 <span class=up>+0.8</span></td><td class=bad>15.59 <span class=up>+3.36</span></td><td class=>95.83 <span class=up>+33.33</span></td><td class=>100 <span class=up>+7.46</span></td><td class=>99.58</td><td class=>100 <span class=up>+75</span></td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#minimal-cv'>minimal-cv</a></td><td class=>85.52</td><td class=>97.88</td><td class=mid>61.54</td><td class=>93.93</td><td class=bad>17.14</td><td class=>100</td><td class=mid>74.61 <span class=up>+0.73</span></td><td class=>100</td><td class=>100</td><td class=>100</td><td>4/1</td><td>tuning</td></tr>
 <tr><td><a href='#qm-roster-form'>qm-roster-form</a></td><td class=>100</td><td class=>100</td><td class=>88.89</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=bad>25</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#fireside'>fireside</a></td><td class=>92.87</td><td class=>100</td><td class=mid>60</td><td class=>94.58</td><td class=bad>25.32</td><td class=>–</td><td class=>100 <span class=up>+100</span></td><td class=>100 <span class=up>+100</span></td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
@@ -40,7 +40,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#card-in-grid'>card-in-grid</a></td><td class=>94.87</td><td class=>100</td><td class=mid>60 <span class=up>+10</span></td><td class=>96.55</td><td class=>94.87</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#unequivocal-ams'>unequivocal-ams</a></td><td class=>95.05</td><td class=>98.32</td><td class=>91.49</td><td class=>96.21</td><td class=mid>61.78</td><td class=mid>76.67</td><td class=>94.31 <span class=up>+0.58</span></td><td class=>100</td><td class=>100</td><td class=mid>75</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#rule-under-heading'>rule-under-heading</a></td><td class=>100</td><td class=>100</td><td class=mid>63.64</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100 <span class=up>+100</span></td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
-<tr><td><a href='#brilliant-cv'>brilliant-cv</a></td><td class=>99.67 <span class=up>+0.33</span></td><td class=>97.68 <span class=up>+0.01</span></td><td class=mid>64.58 <span class=down>-3.13</span></td><td class=>99.48 <span class=up>+0.35</span></td><td class=>92.62 <span class=up>+50.82</span></td><td class=>96.77</td><td class=>88.6 <span class=up>+7.01</span></td><td class=>99.76 <span class=up>+0.24</span></td><td class=>100 <span class=up>+25</span></td><td class=mid>75 <span class=up>+75</span></td><td>2/2</td><td>tuning</td></tr>
+<tr><td><a href='#brilliant-cv'>brilliant-cv</a></td><td class=>99.67 <span class=up>+0.33</span></td><td class=>97.68 <span class=up>+0.01</span></td><td class=mid>64.58 <span class=down>-3.13</span></td><td class=>99.48 <span class=up>+0.35</span></td><td class=>92.62 <span class=up>+50.82</span></td><td class=>96.77</td><td class=>88.6 <span class=up>+7.01</span></td><td class=>99.76 <span class=up>+0.24</span></td><td class=>100 <span class=up>+21.43</span></td><td class=mid>75 <span class=up>+75</span></td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#chapter-heading'>chapter-heading</a></td><td class=>100</td><td class=>100</td><td class=mid>65.22</td><td class=>100</td><td class=>96.32</td><td class=>87.5 <span class=up>+75</span></td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#clean-math-thesis'>clean-math-thesis</a></td><td class=>96.94 <span class=down>-0.12</span></td><td class=>99.63 <span class=up>+0.18</span></td><td class=mid>65.38 <span class=up>+3.69</span></td><td class=>99.44</td><td class=mid>83.48 <span class=up>+19.69</span></td><td class=mid>74.83 <span class=up>+10.4</span></td><td class=mid>83.29 <span class=up>+29.78</span></td><td class=>100</td><td class=>100</td><td class=>100</td><td>13/13</td><td>tuning</td></tr>
 <tr><td><a href='#inline-box-gaps'>inline-box-gaps</a></td><td class=>100</td><td class=>100 <span class=up>+2.15</span></td><td class=>100 <span class=up>+25</span></td><td class=>95.79 <span class=down>-1.05</span></td><td class=mid>83.33 <span class=down>-12.5</span></td><td class=>–</td><td class=mid>65.42</td><td class=>100</td><td class=>100</td><td class=>100 <span class=up>+100</span></td><td>1/1</td><td>probe</td></tr>
@@ -70,6 +70,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2660'>#2660</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 4→4, list_items 2→0, tables 1→2, equations 1→1, links 10→8, footnotes 0→0 · pictures 0, shapes 1, text boxes 0, line breaks 9</p>
 <p class=muted>Pages 2/2 · first line offset 4.3 pt · drift {'median': 34.6, 'p90': 48.1} · words 1258/1275 matched, 97.06% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath, TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: none · extra: p2 vector #efefef 88×13 at (155, 110); p2 vector #efefef 88×13 at (155, 136); p2 vector #efefef 88×13 at (155, 163); p2 vector #efefef 88×13 at (155, 190); p2 vector #efefef 48×13 at (107, 110); p2 vector #efefef 48×13 at (107, 136); p2 vector #efefef 48×13 at (107, 163); p2 vector #efefef 48×13 at (107, 190)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 7, &quot;gaps&quot;: 0.0, &quot;gap_pairs&quot;: 94, &quot;ragged_before&quot;: 10, &quot;ragged_after&quot;: 14}</p>
 <div class=pair><img src='cases/charged-ieee/pages/ref-1.png' loading=lazy><img src='cases/charged-ieee/pages/out-1.png' loading=lazy></div>
@@ -77,6 +78,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='clean-dhbw'>clean-dhbw <span class=muted>@preview/clean-dhbw:0.6.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 16→12, list_items 15→14, tables 2→4, equations 6→6, links 23→19, footnotes 0→0 · pictures 2, shapes 26, text boxes 15, line breaks 3</p>
 <p class=muted>Pages 12/12 · first line offset 0.0 pt · drift {'median': 173.2, 'p90': 189.2} · words 1172/1198 matched, 98.46% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p6 vector #fafafa 397×148 at (113, 172) · changed: none · extra: p6 vector #fafafa 389×21 at (122, 113); p6 vector #fafafa 379×21 at (132, 113); p6 vector #fafafa 389×21 at (122, 246); p6 vector #fafafa 379×21 at (132, 246); p6 vector #fafafa 389×16 at (122, 135); p6 vector #fafafa 389×16 at (122, 151); p6 vector #fafafa 389×16 at (122, 167); p6 vector #fafafa 389×16 at (122, 183); p6 vector #fafafa 389×16 at (122, 199); p6 vector #fafafa 389×16 at (122, 215); p6 vector #fafafa 379×16 at (132, 135); p6 vector #fafafa 379×16 at (132, 151)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 11, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 959, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 4}</p>
 <p class=muted>Warnings: docx::rasterized×1, typst::compile×9</p>
@@ -89,6 +91,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='bloated-neurips'>bloated-neurips <span class=muted>@preview/bloated-neurips:0.8.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 19→19, list_items 117→114, tables 1→1, equations 11→11, links 22→18, footnotes 2→2 · pictures 0, shapes 516, text boxes 515, line breaks 2</p>
 <p class=muted>Pages 22/13 · first line offset 1.9 pt · drift {'median': 1585.6, 'p90': 1637.7} · words 5172/5215 matched, 98.38% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath, TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: p3 vector #000000 145×1 at (108, 698) resized to 99×1 · extra: p1 vector #000000 404×8 at (104, 78); p1 vector #000000 398×2 at (107, 132)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 7, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1345, &quot;ragged_before&quot;: 20, &quot;ragged_after&quot;: 20}</p>
 <p class=muted>Warnings: docx::unstructured_text×1, typst::compile×2</p>
@@ -102,6 +105,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2675'>#2675</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 5→5, list_items 5→0, tables 1→1, equations 3→3, links 22→12, footnotes 2→2 · pictures 1, shapes 2, text boxes 2, line breaks 5</p>
 <p class=muted>Pages 3/3 · first line offset 27.6 pt · drift {'median': 78.9, 'p90': 385.1} · words 569/585 matched, 93.15% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p2 vector #87898c 1×127 at (150, 226) · changed: p1 vector #000000 58×1 at (134, 653) resized to 88×1; p2 vector #000000 58×1 at (134, 642) resized to 88×1 · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 21, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 206, &quot;ragged_before&quot;: 20, &quot;ragged_after&quot;: 20}</p>
 <p class=muted>Warnings: docx::rasterized×1, docx::unstructured_text×1, typst::compile×1</p>
@@ -131,6 +135,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='minimal-cv'>minimal-cv <span class=muted>@preview/minimal-cv:0.2.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 30→30, list_items 3→3, tables 0→49, equations 0→0, links 3→3, footnotes 0→0 · pictures 0, shapes 25, text boxes 1, line breaks 2</p>
 <p class=muted>Pages 4/1 · first line offset 10.3 pt · drift {'median': 1036.1, 'p90': 2255.6} · words 251/280 matched, 80.88% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCM10. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p1 vector #99b9d6 188×2 at (366, 567); p1 vector #99b9d6 188×2 at (366, 708); p1 vector #99b9d6 1×21 at (67, 399); p1 vector #99b9d6 1×17 at (67, 694); p1 vector #99b9d6 4×4 at (66, 433); p1 vector #99b9d6 4×4 at (66, 502); p1 vector #99b9d6 4×4 at (66, 678); p1 vector #99b9d6 4×4 at (66, 724) · changed: p1 vector #99b9d6 106×6 at (412, 424) resized to 71×6; p1 vector #99b9d6 71×6 at (412, 384) resized to 106×6; p1 vector #99b9d6 6×6 at (64, 159) resized to 4×4; p1 vector #99b9d6 6×6 at (64, 588) resized to 4×4; p1 vector #99b9d6 1×35 at (67, 455) resized to 1×21 · extra: p3 vector #99b9d6 188×2 at (366, 194); p3 vector #99b9d6 188×2 at (366, 741); p1 vector #6697c1 6×6 at (64, 137); p4 vector #6697c1 6×6 at (64, 273); p3 vector #99b9d6 1×35 at (67, 402); p4 vector #99b9d6 1×17 at (67, 437); p3 vector #99b9d6 4×4 at (66, 449); p4 vector #99b9d6 4×4 at (66, 420); p4 vector #99b9d6 4×4 at (66, 466); p4 vector #99b9d6 4×4 at (66, 274)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 20, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 76, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 3}</p>
 <p class=muted>Warnings: typst::compile×1, typst::missing_glyph×1</p>
@@ -186,6 +191,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='elsearticle'>elsearticle <span class=muted>@preview/elsearticle:3.1.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 13→13, list_items 1→0, tables 2→6, equations 11→3, links 17→16, footnotes 0→0 · pictures 8, shapes 4, text boxes 3, line breaks 1</p>
 <p class=muted>Pages 6/6 · first line offset -0.0 pt · drift {'median': 15.3, 'p90': 67.3} · words 647/672 matched, 97.68% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: p4 vector #ffffff 24×34 at (291, 164) resized to 17×30; p5 vector #ffffff 24×34 at (291, 164) resized to 17×30; p4 vector #ffffff 23×33 at (191, 353) resized to 16×29; p4 vector #ffffff 23×33 at (391, 353) resized to 16×29; p5 vector #ffffff 23×33 at (191, 358) resized to 16×29; p5 vector #ffffff 23×33 at (391, 358) resized to 16×29 · extra: p1 vector #000000 388×1 at (104, 283); p2 vector #000000 388×1 at (104, 218); p3 vector #000000 11×27 at (219, 238); p6 vector #000000 8×9 at (377, 282); p6 vector #000000 8×9 at (378, 264); p6 vector #000000 6×11 at (213, 264); p3 vector #000000 12×5 at (183, 277); p3 vector #000000 8×8 at (241, 275); p3 vector #000000 6×8 at (406, 273); p6 vector #000000 6×8 at (395, 282); p3 vector #000000 6×8 at (239, 246); p6 vector #000000 6×8 at (191, 285)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 98.33, &quot;drawings&quot;: 60, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 150, &quot;ragged_before&quot;: 7, &quot;ragged_after&quot;: 7}</p>
 <p class=muted>Warnings: docx::rasterized×1, typst::compile×6</p>
@@ -199,6 +205,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2658'>#2658</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 3→3, list_items 0→0, tables 1→4, equations 10→10, links 2→1, footnotes 0→0 · pictures 12, shapes 24, text boxes 16, line breaks 1</p>
 <p class=muted>Pages 3/3 · first line offset -0.1 pt · drift {'median': 36.4, 'p90': 65.1} · words 1014/1099 matched, 90.14% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: 7 vectors p1 595×842 at (0, 0) rasterized as one picture; 7 vectors p2 595×842 at (0, 0) rasterized as one picture; 10 vectors p3 595×842 at (0, 0) rasterized as one picture · extra: p1 picture 595×842 at (0, 0); p1 picture 595×842 at (0, 0); p2 picture 595×842 at (0, 0); p2 picture 595×842 at (0, 0); p3 picture 595×842 at (0, 0); p3 picture 595×842 at (0, 0); p1 vector #f4ebdd 595×842 at (0, 0); p2 vector #f4ebdd 595×842 at (0, 0); p3 vector #f4ebdd 595×842 at (0, 0); p2 vector #000000 422×1 at (76, 504); p2 vector #000000 422×1 at (76, 104); p2 vector #000000 422×0 at (76, 169)</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 320, &quot;ragged_before&quot;: 5, &quot;ragged_after&quot;: 5}</p>
 <p class=muted>Warnings: docx::probes_disabled×1, docx::margins_assumed×1, docx::rasterized×1, docx::link_internal×1, typst::compile×2</p>
@@ -209,6 +216,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2713'>#2713</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 5→5, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
 <p class=muted>Pages 1/1 · first line offset 4.2 pt · drift {'median': 19.0, 'p90': 42.7} · words 24/36 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: p1 vector #000000 28×1 at (207, 138) resized to 36×1 · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 18, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
 <div class=pair><img src='cases/equations/pages/ref-1.png' loading=lazy><img src='cases/equations/pages/out-1.png' loading=lazy></div>
@@ -223,6 +231,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='imprecv'>imprecv <span class=muted>@preview/imprecv:1.0.1</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 10→10, list_items 32→32, tables 0→0, equations 0→0, links 14→14, footnotes 0→0 · pictures 0, shapes 2, text boxes 2, line breaks 8</p>
 <p class=muted>Pages 2/2 · first line offset 2.7 pt · drift {'median': 3.0, 'p90': 11.0} · words 862/862 matched, 99.19% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: none · extra: p1 vector #000000 543×2 at (34, 120); p1 vector #000000 543×2 at (34, 410); p1 vector #000000 543×2 at (34, 512); p1 vector #000000 543×2 at (34, 683); p2 vector #000000 543×2 at (34, 51); p2 vector #000000 543×2 at (34, 184); p2 vector #000000 543×2 at (34, 236); p2 vector #000000 543×2 at (34, 287); p2 vector #000000 543×2 at (34, 402)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 8, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 438, &quot;ragged_before&quot;: 37, &quot;ragged_after&quot;: 36}</p>
 <p class=muted>Warnings: docx::font_not_embedded×1, typst::compile×5</p>
@@ -257,6 +266,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2731'>#2731</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 4→4, list_items 4→3, tables 1→1, equations 1→1, links 5→3, footnotes 0→1 · pictures 0, shapes 1, text boxes 1, line breaks 0</p>
 <p class=muted>Pages 1/1 · first line offset 3.5 pt · drift {'median': 1.7, 'p90': 44.2} · words 318/321 matched, 93.08% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: none · extra: p1 vector #000000 126×1 at (54, 722)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 43, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
 <div class=pair><img src='cases/article-two-column/pages/ref-1.png' loading=lazy><img src='cases/article-two-column/pages/out-1.png' loading=lazy></div>
@@ -276,6 +286,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='graceful-genetics'>graceful-genetics <span class=muted>@preview/graceful-genetics:0.2.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 5→5, list_items 3→3, tables 0→0, equations 1→1, links 3→3, footnotes 0→0 · pictures 1, shapes 1, text boxes 0, line breaks 2</p>
 <p class=muted>Pages 2/2 · first line offset 3.4 pt · drift {'median': 7.2, 'p90': 20.2} · words 655/660 matched, 99.85% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Edits: {&quot;follow&quot;: 66.67, &quot;drawings&quot;: 3, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 94, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
 <p class=muted>Warnings: docx::ink_dropped×1, typst::compile×7</p>
 <div class=pair><img src='cases/graceful-genetics/pages/ref-1.png' loading=lazy><img src='cases/graceful-genetics/pages/out-1.png' loading=lazy></div>
@@ -290,6 +301,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='unequivocal-ams'>unequivocal-ams <span class=muted>@preview/unequivocal-ams:0.1.2</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 4→4, list_items 1→0, tables 1→1, equations 25→25, links 6→5, footnotes 0→0 · pictures 0, shapes 2, text boxes 2, line breaks 4</p>
 <p class=muted>Pages 2/2 · first line offset 2.2 pt · drift {'median': 1.0, 'p90': 87.3} · words 634/662 matched, 99.37% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: p2 vector #000000 2×95 at (148, 229) resized to 2×126; p2 vector #000000 2×95 at (324, 229) resized to 2×124; p2 vector #000000 2×95 at (383, 229) resized to 2×124; p2 vector #000000 2×95 at (460, 229) resized to 2×126; p1 vector #000000 15×1 at (411, 534) resized to 24×1; p1 vector #000000 7×1 at (363, 529) resized to 8×0; p1 vector #000000 6×1 at (389, 530) resized to 8×1; p1 vector #000000 5×1 at (441, 534) resized to 9×1; p1 vector #000000 5×1 at (459, 534) resized to 8×0 · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 13, &quot;gaps&quot;: 75.0, &quot;gap_pairs&quot;: 206, &quot;ragged_before&quot;: 5, &quot;ragged_after&quot;: 6}</p>
 <p class=muted>Warnings: typst::compile×1</p>
@@ -320,6 +332,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2642'>#2642</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 25→10, list_items 8→7, tables 3→7, equations 30→18, links 30→26, footnotes 0→0 · pictures 8, shapes 12, text boxes 4, line breaks 2</p>
 <p class=muted>Pages 13/13 · first line offset 0.2 pt · drift {'median': 1.7, 'p90': 89.7} · words 1645/1737 matched, 99.39% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p3 vector #000000 395×2 at (122, 240); p3 vector #000000 379×2 at (138, 290); p3 vector #000000 374×2 at (144, 254); p3 vector #000000 370×2 at (147, 131); p3 vector #000000 350×2 at (167, 269); p3 vector #000000 346×2 at (171, 153); p3 vector #000000 329×2 at (188, 182); p3 vector #000000 307×2 at (210, 218); p4 vector #000000 289×2 at (228, 131); p5 vector #000000 276×2 at (241, 131); p3 vector #000000 229×2 at (289, 196); p3 vector #000000 224×2 at (294, 167) · changed: p9 vector #008002 63×63 at (397, 77) resized to 40×47; p9 vector #008002 63×63 at (334, 130) resized to 43×47; p9 vector #008002 63×63 at (167, 77) resized to 40×47; p9 vector #008002 63×63 at (105, 130) resized to 43×47; p9 vector #008002 63×63 at (366, 103) resized to 47×49; p9 vector #008002 63×63 at (136, 103) resized to 47×49; p9 vector #008002 54×57 at (312, 157) resized to 52×45; p9 vector #008002 54×57 at (82, 157) resized to 52×45; p9 vector #800080 47×49 at (201, 131) resized to 30×35; p9 vector #800080 47×49 at (431, 131) resized to 30×35; p9 vector #800080 42×43 at (394, 173) resized to 40×31; p9 vector #800080 42×43 at (165, 173) resized to 40×31 · extra: p7 vector #f2e6f2 454×54 at (71, 516); p9 vector #fd0202 133×120 at (85, 89); p9 vector #fd0202 133×120 at (309, 89); p1 vector #fd0202 58×53 at (393, 79); p1 vector #fd0202 58×53 at (116, 79); p9 vector #008002 39×39 at (116, 142); p9 vector #008002 39×39 at (340, 142); p9 vector #008002 38×39 at (403, 89); p9 vector #008002 38×39 at (179, 89); p9 vector #2ecc40 71×18 at (275, 422); p7 vector #660066 456×2 at (70, 516); p7 vector #660066 456×2 at (70, 569)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 87, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1138, &quot;ragged_before&quot;: 6, &quot;ragged_after&quot;: 6}</p>
 <p class=muted>Warnings: docx::rasterized×1, docx::spacing_dropped×1</p>
@@ -339,6 +352,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='rubber-article'>rubber-article <span class=muted>@preview/rubber-article:0.5.2</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 9→7, list_items 0→0, tables 1→2, equations 2→2, links 2→2, footnotes 0→0 · pictures 0, shapes 6, text boxes 5, line breaks 0</p>
 <p class=muted>Pages 4/4 · first line offset 0.9 pt · drift {'median': 21.4, 'p90': 33.7} · words 941/947 matched, 98.41% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Edits: {&quot;follow&quot;: 75.0, &quot;drawings&quot;: 4, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 107, &quot;ragged_before&quot;: 20, &quot;ragged_after&quot;: 20}</p>
 <div class=pair><img src='cases/rubber-article/pages/ref-1.png' loading=lazy><img src='cases/rubber-article/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/rubber-article/pages/ref-2.png' loading=lazy><img src='cases/rubber-article/pages/out-2.png' loading=lazy></div>
@@ -359,6 +373,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='ttuile'>ttuile <span class=muted>@preview/ttuile:0.2.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 10→9, list_items 2→2, tables 0→1, equations 6→3, links 10→8, footnotes 1→1 · pictures 1, shapes 20, text boxes 2, line breaks 2</p>
 <p class=muted>Pages 3/3 · first line offset -0.1 pt · drift {'median': 8.3, 'p90': 24.2} · words 708/712 matched, 99.86% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p3 vector #000000 483×1 at (56, 70); p3 vector #000000 483×1 at (56, 99); p1 vector #00a933 46×1 at (70, 245); p3 vector #000000 1×30 at (56, 70); p3 vector #000000 1×30 at (539, 70); p2 vector #3465a4 3×1 at (401, 104) · changed: p2 vector #00a933 317×1 at (75, 80) resized to 400×1; p1 vector #000000 146×1 at (56, 748) resized to 121×1; p2 vector #00a933 75×1 at (401, 80) resized to 46×1; p3 vector #000000 30×1 at (225, 314) resized to 52×1; p3 vector #000000 30×1 at (271, 314) resized to 52×1; p3 vector #000000 30×1 at (318, 314) resized to 52×1 · extra: p1 vector #000000 488×2 at (56, 70); p1 vector #000000 488×2 at (56, 143); p1 vector #000000 2×54 at (57, 91); p1 vector #000000 2×54 at (542, 91); p1 vector #000000 2×22 at (57, 70); p1 vector #000000 2×22 at (57, 70); p1 vector #000000 2×22 at (542, 70); p1 vector #000000 2×22 at (542, 70)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 29, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 288, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 4}</p>
 <p class=muted>Warnings: docx::font_not_embedded×1, typst::compile×8, typst::missing_glyph×1</p>
@@ -394,6 +409,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo <span class=muted>@preview/tonguetoquill-usaf-memo:5.2.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 2→2, tables 1→10, equations 0→0, links 1→1, footnotes 0→0 · pictures 2, shapes 3, text boxes 3, line breaks 8</p>
 <p class=muted>Pages 5/6 · first line offset 0.0 pt · drift {'median': 3.3, 'p90': 456.4} · words 1487/1506 matched, 98.99% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p6 vector #000000 42×1 at (71, 164) · changed: p4 vector #000000 2×171 at (71, 70) resized to 2×139; p4 vector #000000 2×171 at (227, 70) resized to 2×137; p4 vector #000000 2×171 at (383, 70) resized to 2×137; p4 vector #000000 2×171 at (539, 70) resized to 2×139; p5 vector #000000 72×0 at (468, 112) resized to 57×1; p6 vector #000000 56×1 at (122, 160) resized to 43×1 · extra: p3 vector #000000 471×2 at (71, 710); p3 vector #000000 469×2 at (72, 692); p4 vector #000000 2×53 at (72, 71); p4 vector #000000 2×53 at (540, 71); p4 vector #000000 2×51 at (228, 72); p4 vector #000000 2×51 at (384, 72); p4 vector #000000 71×0 at (476, 432)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 88.89, &quot;drawings&quot;: 9, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 671, &quot;ragged_before&quot;: 27, &quot;ragged_after&quot;: 22}</p>
 <p class=muted>Warnings: docx::rasterized×1, typst::compile×2</p>
@@ -406,6 +422,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='qm-sample-memo'>qm-sample-memo <span class=muted>quillmark-fixture:sample_memo/0.2.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 2→2, tables 0→7, equations 0→0, links 0→0, footnotes 0→0 · pictures 1, shapes 8, text boxes 8, line breaks 3</p>
 <p class=muted>Pages 2/2 · first line offset -0.0 pt · drift {'median': 0.9, 'p90': 256.7} · words 208/208 matched, 92.79% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: none · changed: p2 vector #000000 0×13 at (72, 169) resized to 1×16; p2 vector #000000 0×13 at (117, 169) resized to 1×16 · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 3, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 95, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
 <p class=muted>Warnings: docx::form_field_declined×1, docx::font_not_embedded×1</p>
@@ -440,6 +457,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <h2 id='qm-numbered-letter'>qm-numbered-letter <span class=muted>quillmark-fixture:numbered_letter/0.1.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→3, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 1, text boxes 1, line breaks 0</p>
 <p class=muted>Pages 1/1 · first line offset -0.0 pt · drift {'median': 0.0, 'p90': 0.3} · words 55/55 matched, 98.18% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted Roboto. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 18, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/qm-numbered-letter/pages/ref-1.png' loading=lazy><img src='cases/qm-numbered-letter/pages/out-1.png' loading=lazy></div>
 <h2 id='basic-resume'>basic-resume <span class=muted>@preview/basic-resume:0.2.10</span></h2>
@@ -452,6 +470,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2508'>#2508</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 1→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
 <p class=muted>Pages 1/1 · first line offset 0.6 pt · drift {'median': 0.7, 'p90': 0.7} · words 27/27 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 1, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 3, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 3}</p>
 <div class=pair><img src='cases/auto-columns/pages/ref-1.png' loading=lazy><img src='cases/auto-columns/pages/out-1.png' loading=lazy></div>
 <h2 id='curves'>curves <span class=muted>cases/curves</span></h2>
