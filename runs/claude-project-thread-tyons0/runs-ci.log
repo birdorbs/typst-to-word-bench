@@ -1,5 +1,5 @@
 quick-minutes                    ok     content=57.73 placement=98.53 spacing=74.95 breaks=100.0 strict=17.45 structure=18.18 shapes=13.93 paint=99.26 follow=100.0 gaps=100.0
-fine-lncs                        ok     content=96.93 placement=99.44 spacing=97.37 breaks=95.19 strict=11.45 structure=98.46 shapes=22.05 paint=100.0 follow=100.0 gaps=100.0
+fine-lncs                        ok     content=96.93 placement=99.44 spacing=97.37 breaks=95.19 strict=11.45 structure=98.46 shapes=23.58 paint=100.0 follow=100.0 gaps=100.0
 check-six                        ok     content=80.63 placement=96.48 spacing=56.24 breaks=99.4 strict=2.8 structure=- shapes=71.21 paint=99.88 follow=100.0 gaps=100.0
 pro-letter                       ok     content=100.0 placement=99.47 spacing=79.3 breaks=98.4 strict=80.63 structure=100.0 shapes=89.9 paint=100.0 follow=10.0 gaps=100.0
 sepia-memo                       ok     content=92.31 placement=99.28 spacing=62.1 breaks=96.78 strict=40.31 structure=87.5 shapes=50.0 paint=0.0 follow=- gaps=100.0
@@ -67,7 +67,6 @@ report: runs/ci/report.html
 | clean-dhbw ‡ | 98.24 | 99.73 | 69.59 (+0.79) | 95.27 | 5.43 | 77.61 | 80.87 | 99.81 | 100 | 100 | 1 |
 | clean-math-thesis ‡ | 97.06 | 99.45 | 63.95 (+2.83) | 99.44 | 63.79 | 67.26 | 60.69 | 100 | 100 | 100 | 1 |
 | dashing-dept-news | 98.85 | 98.14 | 56.03 (+0.26) | 93.77 | 48.29 | 100 | 62.9 | 92.14 | 100 | 100 | 1 |
-| fine-lncs ‡ | 96.93 | 99.44 | 97.37 | 95.19 | 11.45 | 98.46 | 22.05 (-1.53) | 100 | 100 | 100 | 1 |
 | graceful-genetics ‡ | 99.01 | 97.82 | 59.73 (+0.64) | 91.68 | 80.3 | 95 | 100 | 99.64 | 100 | 100 | 1 |
 | imprecv ‡ | 100 | 100 | 50.6 (+2.41) | 99.53 | 99.77 | 100 | 100 | 100 | 100 | 100 | 1 |
 | inline-box-gaps | 100 | 97.85 | 81.01 (+14.34) | 96.84 | 95.83 | – | 71.32 (+6.5) | 100 | 100 | 0 | 1 |
