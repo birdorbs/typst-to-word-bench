@@ -17,11 +17,11 @@
   "precision": 100.0,
   "strict": 100.0,
   "placement": 100.0,
-  "spacing": 70.0,
+  "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 0.5,
-   "p90": 13.8
+   "median": 0.1,
+   "p90": 0.1
   },
   "first_line_offset_pt": 4.9,
   "page_ratio": 1.0
@@ -71,8 +71,8 @@
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 243\u00d71 at (54, 91)",
-   "p1 vector #000000 243\u00d71 at (54, 161)",
+   "p1 vector #000000 243\u00d71 at (54, 90)",
+   "p1 vector #000000 243\u00d71 at (54, 160)",
    "p1 vector #000000 243\u00d71 at (54, 231)"
   ]
  },
@@ -99,7 +99,7 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 70.0,
+  "spacing": 100.0,
   "breaks": 100.0,
   "strict": 100.0,
   "structure": 100.0,

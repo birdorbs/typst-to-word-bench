@@ -10,22 +10,22 @@
  "layout": {
   "words_ref": 350,
   "words_out": 348,
-  "words_matched": 345,
+  "words_matched": 348,
   "pages_ref": 2,
   "pages_out": 2,
-  "content": 98.85,
-  "order": 97.68,
-  "recall": 98.57,
-  "precision": 99.14,
-  "strict": 48.29,
-  "placement": 98.45,
-  "spacing": 53.85,
-  "breaks": 93.77,
+  "content": 99.71,
+  "order": 99.14,
+  "recall": 99.43,
+  "precision": 100.0,
+  "strict": 74.86,
+  "placement": 98.47,
+  "spacing": 98.11,
+  "breaks": 93.53,
   "drift_pt": {
-   "median": 25.3,
-   "p90": 54.7
+   "median": 15.9,
+   "p90": 21.5
   },
-  "first_line_offset_pt": 23.9,
+  "first_line_offset_pt": 6.7,
   "page_ratio": 1.0
  },
  "structure": {
@@ -59,14 +59,14 @@
   }
  },
  "visual": {
-  "paint": 93.15,
+  "paint": 93.21,
   "painted_cells_ref": 715,
   "painted_cells_out": 716
  },
  "drawings": {
-  "shapes": 65.86,
-  "shapes_by_size": 86.99,
-  "shapes_by_count": 44.73,
+  "shapes": 64.8,
+  "shapes_by_size": 86.97,
+  "shapes_by_count": 42.62,
   "drawings_ref": 17,
   "drawings_out": 27,
   "lost": [
@@ -82,7 +82,8 @@
   ],
   "changed": [
    "p1 picture 397\u00d7284 at (71, 147) resized to 321\u00d7284",
-   "p2 vector #000000 287\u00d71 at (70, 305) resized to 228\u00d70"
+   "p1 vector #000000 229\u00d71 at (99, 576) stroked 0.5 pt, not 1 pt",
+   "p2 vector #000000 287\u00d71 at (70, 305) resized to 228\u00d70, stroked 0.5 pt, not 1 pt"
   ],
   "extra": [
    "p1 vector #ffffff 16\u00d717 at (478, 148)",
@@ -120,14 +121,14 @@
  },
  "status": "ok",
  "scores": {
-  "content": 98.85,
-  "placement": 98.45,
-  "spacing": 53.85,
-  "breaks": 93.77,
-  "strict": 48.29,
+  "content": 99.71,
+  "placement": 98.47,
+  "spacing": 98.11,
+  "breaks": 93.53,
+  "strict": 74.86,
   "structure": 100.0,
-  "paint": 93.15,
-  "shapes": 65.86,
+  "paint": 93.21,
+  "shapes": 64.8,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
