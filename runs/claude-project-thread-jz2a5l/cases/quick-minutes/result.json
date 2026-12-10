@@ -7,26 +7,25 @@
  "warnings": {
   "docx::rasterized": 1,
   "docx::link_internal": 1,
-  "docx::unstructured_text": 1,
   "typst::compile": 1
  },
  "layout": {
   "words_ref": 424,
-  "words_out": 424,
-  "words_matched": 421,
+  "words_out": 460,
+  "words_matched": 420,
   "pages_ref": 4,
   "pages_out": 4,
-  "content": 99.29,
-  "order": 94.06,
-  "recall": 99.29,
-  "precision": 99.29,
-  "strict": 70.52,
-  "placement": 96.2,
-  "spacing": 82.61,
+  "content": 95.02,
+  "order": 93.57,
+  "recall": 99.06,
+  "precision": 91.3,
+  "strict": 68.63,
+  "placement": 96.59,
+  "spacing": 82.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 10.0,
-   "p90": 62.3
+   "median": 12.8,
+   "p90": 53.0
   },
   "first_line_offset_pt": 10.0,
   "page_ratio": 1.0
@@ -42,7 +41,7 @@
    "figures": 0
   },
   "converted": {
-   "paragraphs": 111,
+   "paragraphs": 103,
    "headings": 8,
    "tables": 26,
    "equations": 0,
@@ -50,12 +49,11 @@
    "footnotes": 0,
    "line_breaks": 6,
    "pictures": 3,
-   "shapes": 15,
-   "text_boxes": 10,
+   "shapes": 20,
+   "text_boxes": 13,
    "fields": {
     "TOC": 1,
-    "PAGE": 1,
-    "SECTIONPAGES": 1
+    "PAGE": 2
    }
   },
   "structure": 18.18,
@@ -65,9 +63,9 @@
   }
  },
  "visual": {
-  "paint": 99.55,
+  "paint": 99.58,
   "painted_cells_ref": 25,
-  "painted_cells_out": 26
+  "painted_cells_out": 25
  },
  "drawings": {
   "shapes": 76.62,
@@ -81,33 +79,33 @@
   ],
   "extra": [
    "p1 vector #000000 329\u00d70 at (210, 238)",
-   "p2 vector #000000 314\u00d70 at (225, 608)",
+   "p2 vector #000000 314\u00d70 at (225, 598)",
    "p1 vector #000000 301\u00d70 at (237, 385)",
-   "p3 vector #000000 138\u00d71 at (257, 208)",
-   "p3 vector #000000 138\u00d71 at (113, 208)",
-   "p3 vector #000000 138\u00d71 at (401, 208)"
+   "p3 vector #000000 138\u00d71 at (257, 207)",
+   "p3 vector #000000 138\u00d71 at (113, 207)",
+   "p3 vector #000000 138\u00d71 at (401, 207)"
   ]
  },
  "editability": {
   "follow": 93.33,
   "drawings": 30,
-  "gaps": 100.0,
-  "gap_pairs": 240,
-  "ragged_before": 12,
-  "ragged_after": 12
+  "gaps": 25.0,
+  "gap_pairs": 218,
+  "ragged_before": 18,
+  "ragged_after": 21
  },
  "status": "ok",
  "scores": {
-  "content": 99.29,
-  "placement": 96.2,
-  "spacing": 82.61,
+  "content": 95.02,
+  "placement": 96.59,
+  "spacing": 82.0,
   "breaks": 100.0,
-  "strict": 70.52,
+  "strict": 68.63,
   "structure": 18.18,
-  "paint": 99.55,
+  "paint": 99.58,
   "shapes": 76.62,
   "follow": 93.33,
-  "gaps": 100.0,
+  "gaps": 25.0,
   "page_ratio": 1.0
  }
 }

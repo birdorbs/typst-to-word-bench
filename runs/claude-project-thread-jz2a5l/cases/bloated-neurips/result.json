@@ -3,29 +3,28 @@
  "spec": "@preview/bloated-neurips:0.8.0",
  "issues": [],
  "warnings": {
-  "docx::unstructured_text": 1,
   "typst::compile": 2
  },
  "layout": {
   "words_ref": 5728,
-  "words_out": 5723,
-  "words_matched": 5575,
+  "words_out": 6281,
+  "words_matched": 5329,
   "pages_ref": 13,
-  "pages_out": 22,
-  "content": 97.37,
-  "order": 91.35,
-  "recall": 97.33,
-  "precision": 97.41,
-  "strict": 6.65,
-  "placement": 99.94,
-  "spacing": 99.58,
-  "breaks": 97.44,
+  "pages_out": 13,
+  "content": 88.75,
+  "order": 96.77,
+  "recall": 93.03,
+  "precision": 84.84,
+  "strict": 19.92,
+  "placement": 99.96,
+  "spacing": 95.86,
+  "breaks": 97.34,
   "drift_pt": {
-   "median": 1585.8,
-   "p90": 1648.9
+   "median": 75.6,
+   "p90": 213.1
   },
-  "first_line_offset_pt": 0.8,
-  "page_ratio": 1.692
+  "first_line_offset_pt": -0.0,
+  "page_ratio": 1.0
  },
  "structure": {
   "reference": {
@@ -38,7 +37,7 @@
    "figures": 0
   },
   "converted": {
-   "paragraphs": 813,
+   "paragraphs": 292,
    "headings": 19,
    "list_items": 114,
    "tables": 1,
@@ -47,10 +46,10 @@
    "footnotes": 2,
    "line_breaks": 2,
    "pictures": 0,
-   "shapes": 516,
-   "text_boxes": 515,
+   "shapes": 522,
+   "text_boxes": 521,
    "fields": {
-    "PAGE": 1
+    "PAGE": 8
    }
   },
   "structure": 96.54,
@@ -82,25 +81,25 @@
   ]
  },
  "editability": {
-  "follow": 100.0,
+  "follow": 90.0,
   "drawings": 10,
   "gaps": 100.0,
-  "gap_pairs": 1332,
-  "ragged_before": 19,
-  "ragged_after": 19
+  "gap_pairs": 1327,
+  "ragged_before": 68,
+  "ragged_after": 65
  },
  "status": "ok",
  "scores": {
-  "content": 97.37,
-  "placement": 99.94,
-  "spacing": 99.58,
-  "breaks": 97.44,
-  "strict": 6.65,
+  "content": 88.75,
+  "placement": 99.96,
+  "spacing": 95.86,
+  "breaks": 97.34,
+  "strict": 19.92,
   "structure": 96.54,
   "paint": 100.0,
   "shapes": 99.77,
-  "follow": 100.0,
+  "follow": 90.0,
   "gaps": 100.0,
-  "page_ratio": 1.692
+  "page_ratio": 1.0
  }
 }

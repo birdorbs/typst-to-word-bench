@@ -24,9 +24,9 @@
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.0,
-   "p90": 2.5
+   "p90": 4.3
   },
-  "first_line_offset_pt": 2.5,
+  "first_line_offset_pt": 4.3,
   "page_ratio": 1.0
  },
  "structure": {
@@ -69,7 +69,7 @@
    "p1 vector #000000 113\u00d70 at (120, 213) rasterized"
   ],
   "extra": [
-   "p1 vector #000000 171\u00d71 at (72, 262)"
+   "p1 vector #000000 171\u00d71 at (72, 263)"
   ]
  },
  "editability": {

@@ -16,16 +16,16 @@
   "pages_ref": 1,
   "pages_out": 1,
   "content": 96.33,
-  "order": 83.7,
+  "order": 82.97,
   "recall": 96.5,
   "precision": 96.17,
-  "strict": 5.59,
-  "placement": 80.43,
-  "spacing": 38.98,
+  "strict": 2.8,
+  "placement": 80.07,
+  "spacing": 38.71,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 48.7,
-   "p90": 589.9
+   "median": 55.5,
+   "p90": 577.6
   },
   "first_line_offset_pt": 48.7,
   "page_ratio": 1.0
@@ -61,9 +61,9 @@
   "painted_cells_out": 1
  },
  "drawings": {
-  "shapes": 29.5,
+  "shapes": 29.56,
   "drawings_ref": 12,
-  "drawings_out": 38,
+  "drawings_out": 36,
   "lost": [
    "p1 vector #c0202a 255\u00d724 at (33, 378)",
    "p1 vector #c0202a 255\u00d715 at (307, 90)"
@@ -80,38 +80,38 @@
    "p1 vector #1b3a6b 254\u00d71 at (34, 758) rasterized"
   ],
   "extra": [
-   "p1 vector #fff2a8 258\u00d716 at (34, 682)",
-   "p1 vector #fff2a8 257\u00d716 at (307, 211)",
-   "p1 vector #c0202a 260\u00d72 at (306, 227)",
-   "p1 vector #c0202a 260\u00d72 at (306, 227)",
-   "p1 vector #c0202a 260\u00d72 at (306, 245)",
-   "p1 vector #c0202a 260\u00d72 at (306, 245)",
-   "p1 vector #c0202a 257\u00d72 at (33, 420)",
-   "p1 vector #c0202a 257\u00d72 at (33, 420)",
-   "p1 vector #c0202a 257\u00d72 at (33, 447)",
-   "p1 picture 254\u00d71 at (308, 155)",
-   "p1 vector #fff2a8 259\u00d70 at (34, 682)",
-   "p1 vector #fff2a8 259\u00d70 at (34, 682)"
+   "p1 vector #fff2a8 258\u00d716 at (34, 688)",
+   "p1 vector #fff2a8 257\u00d716 at (307, 224)",
+   "p1 vector #c0202a 260\u00d72 at (306, 239)",
+   "p1 vector #c0202a 260\u00d72 at (306, 239)",
+   "p1 vector #c0202a 260\u00d72 at (306, 257)",
+   "p1 vector #c0202a 260\u00d72 at (306, 257)",
+   "p1 vector #c0202a 257\u00d72 at (33, 429)",
+   "p1 vector #c0202a 257\u00d72 at (33, 429)",
+   "p1 vector #c0202a 257\u00d72 at (33, 457)",
+   "p1 picture 254\u00d71 at (308, 166)",
+   "p1 vector #fff2a8 259\u00d70 at (34, 688)",
+   "p1 vector #fff2a8 259\u00d70 at (34, 688)"
   ]
  },
  "editability": {
   "follow": 100.0,
   "drawings": 44,
   "gaps": 100.0,
-  "gap_pairs": 93,
+  "gap_pairs": 92,
   "ragged_before": 0,
   "ragged_after": 0
  },
  "status": "ok",
  "scores": {
   "content": 96.33,
-  "placement": 80.43,
-  "spacing": 38.98,
+  "placement": 80.07,
+  "spacing": 38.71,
   "breaks": 100.0,
-  "strict": 5.59,
+  "strict": 2.8,
   "structure": null,
   "paint": 99.88,
-  "shapes": 29.5,
+  "shapes": 29.56,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

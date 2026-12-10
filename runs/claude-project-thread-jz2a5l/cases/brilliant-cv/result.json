@@ -11,22 +11,22 @@
  "layout": {
   "words_ref": 610,
   "words_out": 610,
-  "words_matched": 606,
+  "words_matched": 608,
   "pages_ref": 2,
   "pages_out": 2,
-  "content": 99.34,
-  "order": 93.56,
-  "recall": 99.34,
-  "precision": 99.34,
-  "strict": 17.54,
-  "placement": 97.65,
-  "spacing": 61.11,
+  "content": 99.67,
+  "order": 93.59,
+  "recall": 99.67,
+  "precision": 99.67,
+  "strict": 17.87,
+  "placement": 97.66,
+  "spacing": 62.22,
   "breaks": 98.59,
   "drift_pt": {
-   "median": 47.5,
-   "p90": 73.1
+   "median": 51.7,
+   "p90": 90.1
   },
-  "first_line_offset_pt": 27.6,
+  "first_line_offset_pt": 33.5,
   "page_ratio": 1.0
  },
  "structure": {
@@ -65,7 +65,7 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 84.03,
+  "shapes": 84.96,
   "drawings_ref": 31,
   "drawings_out": 31,
   "lost": [
@@ -82,11 +82,11 @@
    "p1 vector #ededee 57\u00d710 at (40, 796) rasterized",
    "p1 vector #ededee 48\u00d710 at (146, 796) resized to 34\u00d79",
    "p2 vector #ededee 46\u00d710 at (40, 96) rasterized",
-   "p2 vector #ededee 43\u00d710 at (136, 183) resized to 24\u00d79",
-   "p1 vector #ededee 39\u00d710 at (101, 796) resized to 32\u00d79"
+   "p1 vector #ededee 39\u00d710 at (101, 796) resized to 32\u00d79",
+   "p1 vector #ededee 39\u00d710 at (75, 501) resized to 29\u00d79"
   ],
   "extra": [
-   "p2 picture 34\u00d710 at (40, 249)"
+   "p2 picture 34\u00d710 at (40, 260)"
   ]
  },
  "editability": {
@@ -99,14 +99,14 @@
  },
  "status": "ok",
  "scores": {
-  "content": 99.34,
-  "placement": 97.65,
-  "spacing": 61.11,
+  "content": 99.67,
+  "placement": 97.66,
+  "spacing": 62.22,
   "breaks": 98.59,
-  "strict": 17.54,
+  "strict": 17.87,
   "structure": 96.77,
   "paint": 99.52,
-  "shapes": 84.03,
+  "shapes": 84.96,
   "follow": 100.0,
   "gaps": 0.0,
   "page_ratio": 1.0
