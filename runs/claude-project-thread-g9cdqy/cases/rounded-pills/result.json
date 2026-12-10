@@ -42,7 +42,7 @@
    "footnotes": 0,
    "line_breaks": 0,
    "pictures": 0,
-   "shapes": 1,
+   "shapes": 2,
    "text_boxes": 0,
    "anchors_in_text_boxes": 0,
    "fields": {}
@@ -56,28 +56,29 @@
   "painted_cells_out": 76
  },
  "drawings": {
-  "shapes": 95.23,
-  "shapes_by_size": 99.9,
-  "shapes_by_count": 90.56,
+  "shapes": 76.38,
+  "shapes_by_size": 75.25,
+  "shapes_by_count": 77.5,
   "drawings_ref": 10,
-  "drawings_out": 21,
+  "drawings_out": 15,
   "lost": [],
   "changed": [
-   "p1 vector #1565c0 55\u00d71 at (224, 64) resized to 29\u00d71",
-   "p1 vector #1565c0 55\u00d71 at (224, 76) resized to 29\u00d71"
+   "p1 vector #fff6e6 467\u00d7103 at (64, 140) with square corners",
+   "p1 vector #cc8400 469\u00d71 at (63, 139) with square corners",
+   "p1 vector #cc8400 1\u00d7105 at (63, 139) with square corners",
+   "p1 vector #cc8400 1\u00d7105 at (531, 139) with square corners",
+   "p1 vector #1565c0 55\u00d71 at (224, 64) with square corners",
+   "p1 vector #1565c0 1\u00d713 at (224, 64) with square corners",
+   "p1 vector #1565c0 1\u00d713 at (279, 64) with square corners",
+   "p1 vector #cc8400 469\u00d71 at (63, 243) with square corners",
+   "p1 vector #1565c0 55\u00d71 at (224, 76) with square corners"
   ],
   "extra": [
    "p1 vector #fff6e6 467\u00d7103 at (64, 139)",
    "p1 vector #cc8400 468\u00d71 at (64, 139)",
    "p1 vector #cc8400 468\u00d71 at (64, 242)",
    "p1 vector #cc8400 1\u00d7104 at (64, 139)",
-   "p1 vector #cc8400 1\u00d7104 at (530, 139)",
-   "p1 vector #1565c0 13\u00d71 at (262, 65)",
-   "p1 vector #1565c0 13\u00d71 at (262, 78)",
-   "p1 vector #1565c0 6\u00d71 at (225, 65)",
-   "p1 vector #1565c0 6\u00d71 at (225, 78)",
-   "p1 vector #1565c0 4\u00d71 at (258, 65)",
-   "p1 vector #1565c0 4\u00d71 at (258, 78)"
+   "p1 vector #cc8400 1\u00d7104 at (530, 139)"
   ]
  },
  "fonts": {
@@ -92,8 +93,8 @@
   "ok": true
  },
  "editability": {
-  "follow": 66.67,
-  "drawings": 3,
+  "follow": 50.0,
+  "drawings": 2,
   "gaps": 100.0,
   "gap_pairs": 38,
   "ragged_before": 0,
@@ -108,8 +109,8 @@
   "strict": 100.0,
   "structure": null,
   "paint": 100.0,
-  "shapes": 95.23,
-  "follow": 66.67,
+  "shapes": 76.38,
+  "follow": 50.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

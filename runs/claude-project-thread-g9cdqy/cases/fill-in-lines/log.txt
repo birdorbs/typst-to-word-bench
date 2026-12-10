@@ -6,21 +6,21 @@ runs/ci/cases/fill-in-lines/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/fill-in-lines/fixture/quill --today 2026-01-01 -o runs/ci/cases/fill-in-lines/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e57rkbf_ --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fill-in-lines/lo runs/ci/cases/fill-in-lines/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-qb9jl7ac --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fill-in-lines/lo runs/ci/cases/fill-in-lines/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fill-in-lines/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fill-in-lines/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e57rkbf_ --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fill-in-lines/lo runs/ci/cases/fill-in-lines/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-qb9jl7ac --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fill-in-lines/lo runs/ci/cases/fill-in-lines/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fill-in-lines/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fill-in-lines/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-e57rkbf_ --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fill-in-lines/lo runs/ci/cases/fill-in-lines/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-qb9jl7ac --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/fill-in-lines/lo runs/ci/cases/fill-in-lines/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fill-in-lines/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/fill-in-lines/lo/inline.pdf using filter : writer_pdf_Export
 

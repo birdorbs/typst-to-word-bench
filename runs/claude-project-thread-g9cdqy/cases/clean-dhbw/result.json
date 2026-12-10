@@ -70,13 +70,19 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 100.0,
-  "shapes_by_size": 100.0,
-  "shapes_by_count": 100.0,
+  "shapes": 89.65,
+  "shapes_by_size": 83.21,
+  "shapes_by_count": 96.09,
   "drawings_ref": 32,
   "drawings_out": 53,
   "lost": [],
-  "changed": [],
+  "changed": [
+   "p6 vector #c8c8c8 398\u00d71 at (113, 320) with square corners",
+   "p6 vector #c8c8c8 398\u00d71 at (113, 172) with square corners",
+   "p6 vector #c8c8c8 1\u00d7149 at (510, 172) with square corners",
+   "p6 vector #c8c8c8 1\u00d7149 at (113, 172) with square corners",
+   "p6 vector #fafafa 397\u00d7148 at (113, 172) with square corners"
+  ],
   "extra": [
    "p6 vector #fafafa 389\u00d7153 at (122, 113)",
    "p6 vector #fafafa 18\u00d721 at (114, 113)",
@@ -127,7 +133,7 @@
   "strict": 5.26,
   "structure": 97.27,
   "paint": 99.82,
-  "shapes": 100.0,
+  "shapes": 89.65,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
