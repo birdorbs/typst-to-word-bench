@@ -29,6 +29,7 @@ class Case:
     path: str | None = None
     issues: list[int] = field(default_factory=list)
     excluded: str | None = None
+    renderer_limited: dict[str, list[str]] = field(default_factory=dict)
 
     @property
     def spec(self) -> str:
