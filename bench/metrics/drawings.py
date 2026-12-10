@@ -28,6 +28,7 @@ MIN_SIZE_RATIO = 0.5
 RASTERIZED_CREDIT = 0.5
 NEAR_PT = 200.0
 RASTER_SLACK_PT = 2.0
+RASTER_FILL = 0.5
 FRAME_MIN_PT = 6.0
 FRAME_STRAIGHT = 0.5
 THIN_PT = 2.0
@@ -253,6 +254,57 @@ def _inside(d: Drawing, box: Drawing) -> bool:
             and d.x1 <= box.x1 + t and d.y1 <= box.y1 + t)
 
 
+def _clusters(ref: list[Drawing], skip: set[int]) -> list[list[int]]:
+    """Reference vectors that touch or overlap on one page, as groups: the
+    pieces of one logo or chart."""
+    idx = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in skip]
+    parent = {i: i for i in idx}
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    t = RASTER_SLACK_PT
+    for a in idx:
+        for b in idx:
+            if a < b and ref[a].page == ref[b].page:
+                da, db = ref[a], ref[b]
+                if da.x0 - t <= db.x1 and db.x0 - t <= da.x1 and da.y0 - t <= db.y1 and db.y0 - t <= da.y1:
+                    parent[find(a)] = find(b)
+    groups: dict[int, list[int]] = {}
+    for i in idx:
+        groups.setdefault(find(i), []).append(i)
+    return [g for g in groups.values() if len(g) >= 2]
+
+
+def _moved_rasters(ref, out, skip: set[int], used: set[int]):
+    """Groups of reference vectors that reflow carried to another place or
+    page, where the export has one picture they fit in: nearest picture first."""
+    found = []
+    for g in sorted(_clusters(ref, skip), key=lambda g: -sum(ref[i].weight for i in g)):
+        x0, y0 = min(ref[i].x0 for i in g), min(ref[i].y0 for i in g)
+        x1, y1 = max(ref[i].x1 for i in g), max(ref[i].y1 for i in g)
+        page = ref[g[0]].page
+        best, key = None, None
+        for k, o in enumerate(out):
+            if k in used or o.kind != "picture" or abs(o.page - page) > 1:
+                continue
+            w, h = x1 - x0, y1 - y0
+            if w > o.w + RASTER_SLACK_PT or h > o.h + RASTER_SLACK_PT or max(w / o.w, h / o.h) < RASTER_FILL:
+                continue
+            e = (abs(o.page - page), abs(o.x0 - x0) + abs(o.y0 - y0))
+            if key is None or e < key:
+                best, key = k, e
+        if best is not None:
+            used.add(best)
+            found.append((best, g))
+    for k, _ in found:
+        used.discard(k)
+    return found
+
+
 def score(ref_pdf: Path, out_pdf: Path) -> dict:
     ref, out = merge(read(ref_pdf)), merge(read(out_pdf))
     used: set[int] = set()
@@ -286,7 +338,7 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
             if key is None or e < key:
                 best, key, got = k, e, c
         if best is None:
-            lost.append(d)
+            lost.append(i)
             continue
         used.add(best)
         found += d.weight * got
@@ -294,6 +346,13 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
             o = out[best]
             how = "rasterized" if o.kind != d.kind else f"resized to {o.w:.0f}×{o.h:.0f}"
             changed.append(f"{_describe(d)} {how}")
+    moved = _moved_rasters(ref, out, set(range(len(ref))) - set(lost), used)
+    for k, group in moved:
+        used.add(k)
+        found += sum(ref[i].weight for i in group) * RASTERIZED_CREDIT
+        lost = [i for i in lost if i not in group]
+        changed.append(f"{len(group)} vectors rasterized as one picture, moved to {_describe(out[k]).replace('picture ', '')}")
+    lost = [ref[i] for i in lost]
     extra = [o for k, o in enumerate(out) if k not in used]
     return {
         "shapes": None if total == 0 else round(100.0 * found / total, 2),
