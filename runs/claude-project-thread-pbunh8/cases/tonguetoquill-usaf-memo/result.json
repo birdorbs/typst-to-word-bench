@@ -65,29 +65,42 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 97.63,
+  "shapes": 97.98,
   "drawings_ref": 19,
   "drawings_out": 25,
   "lost": [
-   "p6 vector #000000 42\u00d71 at (71, 164)"
+   "p6 vector #000000 42\u00d71 at (72, 164)"
   ],
   "changed": [
-   "p4 vector #000000 2\u00d7171 at (71, 70) resized to 2\u00d7139",
-   "p4 vector #000000 2\u00d7171 at (227, 70) resized to 2\u00d7137",
-   "p4 vector #000000 2\u00d7171 at (383, 70) resized to 2\u00d7137",
-   "p4 vector #000000 2\u00d7171 at (539, 70) resized to 2\u00d7139",
-   "p5 vector #000000 72\u00d70 at (468, 112) resized to 57\u00d71",
-   "p6 vector #000000 56\u00d71 at (122, 160) resized to 43\u00d71"
+   "p4 vector #000000 1\u00d7170 at (72, 71) resized to 1\u00d7138",
+   "p4 vector #000000 1\u00d7170 at (228, 71) resized to 1\u00d7136",
+   "p4 vector #000000 1\u00d7170 at (384, 71) resized to 1\u00d7136",
+   "p4 vector #000000 1\u00d7170 at (540, 71) resized to 1\u00d7138",
+   "p5 vector #000000 72\u00d70 at (468, 112) resized to 56\u00d71",
+   "p6 vector #000000 55\u00d71 at (122, 160) resized to 43\u00d71"
   ],
   "extra": [
-   "p3 vector #000000 471\u00d72 at (71, 710)",
-   "p3 vector #000000 469\u00d72 at (72, 692)",
-   "p4 vector #000000 2\u00d753 at (72, 71)",
-   "p4 vector #000000 2\u00d753 at (540, 71)",
-   "p4 vector #000000 2\u00d751 at (228, 72)",
-   "p4 vector #000000 2\u00d751 at (384, 72)",
-   "p4 vector #000000 71\u00d70 at (476, 432)"
+   "p3 vector #000000 470\u00d71 at (72, 710)",
+   "p3 vector #000000 468\u00d71 at (72, 692)",
+   "p4 vector #000000 71\u00d70 at (476, 432)",
+   "p4 vector #000000 1\u00d752 at (72, 72)",
+   "p4 vector #000000 1\u00d752 at (540, 72)",
+   "p4 vector #000000 1\u00d750 at (228, 72)",
+   "p4 vector #000000 1\u00d750 at (384, 72)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif"
+  ],
+  "substituted": [
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": 88.89,
@@ -106,7 +119,7 @@
   "strict": 77.69,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 97.63,
+  "shapes": 97.98,
   "follow": 88.89,
   "gaps": 100.0,
   "page_ratio": 0.833

@@ -18,7 +18,7 @@
   "precision": 98.78,
   "strict": 35.27,
   "placement": 99.31,
-  "spacing": 92.31,
+  "spacing": 93.94,
   "breaks": 89.32,
   "drift_pt": {
    "median": 15.3,
@@ -30,10 +30,10 @@
  "structure": {
   "reference": {
    "headings": 13,
-   "list_items": 1,
+   "list_items": 0,
    "tables": 2,
    "equations": 11,
-   "links": 17,
+   "links": 16,
    "footnotes": 0,
    "figures": 8
   },
@@ -52,13 +52,12 @@
     "PAGE": 1
    }
   },
-  "structure": 64.28,
+  "structure": 81.82,
   "kinds": {
    "headings": 100.0,
-   "list_items": 0.0,
    "tables": 100.0,
    "equations": 27.27,
-   "links": 94.12
+   "links": 100.0
   }
  },
  "visual": {
@@ -80,8 +79,8 @@
    "p5 vector #ffffff 23\u00d733 at (391, 358) resized to 16\u00d729"
   ],
   "extra": [
-   "p1 vector #000000 388\u00d71 at (104, 283)",
-   "p2 vector #000000 388\u00d71 at (104, 218)",
+   "p1 vector #000000 387\u00d70 at (104, 283)",
+   "p2 vector #000000 387\u00d70 at (104, 219)",
    "p3 vector #000000 11\u00d727 at (219, 238)",
    "p6 vector #000000 8\u00d79 at (377, 282)",
    "p6 vector #000000 8\u00d79 at (378, 264)",
@@ -93,6 +92,22 @@
    "p3 vector #000000 6\u00d78 at (239, 246)",
    "p6 vector #000000 6\u00d78 at (191, 285)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "NewCM10",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "NewCM10",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": 98.33,
@@ -106,10 +121,10 @@
  "scores": {
   "content": 97.51,
   "placement": 99.31,
-  "spacing": 92.31,
+  "spacing": 93.94,
   "breaks": 89.32,
   "strict": 35.27,
-  "structure": 64.28,
+  "structure": 81.82,
   "paint": 99.92,
   "shapes": 99.32,
   "follow": 98.33,

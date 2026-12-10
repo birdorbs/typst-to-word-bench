@@ -29,10 +29,10 @@
  "structure": {
   "reference": {
    "headings": 4,
-   "list_items": 4,
+   "list_items": 3,
    "tables": 1,
    "equations": 1,
-   "links": 5,
+   "links": 3,
    "footnotes": 0,
    "figures": 0
   },
@@ -52,13 +52,13 @@
     "PAGE": 1
    }
   },
-  "structure": 87.0,
+  "structure": 100.0,
   "kinds": {
    "headings": 100.0,
-   "list_items": 75.0,
+   "list_items": 100.0,
    "tables": 100.0,
    "equations": 100.0,
-   "links": 60.0
+   "links": 100.0
   }
  },
  "visual": {
@@ -76,9 +76,25 @@
    "p1 vector #000000 126\u00d71 at (54, 722)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSerif",
+   "LiberationSerif",
+   "LibertinusSerif"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
-  "drawings": 2,
+  "drawings": 1,
   "gaps": 100.0,
   "gap_pairs": 43,
   "ragged_before": 1,
@@ -91,7 +107,7 @@
   "spacing": 55.32,
   "breaks": 91.03,
   "strict": 55.14,
-  "structure": 87.0,
+  "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
   "follow": 100.0,

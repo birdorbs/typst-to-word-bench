@@ -65,9 +65,20 @@
   "changed": [],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "Roboto"
+  ],
+  "out": [
+   "Roboto"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
-  "follow": 100.0,
-  "drawings": 1,
+  "follow": null,
+  "drawings": 0,
   "gaps": 100.0,
   "gap_pairs": 12,
   "ragged_before": 0,
@@ -83,7 +94,7 @@
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
-  "follow": 100.0,
+  "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

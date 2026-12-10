@@ -73,9 +73,26 @@
    "p1 vector #8c8c8c 103\u00d771 at (45, 9)"
   ]
  },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSerif",
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
-  "drawings": 3,
+  "drawings": 2,
   "gaps": 100.0,
   "gap_pairs": 94,
   "ragged_before": 1,

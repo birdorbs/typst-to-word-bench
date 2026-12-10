@@ -23,7 +23,7 @@
   "precision": 92.35,
   "strict": 40.31,
   "placement": 99.28,
-  "spacing": 60.0,
+  "spacing": 60.79,
   "breaks": 96.78,
   "drift_pt": {
    "median": 36.4,
@@ -70,11 +70,11 @@
  },
  "drawings": {
   "shapes": 50.0,
-  "drawings_ref": 24,
+  "drawings_ref": 22,
   "drawings_out": 19,
   "lost": [],
   "changed": [
-   "7 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
+   "5 vectors p1 595\u00d7842 at (0, 0) rasterized as one picture",
    "7 vectors p2 595\u00d7842 at (0, 0) rasterized as one picture",
    "10 vectors p3 595\u00d7842 at (0, 0) rasterized as one picture"
   ],
@@ -88,10 +88,26 @@
    "p1 vector #f4ebdd 595\u00d7842 at (0, 0)",
    "p2 vector #f4ebdd 595\u00d7842 at (0, 0)",
    "p3 vector #f4ebdd 595\u00d7842 at (0, 0)",
-   "p2 vector #000000 422\u00d71 at (76, 504)",
    "p2 vector #000000 422\u00d71 at (76, 104)",
-   "p2 vector #000000 422\u00d70 at (76, 169)"
+   "p2 vector #000000 422\u00d71 at (76, 505)",
+   "p2 vector #000000 421\u00d70 at (76, 169)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
  },
  "editability": {
   "follow": null,
@@ -105,7 +121,7 @@
  "scores": {
   "content": 92.31,
   "placement": 99.28,
-  "spacing": 60.0,
+  "spacing": 60.79,
   "breaks": 96.78,
   "strict": 40.31,
   "structure": 87.5,

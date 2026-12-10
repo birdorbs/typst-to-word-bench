@@ -21,7 +21,7 @@
   "precision": 100.0,
   "strict": 91.74,
   "placement": 99.53,
-  "spacing": 64.71,
+  "spacing": 75.06,
   "breaks": 97.24,
   "drift_pt": {
    "median": 0.9,
@@ -80,9 +80,22 @@
   ],
   "extra": []
  },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
-  "follow": 33.33,
-  "drawings": 3,
+  "follow": 100.0,
+  "drawings": 1,
   "gaps": 100.0,
   "gap_pairs": 48,
   "ragged_before": 6,
@@ -92,13 +105,13 @@
  "scores": {
   "content": 100.0,
   "placement": 99.53,
-  "spacing": 64.71,
+  "spacing": 75.06,
   "breaks": 97.24,
   "strict": 91.74,
   "structure": 83.33,
   "paint": 100.0,
   "shapes": 48.76,
-  "follow": 33.33,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

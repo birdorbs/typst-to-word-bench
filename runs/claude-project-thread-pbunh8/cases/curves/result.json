@@ -63,9 +63,20 @@
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 117\u00d760 at (240, 270)",
-   "p1 vector #000000 115\u00d759 at (240, 186)"
+   "p1 vector #000000 116\u00d759 at (240, 270)",
+   "p1 vector #000000 114\u00d758 at (240, 186)"
   ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
