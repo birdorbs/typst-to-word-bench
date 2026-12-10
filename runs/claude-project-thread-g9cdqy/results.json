@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "0dca3c51f86d1eb4832d77601d63087195178c53",
-  "started": "2026-12-10T04:28:54+00:00",
-  "finished": "2026-12-10T04:30:48+00:00"
+  "quillmark_commit": "964f8ca6a719bdcbba933521547a76451b7fb4f0",
+  "started": "2026-12-10T04:43:39+00:00",
+  "finished": "2026-12-10T04:45:30+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -2047,7 +2047,7 @@
      "footnotes": 0,
      "line_breaks": 2,
      "pictures": 1,
-     "shapes": 0,
+     "shapes": 1,
      "text_boxes": 0,
      "fields": {}
     },
@@ -2060,13 +2060,13 @@
     }
    },
    "visual": {
-    "paint": 99.17,
+    "paint": 99.64,
     "painted_cells_ref": 15,
-    "painted_cells_out": 4
+    "painted_cells_out": 16
    },
    "editability": {
-    "follow": 100.0,
-    "drawings": 2,
+    "follow": 66.67,
+    "drawings": 3,
     "gaps": 100.0,
     "gap_pairs": 463,
     "ragged_before": 1,
@@ -2080,8 +2080,8 @@
     "breaks": 91.68,
     "strict": 80.3,
     "structure": 95.0,
-    "paint": 99.17,
-    "follow": 100.0,
+    "paint": 99.64,
+    "follow": 66.67,
     "gaps": 100.0,
     "page_ratio": 1.0
    }

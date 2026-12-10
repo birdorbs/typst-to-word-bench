@@ -22,7 +22,7 @@ unequivocal-ams                  ok     content=95.05 placement=98.33 spacing=91
 ttuile                           ok     content=99.44 placement=98.01 spacing=68.92 breaks=99.57 strict=97.47 structure=70.0 paint=97.7 follow=96.55 gaps=100.0
 rubber-article                   ok     content=99.16 placement=96.88 spacing=100.0 breaks=92.13 strict=65.58 structure=69.44 paint=100.0 follow=90.0 gaps=100.0
 definitely-not-isec-thesis       ok     content=89.54 placement=100.0 spacing=89.55 breaks=99.32 strict=14.74 structure=28.12 paint=100.0 follow=100.0 gaps=100.0
-graceful-genetics                ok     content=99.01 placement=97.82 spacing=59.7 breaks=91.68 strict=80.3 structure=95.0 paint=99.17 follow=100.0 gaps=100.0
+graceful-genetics                ok     content=99.01 placement=97.82 spacing=59.7 breaks=91.68 strict=80.3 structure=95.0 paint=99.64 follow=66.67 gaps=100.0
 appreciated-letter               ok     content=100.0 placement=100.0 spacing=55.56 breaks=100.0 strict=100.0 structure=- paint=100.0 follow=- gaps=100.0
 elsearticle                      ok     content=97.36 placement=99.3 spacing=91.01 breaks=89.27 strict=26.64 structure=64.28 paint=99.88 follow=96.55 gaps=99.4
 basic-report                     ok     content=99.67 placement=99.75 spacing=52.44 breaks=87.5 strict=32.38 structure=100.0 paint=100.0 follow=50.0 gaps=99.75

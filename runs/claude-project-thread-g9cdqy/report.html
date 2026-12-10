@@ -7,7 +7,7 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark 0dca3c51f8 · metrics v2 · 2026-12-10T04:28:54+00:00</p>
+<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark 964f8ca6a7 · metrics v2 · 2026-12-10T04:43:39+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>paint</b>: page fills and tints agree.</p>
 <p><b>tuning</b>: 34 cases, 0 failed · medians content 99.01, placement 99.64, spacing 73.97, breaks 98.81, strict 71.63, structure 95.77, paint 100.0, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
@@ -39,7 +39,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#article-two-column'>article-two-column</a></td><td class=>98.91</td><td class=>96.21</td><td class=bad>55.32</td><td class=>91.03</td><td class=bad>55.14</td><td class=>87</td><td class=>100</td><td class=>100</td><td class=>97.19</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#appreciated-letter'>appreciated-letter</a></td><td class=>100</td><td class=>100</td><td class=bad>55.56</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo</a></td><td class=>98.67</td><td class=>99.93</td><td class=>98.54</td><td class=>98.91</td><td class=mid>77.69</td><td class=>100</td><td class=>100</td><td class=bad>56</td><td class=>100</td><td>5/6</td><td>tuning</td></tr>
-<tr><td><a href='#graceful-genetics'>graceful-genetics</a></td><td class=>99.01</td><td class=>97.82</td><td class=bad>59.7</td><td class=>91.68</td><td class=mid>80.3</td><td class=>95</td><td class=>99.17</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
+<tr><td><a href='#graceful-genetics'>graceful-genetics</a></td><td class=>99.01</td><td class=>97.82</td><td class=bad>59.7</td><td class=>91.68</td><td class=mid>80.3</td><td class=>95</td><td class=>99.64</td><td class=mid>66.67</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#unequivocal-ams'>unequivocal-ams</a></td><td class=>95.05</td><td class=>98.33</td><td class=>91.49</td><td class=>96.21</td><td class=mid>61.78</td><td class=mid>76.67</td><td class=>100</td><td class=>100</td><td class=mid>75</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#rule-under-heading'>rule-under-heading</a></td><td class=>100</td><td class=>100</td><td class=mid>63.64</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#clean-math-thesis'>clean-math-thesis</a></td><td class=>96.94</td><td class=>99.63</td><td class=mid>65.38</td><td class=>99.44</td><td class=mid>83.48</td><td class=mid>66.83</td><td class=>100</td><td class=>100</td><td class=>100</td><td>13/13</td><td>tuning</td></tr>
@@ -286,9 +286,9 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/tonguetoquill-usaf-memo/pages/ref-5.png' loading=lazy><img src='cases/tonguetoquill-usaf-memo/pages/out-5.png' loading=lazy></div>
 <div class=pair><img src='cases/tonguetoquill-usaf-memo/pages/ref-6.png' loading=lazy></div>
 <h2 id='graceful-genetics'>graceful-genetics <span class=muted>@preview/graceful-genetics:0.2.0</span></h2>
-<p class=muted>Structure (PDF tags → Word): headings 5→4, list_items 3→3, tables 0→0, equations 1→1, links 3→3, footnotes 0→0 · pictures 1, shapes 0, text boxes 0, line breaks 2</p>
+<p class=muted>Structure (PDF tags → Word): headings 5→4, list_items 3→3, tables 0→0, equations 1→1, links 3→3, footnotes 0→0 · pictures 1, shapes 1, text boxes 0, line breaks 2</p>
 <p class=muted>Pages 2/2 · first line offset 3.4 pt · drift {'median': 7.2, 'p90': 20.2} · words 655/660 matched, 99.85% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 463, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
+<p class=muted>Edits: {&quot;follow&quot;: 66.67, &quot;drawings&quot;: 3, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 463, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
 <p class=muted>Warnings: docx::ink_dropped×1, typst::compile×7</p>
 <div class=pair><img src='cases/graceful-genetics/pages/ref-1.png' loading=lazy><img src='cases/graceful-genetics/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/graceful-genetics/pages/ref-2.png' loading=lazy><img src='cases/graceful-genetics/pages/out-2.png' loading=lazy></div>
