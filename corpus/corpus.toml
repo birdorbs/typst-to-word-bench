@@ -673,3 +673,10 @@ id = "breaks-blocks"
 source = "local"
 path = "cases/breaks-blocks"
 split = "probe"
+
+[[case]]
+id = "content-sized-cells"
+source = "local"
+path = "cases/content-sized-cells"
+split = "probe"
+issues = [2508]
