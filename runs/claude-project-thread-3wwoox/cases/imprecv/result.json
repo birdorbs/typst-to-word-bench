@@ -66,6 +66,24 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 11,
+  "drawings_out": 20,
+  "lost": [],
+  "changed": [],
+  "extra": [
+   "p1 vector #000000 543\u00d72 at (34, 120)",
+   "p1 vector #000000 543\u00d72 at (34, 410)",
+   "p1 vector #000000 543\u00d72 at (34, 512)",
+   "p1 vector #000000 543\u00d72 at (34, 683)",
+   "p2 vector #000000 543\u00d72 at (34, 51)",
+   "p2 vector #000000 543\u00d72 at (34, 184)",
+   "p2 vector #000000 543\u00d72 at (34, 236)",
+   "p2 vector #000000 543\u00d72 at (34, 287)",
+   "p2 vector #000000 543\u00d72 at (34, 402)"
+  ]
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 16,
@@ -83,6 +101,7 @@
   "strict": 99.77,
   "structure": 100.0,
   "paint": 100.0,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

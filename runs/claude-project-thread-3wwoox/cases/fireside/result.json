@@ -59,6 +59,16 @@
   "painted_cells_ref": 840,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 0.0,
+  "drawings_ref": 1,
+  "drawings_out": 0,
+  "lost": [
+   "p1 vector #f4f1eb 595\u00d7842 at (0, 0)"
+  ],
+  "changed": [],
+  "extra": []
+ },
  "editability": {
   "follow": null,
   "drawings": 0,
@@ -76,6 +86,7 @@
   "strict": 25.32,
   "structure": null,
   "paint": 0.0,
+  "shapes": 0.0,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0
