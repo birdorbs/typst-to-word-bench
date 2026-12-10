@@ -14,7 +14,8 @@ def doc(lines, dy=0.0, page_h=792.0):
     return d
 
 
-TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]]
+TEXT = [["alpha", "beta", "gamma"], ["delta", "epsilon", "zeta"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"],
+        ["nu", "xi", "omicron"]]
 
 
 def test_identical_scores_full():
@@ -36,7 +37,8 @@ def test_drift_costs_strict_not_placement_or_spacing():
 
 
 def test_moved_block_is_found_out_of_order():
-    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"]])
+    out = doc([["delta", "epsilon", "zeta"], ["alpha", "beta", "gamma"], ["eta", "theta", "iota"], ["kappa", "lambda", "mu"],
+               ["nu", "xi", "omicron"]])
     s = score(doc(TEXT), out)
     assert s["content"] == 100.0 and s["order"] < 100
 
@@ -338,6 +340,23 @@ def test_a_picture_stands_for_the_vectors_it_shows_only(tmp_path):
     page("q 177 0 0 842 0 0 cm /Im0 Do Q", image=True).save(tmp_path / "out.pdf")
     r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
     assert len(r["lost"]) == 5 and r["changed"] == ["p1 vector #15233b 177×842 at (0, 0) rasterized"]
+
+
+def test_rules_pair_with_their_own_length_before_a_resize(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, name: str):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pdf.pages[0].Contents = pdf.make_stream(ops.encode())
+        pdf.save(tmp_path / name)
+
+    page("0 g 221 742 171 1 re f 221 658 122 1 re f", "ref.pdf")
+    page("0 g 221 742 122 1 re f 221 600 171 1 re f", "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert r["changed"] == [] and r["lost"] == []
 
 
 def test_font_face_names():

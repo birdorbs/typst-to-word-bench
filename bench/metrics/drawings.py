@@ -501,6 +501,14 @@ def _fills(ref: list[Drawing], group: list[int], o: Drawing) -> bool:
     return max(w / max(o.w, 1e-6), h / max(o.h, 1e-6)) >= RASTER_FILL
 
 
+def _most_of_clusters(group: list[int], cluster_of: dict[int, list[int]]) -> bool:
+    """Whether the group holds most of each touching cluster it draws from:
+    two axis lines of a chart that moved do not make a picture theirs."""
+    seen = {id(cluster_of[i]): cluster_of[i] for i in group if i in cluster_of}
+    inside = set(group)
+    return all(sum(1 for i in c if i in inside) * 2 > len(c) for c in seen.values())
+
+
 class _Ink:
     """A PDF's pages as printed, rendered on first use."""
 
@@ -593,12 +601,13 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     changed: list[str] = []
     rasterized: set[int] = set()
     ref_ink, out_ink = _Ink(ref_pdf), _Ink(out_pdf)
+    cluster_of = {i: g for g in _clusters(ref, set()) for i in g}
     for k, o in enumerate(out):
         if o.kind != "picture":
             continue
         group = [i for i, d in enumerate(ref) if d.kind == "vector" and i not in rasterized and _inside(d, o)
                  and _shows(ref_ink, out_ink, d)]
-        if len(group) >= 2 and _fills(ref, group, o):
+        if len(group) >= 2 and _fills(ref, group, o) and _most_of_clusters(group, cluster_of):
             rasterized.update(group)
             used.add(k)
             changed.append(f"{len(group)} vectors {_describe(o).replace('picture ', '')} rasterized as one picture")
@@ -607,13 +616,27 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
         total += ref[i].weight
         found += ref[i].weight * RASTERIZED_CREDIT
         got_of[i] = RASTERIZED_CREDIT
+    exact: dict[int, int] = {}
+    for i, d in sorted(enumerate(ref), key=lambda kv: -kv[1].weight):
+        if i in rasterized:
+            continue
+        near = [(abs(o.x0 - d.x0) + abs(o.y0 - d.y0), k) for k, o in enumerate(out)
+                if k not in used and k not in exact.values() and o.page == d.page and credit(d, o) >= 1
+                and abs(o.x0 - d.x0) + abs(o.y0 - d.y0) <= NEAR_PT]
+        if near:
+            exact[i] = min(near)[1]
     for i, d in sorted(enumerate(ref), key=lambda kv: -kv[1].weight):
         if i in rasterized:
             continue
         total += d.weight
+        if i in exact:
+            used.add(exact[i])
+            found += d.weight
+            got_of[i] = 1.0
+            continue
         best, key, got = None, None, 0.0
         for k, o in enumerate(out):
-            if k in used:
+            if k in used or k in exact.values():
                 continue
             c = credit(d, o)
             if c <= 0:
