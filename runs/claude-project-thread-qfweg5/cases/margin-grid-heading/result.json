@@ -37,7 +37,7 @@
    "figures": 0
   },
   "converted": {
-   "headings": 1,
+   "headings": 4,
    "paragraphs": 11,
    "tables": 3,
    "equations": 0,
@@ -49,9 +49,9 @@
    "text_boxes": 0,
    "fields": {}
   },
-  "structure": 25.0,
+  "structure": 100.0,
   "kinds": {
-   "headings": 25.0
+   "headings": 100.0
   }
  },
  "visual": {
@@ -74,7 +74,7 @@
   "spacing": 87.5,
   "breaks": 100.0,
   "strict": 100.0,
-  "structure": 25.0,
+  "structure": 100.0,
   "paint": 100.0,
   "follow": null,
   "gaps": 100.0,
