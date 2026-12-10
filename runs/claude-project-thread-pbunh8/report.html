@@ -7,11 +7,11 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark 8a8eda8a7e · metrics v2 · 2026-12-10T02:49:33+00:00</p>
+<p class=muted>qmcli 0.149.0 (Typst 0.15.1) · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2)) · quillmark 8499296204 · metrics v2 · 2026-12-10T02:59:06+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>paint</b>: page fills and tints agree.</p>
-<p><b>tuning</b>: 34 cases, 0 failed · medians content 98.93, placement 99.5, spacing 73.33, breaks 98.65, strict 62.78, structure 95.77, paint 100.0, follow 97.23, gaps 100.0</p>
+<p><b>tuning</b>: 34 cases, 0 failed · medians content 98.93, placement 99.59, spacing 73.33, breaks 98.65, strict 62.78, structure 95.77, paint 100.0, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
-<tr><td><a href='#brilliant-cv'>brilliant-cv</a></td><td class=>99.34</td><td class=>97.65</td><td class=mid>61.11</td><td class=>98.59</td><td class=bad>17.54</td><td class=>96.77</td><td class=>99.52</td><td class=>87.76</td><td class=bad>0</td><td>2/2</td><td>tuning</td></tr>
+<tr><td><a href='#brilliant-cv'>brilliant-cv</a></td><td class=>99.34</td><td class=>97.65</td><td class=mid>60</td><td class=>98.59</td><td class=bad>17.54</td><td class=>96.77</td><td class=>99.52</td><td class=>100</td><td class=bad>0</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#charged-ieee'>charged-ieee</a></td><td class=>98.7</td><td class=>99.66</td><td class=>95.97</td><td class=>93.35</td><td class=bad>26.12</td><td class=mid>76</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#fireside'>fireside</a></td><td class=>92.87</td><td class=>100</td><td class=mid>60</td><td class=>94.58</td><td class=bad>38.64</td><td class=>–</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#inline-box-gaps'>inline-box-gaps</a></td><td class=>100</td><td class=>97.85</td><td class=mid>75</td><td class=>96.84</td><td class=>95.83</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td>1/1</td><td>probe</td></tr>
@@ -19,33 +19,32 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#page-tint'>page-tint</a></td><td class=>100</td><td class=>100</td><td class=mid>66.67</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#paragraphs-in-cell'>paragraphs-in-cell</a></td><td class=>100</td><td class=>100</td><td class=bad>28.57</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#sepia-memo'>sepia-memo</a></td><td class=>92.31</td><td class=>99.29</td><td class=mid>60</td><td class=>96.78</td><td class=bad>40.31</td><td class=>87.5</td><td class=bad>0</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
-<tr><td><a href='#check-six'>check-six</a></td><td class=mid>80.63</td><td class=>96.48</td><td class=bad>48.65</td><td class=>99.4</td><td class=bad>2.8</td><td class=>–</td><td class=>99.88</td><td class=>100</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
-<tr><td><a href='#clean-dhbw'>clean-dhbw</a></td><td class=>98.24</td><td class=>99.37</td><td class=mid>67.97</td><td class=>95.27</td><td class=bad>5.43</td><td class=mid>76</td><td class=>99.81</td><td class=>95.83</td><td class=>100</td><td>12/12</td><td>tuning</td></tr>
+<tr><td><a href='#clean-dhbw'>clean-dhbw</a></td><td class=>98.24</td><td class=>99.37</td><td class=mid>67.97</td><td class=>95.27</td><td class=bad>5.43</td><td class=mid>79.75</td><td class=>99.81</td><td class=>95.83</td><td class=>100</td><td>12/12</td><td>tuning</td></tr>
+<tr><td><a href='#check-six'>check-six</a></td><td class=>96.33</td><td class=mid>80.43</td><td class=bad>38.98</td><td class=>100</td><td class=bad>5.59</td><td class=>–</td><td class=>99.88</td><td class=>100</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#bloated-neurips'>bloated-neurips</a></td><td class=>97.37</td><td class=>99.94</td><td class=>99.58</td><td class=>97.44</td><td class=bad>6.65</td><td class=>96.54</td><td class=>100</td><td class=>100</td><td class=>100</td><td>22/13</td><td>tuning</td></tr>
-<tr><td><a href='#definitely-not-isec-thesis'>definitely-not-isec-thesis</a></td><td class=>89.54</td><td class=>100</td><td class=>89.55</td><td class=>99.32</td><td class=bad>14.74</td><td class=bad>9.38</td><td class=>100</td><td class=>100</td><td class=>100</td><td>21/18</td><td>tuning</td></tr>
-<tr><td><a href='#pro-letter'>pro-letter</a></td><td class=>100</td><td class=>99.47</td><td class=mid>68.75</td><td class=>98.4</td><td class=mid>80.63</td><td class=>100</td><td class=>100</td><td class=bad>10</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#fine-lncs'>fine-lncs</a></td><td class=>96.93</td><td class=>99.44</td><td class=>97.37</td><td class=>95.19</td><td class=bad>11.45</td><td class=mid>75.76</td><td class=>100</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
-<tr><td><a href='#modern-cv'>modern-cv</a></td><td class=>95.8</td><td class=>99.74</td><td class=bad>52.78</td><td class=>99.2</td><td class=bad>12.23</td><td class=mid>62.5</td><td class=>99.58</td><td class=bad>25</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
-<tr><td><a href='#chapter-heading'>chapter-heading</a></td><td class=>100</td><td class=>98.42</td><td class=mid>65.22</td><td class=>100</td><td class=>96.32</td><td class=bad>12.5</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#modern-cv'>modern-cv</a></td><td class=>95.8</td><td class=>99.74</td><td class=bad>47.22</td><td class=>98.94</td><td class=bad>12.23</td><td class=mid>62.5</td><td class=>99.58</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
+<tr><td><a href='#definitely-not-isec-thesis'>definitely-not-isec-thesis</a></td><td class=>89.54</td><td class=>100</td><td class=>89.55</td><td class=>99.32</td><td class=bad>14.74</td><td class=bad>28.12</td><td class=>100</td><td class=>100</td><td class=>100</td><td>21/18</td><td>tuning</td></tr>
 <tr><td><a href='#minimal-cv'>minimal-cv</a></td><td class=>85.52</td><td class=>97.88</td><td class=mid>61.54</td><td class=>93.93</td><td class=bad>17.14</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>97.06</td><td>4/1</td><td>tuning</td></tr>
 <tr><td><a href='#quick-minutes'>quick-minutes</a></td><td class=>99.29</td><td class=>96.2</td><td class=mid>82.61</td><td class=>100</td><td class=mid>69.1</td><td class=bad>18.18</td><td class=>100</td><td class=>86.67</td><td class=>100</td><td>4/4</td><td>tuning</td></tr>
 <tr><td><a href='#ledger-rail'>ledger-rail</a></td><td class=mid>62.58</td><td class=>100</td><td class=>86.05</td><td class=>98.71</td><td class=bad>18.56</td><td class=>100</td><td class=mid>84.88</td><td class=>92.47</td><td class=>100</td><td>2/1</td><td>tuning</td></tr>
-<tr><td><a href='#margin-grid-heading'>margin-grid-heading</a></td><td class=>100</td><td class=>100</td><td class=>87.5</td><td class=>100</td><td class=>100</td><td class=bad>25</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#qm-roster-form'>qm-roster-form</a></td><td class=>100</td><td class=>100</td><td class=>88.89</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=bad>25</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#basic-report'>basic-report</a></td><td class=>99.67</td><td class=>99.75</td><td class=bad>52.44</td><td class=>87.5</td><td class=bad>32.38</td><td class=>100</td><td class=>100</td><td class=bad>50</td><td class=>99.75</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#elsearticle'>elsearticle</a></td><td class=>97.51</td><td class=>99.31</td><td class=>92.31</td><td class=>89.32</td><td class=bad>35.27</td><td class=mid>64.28</td><td class=>99.88</td><td class=>96.55</td><td class=>99.4</td><td>6/6</td><td>tuning</td></tr>
+<tr><td><a href='#chapter-heading'>chapter-heading</a></td><td class=>100</td><td class=>98.42</td><td class=mid>65.22</td><td class=>100</td><td class=>96.32</td><td class=bad>37.5</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#yagenda'>yagenda</a></td><td class=>96.31</td><td class=>95.17</td><td class=mid>73.33</td><td class=>99.84</td><td class=bad>38.5</td><td class=>100</td><td class=>100</td><td class=mid>81.94</td><td class=>100</td><td>4/3</td><td>tuning</td></tr>
 <tr><td><a href='#dashing-dept-news'>dashing-dept-news</a></td><td class=>98.85</td><td class=>98.45</td><td class=bad>54.72</td><td class=>93.77</td><td class=bad>41.43</td><td class=>100</td><td class=>89.76</td><td class=mid>66.67</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#bubble'>bubble</a></td><td class=>100</td><td class=>99.53</td><td class=mid>65.71</td><td class=>97.7</td><td class=>92.2</td><td class=mid>83.33</td><td class=>99.8</td><td class=bad>42.86</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#equations'>equations</a></td><td class=mid>60.76</td><td class=mid>68.42</td><td class=bad>50</td><td class=>100</td><td class=bad>47.22</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#imprecv'>imprecv</a></td><td class=>100</td><td class=>100</td><td class=bad>49.41</td><td class=>99.53</td><td class=>99.77</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#card-in-grid'>card-in-grid</a></td><td class=>94.87</td><td class=>100</td><td class=bad>50</td><td class=>96.55</td><td class=>94.87</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#pro-letter'>pro-letter</a></td><td class=>100</td><td class=>100</td><td class=mid>66.67</td><td class=>96.79</td><td class=mid>81.15</td><td class=>100</td><td class=>100</td><td class=bad>50</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#runin-heading'>runin-heading</a></td><td class=>100</td><td class=>100</td><td class=bad>50</td><td class=>89.47</td><td class=mid>64.35</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#article-two-column'>article-two-column</a></td><td class=>98.91</td><td class=>96.21</td><td class=bad>55.32</td><td class=>91.03</td><td class=bad>55.14</td><td class=>87</td><td class=>100</td><td class=>100</td><td class=>97.19</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#appreciated-letter'>appreciated-letter</a></td><td class=>100</td><td class=>100</td><td class=bad>55.56</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo</a></td><td class=>98.67</td><td class=>99.93</td><td class=>98.54</td><td class=>98.91</td><td class=mid>77.69</td><td class=>100</td><td class=>100</td><td class=bad>56</td><td class=>100</td><td>5/6</td><td>tuning</td></tr>
 <tr><td><a href='#graceful-genetics'>graceful-genetics</a></td><td class=>99.01</td><td class=>97.82</td><td class=bad>59.7</td><td class=>91.68</td><td class=mid>80.3</td><td class=>95</td><td class=>99.64</td><td class=mid>66.67</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
-<tr><td><a href='#clean-math-thesis'>clean-math-thesis</a></td><td class=>97.06</td><td class=>99.45</td><td class=mid>61.69</td><td class=>99.44</td><td class=mid>63.79</td><td class=mid>64.43</td><td class=>100</td><td class=>100</td><td class=>100</td><td>13/13</td><td>tuning</td></tr>
+<tr><td><a href='#clean-math-thesis'>clean-math-thesis</a></td><td class=>97.06</td><td class=>99.45</td><td class=mid>61.69</td><td class=>99.44</td><td class=mid>63.79</td><td class=mid>66.83</td><td class=>100</td><td class=>100</td><td class=>100</td><td>13/13</td><td>tuning</td></tr>
 <tr><td><a href='#unequivocal-ams'>unequivocal-ams</a></td><td class=>95.05</td><td class=>98.33</td><td class=>91.49</td><td class=>96.21</td><td class=mid>61.78</td><td class=mid>76.67</td><td class=>100</td><td class=>100</td><td class=mid>75</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#rule-under-heading'>rule-under-heading</a></td><td class=>100</td><td class=>100</td><td class=mid>63.64</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#rubber-article'>rubber-article</a></td><td class=>99.16</td><td class=>96.88</td><td class=>100</td><td class=>92.13</td><td class=mid>65.58</td><td class=mid>69.44</td><td class=>100</td><td class=mid>80</td><td class=>100</td><td>4/4</td><td>tuning</td></tr>
@@ -56,19 +55,20 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#fill-in-lines'>fill-in-lines</a></td><td class=>100</td><td class=>100</td><td class=mid>80</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#margin-row-numbers'>margin-row-numbers</a></td><td class=>96.51</td><td class=>100</td><td class=mid>80</td><td class=>100</td><td class=>96.51</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#classy-german-invoice'>classy-german-invoice</a></td><td class=>99.01</td><td class=>100</td><td class=>88.89</td><td class=>100</td><td class=>99.01</td><td class=>100</td><td class=>99.88</td><td class=>85.71</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
+<tr><td><a href='#margin-grid-heading'>margin-grid-heading</a></td><td class=>100</td><td class=>100</td><td class=>87.5</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#qm-status-report'>qm-status-report</a></td><td class=>100</td><td class=>97.87</td><td class=>100</td><td class=>100</td><td class=>95.74</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#qm-numbered-letter'>qm-numbered-letter</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>96.08</td><td class=>98.18</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#basic-resume'>basic-resume</a></td><td class=>100</td><td class=>100</td><td class=>98.08</td><td class=>99.56</td><td class=>99.56</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#auto-columns'>auto-columns</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#curves'>curves</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#qm-taro'>qm-taro</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
-<tr><td><a href='#repeat-leaders'>repeat-leaders</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>–</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#repeat-leaders'>repeat-leaders</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#smallcaps-heading-rule'>smallcaps-heading-rule</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 </table>
 <h2 id='brilliant-cv'>brilliant-cv <span class=muted>@preview/brilliant-cv:4.1.1</span></h2>
-<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 31→28, tables 48→48, equations 0→0, links 15→21, footnotes 0→0 · pictures 11, shapes 7, text boxes 1, line breaks 1</p>
-<p class=muted>Pages 2/2 · first line offset 27.6 pt · drift {'median': 47.6, 'p90': 76.5} · words 606/610 matched, 93.4% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: 87.76, &quot;drawings&quot;: 49, &quot;gaps&quot;: 0.0, &quot;gap_pairs&quot;: 434, &quot;ragged_before&quot;: 5, &quot;ragged_after&quot;: 11}</p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 31→28, tables 48→48, equations 0→0, links 15→21, footnotes 0→0 · pictures 11, shapes 1, text boxes 1, line breaks 1</p>
+<p class=muted>Pages 2/2 · first line offset 27.6 pt · drift {'median': 47.6, 'p90': 76.5} · words 606/610 matched, 93.56% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 43, &quot;gaps&quot;: 0.0, &quot;gap_pairs&quot;: 434, &quot;ragged_before&quot;: 5, &quot;ragged_after&quot;: 11}</p>
 <p class=muted>Warnings: docx::rasterized×1, docx::link_internal×1, typst::compile×6, typst::missing_glyph×1</p>
 <div class=pair><img src='cases/brilliant-cv/pages/ref-1.png' loading=lazy><img src='cases/brilliant-cv/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/brilliant-cv/pages/ref-2.png' loading=lazy><img src='cases/brilliant-cv/pages/out-2.png' loading=lazy></div>
@@ -120,15 +120,8 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/sepia-memo/pages/ref-1.png' loading=lazy><img src='cases/sepia-memo/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/sepia-memo/pages/ref-2.png' loading=lazy><img src='cases/sepia-memo/pages/out-2.png' loading=lazy></div>
 <div class=pair><img src='cases/sepia-memo/pages/ref-3.png' loading=lazy><img src='cases/sepia-memo/pages/out-3.png' loading=lazy></div>
-<h2 id='check-six'>check-six <span class=muted>@preview/check-six:0.1.0</span></h2>
-<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2678'>#2678</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 8, shapes 1, text boxes 1, line breaks 1</p>
-<p class=muted>Pages 1/1 · first line offset 48.7 pt · drift {'median': 50.7, 'p90': 589.9} · words 231/286 matched, 43.29% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 44, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 158, &quot;ragged_before&quot;: 44, &quot;ragged_after&quot;: 44}</p>
-<p class=muted>Warnings: docx::rasterized×1, docx::page_number_frozen×1, typst::compile×4</p>
-<div class=pair><img src='cases/check-six/pages/ref-1.png' loading=lazy><img src='cases/check-six/pages/out-1.png' loading=lazy></div>
 <h2 id='clean-dhbw'>clean-dhbw <span class=muted>@preview/clean-dhbw:0.6.0</span></h2>
-<p class=muted>Structure (PDF tags → Word): headings 16→9, list_items 15→14, tables 2→4, equations 6→6, links 23→7, footnotes 0→0 · pictures 5, shapes 25, text boxes 15, line breaks 3</p>
+<p class=muted>Structure (PDF tags → Word): headings 16→12, list_items 15→14, tables 2→4, equations 6→6, links 23→7, footnotes 0→0 · pictures 5, shapes 25, text boxes 15, line breaks 3</p>
 <p class=muted>Pages 12/12 · first line offset 0.0 pt · drift {'median': 173.2, 'p90': 189.2} · words 1172/1198 matched, 98.46% in order</p>
 <p class=muted>Edits: {&quot;follow&quot;: 95.83, &quot;drawings&quot;: 24, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 968, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 4}</p>
 <p class=muted>Warnings: docx::rasterized×1, typst::compile×9</p>
@@ -138,6 +131,13 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/clean-dhbw/pages/ref-4.png' loading=lazy><img src='cases/clean-dhbw/pages/out-4.png' loading=lazy></div>
 <div class=pair><img src='cases/clean-dhbw/pages/ref-5.png' loading=lazy><img src='cases/clean-dhbw/pages/out-5.png' loading=lazy></div>
 <div class=pair><img src='cases/clean-dhbw/pages/ref-6.png' loading=lazy><img src='cases/clean-dhbw/pages/out-6.png' loading=lazy></div>
+<h2 id='check-six'>check-six <span class=muted>@preview/check-six:0.1.0</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2678'>#2678</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 8, shapes 1, text boxes 1, line breaks 1</p>
+<p class=muted>Pages 1/1 · first line offset 48.7 pt · drift {'median': 48.7, 'p90': 589.9} · words 276/286 matched, 83.7% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 44, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 204, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<p class=muted>Warnings: docx::rasterized×1, docx::page_number_frozen×1, typst::compile×4</p>
+<div class=pair><img src='cases/check-six/pages/ref-1.png' loading=lazy><img src='cases/check-six/pages/out-1.png' loading=lazy></div>
 <h2 id='bloated-neurips'>bloated-neurips <span class=muted>@preview/bloated-neurips:0.8.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 19→19, list_items 117→114, tables 1→1, equations 11→11, links 22→18, footnotes 2→2 · pictures 0, shapes 516, text boxes 515, line breaks 2</p>
 <p class=muted>Pages 22/13 · first line offset 0.8 pt · drift {'median': 1585.8, 'p90': 1648.9} · words 5575/5728 matched, 91.35% in order</p>
@@ -149,25 +149,6 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/bloated-neurips/pages/ref-4.png' loading=lazy><img src='cases/bloated-neurips/pages/out-4.png' loading=lazy></div>
 <div class=pair><img src='cases/bloated-neurips/pages/ref-5.png' loading=lazy><img src='cases/bloated-neurips/pages/out-5.png' loading=lazy></div>
 <div class=pair><img src='cases/bloated-neurips/pages/ref-6.png' loading=lazy><img src='cases/bloated-neurips/pages/out-6.png' loading=lazy></div>
-<h2 id='definitely-not-isec-thesis'>definitely-not-isec-thesis <span class=muted>@preview/definitely-not-isec-thesis:2.0.1</span></h2>
-<p class=muted>Structure (PDF tags → Word): headings 16→3, list_items 0→0, tables 0→2, equations 0→0, links 9→0, footnotes 0→0 · pictures 1, shapes 8, text boxes 8, line breaks 3</p>
-<p class=muted>Pages 21/18 · first line offset -0.1 pt · drift {'median': 800.4, 'p90': 2482.0} · words 304/312 matched, 100.0% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 3, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 161, &quot;ragged_before&quot;: 20, &quot;ragged_after&quot;: 20}</p>
-<p class=muted>Warnings: docx::rasterized×1, docx::font_not_embedded×1</p>
-<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-1.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-1.png' loading=lazy></div>
-<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-2.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-2.png' loading=lazy></div>
-<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-3.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-3.png' loading=lazy></div>
-<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-4.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-4.png' loading=lazy></div>
-<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-5.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-5.png' loading=lazy></div>
-<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-6.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-6.png' loading=lazy></div>
-<h2 id='pro-letter'>pro-letter <span class=muted>@preview/pro-letter:0.1.1</span></h2>
-<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2677'>#2677</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 2→2, footnotes 0→0 · pictures 0, shapes 10, text boxes 1, line breaks 12</p>
-<p class=muted>Pages 2/2 · first line offset 12.4 pt · drift {'median': 2.8, 'p90': 20.6} · words 191/191 matched, 98.43% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: 10.0, &quot;drawings&quot;: 10, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 109, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
-<p class=muted>Warnings: docx::spacing_dropped×1, typst::compile×8</p>
-<div class=pair><img src='cases/pro-letter/pages/ref-1.png' loading=lazy><img src='cases/pro-letter/pages/out-1.png' loading=lazy></div>
-<div class=pair><img src='cases/pro-letter/pages/ref-2.png' loading=lazy><img src='cases/pro-letter/pages/out-2.png' loading=lazy></div>
 <h2 id='fine-lncs'>fine-lncs <span class=muted>@preview/fine-lncs:0.6.5</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2675'>#2675</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 5→5, list_items 5→0, tables 1→1, equations 3→3, links 22→12, footnotes 2→2 · pictures 1, shapes 2, text boxes 2, line breaks 5</p>
@@ -179,18 +160,23 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/fine-lncs/pages/ref-3.png' loading=lazy><img src='cases/fine-lncs/pages/out-3.png' loading=lazy></div>
 <h2 id='modern-cv'>modern-cv <span class=muted>@preview/modern-cv:0.10.0</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2644'>#2644</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 15→0, list_items 13→13, tables 0→4, equations 0→0, links 16→14, footnotes 0→0 · pictures 1, shapes 5, text boxes 0, line breaks 0</p>
-<p class=muted>Pages 2/2 · first line offset 3.2 pt · drift {'median': 66.8, 'p90': 97.3} · words 387/417 matched, 99.74% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: 25.0, &quot;drawings&quot;: 4, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 332, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 4}</p>
+<p class=muted>Structure (PDF tags → Word): headings 15→0, list_items 13→13, tables 0→4, equations 0→0, links 16→14, footnotes 0→0 · pictures 1, shapes 1, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 2/2 · first line offset 3.2 pt · drift {'median': 66.8, 'p90': 97.3} · words 387/417 matched, 100.0% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 1, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 332, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 4}</p>
 <p class=muted>Warnings: docx::ink_dropped×1, typst::compile×5, typst::missing_glyph×1</p>
 <div class=pair><img src='cases/modern-cv/pages/ref-1.png' loading=lazy><img src='cases/modern-cv/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/modern-cv/pages/ref-2.png' loading=lazy><img src='cases/modern-cv/pages/out-2.png' loading=lazy></div>
-<h2 id='chapter-heading'>chapter-heading <span class=muted>cases/chapter-heading</span></h2>
-<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2642'>#2642</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 4→1, list_items 0→0, tables 0→0, equations 0→0, links 3→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
-<p class=muted>Pages 1/1 · first line offset 5.0 pt · drift {'median': 0.7, 'p90': 13.8} · words 190/190 matched, 100.0% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 161, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
-<div class=pair><img src='cases/chapter-heading/pages/ref-1.png' loading=lazy><img src='cases/chapter-heading/pages/out-1.png' loading=lazy></div>
+<h2 id='definitely-not-isec-thesis'>definitely-not-isec-thesis <span class=muted>@preview/definitely-not-isec-thesis:2.0.1</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 16→9, list_items 0→0, tables 0→2, equations 0→0, links 9→0, footnotes 0→0 · pictures 1, shapes 8, text boxes 8, line breaks 3</p>
+<p class=muted>Pages 21/18 · first line offset -0.1 pt · drift {'median': 800.4, 'p90': 2482.0} · words 304/312 matched, 100.0% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 3, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 161, &quot;ragged_before&quot;: 20, &quot;ragged_after&quot;: 20}</p>
+<p class=muted>Warnings: docx::rasterized×1, docx::font_not_embedded×1</p>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-1.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-2.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-3.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-4.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-5.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-6.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-6.png' loading=lazy></div>
 <h2 id='minimal-cv'>minimal-cv <span class=muted>@preview/minimal-cv:0.2.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 30→30, list_items 3→3, tables 0→49, equations 0→0, links 3→3, footnotes 0→0 · pictures 9, shapes 23, text boxes 8, line breaks 2</p>
 <p class=muted>Pages 4/1 · first line offset 10.3 pt · drift {'median': 1036.1, 'p90': 2255.6} · words 251/280 matched, 80.88% in order</p>
@@ -218,12 +204,6 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p class=muted>Warnings: docx::rasterized×1, typst::compile×7</p>
 <div class=pair><img src='cases/ledger-rail/pages/ref-1.png' loading=lazy><img src='cases/ledger-rail/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/ledger-rail/pages/out-2.png' loading=lazy></div>
-<h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
-<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2656'>#2656</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 4→1, list_items 0→0, tables 0→3, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
-<p class=muted>Pages 1/1 · first line offset 4.9 pt · drift {'median': 0.9, 'p90': 4.6} · words 82/82 matched, 92.68% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 40, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
-<div class=pair><img src='cases/margin-grid-heading/pages/ref-1.png' loading=lazy><img src='cases/margin-grid-heading/pages/out-1.png' loading=lazy></div>
 <h2 id='qm-roster-form'>qm-roster-form <span class=muted>quillmark-fixture:roster_form/0.1.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 6</p>
 <p class=muted>Pages 1/1 · first line offset 4.1 pt · drift {'median': 0.2, 'p90': 0.2} · words 29/29 matched, 100.0% in order</p>
@@ -248,6 +228,12 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/elsearticle/pages/ref-4.png' loading=lazy><img src='cases/elsearticle/pages/out-4.png' loading=lazy></div>
 <div class=pair><img src='cases/elsearticle/pages/ref-5.png' loading=lazy><img src='cases/elsearticle/pages/out-5.png' loading=lazy></div>
 <div class=pair><img src='cases/elsearticle/pages/ref-6.png' loading=lazy><img src='cases/elsearticle/pages/out-6.png' loading=lazy></div>
+<h2 id='chapter-heading'>chapter-heading <span class=muted>cases/chapter-heading</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2642'>#2642</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 4→3, list_items 0→0, tables 0→0, equations 0→0, links 3→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 5.0 pt · drift {'median': 0.7, 'p90': 13.8} · words 190/190 matched, 100.0% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 161, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/chapter-heading/pages/ref-1.png' loading=lazy><img src='cases/chapter-heading/pages/out-1.png' loading=lazy></div>
 <h2 id='yagenda'>yagenda <span class=muted>@preview/yagenda:0.1.0</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2657'>#2657</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 55→55, tables 1→15, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 4, text boxes 2, line breaks 0</p>
@@ -293,6 +279,14 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p class=muted>Pages 1/1 · first line offset 10.3 pt · drift {'median': 13.0, 'p90': 20.7} · words 37/39 matched, 83.78% in order</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 17, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 18, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
 <div class=pair><img src='cases/card-in-grid/pages/ref-1.png' loading=lazy><img src='cases/card-in-grid/pages/out-1.png' loading=lazy></div>
+<h2 id='pro-letter'>pro-letter <span class=muted>@preview/pro-letter:0.1.1</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2677'>#2677</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 2→2, footnotes 0→0 · pictures 0, shapes 2, text boxes 1, line breaks 12</p>
+<p class=muted>Pages 2/2 · first line offset 12.4 pt · drift {'median': 2.8, 'p90': 20.6} · words 191/191 matched, 98.43% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: 50.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 111, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<p class=muted>Warnings: docx::spacing_dropped×1, typst::compile×8</p>
+<div class=pair><img src='cases/pro-letter/pages/ref-1.png' loading=lazy><img src='cases/pro-letter/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/pro-letter/pages/ref-2.png' loading=lazy><img src='cases/pro-letter/pages/out-2.png' loading=lazy></div>
 <h2 id='runin-heading'>runin-heading <span class=muted>cases/runin-heading</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2675'>#2675</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 4→4, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
@@ -331,9 +325,9 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/graceful-genetics/pages/ref-2.png' loading=lazy><img src='cases/graceful-genetics/pages/out-2.png' loading=lazy></div>
 <h2 id='clean-math-thesis'>clean-math-thesis <span class=muted>@preview/clean-math-thesis:0.4.0</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2642'>#2642</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 25→7, list_items 8→7, tables 3→7, equations 30→18, links 30→14, footnotes 0→0 · pictures 13, shapes 21, text boxes 4, line breaks 2</p>
+<p class=muted>Structure (PDF tags → Word): headings 25→10, list_items 8→7, tables 3→7, equations 30→18, links 30→14, footnotes 0→0 · pictures 13, shapes 9, text boxes 4, line breaks 2</p>
 <p class=muted>Pages 13/13 · first line offset 0.2 pt · drift {'median': 13.9, 'p90': 268.8} · words 1647/1737 matched, 99.21% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 82, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1370, &quot;ragged_before&quot;: 8, &quot;ragged_after&quot;: 8}</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 70, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1370, &quot;ragged_before&quot;: 8, &quot;ragged_after&quot;: 8}</p>
 <p class=muted>Warnings: docx::rasterized×1, docx::spacing_dropped×1</p>
 <div class=pair><img src='cases/clean-math-thesis/pages/ref-1.png' loading=lazy><img src='cases/clean-math-thesis/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/clean-math-thesis/pages/ref-2.png' loading=lazy><img src='cases/clean-math-thesis/pages/out-2.png' loading=lazy></div>
@@ -408,6 +402,12 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p class=muted>Edits: {&quot;follow&quot;: 85.71, &quot;drawings&quot;: 7, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 67, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <p class=muted>Warnings: docx::rasterized×1</p>
 <div class=pair><img src='cases/classy-german-invoice/pages/ref-1.png' loading=lazy><img src='cases/classy-german-invoice/pages/out-1.png' loading=lazy></div>
+<h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2656'>#2656</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 4→4, list_items 0→0, tables 0→3, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 4.9 pt · drift {'median': 0.9, 'p90': 4.6} · words 82/82 matched, 92.68% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 40, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/margin-grid-heading/pages/ref-1.png' loading=lazy><img src='cases/margin-grid-heading/pages/out-1.png' loading=lazy></div>
 <h2 id='qm-status-report'>qm-status-report <span class=muted>quillmark-fixture:status_report/0.2.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 2→2, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 1, shapes 0, text boxes 0, line breaks 0</p>
 <p class=muted>Pages 1/1 · first line offset 13.8 pt · drift {'median': 13.5, 'p90': 13.5} · words 47/47 matched, 100.0% in order</p>
@@ -444,8 +444,8 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <div class=pair><img src='cases/qm-taro/pages/ref-1.png' loading=lazy><img src='cases/qm-taro/pages/out-1.png' loading=lazy></div>
 <h2 id='repeat-leaders'>repeat-leaders <span class=muted>cases/repeat-leaders</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
-<p class=muted>Pages 1/1 · first line offset 4.2 pt · drift {'median': 4.2, 'p90': 4.2} · words 5/5 matched, 80.0% in order</p>
-<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<p class=muted>Pages 1/1 · first line offset 4.2 pt · drift {'median': 4.2, 'p90': 4.2} · words 5/5 matched, 100.0% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
 <div class=pair><img src='cases/repeat-leaders/pages/ref-1.png' loading=lazy><img src='cases/repeat-leaders/pages/out-1.png' loading=lazy></div>
 <h2 id='smallcaps-heading-rule'>smallcaps-heading-rule <span class=muted>cases/smallcaps-heading-rule</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2711'>#2711</a></p>

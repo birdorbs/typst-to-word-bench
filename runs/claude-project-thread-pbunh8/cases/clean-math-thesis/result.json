@@ -41,24 +41,24 @@
   },
   "converted": {
    "paragraphs": 149,
+   "headings": 10,
    "list_items": 7,
-   "headings": 7,
    "tables": 7,
    "equations": 18,
    "links": 14,
    "footnotes": 0,
    "line_breaks": 2,
    "pictures": 13,
-   "shapes": 21,
+   "shapes": 9,
    "text_boxes": 4,
    "fields": {
     "TOC": 3,
     "PAGE": 3
    }
   },
-  "structure": 64.43,
+  "structure": 66.83,
   "kinds": {
-   "headings": 28.0,
+   "headings": 40.0,
    "list_items": 87.5,
    "tables": 100.0,
    "equations": 60.0,
@@ -72,7 +72,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 82,
+  "drawings": 70,
   "gaps": 100.0,
   "gap_pairs": 1370,
   "ragged_before": 8,
@@ -85,7 +85,7 @@
   "spacing": 61.69,
   "breaks": 99.44,
   "strict": 63.79,
-  "structure": 64.43,
+  "structure": 66.83,
   "paint": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
