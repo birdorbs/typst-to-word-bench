@@ -178,9 +178,10 @@ def run(
 def _fail(res: dict, e: Exception, log: Path, stage: str) -> None:
     """A case that does not convert, or that the renderer cannot print, scores
     0 on every layer: a Word file Word cannot save as PDF is a result, not a
-    gap in the data. `failed_at` says which step stopped it."""
+    gap in the data. `failed_at` says which step stopped it; `infra` marks a
+    failure of the tooling around the case, which compare leaves out."""
     res["status"] = "failed"
-    res["failed_at"] = stage
+    res["failed_at"] = "infra" if isinstance(e, corpus.InfraError) else stage
     res["error"] = str(e)
     with log.open("a") as f:
         f.write(traceback.format_exc())

@@ -84,3 +84,14 @@ def test_underscore_run_is_a_rule(tmp_path):
                    check=True, capture_output=True, timeout=120)
     rules = read(tmp_path / "u.pdf")
     assert len(rules) == 1 and rules[0].w > 100 and rules[0].h < 2
+
+
+def test_compare_leaves_out_infra_failures():
+    from bench import compare
+
+    ok = {"split": "t", "status": "ok", "scores": {"content": 100.0}}
+    base = {"meta": {}, "cases": {"a": ok, "b": ok}}
+    new = {"meta": {}, "cases": {"a": {"split": "t", "status": "failed", "failed_at": "infra", "error": "npm",
+                                       "scores": {"content": 0.0}}, "b": ok}}
+    r = compare.compare(base, new)
+    assert r["regressions"] == [] and list(r["infra"]) == ["a"] and r["summary_new"]["cases"] == 1
