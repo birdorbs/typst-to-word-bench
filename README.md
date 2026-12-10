@@ -72,6 +72,15 @@ so no converter's reading of the page decides them.
 - `libreoffice`: `soffice --convert-to pdf`, with the case's own fonts added
   through fontconfig.
 - `word`: `renderers/word_mac.py`, Word for Mac, run in one batch.
+  On a Mac: Word needs Automation permission for the calling app (macOS
+  asks once), and PDFs are staged in one folder Word may write to
+  (`--stage`, `$WORD_STAGE_DIR`, default `.word-stage`). Word for Mac is
+  sandboxed, so the first save into a new stage folder makes Word ask to grant
+  access; the script checks this up front and exits 2 with a message instead
+  of hanging. Error dialogs (repair prompts, unreadable files) are recorded in
+  the manifest and dismissed; a hung Word is force-quit and relaunched only if
+  it had no documents open before the run. Runs are serialized by a lock, and
+  the Mac is kept awake while one runs.
 - `batch:<command>`: any command with the batch contract:
   `<command> CASE.docx... --out DIR` writes `DIR/CASE.pdf` for each input and
   may write `DIR/word-manifest.json` (`word_version`, and `files` mapping each
