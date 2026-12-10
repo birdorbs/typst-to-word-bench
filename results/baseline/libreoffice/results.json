@@ -6,8 +6,8 @@
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks",
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
-  "started": "2026-12-10T14:53:24+00:00",
-  "finished": "2026-12-10T14:57:52+00:00"
+  "started": "2026-12-10T15:53:43+00:00",
+  "finished": "2026-12-10T15:58:54+00:00"
  },
  "cases": {
   "abiding-ifacconf": {
@@ -2374,6 +2374,111 @@
     "structure": 77.66,
     "paint": 100.0,
     "shapes": 53.42,
+    "follow": 100.0,
+    "gaps": 100.0,
+    "page_ratio": 1.0
+   }
+  },
+  "content-sized-cells": {
+   "split": "probe",
+   "spec": "cases/content-sized-cells",
+   "issues": [
+    2508
+   ],
+   "warnings": {},
+   "layout": {
+    "words_ref": 57,
+    "words_out": 57,
+    "words_matched": 54,
+    "pages_ref": 1,
+    "pages_out": 1,
+    "content": 94.74,
+    "order": 94.44,
+    "recall": 94.74,
+    "precision": 94.74,
+    "strict": 94.74,
+    "placement": 100.0,
+    "spacing": 90.38,
+    "breaks": 100.0,
+    "drift_pt": {
+     "median": 0.1,
+     "p90": 3.9
+    },
+    "first_line_offset_pt": 3.9,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 0,
+     "list_items": 0,
+     "tables": 2,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 24,
+     "tables": 2,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "line_breaks": 0,
+     "pictures": 0,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": 100.0,
+    "kinds": {
+     "tables": 100.0
+    }
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 0,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
+    "drawings_ref": 12,
+    "drawings_out": 12,
+    "lost": [],
+    "changed": [],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
+   "editability": {
+    "follow": 100.0,
+    "drawings": 4,
+    "gaps": 100.0,
+    "gap_pairs": 10,
+    "ragged_before": 0,
+    "ragged_after": 0
+   },
+   "status": "ok",
+   "scores": {
+    "content": 94.74,
+    "placement": 100.0,
+    "spacing": 90.38,
+    "breaks": 100.0,
+    "strict": 94.74,
+    "structure": 100.0,
+    "paint": 100.0,
+    "shapes": 100.0,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
