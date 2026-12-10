@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 12,
+  "metrics_version": 13,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
-  "started": "2026-12-10T04:40:47+00:00",
-  "finished": "2026-12-10T04:44:07+00:00"
+  "started": "2026-12-10T05:30:44+00:00",
+  "finished": "2026-12-10T05:32:54+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -493,24 +493,24 @@
     "typst::compile": 2
    },
    "layout": {
-    "words_ref": 5728,
-    "words_out": 5723,
-    "words_matched": 5575,
+    "words_ref": 5215,
+    "words_out": 5503,
+    "words_matched": 5172,
     "pages_ref": 13,
     "pages_out": 22,
-    "content": 97.37,
-    "order": 91.35,
-    "recall": 97.33,
-    "precision": 97.41,
-    "strict": 6.65,
+    "content": 96.52,
+    "order": 98.38,
+    "recall": 99.18,
+    "precision": 93.99,
+    "strict": 7.38,
     "placement": 99.94,
-    "spacing": 99.58,
-    "breaks": 97.44,
+    "spacing": 100.0,
+    "breaks": 97.41,
     "drift_pt": {
-     "median": 1585.8,
-     "p90": 1648.9
+     "median": 1585.6,
+     "p90": 1637.7
     },
-    "first_line_offset_pt": 0.8,
+    "first_line_offset_pt": 1.9,
     "page_ratio": 1.692
    },
    "structure": {
@@ -571,17 +571,17 @@
     "follow": 100.0,
     "drawings": 10,
     "gaps": 100.0,
-    "gap_pairs": 1332,
-    "ragged_before": 19,
-    "ragged_after": 19
+    "gap_pairs": 1345,
+    "ragged_before": 20,
+    "ragged_after": 20
    },
    "status": "ok",
    "scores": {
-    "content": 97.37,
+    "content": 96.52,
     "placement": 99.94,
-    "spacing": 99.58,
-    "breaks": 97.44,
-    "strict": 6.65,
+    "spacing": 100.0,
+    "breaks": 97.41,
+    "strict": 7.38,
     "structure": 96.54,
     "paint": 100.0,
     "shapes": 99.17,
@@ -1451,19 +1451,19 @@
     "docx::spacing_dropped": 1
    },
    "layout": {
-    "words_ref": 1737,
-    "words_out": 1657,
-    "words_matched": 1647,
+    "words_ref": 1727,
+    "words_out": 1647,
+    "words_matched": 1637,
     "pages_ref": 13,
     "pages_out": 13,
-    "content": 97.06,
-    "order": 99.21,
-    "recall": 94.82,
-    "precision": 99.4,
-    "strict": 63.79,
+    "content": 97.04,
+    "order": 99.51,
+    "recall": 94.79,
+    "precision": 99.39,
+    "strict": 63.58,
     "placement": 99.45,
-    "spacing": 61.69,
-    "breaks": 99.44,
+    "spacing": 59.31,
+    "breaks": 99.63,
     "drift_pt": {
      "median": 13.9,
      "p90": 268.8
@@ -1564,16 +1564,16 @@
     "drawings": 82,
     "gaps": 100.0,
     "gap_pairs": 1139,
-    "ragged_before": 8,
-    "ragged_after": 8
+    "ragged_before": 11,
+    "ragged_after": 11
    },
    "status": "ok",
    "scores": {
-    "content": 97.06,
+    "content": 97.04,
     "placement": 99.45,
-    "spacing": 61.69,
-    "breaks": 99.44,
-    "strict": 63.79,
+    "spacing": 59.31,
+    "breaks": 99.63,
+    "strict": 63.58,
     "structure": 64.43,
     "paint": 100.0,
     "shapes": 53.51,
@@ -1799,19 +1799,19 @@
     "docx::font_not_embedded": 1
    },
    "layout": {
-    "words_ref": 312,
+    "words_ref": 303,
     "words_out": 367,
-    "words_matched": 304,
+    "words_matched": 295,
     "pages_ref": 18,
     "pages_out": 21,
-    "content": 89.54,
+    "content": 88.06,
     "order": 100.0,
-    "recall": 97.44,
-    "precision": 82.83,
-    "strict": 14.74,
+    "recall": 97.36,
+    "precision": 80.38,
+    "strict": 15.18,
     "placement": 100.0,
-    "spacing": 89.55,
-    "breaks": 99.32,
+    "spacing": 92.86,
+    "breaks": 99.29,
     "drift_pt": {
      "median": 800.4,
      "p90": 2482.0
@@ -1878,11 +1878,11 @@
    },
    "status": "ok",
    "scores": {
-    "content": 89.54,
+    "content": 88.06,
     "placement": 100.0,
-    "spacing": 89.55,
-    "breaks": 99.32,
-    "strict": 14.74,
+    "spacing": 92.86,
+    "breaks": 99.29,
+    "strict": 15.18,
     "structure": 9.38,
     "paint": 100.0,
     "shapes": 68.97,
