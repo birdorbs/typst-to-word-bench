@@ -54,21 +54,21 @@ runs/ci/cases/clean-dhbw/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/clean-dhbw/0.6.0/quill --today 2026-01-01 -o runs/ci/cases/clean-dhbw/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-01366hcz --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/clean-dhbw/lo runs/ci/cases/clean-dhbw/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f57ju_v7 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/clean-dhbw/lo runs/ci/cases/clean-dhbw/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/clean-dhbw/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/clean-dhbw/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-01366hcz --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/clean-dhbw/lo runs/ci/cases/clean-dhbw/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f57ju_v7 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/clean-dhbw/lo runs/ci/cases/clean-dhbw/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/clean-dhbw/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/clean-dhbw/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-01366hcz --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/clean-dhbw/lo runs/ci/cases/clean-dhbw/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f57ju_v7 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/clean-dhbw/lo runs/ci/cases/clean-dhbw/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/clean-dhbw/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/clean-dhbw/lo/inline.pdf using filter : writer_pdf_Export
 

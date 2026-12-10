@@ -6,21 +6,21 @@ runs/ci/cases/margin-grid-heading/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/margin-grid-heading/fixture/quill --today 2026-01-01 -o runs/ci/cases/margin-grid-heading/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-h4ts_w7x --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/margin-grid-heading/lo runs/ci/cases/margin-grid-heading/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f57ju_v7 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/margin-grid-heading/lo runs/ci/cases/margin-grid-heading/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/margin-grid-heading/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/margin-grid-heading/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-h4ts_w7x --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/margin-grid-heading/lo runs/ci/cases/margin-grid-heading/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f57ju_v7 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/margin-grid-heading/lo runs/ci/cases/margin-grid-heading/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/margin-grid-heading/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/margin-grid-heading/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-h4ts_w7x --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/margin-grid-heading/lo runs/ci/cases/margin-grid-heading/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f57ju_v7 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/margin-grid-heading/lo runs/ci/cases/margin-grid-heading/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/margin-grid-heading/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/margin-grid-heading/lo/inline.pdf using filter : writer_pdf_Export
 
