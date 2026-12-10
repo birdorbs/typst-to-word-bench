@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "d1429f2857ca796367de6cb55406bd448544e1f8",
-  "started": "2026-12-10T04:06:29+00:00",
-  "finished": "2026-12-10T04:09:12+00:00"
+  "quillmark_commit": "248f6ee0154072c1f0b2a759dee0a333ecc8df9c",
+  "started": "2026-12-10T04:25:44+00:00",
+  "finished": "2026-12-10T04:27:55+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -506,23 +506,23 @@
    },
    "layout": {
     "words_ref": 5728,
-    "words_out": 6281,
-    "words_matched": 5329,
+    "words_out": 5721,
+    "words_matched": 5603,
     "pages_ref": 13,
     "pages_out": 13,
-    "content": 88.75,
-    "order": 96.77,
-    "recall": 93.03,
-    "precision": 84.84,
-    "strict": 19.92,
-    "placement": 99.96,
-    "spacing": 95.86,
-    "breaks": 97.34,
+    "content": 97.88,
+    "order": 91.09,
+    "recall": 97.82,
+    "precision": 97.94,
+    "strict": 47.31,
+    "placement": 99.89,
+    "spacing": 86.91,
+    "breaks": 97.38,
     "drift_pt": {
-     "median": 75.6,
-     "p90": 213.1
+     "median": 27.8,
+     "p90": 127.0
     },
-    "first_line_offset_pt": -0.0,
+    "first_line_offset_pt": 108.0,
     "page_ratio": 1.0
    },
    "structure": {
@@ -536,7 +536,7 @@
      "figures": 0
     },
     "converted": {
-     "paragraphs": 292,
+     "paragraphs": 289,
      "headings": 19,
      "list_items": 114,
      "tables": 1,
@@ -545,10 +545,10 @@
      "footnotes": 2,
      "line_breaks": 2,
      "pictures": 0,
-     "shapes": 522,
-     "text_boxes": 521,
+     "shapes": 3,
+     "text_boxes": 2,
      "fields": {
-      "PAGE": 8
+      "PAGE": 1
      }
     },
     "structure": 96.54,
@@ -583,17 +583,17 @@
     "follow": 90.0,
     "drawings": 10,
     "gaps": 100.0,
-    "gap_pairs": 1327,
-    "ragged_before": 68,
-    "ragged_after": 65
+    "gap_pairs": 1350,
+    "ragged_before": 33,
+    "ragged_after": 33
    },
    "status": "ok",
    "scores": {
-    "content": 88.75,
-    "placement": 99.96,
-    "spacing": 95.86,
-    "breaks": 97.34,
-    "strict": 19.92,
+    "content": 97.88,
+    "placement": 99.89,
+    "spacing": 86.91,
+    "breaks": 97.38,
+    "strict": 47.31,
     "structure": 96.54,
     "paint": 100.0,
     "shapes": 99.77,
@@ -615,22 +615,22 @@
    "layout": {
     "words_ref": 610,
     "words_out": 610,
-    "words_matched": 608,
+    "words_matched": 606,
     "pages_ref": 2,
     "pages_out": 2,
-    "content": 99.67,
-    "order": 93.59,
-    "recall": 99.67,
-    "precision": 99.67,
-    "strict": 17.87,
-    "placement": 97.66,
-    "spacing": 62.22,
-    "breaks": 98.59,
+    "content": 99.34,
+    "order": 93.73,
+    "recall": 99.34,
+    "precision": 99.34,
+    "strict": 91.48,
+    "placement": 97.67,
+    "spacing": 63.83,
+    "breaks": 99.47,
     "drift_pt": {
-     "median": 51.7,
-     "p90": 90.1
+     "median": 13.8,
+     "p90": 29.6
     },
-    "first_line_offset_pt": 33.5,
+    "first_line_offset_pt": 5.8,
     "page_ratio": 1.0
    },
    "structure": {
@@ -664,12 +664,12 @@
     }
    },
    "visual": {
-    "paint": 99.52,
+    "paint": 99.76,
     "painted_cells_ref": 10,
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 84.96,
+    "shapes": 85.65,
     "drawings_ref": 31,
     "drawings_out": 31,
     "lost": [
@@ -680,37 +680,37 @@
      "p2 vector #ededee 77\u00d716 at (299, 453) resized to 68\u00d711",
      "p2 vector #ededee 68\u00d716 at (137, 453) resized to 59\u00d711",
      "p2 vector #ededee 66\u00d716 at (384, 453) resized to 57\u00d711",
-     "p2 vector #000000 423\u00d72 at (133, 299) resized to 356\u00d70",
-     "p2 vector #000000 356\u00d72 at (201, 211) resized to 474\u00d70",
      "p1 vector #ededee 64\u00d710 at (40, 303) rasterized",
      "p1 vector #ededee 57\u00d710 at (40, 796) rasterized",
      "p1 vector #ededee 48\u00d710 at (146, 796) resized to 34\u00d79",
      "p2 vector #ededee 46\u00d710 at (40, 96) rasterized",
      "p1 vector #ededee 39\u00d710 at (101, 796) resized to 32\u00d79",
-     "p1 vector #ededee 39\u00d710 at (75, 501) resized to 29\u00d79"
+     "p1 vector #ededee 39\u00d710 at (75, 501) resized to 29\u00d79",
+     "p1 vector #ededee 37\u00d710 at (119, 501) rasterized",
+     "p2 vector #ededee 34\u00d710 at (40, 183) resized to 24\u00d79"
     ],
     "extra": [
-     "p2 picture 34\u00d710 at (40, 260)"
+     "p2 picture 57\u00d710 at (40, 27)"
     ]
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 43,
+    "drawings": 36,
     "gaps": 0.0,
-    "gap_pairs": 286,
+    "gap_pairs": 293,
     "ragged_before": 5,
     "ragged_after": 11
    },
    "status": "ok",
    "scores": {
-    "content": 99.67,
-    "placement": 97.66,
-    "spacing": 62.22,
-    "breaks": 98.59,
-    "strict": 17.87,
+    "content": 99.34,
+    "placement": 97.67,
+    "spacing": 63.83,
+    "breaks": 99.47,
+    "strict": 91.48,
     "structure": 96.77,
-    "paint": 99.52,
-    "shapes": 84.96,
+    "paint": 99.76,
+    "shapes": 85.65,
     "follow": 100.0,
     "gaps": 0.0,
     "page_ratio": 1.0
@@ -842,13 +842,13 @@
     "precision": 94.87,
     "strict": 94.87,
     "placement": 100.0,
-    "spacing": 50.0,
+    "spacing": 60.0,
     "breaks": 96.55,
     "drift_pt": {
-     "median": 13.0,
-     "p90": 20.6
+     "median": 7.2,
+     "p90": 8.8
     },
-    "first_line_offset_pt": 10.3,
+    "first_line_offset_pt": 4.3,
     "page_ratio": 1.0
    },
    "structure": {
@@ -890,13 +890,13 @@
     "lost": [],
     "changed": [],
     "extra": [
-     "p1 vector #ebebeb 238\u00d773 at (57, 63)",
-     "p1 vector #ebebeb 239\u00d70 at (56, 63)",
-     "p1 vector #ebebeb 239\u00d70 at (56, 63)",
-     "p1 vector #ebebeb 239\u00d70 at (56, 135)",
-     "p1 vector #ebebeb 239\u00d70 at (56, 135)",
-     "p1 vector #ebebeb 0\u00d773 at (56, 62)",
-     "p1 vector #ebebeb 0\u00d773 at (295, 62)"
+     "p1 vector #ebebeb 238\u00d773 at (57, 57)",
+     "p1 vector #ebebeb 239\u00d70 at (56, 57)",
+     "p1 vector #ebebeb 239\u00d70 at (56, 57)",
+     "p1 vector #ebebeb 239\u00d70 at (56, 129)",
+     "p1 vector #ebebeb 239\u00d70 at (56, 129)",
+     "p1 vector #ebebeb 0\u00d773 at (56, 56)",
+     "p1 vector #ebebeb 0\u00d773 at (295, 56)"
     ]
    },
    "editability": {
@@ -911,7 +911,7 @@
    "scores": {
     "content": 94.87,
     "placement": 100.0,
-    "spacing": 50.0,
+    "spacing": 60.0,
     "breaks": 96.55,
     "strict": 94.87,
     "structure": 100.0,
@@ -1133,29 +1133,28 @@
     2678
    ],
    "warnings": {
-    "docx::rasterized": 1,
     "docx::page_number_frozen": 1,
     "typst::compile": 4
    },
    "layout": {
     "words_ref": 286,
-    "words_out": 287,
-    "words_matched": 276,
+    "words_out": 286,
+    "words_matched": 286,
     "pages_ref": 1,
     "pages_out": 1,
-    "content": 96.33,
-    "order": 82.97,
-    "recall": 96.5,
-    "precision": 96.17,
-    "strict": 2.8,
-    "placement": 80.07,
+    "content": 100.0,
+    "order": 97.9,
+    "recall": 100.0,
+    "precision": 100.0,
+    "strict": 71.33,
+    "placement": 83.57,
     "spacing": 38.71,
     "breaks": 100.0,
     "drift_pt": {
-     "median": 55.5,
-     "p90": 577.6
+     "median": 5.2,
+     "p90": 10.8
     },
-    "first_line_offset_pt": 48.7,
+    "first_line_offset_pt": 5.4,
     "page_ratio": 1.0
    },
    "structure": {
@@ -1169,13 +1168,13 @@
      "figures": 0
     },
     "converted": {
-     "paragraphs": 64,
+     "paragraphs": 63,
      "tables": 0,
      "equations": 0,
      "links": 0,
      "footnotes": 0,
      "line_breaks": 1,
-     "pictures": 8,
+     "pictures": 0,
      "shapes": 1,
      "text_boxes": 1,
      "fields": {}
@@ -1184,14 +1183,14 @@
     "kinds": {}
    },
    "visual": {
-    "paint": 99.88,
+    "paint": 100.0,
     "painted_cells_ref": 0,
-    "painted_cells_out": 1
+    "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 29.56,
+    "shapes": 34.84,
     "drawings_ref": 12,
-    "drawings_out": 36,
+    "drawings_out": 46,
     "lost": [
      "p1 vector #c0202a 255\u00d724 at (33, 378)",
      "p1 vector #c0202a 255\u00d715 at (307, 90)"
@@ -1199,47 +1198,41 @@
     "changed": [
      "p1 vector #fff2a8 254\u00d711 at (34, 611) resized to 258\u00d716",
      "p1 vector #fff2a8 254\u00d711 at (308, 76) resized to 257\u00d716",
-     "p1 vector #1b3a6b 527\u00d71 at (34, 67) rasterized",
-     "p1 vector #1b3a6b 254\u00d71 at (34, 84) rasterized",
-     "p1 vector #1b3a6b 254\u00d71 at (34, 202) rasterized",
-     "p1 vector #1b3a6b 254\u00d71 at (34, 275) rasterized",
-     "p1 vector #1b3a6b 254\u00d71 at (34, 426) rasterized",
-     "p1 vector #1b3a6b 254\u00d71 at (34, 540) rasterized",
-     "p1 vector #1b3a6b 254\u00d71 at (34, 758) rasterized"
+     "p1 vector #1b3a6b 527\u00d71 at (34, 67) resized to 530\u00d72"
     ],
     "extra": [
-     "p1 vector #fff2a8 258\u00d716 at (34, 688)",
-     "p1 vector #fff2a8 257\u00d716 at (307, 224)",
-     "p1 vector #c0202a 260\u00d72 at (306, 239)",
-     "p1 vector #c0202a 260\u00d72 at (306, 239)",
-     "p1 vector #c0202a 260\u00d72 at (306, 257)",
-     "p1 vector #c0202a 260\u00d72 at (306, 257)",
-     "p1 vector #c0202a 257\u00d72 at (33, 429)",
-     "p1 vector #c0202a 257\u00d72 at (33, 429)",
-     "p1 vector #c0202a 257\u00d72 at (33, 457)",
-     "p1 picture 254\u00d71 at (308, 166)",
-     "p1 vector #fff2a8 259\u00d70 at (34, 688)",
-     "p1 vector #fff2a8 259\u00d70 at (34, 688)"
+     "p1 vector #fff2a8 257\u00d716 at (307, 85)",
+     "p1 vector #fff2a8 258\u00d716 at (34, 613)",
+     "p1 vector #1b3a6b 530\u00d72 at (33, 71)",
+     "p1 vector #c0202a 258\u00d72 at (307, 101)",
+     "p1 vector #c0202a 258\u00d72 at (307, 101)",
+     "p1 vector #c0202a 258\u00d72 at (307, 119)",
+     "p1 vector #c0202a 258\u00d72 at (307, 119)",
+     "p1 vector #1b3a6b 255\u00d72 at (33, 89)",
+     "p1 vector #1b3a6b 255\u00d72 at (33, 207)",
+     "p1 vector #1b3a6b 255\u00d72 at (33, 280)",
+     "p1 vector #1b3a6b 255\u00d72 at (33, 433)",
+     "p1 vector #1b3a6b 255\u00d72 at (33, 545)"
     ]
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 44,
+    "drawings": 52,
     "gaps": 100.0,
-    "gap_pairs": 92,
+    "gap_pairs": 89,
     "ragged_before": 0,
     "ragged_after": 0
    },
    "status": "ok",
    "scores": {
-    "content": 96.33,
-    "placement": 80.07,
+    "content": 100.0,
+    "placement": 83.57,
     "spacing": 38.71,
     "breaks": 100.0,
-    "strict": 2.8,
+    "strict": 71.33,
     "structure": null,
-    "paint": 99.88,
-    "shapes": 29.56,
+    "paint": 100.0,
+    "shapes": 34.84,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1380,7 +1373,7 @@
      "figures": 13
     },
     "converted": {
-     "paragraphs": 139,
+     "paragraphs": 138,
      "headings": 12,
      "list_items": 15,
      "tables": 4,
@@ -1388,8 +1381,8 @@
      "links": 7,
      "footnotes": 0,
      "line_breaks": 0,
-     "pictures": 5,
-     "shapes": 25,
+     "pictures": 4,
+     "shapes": 26,
      "text_boxes": 15,
      "fields": {
       "TOC": 1,
@@ -1411,7 +1404,7 @@
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 68.95,
+    "shapes": 89.09,
     "drawings_ref": 29,
     "drawings_out": 24,
     "lost": [
@@ -1422,7 +1415,6 @@
      "p1 vector #8e1016 20\u00d719 at (264, 75)"
     ],
     "changed": [
-     "p6 vector #c8c8c8 398\u00d7149 at (113, 172) rasterized",
      "p5 vector #3178c6 113\u00d7113 at (255, 261) rasterized",
      "p1 vector #5d6971 66\u00d738 at (303, 75) rasterized",
      "p10 vector #000000 159\u00d71 at (113, 337) rasterized",
@@ -1447,7 +1439,7 @@
     "strict": 5.43,
     "structure": 81.09,
     "paint": 99.81,
-    "shapes": 68.95,
+    "shapes": 89.09,
     "follow": 95.83,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1466,20 +1458,20 @@
    "layout": {
     "words_ref": 1737,
     "words_out": 1657,
-    "words_matched": 1647,
+    "words_matched": 1645,
     "pages_ref": 13,
     "pages_out": 13,
-    "content": 97.06,
-    "order": 99.21,
-    "recall": 94.82,
-    "precision": 99.4,
-    "strict": 63.79,
-    "placement": 99.45,
-    "spacing": 61.69,
+    "content": 96.94,
+    "order": 99.39,
+    "recall": 94.7,
+    "precision": 99.28,
+    "strict": 83.48,
+    "placement": 99.63,
+    "spacing": 65.38,
     "breaks": 99.44,
     "drift_pt": {
-     "median": 13.9,
-     "p90": 268.8
+     "median": 1.7,
+     "p90": 89.7
     },
     "first_line_offset_pt": 0.2,
     "page_ratio": 1.0
@@ -1495,7 +1487,7 @@
      "figures": 7
     },
     "converted": {
-     "paragraphs": 149,
+     "paragraphs": 144,
      "headings": 10,
      "list_items": 7,
      "tables": 7,
@@ -1503,8 +1495,8 @@
      "links": 14,
      "footnotes": 0,
      "line_breaks": 2,
-     "pictures": 13,
-     "shapes": 9,
+     "pictures": 8,
+     "shapes": 12,
      "text_boxes": 4,
      "fields": {
       "TOC": 3,
@@ -1521,15 +1513,16 @@
     }
    },
    "visual": {
-    "paint": 99.14,
+    "paint": 99.83,
     "painted_cells_ref": 76,
-    "painted_cells_out": 58
+    "painted_cells_out": 95
    },
    "drawings": {
-    "shapes": 57.65,
+    "shapes": 67.37,
     "drawings_ref": 116,
-    "drawings_out": 70,
+    "drawings_out": 78,
     "lost": [
+     "p7 vector #660066 456\u00d727 at (70, 457)",
      "p9 vector #008002 63\u00d763 at (397, 77)",
      "p9 vector #008002 63\u00d763 at (334, 130)",
      "p9 vector #008002 63\u00d763 at (167, 77)",
@@ -1540,55 +1533,49 @@
      "p9 vector #008002 55\u00d757 at (81, 157)",
      "p9 vector #800080 47\u00d749 at (201, 131)",
      "p9 vector #800080 47\u00d749 at (431, 131)",
-     "p9 vector #800080 42\u00d743 at (394, 173)",
-     "p9 vector #800080 42\u00d743 at (165, 173)"
+     "p9 vector #800080 42\u00d743 at (394, 173)"
     ],
     "changed": [
-     "p7 vector #cc0000 456\u00d783 at (70, 282) rasterized",
-     "p7 vector #0000cc 456\u00d769 at (70, 376) rasterized",
-     "p7 vector #660066 456\u00d756 at (70, 516) rasterized",
-     "p7 vector #660066 456\u00d727 at (70, 457) rasterized",
-     "p7 vector #cc8400 456\u00d727 at (70, 582) rasterized",
-     "p8 vector #000000 161\u00d74 at (217, 570) resized to 97\u00d71",
-     "p9 vector #000000 97\u00d71 at (249, 386) resized to 159\u00d74",
+     "p7 vector #660066 456\u00d756 at (70, 516) resized to 457\u00d728",
+     "p7 vector #f2e6f2 454\u00d754 at (71, 517) resized to 454\u00d763",
      "p8 vector #aaaaaa 2\u00d726 at (234, 522) resized to 2\u00d736",
      "p7 vector #000000 12\u00d71 at (311, 420) resized to 7\u00d70",
      "p7 vector #000000 10\u00d71 at (310, 339) resized to 7\u00d70",
      "p11 vector #000000 9\u00d71 at (75, 163) resized to 7\u00d70"
     ],
     "extra": [
-     "p9 picture 202\u00d7202 at (82, 245)",
-     "p9 picture 202\u00d7202 at (306, 245)",
-     "p8 picture 288\u00d759 at (71, 376)",
+     "p9 picture 202\u00d7202 at (82, 71)",
+     "p9 picture 202\u00d7202 at (306, 71)",
+     "p7 vector #f2e6f2 454\u00d763 at (71, 511)",
+     "p8 picture 288\u00d759 at (71, 246)",
      "p1 picture 88\u00d788 at (115, 71)",
      "p1 picture 88\u00d788 at (392, 71)",
-     "p7 picture 58\u00d729 at (71, 505)",
-     "p7 picture 50\u00d728 at (71, 393)",
-     "p8 picture 117\u00d712 at (71, 562)",
-     "p9 vector #2ecc40 71\u00d718 at (275, 596)",
-     "p1 vector #800080 456\u00d72 at (70, 184)",
-     "p1 vector #800080 365\u00d72 at (115, 370)",
-     "p3 vector #0000ff 455\u00d71 at (70, 71)"
+     "p7 picture 58\u00d729 at (71, 407)",
+     "p7 picture 50\u00d728 at (71, 327)",
+     "p8 picture 117\u00d712 at (71, 432)",
+     "p9 vector #2ecc40 71\u00d718 at (275, 422)",
+     "p7 vector #660066 456\u00d72 at (70, 511)",
+     "p7 vector #660066 456\u00d72 at (70, 511)"
     ]
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 70,
+    "drawings": 78,
     "gaps": 100.0,
-    "gap_pairs": 1139,
-    "ragged_before": 8,
-    "ragged_after": 8
+    "gap_pairs": 1138,
+    "ragged_before": 6,
+    "ragged_after": 6
    },
    "status": "ok",
    "scores": {
-    "content": 97.06,
-    "placement": 99.45,
-    "spacing": 61.69,
+    "content": 96.94,
+    "placement": 99.63,
+    "spacing": 65.38,
     "breaks": 99.44,
-    "strict": 63.79,
+    "strict": 83.48,
     "structure": 66.83,
-    "paint": 99.14,
-    "shapes": 57.65,
+    "paint": 99.83,
+    "shapes": 67.37,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1710,7 +1697,7 @@
     "precision": 99.14,
     "strict": 48.29,
     "placement": 98.45,
-    "spacing": 56.6,
+    "spacing": 54.72,
     "breaks": 93.77,
     "drift_pt": {
      "median": 25.3,
@@ -1749,7 +1736,7 @@
     }
    },
    "visual": {
-    "paint": 92.14,
+    "paint": 92.62,
     "painted_cells_ref": 715,
     "painted_cells_out": 716
    },
@@ -1791,11 +1778,11 @@
    "scores": {
     "content": 98.85,
     "placement": 98.45,
-    "spacing": 56.6,
+    "spacing": 54.72,
     "breaks": 93.77,
     "strict": 48.29,
     "structure": 100.0,
-    "paint": 92.14,
+    "paint": 92.62,
     "shapes": 90.9,
     "follow": 66.67,
     "gaps": 100.0,
@@ -1812,24 +1799,24 @@
    },
    "layout": {
     "words_ref": 312,
-    "words_out": 367,
-    "words_matched": 304,
+    "words_out": 312,
+    "words_matched": 311,
     "pages_ref": 18,
-    "pages_out": 21,
-    "content": 89.54,
+    "pages_out": 19,
+    "content": 99.68,
     "order": 100.0,
-    "recall": 97.44,
-    "precision": 82.83,
+    "recall": 99.68,
+    "precision": 99.68,
     "strict": 14.74,
     "placement": 100.0,
-    "spacing": 89.55,
-    "breaks": 99.32,
+    "spacing": 81.08,
+    "breaks": 99.35,
     "drift_pt": {
      "median": 800.4,
-     "p90": 2482.0
+     "p90": 842.1
     },
     "first_line_offset_pt": -0.1,
-    "page_ratio": 1.167
+    "page_ratio": 1.056
    },
    "structure": {
     "reference": {
@@ -1887,23 +1874,23 @@
     "follow": 100.0,
     "drawings": 3,
     "gaps": 100.0,
-    "gap_pairs": 65,
-    "ragged_before": 20,
-    "ragged_after": 20
+    "gap_pairs": 72,
+    "ragged_before": 2,
+    "ragged_after": 2
    },
    "status": "ok",
    "scores": {
-    "content": 89.54,
+    "content": 99.68,
     "placement": 100.0,
-    "spacing": 89.55,
-    "breaks": 99.32,
+    "spacing": 81.08,
+    "breaks": 99.35,
     "strict": 14.74,
     "structure": 28.12,
     "paint": 100.0,
     "shapes": 0.17,
     "follow": 100.0,
     "gaps": 100.0,
-    "page_ratio": 1.167
+    "page_ratio": 1.056
    }
   },
   "elsearticle": {
@@ -1917,20 +1904,20 @@
    "layout": {
     "words_ref": 672,
     "words_out": 655,
-    "words_matched": 646,
+    "words_matched": 647,
     "pages_ref": 6,
     "pages_out": 6,
-    "content": 97.36,
+    "content": 97.51,
     "order": 97.68,
-    "recall": 96.13,
-    "precision": 98.63,
-    "strict": 26.64,
-    "placement": 99.3,
-    "spacing": 91.01,
-    "breaks": 89.27,
+    "recall": 96.28,
+    "precision": 98.78,
+    "strict": 35.27,
+    "placement": 99.31,
+    "spacing": 92.31,
+    "breaks": 89.32,
     "drift_pt": {
      "median": 15.3,
-     "p90": 83.7
+     "p90": 67.3
     },
     "first_line_offset_pt": -0.0,
     "page_ratio": 1.0
@@ -1972,7 +1959,7 @@
    "visual": {
     "paint": 99.88,
     "painted_cells_ref": 3,
-    "painted_cells_out": 3
+    "painted_cells_out": 4
    },
    "drawings": {
     "shapes": 1.87,
@@ -1996,12 +1983,12 @@
     "extra": [
      "p4 picture 193\u00d7109 at (201, 145)",
      "p5 picture 193\u00d7109 at (201, 145)",
-     "p5 picture 187\u00d7105 at (104, 427)",
-     "p5 picture 187\u00d7105 at (304, 427)",
-     "p4 picture 187\u00d7105 at (104, 422)",
-     "p4 picture 187\u00d7105 at (304, 422)",
+     "p4 picture 187\u00d7105 at (104, 312)",
+     "p5 picture 187\u00d7105 at (104, 317)",
+     "p4 picture 187\u00d7105 at (304, 312)",
+     "p5 picture 187\u00d7105 at (304, 317)",
      "p3 picture 236\u00d748 at (179, 237)",
-     "p6 picture 215\u00d730 at (190, 352)",
+     "p6 picture 215\u00d730 at (190, 264)",
      "p1 vector #000000 388\u00d71 at (104, 283)",
      "p2 vector #000000 388\u00d71 at (104, 218)"
     ]
@@ -2016,11 +2003,11 @@
    },
    "status": "ok",
    "scores": {
-    "content": 97.36,
-    "placement": 99.3,
-    "spacing": 91.01,
-    "breaks": 89.27,
-    "strict": 26.64,
+    "content": 97.51,
+    "placement": 99.31,
+    "spacing": 92.31,
+    "breaks": 89.32,
+    "strict": 35.27,
     "structure": 64.28,
     "paint": 99.88,
     "shapes": 1.87,
@@ -2388,7 +2375,7 @@
      "footnotes": 0,
      "line_breaks": 14,
      "pictures": 0,
-     "shapes": 0,
+     "shapes": 1,
      "text_boxes": 0,
      "fields": {}
     },
@@ -2396,17 +2383,15 @@
     "kinds": {}
    },
    "visual": {
-    "paint": 0.0,
+    "paint": 100.0,
     "painted_cells_ref": 840,
-    "painted_cells_out": 0
+    "painted_cells_out": 840
    },
    "drawings": {
-    "shapes": 0.0,
+    "shapes": 100.0,
     "drawings_ref": 1,
-    "drawings_out": 0,
-    "lost": [
-     "p1 vector #f4f1eb 595\u00d7842 at (0, 0)"
-    ],
+    "drawings_out": 1,
+    "lost": [],
     "changed": [],
     "extra": []
    },
@@ -2426,8 +2411,8 @@
     "breaks": 94.58,
     "strict": 25.32,
     "structure": null,
-    "paint": 0.0,
-    "shapes": 0.0,
+    "paint": 100.0,
+    "shapes": 100.0,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2482,7 +2467,7 @@
      "footnotes": 0,
      "line_breaks": 2,
      "pictures": 1,
-     "shapes": 1,
+     "shapes": 0,
      "text_boxes": 0,
      "fields": {}
     },
@@ -2495,21 +2480,23 @@
     }
    },
    "visual": {
-    "paint": 99.64,
+    "paint": 99.17,
     "painted_cells_ref": 15,
-    "painted_cells_out": 16
+    "painted_cells_out": 4
    },
    "drawings": {
-    "shapes": 100.0,
+    "shapes": 73.85,
     "drawings_ref": 3,
-    "drawings_out": 3,
-    "lost": [],
+    "drawings_out": 2,
+    "lost": [
+     "p1 vector #8c8c8c 103\u00d771 at (45, 0)"
+    ],
     "changed": [],
     "extra": []
    },
    "editability": {
-    "follow": 66.67,
-    "drawings": 3,
+    "follow": 100.0,
+    "drawings": 2,
     "gaps": 100.0,
     "gap_pairs": 94,
     "ragged_before": 1,
@@ -2523,9 +2510,9 @@
     "breaks": 91.68,
     "strict": 80.3,
     "structure": 95.0,
-    "paint": 99.64,
-    "shapes": 100.0,
-    "follow": 66.67,
+    "paint": 99.17,
+    "shapes": 73.85,
+    "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    }
@@ -2843,20 +2830,20 @@
    "layout": {
     "words_ref": 388,
     "words_out": 526,
-    "words_matched": 286,
+    "words_matched": 334,
     "pages_ref": 1,
     "pages_out": 2,
-    "content": 62.58,
-    "order": 69.23,
-    "recall": 73.71,
-    "precision": 54.37,
-    "strict": 14.95,
+    "content": 73.09,
+    "order": 75.75,
+    "recall": 86.08,
+    "precision": 63.5,
+    "strict": 35.05,
     "placement": 100.0,
-    "spacing": 86.05,
-    "breaks": 98.71,
+    "spacing": 89.8,
+    "breaks": 98.89,
     "drift_pt": {
-     "median": 53.4,
-     "p90": 848.4
+     "median": 36.8,
+     "p90": 141.4
     },
     "first_line_offset_pt": 9.1,
     "page_ratio": 2.0
@@ -2878,8 +2865,8 @@
      "links": 0,
      "footnotes": 0,
      "line_breaks": 9,
-     "pictures": 9,
-     "shapes": 26,
+     "pictures": 5,
+     "shapes": 31,
      "text_boxes": 8,
      "fields": {
       "PAGE": 2
@@ -2891,49 +2878,49 @@
     }
    },
    "visual": {
-    "paint": 77.38,
+    "paint": 85.71,
     "painted_cells_ref": 357,
     "painted_cells_out": 357
    },
    "drawings": {
-    "shapes": 21.41,
+    "shapes": 87.1,
     "drawings_ref": 47,
-    "drawings_out": 100,
+    "drawings_out": 102,
     "lost": [
-     "p1 vector #f4f5f7 595\u00d7842 at (0, 0)"
+     "p1 vector #15233b 357\u00d71 at (207, 652)"
     ],
     "changed": [
      "p1 vector #ffffff 177\u00d7842 at (0, 0) rasterized",
      "p1 vector #e9edf2 357\u00d735 at (207, 338) resized to 235\u00d737",
      "p1 vector #e9edf2 357\u00d735 at (207, 476) resized to 235\u00d737",
-     "p1 vector #e9edf2 357\u00d735 at (207, 269) resized to 202\u00d737",
-     "p1 vector #e9edf2 357\u00d735 at (207, 407) resized to 235\u00d737",
+     "p1 vector #e9edf2 357\u00d735 at (207, 269) resized to 235\u00d737",
+     "p1 vector #e9edf2 357\u00d735 at (207, 407) resized to 202\u00d737",
      "p1 vector #15233b 357\u00d718 at (207, 216) resized to 235\u00d718",
      "p1 vector #b8892b 38\u00d738 at (22, 30) resized to 44\u00d725",
      "p1 vector #15233b 72\u00d718 at (492, 31) resized to 72\u00d722",
      "p1 vector #b8892b 35\u00d717 at (530, 102) resized to 44\u00d725",
-     "p1 vector #b8892b 2\u00d755 at (206, 146) rasterized",
-     "p1 vector #d9b45c 1\u00d767 at (384, 555) rasterized",
-     "p1 vector #d3d9e1 1\u00d761 at (326, 661) rasterized"
+     "p1 vector #d9b45c 6\u00d76 at (21, 316) rasterized",
+     "p1 vector #d9b45c 6\u00d76 at (21, 342) rasterized",
+     "p1 vector #d9b45c 5\u00d75 at (22, 265) rasterized"
     ],
     "extra": [
+     "p2 vector #f4f5f7 595\u00d7842 at (0, 0)",
      "p2 picture 177\u00d7842 at (0, -0)",
-     "p1 vector #e9edf2 235\u00d737 at (207, 528)",
-     "p1 vector #e9edf2 202\u00d737 at (207, 380)",
-     "p1 vector #e9edf2 202\u00d737 at (207, 454)",
-     "p1 vector #e9edf2 202\u00d737 at (207, 528)",
-     "p1 vector #e9edf2 121\u00d737 at (442, 380)",
-     "p1 vector #e9edf2 121\u00d737 at (442, 454)",
-     "p1 vector #e9edf2 121\u00d737 at (442, 528)",
-     "p1 vector #e9edf2 121\u00d737 at (442, 306)",
-     "p1 vector #15233b 202\u00d718 at (207, 251)",
-     "p1 vector #e9edf2 91\u00d737 at (409, 380)",
-     "p1 vector #e9edf2 91\u00d737 at (409, 454)"
+     "p1 vector #e9edf2 235\u00d737 at (207, 523)",
+     "p1 vector #e9edf2 202\u00d737 at (207, 449)",
+     "p1 vector #e9edf2 202\u00d737 at (207, 523)",
+     "p1 vector #e9edf2 202\u00d737 at (207, 301)",
+     "p1 vector #e9edf2 121\u00d737 at (442, 375)",
+     "p1 vector #e9edf2 121\u00d737 at (442, 449)",
+     "p1 vector #e9edf2 121\u00d737 at (442, 523)",
+     "p1 vector #e9edf2 121\u00d737 at (442, 301)",
+     "p1 vector #15233b 202\u00d718 at (207, 246)",
+     "p1 vector #e9edf2 91\u00d737 at (409, 375)"
     ]
    },
    "editability": {
-    "follow": 97.85,
-    "drawings": 93,
+    "follow": 100.0,
+    "drawings": 94,
     "gaps": 100.0,
     "gap_pairs": 306,
     "ragged_before": 2,
@@ -2941,15 +2928,15 @@
    },
    "status": "ok",
    "scores": {
-    "content": 62.58,
+    "content": 73.09,
     "placement": 100.0,
-    "spacing": 86.05,
-    "breaks": 98.71,
-    "strict": 14.95,
+    "spacing": 89.8,
+    "breaks": 98.89,
+    "strict": 35.05,
     "structure": 100.0,
-    "paint": 77.38,
-    "shapes": 21.41,
-    "follow": 97.85,
+    "paint": 85.71,
+    "shapes": 87.1,
+    "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 2.0
    }
@@ -3259,21 +3246,21 @@
    },
    "layout": {
     "words_ref": 417,
-    "words_out": 391,
-    "words_matched": 387,
+    "words_out": 389,
+    "words_matched": 389,
     "pages_ref": 2,
     "pages_out": 2,
-    "content": 95.8,
+    "content": 96.53,
     "order": 100.0,
-    "recall": 92.81,
-    "precision": 98.98,
-    "strict": 12.23,
+    "recall": 93.29,
+    "precision": 100.0,
+    "strict": 12.47,
     "placement": 99.74,
-    "spacing": 44.44,
+    "spacing": 44.74,
     "breaks": 98.94,
     "drift_pt": {
-     "median": 67.2,
-     "p90": 97.8
+     "median": 66.8,
+     "p90": 97.3
     },
     "first_line_offset_pt": 3.2,
     "page_ratio": 1.0
@@ -3325,17 +3312,17 @@
     "follow": 100.0,
     "drawings": 1,
     "gaps": 100.0,
-    "gap_pairs": 133,
+    "gap_pairs": 131,
     "ragged_before": 4,
     "ragged_after": 4
    },
    "status": "ok",
    "scores": {
-    "content": 95.8,
+    "content": 96.53,
     "placement": 99.74,
-    "spacing": 44.44,
+    "spacing": 44.74,
     "breaks": 98.94,
-    "strict": 12.23,
+    "strict": 12.47,
     "structure": 62.5,
     "paint": 99.58,
     "shapes": 100.0,
@@ -3481,7 +3468,7 @@
      "footnotes": 0,
      "line_breaks": 0,
      "pictures": 0,
-     "shapes": 0,
+     "shapes": 1,
      "text_boxes": 0,
      "fields": {}
     },
@@ -3491,17 +3478,15 @@
     }
    },
    "visual": {
-    "paint": 0.0,
+    "paint": 100.0,
     "painted_cells_ref": 825,
-    "painted_cells_out": 0
+    "painted_cells_out": 825
    },
    "drawings": {
-    "shapes": 0.0,
+    "shapes": 100.0,
     "drawings_ref": 1,
-    "drawings_out": 0,
-    "lost": [
-     "p1 vector #f3ead7 612\u00d7792 at (0, 0)"
-    ],
+    "drawings_out": 1,
+    "lost": [],
     "changed": [],
     "extra": []
    },
@@ -3521,8 +3506,8 @@
     "breaks": 100.0,
     "strict": 100.0,
     "structure": 100.0,
-    "paint": 0.0,
-    "shapes": 0.0,
+    "paint": 100.0,
+    "shapes": 100.0,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -3547,11 +3532,11 @@
     "precision": 100.0,
     "strict": 100.0,
     "placement": 100.0,
-    "spacing": 42.86,
+    "spacing": 28.57,
     "breaks": 100.0,
     "drift_pt": {
-     "median": 4.4,
-     "p90": 9.9
+     "median": 0.4,
+     "p90": 14.0
     },
     "first_line_offset_pt": 4.4,
     "page_ratio": 1.0
@@ -3574,7 +3559,7 @@
      "footnotes": 0,
      "line_breaks": 1,
      "pictures": 0,
-     "shapes": 0,
+     "shapes": 1,
      "text_boxes": 0,
      "fields": {}
     },
@@ -3582,17 +3567,15 @@
     "kinds": {}
    },
    "visual": {
-    "paint": 0.0,
+    "paint": 100.0,
     "painted_cells_ref": 825,
-    "painted_cells_out": 0
+    "painted_cells_out": 825
    },
    "drawings": {
-    "shapes": 0.0,
+    "shapes": 100.0,
     "drawings_ref": 1,
-    "drawings_out": 0,
-    "lost": [
-     "p1 vector #fbf4e6 612\u00d7792 at (0, 0)"
-    ],
+    "drawings_out": 1,
+    "lost": [],
     "changed": [],
     "extra": []
    },
@@ -3601,19 +3584,19 @@
     "drawings": 0,
     "gaps": 100.0,
     "gap_pairs": 17,
-    "ragged_before": 0,
-    "ragged_after": 0
+    "ragged_before": 1,
+    "ragged_after": 1
    },
    "status": "ok",
    "scores": {
     "content": 100.0,
     "placement": 100.0,
-    "spacing": 42.86,
+    "spacing": 28.57,
     "breaks": 100.0,
     "strict": 100.0,
     "structure": null,
-    "paint": 0.0,
-    "shapes": 0.0,
+    "paint": 100.0,
+    "shapes": 100.0,
     "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -4196,27 +4179,26 @@
     2656
    ],
    "warnings": {
-    "docx::rasterized": 1,
     "docx::link_internal": 1,
     "typst::compile": 1
    },
    "layout": {
     "words_ref": 424,
-    "words_out": 460,
-    "words_matched": 420,
+    "words_out": 454,
+    "words_matched": 422,
     "pages_ref": 4,
     "pages_out": 4,
-    "content": 95.02,
-    "order": 93.57,
-    "recall": 99.06,
-    "precision": 91.3,
-    "strict": 68.63,
-    "placement": 96.59,
-    "spacing": 82.0,
+    "content": 96.13,
+    "order": 97.16,
+    "recall": 99.53,
+    "precision": 92.95,
+    "strict": 82.55,
+    "placement": 96.6,
+    "spacing": 77.05,
     "breaks": 100.0,
     "drift_pt": {
-     "median": 12.8,
-     "p90": 53.0
+     "median": 11.4,
+     "p90": 21.8
     },
     "first_line_offset_pt": 10.0,
     "page_ratio": 1.0
@@ -4232,19 +4214,20 @@
      "figures": 0
     },
     "converted": {
-     "paragraphs": 103,
+     "paragraphs": 99,
      "headings": 8,
      "tables": 26,
      "equations": 0,
      "links": 0,
      "footnotes": 0,
      "line_breaks": 6,
-     "pictures": 3,
-     "shapes": 20,
-     "text_boxes": 13,
+     "pictures": 0,
+     "shapes": 10,
+     "text_boxes": 2,
      "fields": {
       "TOC": 1,
-      "PAGE": 2
+      "PAGE": 1,
+      "SECTIONPAGES": 1
      }
     },
     "structure": 18.18,
@@ -4254,49 +4237,45 @@
     }
    },
    "visual": {
-    "paint": 99.58,
+    "paint": 99.35,
     "painted_cells_ref": 25,
-    "painted_cells_out": 25
+    "painted_cells_out": 33
    },
    "drawings": {
-    "shapes": 76.62,
+    "shapes": 100.0,
     "drawings_ref": 16,
     "drawings_out": 22,
     "lost": [],
-    "changed": [
-     "p4 vector #ff4136 238\u00d743 at (179, 75) rasterized",
-     "p2 vector #ff4136 206\u00d727 at (223, 376) rasterized",
-     "p2 vector #ff4136 190\u00d727 at (231, 162) rasterized"
-    ],
+    "changed": [],
     "extra": [
      "p1 vector #000000 329\u00d70 at (210, 238)",
-     "p2 vector #000000 314\u00d70 at (225, 598)",
+     "p2 vector #000000 314\u00d70 at (225, 525)",
      "p1 vector #000000 301\u00d70 at (237, 385)",
-     "p3 vector #000000 138\u00d71 at (257, 207)",
-     "p3 vector #000000 138\u00d71 at (113, 207)",
-     "p3 vector #000000 138\u00d71 at (401, 207)"
+     "p3 vector #000000 138\u00d71 at (257, 136)",
+     "p3 vector #000000 138\u00d71 at (113, 136)",
+     "p3 vector #000000 138\u00d71 at (401, 136)"
     ]
    },
    "editability": {
-    "follow": 93.33,
+    "follow": 90.0,
     "drawings": 30,
-    "gaps": 25.0,
-    "gap_pairs": 218,
-    "ragged_before": 18,
-    "ragged_after": 21
+    "gaps": 75.0,
+    "gap_pairs": 224,
+    "ragged_before": 14,
+    "ragged_after": 15
    },
    "status": "ok",
    "scores": {
-    "content": 95.02,
-    "placement": 96.59,
-    "spacing": 82.0,
+    "content": 96.13,
+    "placement": 96.6,
+    "spacing": 77.05,
     "breaks": 100.0,
-    "strict": 68.63,
+    "strict": 82.55,
     "structure": 18.18,
-    "paint": 99.58,
-    "shapes": 76.62,
-    "follow": 93.33,
-    "gaps": 25.0,
+    "paint": 99.35,
+    "shapes": 100.0,
+    "follow": 90.0,
+    "gaps": 75.0,
     "page_ratio": 1.0
    }
   },
@@ -4410,7 +4389,7 @@
     "breaks": 100.0,
     "drift_pt": {
      "median": 2.6,
-     "p90": 4.4
+     "p90": 8.8
     },
     "first_line_offset_pt": 4.4,
     "page_ratio": 1.0
@@ -4639,22 +4618,15 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 0.0,
+    "shapes": 100.0,
     "drawings_ref": 3,
     "drawings_out": 6,
-    "lost": [
-     "p1 vector #000000 244\u00d72 at (53, 89)",
-     "p1 vector #000000 244\u00d72 at (53, 159)",
-     "p1 vector #000000 244\u00d72 at (53, 229)"
-    ],
+    "lost": [],
     "changed": [],
     "extra": [
-     "p1 vector #000000 3\u00d72 at (53, 90)",
-     "p1 vector #000000 3\u00d72 at (53, 90)",
-     "p1 vector #000000 3\u00d72 at (53, 160)",
-     "p1 vector #000000 3\u00d72 at (53, 160)",
-     "p1 vector #000000 3\u00d72 at (53, 230)",
-     "p1 vector #000000 3\u00d72 at (53, 230)"
+     "p1 vector #000000 243\u00d72 at (53, 90)",
+     "p1 vector #000000 243\u00d72 at (53, 160)",
+     "p1 vector #000000 243\u00d72 at (53, 230)"
     ]
    },
    "editability": {
@@ -4674,7 +4646,7 @@
     "strict": 100.0,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 0.0,
+    "shapes": 100.0,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -4697,13 +4669,13 @@
     "order": 100.0,
     "recall": 100.0,
     "precision": 100.0,
-    "strict": 64.35,
+    "strict": 69.57,
     "placement": 100.0,
     "spacing": 50.0,
-    "breaks": 89.47,
+    "breaks": 94.74,
     "drift_pt": {
      "median": 4.6,
-     "p90": 13.6
+     "p90": 13.5
     },
     "first_line_offset_pt": 4.9,
     "page_ratio": 1.0
@@ -4762,8 +4734,8 @@
     "content": 100.0,
     "placement": 100.0,
     "spacing": 50.0,
-    "breaks": 89.47,
-    "strict": 64.35,
+    "breaks": 94.74,
+    "strict": 69.57,
     "structure": 100.0,
     "paint": 100.0,
     "shapes": null,
@@ -4825,7 +4797,7 @@
      "footnotes": 0,
      "line_breaks": 1,
      "pictures": 14,
-     "shapes": 21,
+     "shapes": 24,
      "text_boxes": 18,
      "fields": {}
     },
@@ -4838,18 +4810,15 @@
     }
    },
    "visual": {
-    "paint": 0.0,
+    "paint": 100.0,
     "painted_cells_ref": 2520,
-    "painted_cells_out": 102
+    "painted_cells_out": 2520
    },
    "drawings": {
-    "shapes": 36.74,
+    "shapes": 61.21,
     "drawings_ref": 24,
-    "drawings_out": 16,
+    "drawings_out": 19,
     "lost": [
-     "p3 vector #bfbfbf 595\u00d7842 at (0, 0)",
-     "p3 vector #f4ebdd 595\u00d7842 at (0, 0)",
-     "p3 vector #ffffff 595\u00d7842 at (0, 0)",
      "p3 vector #65594c 408\u00d7104 at (79, 422)",
      "p3 vector #65594c 408\u00d7104 at (78, 421)",
      "p3 vector #ffffff 408\u00d7104 at (78, 420)",
@@ -4860,13 +4829,13 @@
     "changed": [
      "p1 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
      "p1 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-     "p1 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized",
      "p1 vector #ffffff 595\u00d7842 at (0, 0) rasterized",
      "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
      "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-     "p2 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized",
      "p2 vector #ffffff 595\u00d7842 at (0, 0) rasterized",
      "p3 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
+     "p3 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
+     "p3 vector #ffffff 595\u00d7842 at (0, 0) rasterized",
      "p1 vector #231f1a 33\u00d72 at (266, 136) resized to 33\u00d73"
     ],
     "extra": [
@@ -4889,8 +4858,8 @@
     "breaks": 96.78,
     "strict": 40.31,
     "structure": 87.5,
-    "paint": 0.0,
-    "shapes": 36.74,
+    "paint": 100.0,
+    "shapes": 61.21,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -5130,11 +5099,11 @@
     "precision": 99.44,
     "strict": 97.47,
     "placement": 98.01,
-    "spacing": 70.67,
+    "spacing": 67.57,
     "breaks": 99.57,
     "drift_pt": {
-     "median": 4.3,
-     "p90": 15.6
+     "median": 8.8,
+     "p90": 25.8
     },
     "first_line_offset_pt": -0.1,
     "page_ratio": 1.0
@@ -5159,7 +5128,7 @@
      "footnotes": 1,
      "line_breaks": 2,
      "pictures": 1,
-     "shapes": 22,
+     "shapes": 20,
      "text_boxes": 2,
      "fields": {
       "TOC": 2,
@@ -5177,15 +5146,17 @@
     }
    },
    "visual": {
-    "paint": 99.01,
+    "paint": 97.7,
     "painted_cells_ref": 35,
-    "painted_cells_out": 31
+    "painted_cells_out": 35
    },
    "drawings": {
-    "shapes": 98.76,
+    "shapes": 53.75,
     "drawings_ref": 45,
-    "drawings_out": 51,
+    "drawings_out": 61,
     "lost": [
+     "p1 vector #000000 483\u00d748 at (56, 70)",
+     "p3 vector #000000 483\u00d730 at (56, 70)",
      "p2 vector #00a933 124\u00d71 at (129, 80)",
      "p2 vector #a64d79 115\u00d71 at (153, 244)",
      "p2 vector #00a933 101\u00d71 at (255, 80)",
@@ -5195,9 +5166,7 @@
      "p1 vector #00a933 46\u00d71 at (70, 245)",
      "p2 vector #3465a4 47\u00d71 at (99, 104)",
      "p2 vector #3465a4 47\u00d71 at (99, 185)",
-     "p2 vector #a64d79 47\u00d71 at (103, 244)",
-     "p2 vector #00a933 34\u00d71 at (359, 80)",
-     "p2 vector #3465a4 33\u00d71 at (148, 185)"
+     "p2 vector #a64d79 47\u00d71 at (103, 244)"
     ],
     "changed": [
      "p1 vector #000000 146\u00d71 at (56, 748) resized to 121\u00d71",
@@ -5207,25 +5176,25 @@
      "p3 vector #000000 30\u00d71 at (318, 314) resized to 52\u00d71"
     ],
     "extra": [
-     "p1 vector #000000 49\u00d749 at (327, 500)",
-     "p1 vector #000000 49\u00d749 at (434, 500)",
-     "p1 vector #000000 49\u00d749 at (488, 500)",
-     "p1 vector #dddddd 49\u00d749 at (273, 500)",
-     "p1 vector #000000 49\u00d749 at (220, 500)",
-     "p1 vector #000000 49\u00d749 at (273, 557)",
-     "p1 vector #000000 49\u00d749 at (327, 557)",
-     "p1 vector #000000 49\u00d749 at (434, 557)",
-     "p1 vector #000000 49\u00d749 at (488, 557)",
-     "p1 vector #000000 49\u00d749 at (220, 557)",
-     "p1 vector #000000 49\u00d749 at (380, 500)",
-     "p1 vector #000000 49\u00d749 at (113, 500)"
+     "p1 vector #000000 49\u00d749 at (327, 526)",
+     "p1 vector #000000 49\u00d749 at (434, 526)",
+     "p1 vector #000000 49\u00d749 at (488, 526)",
+     "p1 vector #dddddd 49\u00d749 at (273, 526)",
+     "p1 vector #000000 49\u00d749 at (220, 526)",
+     "p1 vector #000000 49\u00d749 at (273, 583)",
+     "p1 vector #000000 49\u00d749 at (327, 583)",
+     "p1 vector #000000 49\u00d749 at (434, 583)",
+     "p1 vector #000000 49\u00d749 at (488, 583)",
+     "p1 vector #000000 49\u00d749 at (220, 583)",
+     "p1 vector #000000 49\u00d749 at (380, 526)",
+     "p1 vector #000000 49\u00d749 at (113, 526)"
     ]
    },
    "editability": {
-    "follow": 100.0,
-    "drawings": 48,
+    "follow": 93.1,
+    "drawings": 58,
     "gaps": 100.0,
-    "gap_pairs": 295,
+    "gap_pairs": 288,
     "ragged_before": 4,
     "ragged_after": 4
    },
@@ -5233,13 +5202,13 @@
    "scores": {
     "content": 99.44,
     "placement": 98.01,
-    "spacing": 70.67,
+    "spacing": 67.57,
     "breaks": 99.57,
     "strict": 97.47,
     "structure": 70.0,
-    "paint": 99.01,
-    "shapes": 98.76,
-    "follow": 100.0,
+    "paint": 97.7,
+    "shapes": 53.75,
+    "follow": 93.1,
     "gaps": 100.0,
     "page_ratio": 1.0
    }
@@ -5267,7 +5236,7 @@
     "breaks": 96.21,
     "drift_pt": {
      "median": 1.0,
-     "p90": 91.8
+     "p90": 87.3
     },
     "first_line_offset_pt": 2.2,
     "page_ratio": 1.0
@@ -5312,15 +5281,15 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 93.73,
+    "shapes": 94.31,
     "drawings_ref": 20,
     "drawings_out": 20,
     "lost": [],
     "changed": [
-     "p2 vector #000000 2\u00d795 at (148, 229) resized to 2\u00d7130",
-     "p2 vector #000000 2\u00d795 at (324, 229) resized to 2\u00d7128",
-     "p2 vector #000000 2\u00d795 at (383, 229) resized to 2\u00d7128",
-     "p2 vector #000000 2\u00d795 at (460, 229) resized to 2\u00d7130",
+     "p2 vector #000000 2\u00d795 at (148, 229) resized to 2\u00d7126",
+     "p2 vector #000000 2\u00d795 at (324, 229) resized to 2\u00d7124",
+     "p2 vector #000000 2\u00d795 at (383, 229) resized to 2\u00d7124",
+     "p2 vector #000000 2\u00d795 at (460, 229) resized to 2\u00d7126",
      "p1 vector #000000 15\u00d71 at (411, 534) resized to 24\u00d71",
      "p1 vector #000000 7\u00d71 at (363, 529) resized to 8\u00d70",
      "p1 vector #000000 6\u00d71 at (389, 530) resized to 8\u00d71",
@@ -5346,7 +5315,7 @@
     "strict": 61.78,
     "structure": 76.67,
     "paint": 100.0,
-    "shapes": 93.73,
+    "shapes": 94.31,
     "follow": 100.0,
     "gaps": 75.0,
     "page_ratio": 1.0
@@ -5364,19 +5333,19 @@
    "layout": {
     "words_ref": 678,
     "words_out": 678,
-    "words_matched": 652,
+    "words_matched": 658,
     "pages_ref": 3,
     "pages_out": 4,
-    "content": 96.17,
-    "order": 84.51,
-    "recall": 96.17,
-    "precision": 96.17,
-    "strict": 38.35,
-    "placement": 95.16,
-    "spacing": 73.97,
-    "breaks": 99.84,
+    "content": 97.05,
+    "order": 83.43,
+    "recall": 97.05,
+    "precision": 97.05,
+    "strict": 78.02,
+    "placement": 94.9,
+    "spacing": 74.67,
+    "breaks": 100.0,
     "drift_pt": {
-     "median": 40.3,
+     "median": 9.1,
      "p90": 595.3
     },
     "first_line_offset_pt": 2.7,
@@ -5422,9 +5391,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 87.88,
+    "shapes": 89.25,
     "drawings_ref": 68,
-    "drawings_out": 76,
+    "drawings_out": 75,
     "lost": [
      "p2 vector #aaaaaa 1\u00d7473 at (70, 56)",
      "p2 vector #aaaaaa 1\u00d7473 at (210, 56)",
@@ -5433,48 +5402,41 @@
      "p1 vector #aaaaaa 1\u00d7427 at (210, 112)",
      "p1 vector #aaaaaa 1\u00d7427 at (442, 112)"
     ],
-    "changed": [
-     "p2 vector #f0f0f0 129\u00d72 at (69, 266) resized to 88\u00d72",
-     "p2 vector #f0f0f0 129\u00d72 at (69, 280) resized to 88\u00d72",
-     "p2 vector #f0f0f0 100\u00d72 at (69, 474) resized to 132\u00d72",
-     "p2 vector #f0f0f0 100\u00d72 at (69, 488) resized to 132\u00d72",
-     "p2 vector #f0f0f0 100\u00d72 at (69, 503) resized to 132\u00d72",
-     "p2 vector #f0f0f0 88\u00d72 at (69, 177) resized to 110\u00d72"
-    ],
+    "changed": [],
     "extra": [
-     "p2 vector #000000 2\u00d7463 at (71, 56)",
-     "p2 vector #000000 2\u00d7463 at (211, 56)",
-     "p2 vector #000000 2\u00d7463 at (445, 56)",
+     "p2 vector #000000 2\u00d7476 at (71, 56)",
+     "p2 vector #000000 2\u00d7476 at (211, 56)",
+     "p2 vector #000000 2\u00d7476 at (445, 56)",
      "p3 vector #000000 716\u00d71 at (70, 83)",
-     "p1 vector #000000 716\u00d71 at (70, 528)",
-     "p2 vector #000000 716\u00d71 at (70, 518)",
-     "p1 vector #000000 2\u00d7404 at (71, 126)",
-     "p1 vector #000000 2\u00d7404 at (211, 126)",
-     "p1 vector #000000 2\u00d7404 at (445, 126)",
+     "p1 vector #000000 716\u00d71 at (70, 530)",
+     "p1 vector #000000 2\u00d7419 at (71, 113)",
+     "p1 vector #000000 2\u00d7419 at (211, 113)",
+     "p1 vector #000000 2\u00d7419 at (445, 113)",
      "p3 vector #aaaaaa 715\u00d71 at (71, 555)",
-     "p3 vector #000000 2\u00d7106 at (71, 56)",
-     "p3 vector #000000 2\u00d7106 at (211, 56)"
+     "p3 vector #f0f0f0 100\u00d72 at (81, 89)",
+     "p3 vector #000000 2\u00d760 at (71, 56)",
+     "p3 vector #000000 2\u00d760 at (211, 56)"
     ]
    },
    "editability": {
-    "follow": 81.94,
-    "drawings": 72,
+    "follow": 87.32,
+    "drawings": 71,
     "gaps": 100.0,
-    "gap_pairs": 376,
+    "gap_pairs": 378,
     "ragged_before": 1,
     "ragged_after": 1
    },
    "status": "ok",
    "scores": {
-    "content": 96.17,
-    "placement": 95.16,
-    "spacing": 73.97,
-    "breaks": 99.84,
-    "strict": 38.35,
+    "content": 97.05,
+    "placement": 94.9,
+    "spacing": 74.67,
+    "breaks": 100.0,
+    "strict": 78.02,
     "structure": 100.0,
     "paint": 100.0,
-    "shapes": 87.88,
-    "follow": 81.94,
+    "shapes": 89.25,
+    "follow": 87.32,
     "gaps": 100.0,
     "page_ratio": 1.333
    }

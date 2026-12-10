@@ -11,20 +11,20 @@
  "layout": {
   "words_ref": 388,
   "words_out": 526,
-  "words_matched": 286,
+  "words_matched": 334,
   "pages_ref": 1,
   "pages_out": 2,
-  "content": 62.58,
-  "order": 69.23,
-  "recall": 73.71,
-  "precision": 54.37,
-  "strict": 14.95,
+  "content": 73.09,
+  "order": 75.75,
+  "recall": 86.08,
+  "precision": 63.5,
+  "strict": 35.05,
   "placement": 100.0,
-  "spacing": 86.05,
-  "breaks": 98.71,
+  "spacing": 89.8,
+  "breaks": 98.89,
   "drift_pt": {
-   "median": 53.4,
-   "p90": 848.4
+   "median": 36.8,
+   "p90": 141.4
   },
   "first_line_offset_pt": 9.1,
   "page_ratio": 2.0
@@ -46,8 +46,8 @@
    "links": 0,
    "footnotes": 0,
    "line_breaks": 9,
-   "pictures": 9,
-   "shapes": 26,
+   "pictures": 5,
+   "shapes": 31,
    "text_boxes": 8,
    "fields": {
     "PAGE": 2
@@ -59,49 +59,49 @@
   }
  },
  "visual": {
-  "paint": 77.38,
+  "paint": 85.71,
   "painted_cells_ref": 357,
   "painted_cells_out": 357
  },
  "drawings": {
-  "shapes": 21.41,
+  "shapes": 87.1,
   "drawings_ref": 47,
-  "drawings_out": 100,
+  "drawings_out": 102,
   "lost": [
-   "p1 vector #f4f5f7 595\u00d7842 at (0, 0)"
+   "p1 vector #15233b 357\u00d71 at (207, 652)"
   ],
   "changed": [
    "p1 vector #ffffff 177\u00d7842 at (0, 0) rasterized",
    "p1 vector #e9edf2 357\u00d735 at (207, 338) resized to 235\u00d737",
    "p1 vector #e9edf2 357\u00d735 at (207, 476) resized to 235\u00d737",
-   "p1 vector #e9edf2 357\u00d735 at (207, 269) resized to 202\u00d737",
-   "p1 vector #e9edf2 357\u00d735 at (207, 407) resized to 235\u00d737",
+   "p1 vector #e9edf2 357\u00d735 at (207, 269) resized to 235\u00d737",
+   "p1 vector #e9edf2 357\u00d735 at (207, 407) resized to 202\u00d737",
    "p1 vector #15233b 357\u00d718 at (207, 216) resized to 235\u00d718",
    "p1 vector #b8892b 38\u00d738 at (22, 30) resized to 44\u00d725",
    "p1 vector #15233b 72\u00d718 at (492, 31) resized to 72\u00d722",
    "p1 vector #b8892b 35\u00d717 at (530, 102) resized to 44\u00d725",
-   "p1 vector #b8892b 2\u00d755 at (206, 146) rasterized",
-   "p1 vector #d9b45c 1\u00d767 at (384, 555) rasterized",
-   "p1 vector #d3d9e1 1\u00d761 at (326, 661) rasterized"
+   "p1 vector #d9b45c 6\u00d76 at (21, 316) rasterized",
+   "p1 vector #d9b45c 6\u00d76 at (21, 342) rasterized",
+   "p1 vector #d9b45c 5\u00d75 at (22, 265) rasterized"
   ],
   "extra": [
+   "p2 vector #f4f5f7 595\u00d7842 at (0, 0)",
    "p2 picture 177\u00d7842 at (0, -0)",
-   "p1 vector #e9edf2 235\u00d737 at (207, 528)",
-   "p1 vector #e9edf2 202\u00d737 at (207, 380)",
-   "p1 vector #e9edf2 202\u00d737 at (207, 454)",
-   "p1 vector #e9edf2 202\u00d737 at (207, 528)",
-   "p1 vector #e9edf2 121\u00d737 at (442, 380)",
-   "p1 vector #e9edf2 121\u00d737 at (442, 454)",
-   "p1 vector #e9edf2 121\u00d737 at (442, 528)",
-   "p1 vector #e9edf2 121\u00d737 at (442, 306)",
-   "p1 vector #15233b 202\u00d718 at (207, 251)",
-   "p1 vector #e9edf2 91\u00d737 at (409, 380)",
-   "p1 vector #e9edf2 91\u00d737 at (409, 454)"
+   "p1 vector #e9edf2 235\u00d737 at (207, 523)",
+   "p1 vector #e9edf2 202\u00d737 at (207, 449)",
+   "p1 vector #e9edf2 202\u00d737 at (207, 523)",
+   "p1 vector #e9edf2 202\u00d737 at (207, 301)",
+   "p1 vector #e9edf2 121\u00d737 at (442, 375)",
+   "p1 vector #e9edf2 121\u00d737 at (442, 449)",
+   "p1 vector #e9edf2 121\u00d737 at (442, 523)",
+   "p1 vector #e9edf2 121\u00d737 at (442, 301)",
+   "p1 vector #15233b 202\u00d718 at (207, 246)",
+   "p1 vector #e9edf2 91\u00d737 at (409, 375)"
   ]
  },
  "editability": {
-  "follow": 97.85,
-  "drawings": 93,
+  "follow": 100.0,
+  "drawings": 94,
   "gaps": 100.0,
   "gap_pairs": 306,
   "ragged_before": 2,
@@ -109,15 +109,15 @@
  },
  "status": "ok",
  "scores": {
-  "content": 62.58,
+  "content": 73.09,
   "placement": 100.0,
-  "spacing": 86.05,
-  "breaks": 98.71,
-  "strict": 14.95,
+  "spacing": 89.8,
+  "breaks": 98.89,
+  "strict": 35.05,
   "structure": 100.0,
-  "paint": 77.38,
-  "shapes": 21.41,
-  "follow": 97.85,
+  "paint": 85.71,
+  "shapes": 87.1,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 2.0
  }
