@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 38,
+  "metrics_version": 40,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T11:58:59+00:00",
   "finished": "2026-12-10T12:00:25+00:00",
-  "rescored": "2026-12-10T12:45:21+00:00",
+  "rescored": "2026-12-10T13:14:52+00:00",
   "restart_per_case": true,
   "session_contaminated": false
  },
@@ -386,14 +386,10 @@
     "shapes_by_size": 100.0,
     "shapes_by_count": 100.0,
     "drawings_ref": 10,
-    "drawings_out": 16,
+    "drawings_out": 12,
     "lost": [],
     "changed": [],
     "extra": [
-     "p1 vector #f5f5f5 244\u00d735 at (175, 566)",
-     "p1 vector #f5f5f5 244\u00d724 at (175, 586)",
-     "p1 vector #f5f5f5 244\u00d723 at (175, 557)",
-     "p1 vector #f5f5f5 162\u00d717 at (365, 507)",
      "p1 vector #f5f5f5 51\u00d713 at (471, 509)",
      "p1 vector #f5f5f5 162\u00d71 at (365, 507)"
     ]
@@ -661,7 +657,7 @@
     "strict": 7.18,
     "structure": 84.47,
     "paint": 98.37,
-    "shapes": 45.04,
+    "shapes": 46.99,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.033
@@ -731,10 +727,10 @@
     "painted_cells_out": 288
    },
    "drawings": {
-    "shapes": 45.04,
-    "shapes_by_size": 67.57,
-    "shapes_by_count": 22.5,
-    "drawings_ref": 176,
+    "shapes": 46.99,
+    "shapes_by_size": 71.1,
+    "shapes_by_count": 22.89,
+    "drawings_ref": 173,
     "drawings_out": 65,
     "lost": [
      "p1 vector #ff0000 29\u00d736 at (128, 520)",
@@ -746,9 +742,9 @@
      "p18 picture 203\u00d7152 at (105, 500)",
      "p18 picture 203\u00d7152 at (318, 500)",
      "p18 vector #000000 2\u00d75 at (259, 115)",
-     "p18 vector #000000 97\u00d7118 at (274, 116)",
      "p18 vector #000000 118\u00d71 at (264, 116)",
-     "p18 vector #000000 1\u00d7118 at (264, 116)"
+     "p18 vector #000000 1\u00d7118 at (264, 116)",
+     "p18 vector #000000 1\u00d7118 at (381, 116)"
     ],
     "changed": [
      "p13 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
