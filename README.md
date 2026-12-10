@@ -30,6 +30,17 @@ The dev loop for a Quillmark fix: build qmcli on your branch, then
 bench run --cases probe,#2658 --quillmark-repo ../quillmark
 ```
 
+One Universe case against a qmcli you built, without the gate:
+
+```sh
+bench run --cases basic-report --renderer libreoffice --qmcli ../quillmark/target/release/qmcli --out /tmp/one --no-gate
+```
+
+The adopted fixture is cached under `work/cases/<id>`; delete that folder to
+fetch it again. A cloud agent session reaches packages.typst.org only if its
+environment allowed the host when the session started; in an older session the
+adopt fails as an infrastructure failure, and CI (below) remains the way in.
+
 ### Scoring a Quillmark branch in CI
 
 Where packages.typst.org is out of reach, CI fetches the corpus instead:
@@ -100,6 +111,10 @@ so no converter's reading of the page decides them.
 
 - `libreoffice`: `soffice --convert-to pdf`, with the case's own fonts added
   through fontconfig.
+  CI's LibreOffice has no hyphenation dictionaries, so it does not hyphenate
+  where Word does (basic-report: 31 line-end hyphens in Word, 7 in Typst).
+  With them installed it hyphenates but, in the corpus fonts, prints no hyphen
+  glyph at the break, which costs `content`; so they stay out.
 - `word`: `renderers/word_mac.py`, Word for Mac, run in one batch.
   On a Mac: Word needs Automation permission for the calling app (macOS
   asks once), and PDFs are staged in one folder Word may write to
@@ -114,14 +129,20 @@ so no converter's reading of the page decides them.
   Word for Mac keeps fonts from earlier documents in one session: a later
   document that embeds the same family (Libertinus Serif especially) prints
   with another document's glyphs and widths. The same quick-minutes and yagenda
-  files print correctly in a fresh Word and wrongly after 159 other prints. Every
+  files print correctly in a fresh Word and wrongly after 159 other prints. So
+  the script restarts Word before each case (the case's `~edited` and `~inline`
+  copies share its session), which adds a few seconds per case;
+  `--no-restart-per-case` prints everything in one session, and the manifest
+  records `restart_per_case`. Every
   Word result set made before the renderer restarted Word per case carries
   `"session_contaminated": true` in its `meta`, and worst.md flags such columns;
   read their cases that share an embedded family as noise, not Quillmark.
 - `batch:<command>`: any command with the batch contract:
   `<command> CASE.docx... --out DIR` writes `DIR/CASE.pdf` for each input and
   may write `DIR/word-manifest.json` (`word_version`, and `files` mapping each
-  input name to `{status, pages, seconds, error, dialogs}`). Exit 0 is all
+  input name to `{status, pages, seconds, error, dialogs}`; word_mac.py adds
+  `retried_after`, the first error, to a file it printed again after a -1708
+  failure). Exit 0 is all
   printed, 1 is some printed, anything else is none.
   With `--edit`, each case's edited copy is in the same batch as `<case>~edited.docx` and `<case>~inline.docx`.
 - `cmd:<command>`: one file per call, `{docx}`, `{pdf}` and `{case}` replaced.
@@ -163,6 +184,8 @@ A Word reference machine must have all of them installed (all styles) before its
 
 When a push changes `bench/`, CI rescores its own run twice from the same PDFs, with the pushed metrics and with those of the commit before the push, and lists every case and layer that moves (`scripts/stability.py`; the job summary and `stability.md` on the ci-results branch). A metric change shows its whole effect there before it is merged. Release metric changes in batches: each version moves the numbers fix threads compare against and needs a Word rescore.
 
+- v40: fills of one colour that share one span and overlap or abut the other way are one box, as Word paints a shaded table's rows as overlapping row-height pieces (clean-dhbw's code blocks; ledger-rail 94.5→97.8 on LibreOffice).
+- v39: A word's baseline is read from the characters on the baseline nearest the foot of its box: LibreOffice's word boxes are tall enough to hold characters of the line above, so words on one line took alternating baselines and `spacing` lost most of its credit under LibreOffice (imprecv 51→100, tiled-background 34→97, 36 cases up by 22 on average; Word's PDFs barely move).
 - v38: `shapes` can cost points for a match of the right size and colour. A box-like path whose points all stay over 1 pt off its corners has rounded corners; a reference box (or a rounded frame's edges) drawn with the other kind of corner in the export earns three quarters of its credit, and a plain rule counts as square. A rule or edge stroked at under 0.6 of the other's thickness, and at least 0.5 pt apart, earns four fifths. The changed list says which ("with square corners", "stroked 0.4 pt, not 0.9 pt"). Before, rounded-pills scored 100 in Word with square corners and thinner borders.
 - v37: a lost dotted rule of the reference counts as found where the export sets leader dots (five or more `.`, `·` or `…` in a row) of about its length nearby, as a dot-leader tab stands for a template's `box(width: 1fr, line(stroke: dotted))` contents fill (clean-math-thesis 93.8→99.5, check-six). Only dashed reference strokes qualify, so a missing solid rule stays lost.
 - v36 (batch): `structure` counts a heading Typst tags inside another heading (a show rule that wraps a heading in a heading) once, and counts a paragraph in an Unlisted Heading style, which Quillmark gives no outline level so Word's table of contents leaves it out, as a heading (quick-minutes 51.5→83.3, isec 78→100). A fill under 6% opacity is left out, as it barely shows; reference vectors drawn one path apiece, lost and together the size of one unmatched export path of their colour near them, count as that path even where the export moved it (clean-math-thesis' outlined LOGO Placeholder under Word, 83.6→93.8).
