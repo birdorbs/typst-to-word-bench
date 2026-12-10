@@ -117,7 +117,11 @@ so no converter's reading of the page decides them.
   Word for Mac keeps fonts from earlier documents in one session: a later
   document that embeds the same family (Libertinus Serif especially) prints
   with another document's glyphs and widths. The same quick-minutes and yagenda
-  files print correctly in a fresh Word and wrongly after 159 other prints. Every
+  files print correctly in a fresh Word and wrongly after 159 other prints. So
+  the script restarts Word before each case (the case's `~edited` and `~inline`
+  copies share its session), which adds a few seconds per case;
+  `--no-restart-per-case` prints everything in one session, and the manifest
+  records `restart_per_case`. Every
   Word result set made before the renderer restarted Word per case carries
   `"session_contaminated": true` in its `meta`, and worst.md flags such columns;
   read their cases that share an embedded family as noise, not Quillmark.

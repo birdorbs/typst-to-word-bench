@@ -30,6 +30,13 @@ How it works, and why:
     had no documents open before the run (or with --allow-restart), so a run
     never throws away a document someone is editing.
   * A lock file serializes runs, so several callers can share one Word.
+  * Word is restarted before each case (--no-restart-per-case turns this
+    off). Word for Mac keeps the fonts of earlier documents for the rest of a
+    session, so a later document that embeds the same family is printed with
+    the earlier document's glyphs and widths. A case is the part of the file
+    name before "~", so CASE.docx, CASE~edited.docx and CASE~inline.docx share
+    one session. Like the hang restart, this happens only when Word had no
+    documents open before the run (or with --allow-restart).
 
 Exit status: 0 when every file rendered, 1 when any failed, 2 on bad usage or
 when Word cannot be driven at all.
@@ -322,6 +329,10 @@ def main():
     ap.add_argument("--timeout", type=int, default=120, help="seconds per file (default 120)")
     ap.add_argument("--allow-restart", action="store_true",
                     help="force-quit a hung Word even if it had documents open before the run")
+    ap.add_argument("--no-restart-per-case", dest="restart_per_case", action="store_false",
+                    help="print every file in one Word session (by default Word is restarted "
+                         "before each case, since it carries embedded fonts from one document "
+                         "to the next)")
     a = ap.parse_args()
 
     files = []
@@ -370,6 +381,10 @@ def main():
     can_restart = a.allow_restart or not before
     if before:
         log("Word has %d document(s) open; it will not be force-quit if it hangs" % len(before))
+    per_case = a.restart_per_case and can_restart
+    if a.restart_per_case and not can_restart:
+        log("Word has documents open, so it is not restarted per case; "
+            "embedded fonts may carry from one document to the next")
 
     manifest = {
         "renderer": "word",
@@ -377,12 +392,19 @@ def main():
         "macos_version": platform.mac_ver()[0],
         "pdf_path": "quartz (AppleScript save as PDF)",
         "started": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "restart_per_case": per_case,
         "files": {},
     }
     tag = "wbr%d" % os.getpid()
     work = tempfile.mkdtemp(prefix="word-render-")
     try:
+        last_case = None
         for n, f in enumerate(files):
+            case = os.path.splitext(os.path.basename(f))[0].split("~")[0]
+            if per_case and case != last_case:
+                restart_word("new session for %s" % case)
+                time.sleep(2)  # a just-launched Word can open a file yet refuse to save it
+            last_case = case
             if not word_responsive():
                 if can_restart and restart_word("unresponsive before %s" % f):
                     pass
@@ -393,6 +415,13 @@ def main():
                     continue
             rec = render_one(f, out_dir, a.stage, work, "%s-%d" % (tag, n),
                              a.timeout, can_restart)
+            if per_case and rec["status"] != "ok" and "-1708" in (rec["error"] or ""):
+                # Seen on the first document of a freshly launched Word; a second
+                # fresh session prints it.
+                restart_word("retrying %s" % rec["name"])
+                time.sleep(5)
+                rec = render_one(f, out_dir, a.stage, work, "%s-%dr" % (tag, n),
+                                 a.timeout, can_restart)
             manifest["files"][os.path.basename(f)] = rec
             log("%-6s %s%s" % (rec["status"], rec["name"],
                                 ": %s pages, %ss" % (rec["pages"], rec["seconds"]) if rec["status"] == "ok"
