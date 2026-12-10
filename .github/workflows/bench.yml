@@ -32,6 +32,8 @@ env:
 jobs:
   libreoffice:
     runs-on: ubuntu-24.04
+    env:
+      QM_DEBUG_TABLES: "1"
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
