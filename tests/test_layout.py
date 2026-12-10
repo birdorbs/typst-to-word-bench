@@ -131,3 +131,29 @@ def test_renderer_limited_layers_are_not_gated():
     assert compare.compare(base, new)["regressions"] == []
     new["meta"]["renderer"] = "word"
     assert compare.compare(base, new)["regressions"]
+
+
+def test_gap_across_a_leader_is_not_placement():
+    ref, out = doc(TEXT), doc(TEXT)
+    out.words[2].x0 += 30
+    out.words[2].x1 += 30
+    assert score(ref, out)["placement"] < 100
+    out.words[2].after_leader = True
+    assert score(ref, out)["placement"] == 100.0
+
+
+def test_leader_words_mark_the_next_word(tmp_path):
+    import shutil
+    import subprocess
+
+    import pytest
+
+    from bench.extract import read
+
+    if not shutil.which("soffice"):
+        pytest.skip("needs LibreOffice")
+    (tmp_path / "l.txt").write_text("Mixture . . . . . . . . RICH\nThrottle........OPEN\n")
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(tmp_path), str(tmp_path / "l.txt")],
+                   check=True, capture_output=True, timeout=120)
+    words = {w.token: w for w in read(tmp_path / "l.pdf").words}
+    assert words["rich"].after_leader and words["open"].after_leader and not words["mixture"].after_leader
