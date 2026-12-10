@@ -60,6 +60,25 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": null,
+  "drawings_ref": 0,
+  "drawings_out": 0,
+  "lost": [],
+  "changed": [],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": null,
   "drawings": 0,
@@ -77,6 +96,7 @@
   "strict": 96.51,
   "structure": 100.0,
   "paint": 100.0,
+  "shapes": null,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0

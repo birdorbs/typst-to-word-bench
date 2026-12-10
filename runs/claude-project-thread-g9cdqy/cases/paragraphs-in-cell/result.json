@@ -56,11 +56,30 @@
   "painted_cells_ref": 825,
   "painted_cells_out": 825
  },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 1,
+  "drawings_out": 1,
+  "lost": [],
+  "changed": [],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 32,
+  "gap_pairs": 17,
   "ragged_before": 1,
   "ragged_after": 1
  },
@@ -73,6 +92,7 @@
   "strict": 100.0,
   "structure": null,
   "paint": 100.0,
+  "shapes": 100.0,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0

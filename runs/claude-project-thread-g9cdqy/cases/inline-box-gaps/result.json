@@ -56,11 +56,39 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 65.42,
+  "drawings_ref": 6,
+  "drawings_out": 6,
+  "lost": [],
+  "changed": [
+   "p1 vector #e6e6e6 54\u00d713 at (280, 83) resized to 49\u00d710",
+   "p1 vector #e6e6e6 43\u00d713 at (333, 68) resized to 38\u00d710",
+   "p1 vector #e6e6e6 43\u00d713 at (71, 112) resized to 38\u00d710",
+   "p1 vector #e6e6e6 43\u00d713 at (107, 68) resized to 27\u00d710",
+   "p1 vector #e6e6e6 32\u00d713 at (250, 97) resized to 22\u00d710",
+   "p1 vector #e6e6e6 27\u00d713 at (407, 83) resized to 38\u00d710"
+  ],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 6,
   "gaps": 100.0,
-  "gap_pairs": 67,
+  "gap_pairs": 3,
   "ragged_before": 0,
   "ragged_after": 0
  },
@@ -73,6 +101,7 @@
   "strict": 83.33,
   "structure": null,
   "paint": 100.0,
+  "shapes": 65.42,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

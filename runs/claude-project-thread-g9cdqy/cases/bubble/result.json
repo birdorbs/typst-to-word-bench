@@ -69,11 +69,35 @@
   "painted_cells_ref": 96,
   "painted_cells_out": 96
  },
+ "drawings": {
+  "shapes": 48.76,
+  "drawings_ref": 5,
+  "drawings_out": 5,
+  "lost": [],
+  "changed": [
+   "p1 vector #f4a4a2 300\u00d7300 at (406, 681) resized to 189\u00d7161",
+   "p1 vector #e94845 300\u00d7300 at (-88, -125) resized to 212\u00d7175"
+  ],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
-  "follow": 42.86,
-  "drawings": 7,
+  "follow": 33.33,
+  "drawings": 3,
   "gaps": 100.0,
-  "gap_pairs": 163,
+  "gap_pairs": 48,
   "ragged_before": 6,
   "ragged_after": 6
  },
@@ -86,7 +110,8 @@
   "strict": 91.74,
   "structure": 83.33,
   "paint": 100.0,
-  "follow": 42.86,
+  "shapes": 48.76,
+  "follow": 33.33,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

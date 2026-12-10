@@ -58,11 +58,32 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 9,
+  "drawings_out": 9,
+  "lost": [],
+  "changed": [],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif"
+  ],
+  "substituted": [
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
-  "drawings": 9,
+  "drawings": 1,
   "gaps": 100.0,
-  "gap_pairs": 9,
+  "gap_pairs": 3,
   "ragged_before": 3,
   "ragged_after": 3
  },
@@ -75,6 +96,7 @@
   "strict": 100.0,
   "structure": 100.0,
   "paint": 100.0,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

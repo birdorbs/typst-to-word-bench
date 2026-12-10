@@ -63,11 +63,44 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 7,
+  "drawings_out": 15,
+  "lost": [],
+  "changed": [],
+  "extra": [
+   "p2 vector #efefef 88\u00d713 at (155, 110)",
+   "p2 vector #efefef 88\u00d713 at (155, 136)",
+   "p2 vector #efefef 88\u00d713 at (155, 163)",
+   "p2 vector #efefef 88\u00d713 at (155, 190)",
+   "p2 vector #efefef 48\u00d713 at (107, 110)",
+   "p2 vector #efefef 48\u00d713 at (107, 136)",
+   "p2 vector #efefef 48\u00d713 at (107, 163)",
+   "p2 vector #efefef 48\u00d713 at (107, 190)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "LiberationSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
-  "drawings": 19,
+  "drawings": 7,
   "gaps": 0.0,
-  "gap_pairs": 1014,
+  "gap_pairs": 94,
   "ragged_before": 10,
   "ragged_after": 14
  },
@@ -80,6 +113,7 @@
   "strict": 26.12,
   "structure": 76.0,
   "paint": 100.0,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 0.0,
   "page_ratio": 1.0

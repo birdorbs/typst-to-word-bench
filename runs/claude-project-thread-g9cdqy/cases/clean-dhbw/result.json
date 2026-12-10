@@ -17,7 +17,7 @@
   "recall": 97.83,
   "precision": 98.65,
   "strict": 5.26,
-  "placement": 99.37,
+  "placement": 99.73,
   "spacing": 67.19,
   "breaks": 95.27,
   "drift_pt": {
@@ -68,24 +68,66 @@
   "painted_cells_ref": 10,
   "painted_cells_out": 10
  },
+ "drawings": {
+  "shapes": 34.09,
+  "drawings_ref": 32,
+  "drawings_out": 67,
+  "lost": [
+   "p6 vector #fafafa 397\u00d7148 at (113, 172)"
+  ],
+  "changed": [],
+  "extra": [
+   "p6 vector #fafafa 389\u00d721 at (122, 113)",
+   "p6 vector #fafafa 379\u00d721 at (132, 113)",
+   "p6 vector #fafafa 389\u00d721 at (122, 246)",
+   "p6 vector #fafafa 379\u00d721 at (132, 246)",
+   "p6 vector #fafafa 389\u00d716 at (122, 135)",
+   "p6 vector #fafafa 389\u00d716 at (122, 151)",
+   "p6 vector #fafafa 389\u00d716 at (122, 167)",
+   "p6 vector #fafafa 389\u00d716 at (122, 183)",
+   "p6 vector #fafafa 389\u00d716 at (122, 199)",
+   "p6 vector #fafafa 389\u00d716 at (122, 215)",
+   "p6 vector #fafafa 379\u00d716 at (132, 135)",
+   "p6 vector #fafafa 379\u00d716 at (132, 151)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
-  "follow": 94.12,
-  "drawings": 85,
+  "follow": 100.0,
+  "drawings": 11,
   "gaps": 100.0,
-  "gap_pairs": 968,
+  "gap_pairs": 959,
   "ragged_before": 4,
   "ragged_after": 4
  },
  "status": "ok",
  "scores": {
   "content": 98.24,
-  "placement": 99.37,
+  "placement": 99.73,
   "spacing": 67.19,
   "breaks": 95.27,
   "strict": 5.26,
   "structure": 90.19,
   "paint": 99.81,
-  "follow": 94.12,
+  "shapes": 34.09,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

@@ -58,11 +58,37 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 83.15,
+  "drawings_ref": 2,
+  "drawings_out": 2,
+  "lost": [],
+  "changed": [
+   "p1 vector #000000 28\u00d71 at (207, 138) resized to 36\u00d71"
+  ],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 2,
   "gaps": 100.0,
-  "gap_pairs": 24,
+  "gap_pairs": 18,
   "ragged_before": 1,
   "ragged_after": 1
  },
@@ -75,6 +101,7 @@
   "strict": 47.22,
   "structure": 100.0,
   "paint": 100.0,
+  "shapes": 83.15,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

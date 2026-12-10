@@ -7,24 +7,24 @@
   "typst::compile": 2
  },
  "layout": {
-  "words_ref": 5728,
-  "words_out": 5723,
-  "words_matched": 5575,
+  "words_ref": 5215,
+  "words_out": 5503,
+  "words_matched": 5172,
   "pages_ref": 13,
   "pages_out": 22,
-  "content": 97.37,
-  "order": 91.35,
-  "recall": 97.33,
-  "precision": 97.41,
-  "strict": 6.65,
-  "placement": 99.93,
-  "spacing": 99.58,
-  "breaks": 97.44,
+  "content": 96.52,
+  "order": 98.38,
+  "recall": 99.18,
+  "precision": 93.99,
+  "strict": 7.38,
+  "placement": 99.92,
+  "spacing": 100.0,
+  "breaks": 97.41,
   "drift_pt": {
-   "median": 1585.8,
-   "p90": 1648.9
+   "median": 1585.6,
+   "p90": 1637.7
   },
-  "first_line_offset_pt": 0.8,
+  "first_line_offset_pt": 1.9,
   "page_ratio": 1.692
  },
  "structure": {
@@ -68,23 +68,56 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 99.17,
+  "drawings_ref": 15,
+  "drawings_out": 17,
+  "lost": [],
+  "changed": [
+   "p3 vector #000000 145\u00d71 at (108, 698) resized to 99\u00d71"
+  ],
+  "extra": [
+   "p1 vector #000000 404\u00d78 at (104, 78)",
+   "p1 vector #000000 398\u00d72 at (107, 132)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "out": [
+   "DejaVuSansMono",
+   "DejaVuSerif",
+   "LiberationSerif",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath",
+   "TeXGyreTermes"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
-  "drawings": 10,
+  "drawings": 7,
   "gaps": 100.0,
-  "gap_pairs": 3640,
-  "ragged_before": 19,
-  "ragged_after": 19
+  "gap_pairs": 1345,
+  "ragged_before": 20,
+  "ragged_after": 20
  },
  "status": "ok",
  "scores": {
-  "content": 97.37,
-  "placement": 99.93,
-  "spacing": 99.58,
-  "breaks": 97.44,
-  "strict": 6.65,
+  "content": 96.52,
+  "placement": 99.92,
+  "spacing": 100.0,
+  "breaks": 97.41,
+  "strict": 7.38,
   "structure": 96.54,
   "paint": 100.0,
+  "shapes": 99.17,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.692

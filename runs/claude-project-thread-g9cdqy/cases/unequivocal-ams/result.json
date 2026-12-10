@@ -16,7 +16,7 @@
   "recall": 95.77,
   "precision": 94.35,
   "strict": 61.78,
-  "placement": 98.33,
+  "placement": 98.32,
   "spacing": 91.49,
   "breaks": 96.21,
   "drift_pt": {
@@ -65,23 +65,60 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 94.31,
+  "drawings_ref": 20,
+  "drawings_out": 20,
+  "lost": [],
+  "changed": [
+   "p2 vector #000000 2\u00d795 at (148, 229) resized to 2\u00d7126",
+   "p2 vector #000000 2\u00d795 at (324, 229) resized to 2\u00d7124",
+   "p2 vector #000000 2\u00d795 at (383, 229) resized to 2\u00d7124",
+   "p2 vector #000000 2\u00d795 at (460, 229) resized to 2\u00d7126",
+   "p1 vector #000000 15\u00d71 at (411, 534) resized to 24\u00d71",
+   "p1 vector #000000 7\u00d71 at (363, 529) resized to 8\u00d70",
+   "p1 vector #000000 6\u00d71 at (389, 530) resized to 8\u00d71",
+   "p1 vector #000000 5\u00d71 at (441, 534) resized to 9\u00d71",
+   "p1 vector #000000 5\u00d71 at (459, 534) resized to 8\u00d70"
+  ],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCM10",
+   "NewCMMath"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "NewCM10",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
  "editability": {
   "follow": 100.0,
-  "drawings": 20,
+  "drawings": 13,
   "gaps": 75.0,
-  "gap_pairs": 498,
+  "gap_pairs": 206,
   "ragged_before": 5,
   "ragged_after": 6
  },
  "status": "ok",
  "scores": {
   "content": 95.05,
-  "placement": 98.33,
+  "placement": 98.32,
   "spacing": 91.49,
   "breaks": 96.21,
   "strict": 61.78,
   "structure": 76.67,
   "paint": 100.0,
+  "shapes": 94.31,
   "follow": 100.0,
   "gaps": 75.0,
   "page_ratio": 1.0

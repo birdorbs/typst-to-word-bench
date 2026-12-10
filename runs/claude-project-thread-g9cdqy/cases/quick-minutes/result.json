@@ -20,7 +20,7 @@
   "recall": 100.0,
   "precision": 100.0,
   "strict": 83.25,
-  "placement": 96.23,
+  "placement": 98.08,
   "spacing": 81.58,
   "breaks": 100.0,
   "drift_pt": {
@@ -68,24 +68,71 @@
   "painted_cells_ref": 25,
   "painted_cells_out": 32
  },
+ "drawings": {
+  "shapes": 93.26,
+  "drawings_ref": 23,
+  "drawings_out": 22,
+  "lost": [
+   "p4 vector #ff4136 240\u00d71 at (178, 74)",
+   "p4 vector #ff4136 240\u00d71 at (178, 118)",
+   "p2 vector #ff4136 208\u00d71 at (222, 375)",
+   "p2 vector #ff4136 208\u00d71 at (222, 402)",
+   "p2 vector #ff4136 192\u00d71 at (230, 161)",
+   "p2 vector #ff4136 192\u00d71 at (230, 189)",
+   "p4 vector #ff4136 1\u00d745 at (178, 74)",
+   "p4 vector #ff4136 1\u00d745 at (417, 74)",
+   "p2 vector #ff4136 1\u00d729 at (230, 161)",
+   "p2 vector #ff4136 1\u00d729 at (421, 161)",
+   "p2 vector #ff4136 1\u00d729 at (222, 375)",
+   "p2 vector #ff4136 1\u00d729 at (429, 375)"
+  ],
+  "changed": [
+   "p3 vector #000000 426\u00d71 at (113, 217) resized to 313\u00d70"
+  ],
+  "extra": [
+   "p4 vector #ff4136 240\u00d7768 at (178, 74)",
+   "p2 vector #ff4136 193\u00d7462 at (230, 0)",
+   "p2 vector #ff4136 209\u00d729 at (222, 353)",
+   "p1 vector #000000 329\u00d70 at (210, 238)",
+   "p1 vector #000000 301\u00d70 at (238, 385)",
+   "p3 vector #000000 137\u00d70 at (257, 136)",
+   "p3 vector #000000 137\u00d70 at (257, 136)",
+   "p3 vector #000000 137\u00d70 at (401, 136)",
+   "p3 vector #000000 137\u00d70 at (401, 136)",
+   "p3 vector #000000 137\u00d70 at (113, 136)",
+   "p3 vector #000000 137\u00d70 at (113, 136)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
  "editability": {
-  "follow": 90.0,
-  "drawings": 30,
+  "follow": 100.0,
+  "drawings": 11,
   "gaps": 100.0,
-  "gap_pairs": 335,
+  "gap_pairs": 240,
   "ragged_before": 8,
   "ragged_after": 8
  },
  "status": "ok",
  "scores": {
   "content": 100.0,
-  "placement": 96.23,
+  "placement": 98.08,
   "spacing": 81.58,
   "breaks": 100.0,
   "strict": 83.25,
   "structure": 51.52,
   "paint": 99.38,
-  "follow": 90.0,
+  "shapes": 93.26,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }
