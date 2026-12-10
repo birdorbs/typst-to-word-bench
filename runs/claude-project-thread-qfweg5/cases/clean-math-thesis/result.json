@@ -20,8 +20,8 @@
   "precision": 99.22,
   "strict": 87.05,
   "placement": 99.57,
-  "spacing": 67.62,
-  "breaks": 99.44,
+  "spacing": 67.95,
+  "breaks": 99.5,
   "drift_pt": {
    "median": 1.7,
    "p90": 26.9
@@ -40,7 +40,7 @@
    "figures": 7
   },
   "converted": {
-   "paragraphs": 140,
+   "paragraphs": 141,
    "headings": 10,
    "list_items": 7,
    "tables": 6,
@@ -100,8 +100,8 @@
    "p7 vector #f2e6f2 454\u00d754 at (71, 516)",
    "p9 vector #fff2f2 133\u00d7120 at (85, 89)",
    "p9 vector #fff2f2 133\u00d7120 at (309, 89)",
-   "p1 vector #fff2f2 58\u00d753 at (393, 79)",
-   "p1 vector #fff2f2 58\u00d753 at (116, 79)",
+   "p1 vector #fff2f2 58\u00d753 at (393, 102)",
+   "p1 vector #fff2f2 58\u00d753 at (116, 102)",
    "p9 vector #2ecc40 71\u00d718 at (275, 422)",
    "p9 vector #008002 35\u00d735 at (119, 144)",
    "p9 vector #008002 35\u00d735 at (343, 144)",
@@ -135,7 +135,7 @@
   "follow": 100.0,
   "drawings": 65,
   "gaps": 100.0,
-  "gap_pairs": 1145,
+  "gap_pairs": 1148,
   "ragged_before": 10,
   "ragged_after": 10
  },
@@ -143,8 +143,8 @@
  "scores": {
   "content": 97.3,
   "placement": 99.57,
-  "spacing": 67.62,
-  "breaks": 99.44,
+  "spacing": 67.95,
+  "breaks": 99.5,
   "strict": 87.05,
   "structure": 79.93,
   "paint": 100.0,

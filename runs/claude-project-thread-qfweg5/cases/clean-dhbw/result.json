@@ -38,7 +38,7 @@
    "figures": 13
   },
   "converted": {
-   "paragraphs": 135,
+   "paragraphs": 134,
    "headings": 12,
    "list_items": 14,
    "tables": 4,
@@ -47,8 +47,8 @@
    "footnotes": 0,
    "line_breaks": 3,
    "pictures": 2,
-   "shapes": 24,
-   "text_boxes": 15,
+   "shapes": 23,
+   "text_boxes": 14,
    "anchors_in_text_boxes": 0,
    "fields": {
     "TOC": 1,
@@ -65,7 +65,7 @@
   }
  },
  "visual": {
-  "paint": 99.81,
+  "paint": 99.82,
   "painted_cells_ref": 10,
   "painted_cells_out": 10
  },
@@ -126,7 +126,7 @@
   "breaks": 95.27,
   "strict": 5.26,
   "structure": 92.27,
-  "paint": 99.81,
+  "paint": 99.82,
   "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
