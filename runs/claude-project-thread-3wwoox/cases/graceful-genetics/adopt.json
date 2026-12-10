@@ -1,0 +1,116 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/graceful-genetics/0.2.0/quill/a-mail.png",
+    "work/cases/graceful-genetics/0.2.0/quill/main.typ",
+    "work/cases/graceful-genetics/0.2.0/quill/Quill.yaml",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/graceful-genetics-0.2.0/CHANGELOG.md",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/graceful-genetics-0.2.0/LICENSE",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/graceful-genetics-0.2.0/README.md",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/graceful-genetics-0.2.0/src/impl.typ",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/graceful-genetics-0.2.0/src/lib.typ",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/graceful-genetics-0.2.0/template/a-mail.png",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/graceful-genetics-0.2.0/template/main.typ",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/graceful-genetics-0.2.0/typst.toml",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/physica-0.9.3/LICENSE.txt",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/physica-0.9.3/README.md",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/physica-0.9.3/physica.typ",
+    "work/cases/graceful-genetics/0.2.0/quill/packages/physica-0.9.3/typst.toml",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/NewCMMath-Bold.otf",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/NewCMMath-Book.otf",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/NewCMMath-Regular.otf",
+    "work/cases/graceful-genetics/0.2.0/quill/assets/fonts/Typst-LICENSES.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: tex gyre pagella",
+      "code": "typst::compile",
+      "file": "@preview/graceful-genetics:0.2.0/src/impl.typ",
+      "line": 3,
+      "col": 21,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: tex gyre heros",
+      "code": "typst::compile",
+      "file": "@preview/graceful-genetics:0.2.0/src/impl.typ",
+      "line": 6,
+      "col": 24,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: tex gyre pagella",
+      "code": "typst::compile",
+      "file": "@preview/graceful-genetics:0.2.0/src/impl.typ",
+      "line": 68,
+      "col": 26,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: tex gyre heros",
+      "code": "typst::compile",
+      "file": "@preview/graceful-genetics:0.2.0/src/impl.typ",
+      "line": 72,
+      "col": 50,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: tex gyre heros",
+      "code": "typst::compile",
+      "file": "@preview/graceful-genetics:0.2.0/src/impl.typ",
+      "line": 17,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: tex gyre pagella",
+      "code": "typst::compile",
+      "file": "@preview/graceful-genetics:0.2.0/src/impl.typ",
+      "line": 44,
+      "col": 17,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: tex gyre pagella",
+      "code": "typst::compile",
+      "file": "@preview/graceful-genetics:0.2.0/src/impl.typ",
+      "line": 46,
+      "col": 43,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/graceful-genetics/0.2.0/quill -f docx",
+  "quill": {
+    "name": "graceful_genetics",
+    "version": "0.0.1",
+    "path": "work/cases/graceful-genetics/0.2.0/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/graceful-genetics:0.2.0",
+  "packages": [
+    {
+      "spec": "@preview/graceful-genetics:0.2.0",
+      "license": "Unlicense"
+    },
+    {
+      "spec": "@preview/physica:0.9.3",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "NewComputerModern Math"
+  ]
+}
