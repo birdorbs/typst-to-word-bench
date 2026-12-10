@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "files": [
+    "work/cases/bubble/0.2.2/quill/logo.png",
+    "work/cases/bubble/0.2.2/quill/main.typ",
+    "work/cases/bubble/0.2.2/quill/Quill.yaml",
+    "work/cases/bubble/0.2.2/quill/packages/bubble-0.2.2/LICENSE",
+    "work/cases/bubble/0.2.2/quill/packages/bubble-0.2.2/README.md",
+    "work/cases/bubble/0.2.2/quill/packages/bubble-0.2.2/lib.typ",
+    "work/cases/bubble/0.2.2/quill/packages/bubble-0.2.2/template/logo.png",
+    "work/cases/bubble/0.2.2/quill/packages/bubble-0.2.2/template/main.typ",
+    "work/cases/bubble/0.2.2/quill/packages/bubble-0.2.2/typst.toml",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/LibertinusSerif-OFL.txt",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/DejaVuSansMono-Bold.ttf",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/DejaVuSansMono.ttf",
+    "work/cases/bubble/0.2.2/quill/assets/fonts/Typst-LICENSES.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: source sans pro",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 38,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 39,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 87,
+      "col": 28,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 90,
+      "col": 28,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render work/cases/bubble/0.2.2/quill -f docx",
+  "quill": {
+    "name": "bubble",
+    "version": "0.0.1",
+    "path": "work/cases/bubble/0.2.2/quill",
+    "plate": "main.typ"
+  },
+  "source": "@preview/bubble:0.2.2",
+  "packages": [
+    {
+      "spec": "@preview/bubble:0.2.2",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "DejaVu Sans Mono"
+  ]
+}
