@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 5,
+  "metrics_version": 6,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T02:57:42+00:00",
   "finished": "2026-12-10T03:04:41+00:00",
-  "rescored": "2026-12-10T03:16:22+00:00"
+  "rescored": "2026-12-10T03:19:27+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -543,7 +543,7 @@
     "strict": 6.6,
     "structure": 96.54,
     "paint": 100.0,
-    "shapes": 83.61,
+    "shapes": 83.63,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.692
@@ -611,9 +611,9 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 83.61,
-    "drawings_ref": 8,
-    "drawings_out": 8,
+    "shapes": 83.63,
+    "drawings_ref": 12,
+    "drawings_out": 12,
     "lost": [
      "p1 vector #000000 404\u00d78 at (104, 77)"
     ],
@@ -4217,7 +4217,7 @@
     "strict": 100.0,
     "structure": null,
     "paint": 100.0,
-    "shapes": null,
+    "shapes": 0.0,
     "follow": null,
     "gaps": null,
     "page_ratio": 1.0
@@ -4274,10 +4274,12 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": null,
-    "drawings_ref": 0,
+    "shapes": 0.0,
+    "drawings_ref": 1,
     "drawings_out": 0,
-    "lost": [],
+    "lost": [
+     "p1 vector #000000 113\u00d70 at (108, 79)"
+    ],
     "changed": [],
     "extra": []
    },

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 5,
+  "metrics_version": 6,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T03:04:41+00:00",
   "finished": "2026-12-10T03:06:37+00:00",
-  "rescored": "2026-12-10T03:16:27+00:00"
+  "rescored": "2026-12-10T03:19:32+00:00"
  },
  "cases": {
   "arkheion": {
@@ -166,7 +166,7 @@
     "strict": 61.78,
     "structure": 65.81,
     "paint": 99.98,
-    "shapes": 85.02,
+    "shapes": 85.03,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -234,9 +234,9 @@
     "painted_cells_out": 1
    },
    "drawings": {
-    "shapes": 85.02,
-    "drawings_ref": 93,
-    "drawings_out": 171,
+    "shapes": 85.03,
+    "drawings_ref": 96,
+    "drawings_out": 178,
     "lost": [
      "p12 vector #388e3c 66\u00d742 at (265, 268)",
      "p12 vector #4caf50 46\u00d738 at (275, 247)",
@@ -671,8 +671,8 @@
    },
    "drawings": {
     "shapes": 61.0,
-    "drawings_ref": 159,
-    "drawings_out": 62,
+    "drawings_ref": 162,
+    "drawings_out": 65,
     "lost": [
      "p18 picture 203\u00d7152 at (318, 500)",
      "p18 vector #000000 119\u00d7119 at (263, 116)",
@@ -691,6 +691,9 @@
      "p18 picture 203\u00d7152 at (105, 500) resized to 138\u00d7137",
      "p18 vector #000000 24\u00d73 at (311, 245) resized to 45\u00d70",
      "p18 vector #000000 5\u00d76 at (245, 198) rasterized",
+     "p18 vector #000000 8\u00d73 at (332, 218) resized to 4\u00d70",
+     "p18 vector #000000 6\u00d73 at (346, 245) resized to 4\u00d70",
+     "p18 vector #000000 5\u00d74 at (244, 173) resized to 4\u00d70",
      "p25 vector #993333 4\u00d74 at (291, 378) rasterized",
      "p17 vector #993333 4\u00d74 at (198, 349) rasterized",
      "p30 vector #993333 4\u00d74 at (226, 373) rasterized",
