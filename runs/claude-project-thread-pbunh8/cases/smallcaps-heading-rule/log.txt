@@ -1,0 +1,29 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/smallcaps-heading-rule/fixture/quill --today 2026-01-01 -o runs/ci/cases/smallcaps-heading-rule/ref.pdf
+[exit 0]
+runs/ci/cases/smallcaps-heading-rule/ref.pdf
+
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/smallcaps-heading-rule/fixture/quill --today 2026-01-01 -o runs/ci/cases/smallcaps-heading-rule/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-94x4z7va --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/smallcaps-heading-rule/lo runs/ci/cases/smallcaps-heading-rule/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smallcaps-heading-rule/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smallcaps-heading-rule/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-94x4z7va --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/smallcaps-heading-rule/lo runs/ci/cases/smallcaps-heading-rule/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smallcaps-heading-rule/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smallcaps-heading-rule/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-94x4z7va --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/smallcaps-heading-rule/lo runs/ci/cases/smallcaps-heading-rule/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smallcaps-heading-rule/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/smallcaps-heading-rule/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
