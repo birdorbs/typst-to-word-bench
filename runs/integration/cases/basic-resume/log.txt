@@ -1,8 +1,0 @@
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/basic-resume/0.2.10/quill --today 2026-01-01 -o runs/ci/cases/basic-resume/ref.pdf
-[exit 0]
-runs/ci/cases/basic-resume/ref.pdf
-
-
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/basic-resume/0.2.10/quill --today 2026-01-01 -o runs/ci/cases/basic-resume/out.docx --json
-[exit 0]
-
