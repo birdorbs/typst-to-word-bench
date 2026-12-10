@@ -4,8 +4,8 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 
 | Layer | Cases moved | Mean change |
 |---|---|---|
-| spacing | 36 | +21.43 |
-| strict | 10 | +0.38 |
+| spacing | 36 | +21.40 |
+| strict | 9 | +0.34 |
 | shapes | 1 | +0.06 |
 | follow | 1 | +0.88 |
 
@@ -34,13 +34,13 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 | fill-in-lines | spacing | 68.28 | 100.00 |
 | clean-math-thesis | spacing | 68.14 | 98.18 |
 | rule-under-heading | spacing | 70.00 | 100.00 |
-| brilliant-cv | spacing | 69.03 | 98.31 |
 | ttuile | spacing | 70.83 | 100.00 |
 | clean-dhbw | spacing | 69.30 | 98.10 |
 | yagenda | spacing | 71.68 | 100.00 |
 | chapter-heading | spacing | 72.73 | 100.00 |
+| brilliant-cv | spacing | 72.07 | 98.18 |
 | fireside | spacing | 62.88 | 87.88 |
-| bubble | spacing | 74.19 | 96.77 |
+| bubble | spacing | 72.73 | 96.97 |
 | card-in-grid | spacing | 78.57 | 100.00 |
 | minimal-cv | spacing | 77.78 | 97.22 |
 | quick-minutes | spacing | 84.71 | 97.41 |
@@ -49,7 +49,6 @@ The same PDFs scored by metrics v38 (base) and v40 (this commit).
 | cover-svg | spacing | 92.49 | 100.00 |
 | tiled-background | strict | 49.77 | 56.08 |
 | cover-svg | strict | 87.21 | 91.86 |
-| bubble | strict | 88.53 | 91.74 |
 | dashing-dept-news | strict | 71.71 | 74.86 |
 | ledger-rail | shapes | 96.05 | 99.01 |
 | graceful-genetics | strict | 80.00 | 82.88 |
