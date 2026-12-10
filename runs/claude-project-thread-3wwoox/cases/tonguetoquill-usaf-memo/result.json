@@ -17,8 +17,8 @@
   "precision": 98.61,
   "strict": 77.69,
   "placement": 99.93,
-  "spacing": 98.51,
-  "breaks": 98.91,
+  "spacing": 97.73,
+  "breaks": 98.84,
   "drift_pt": {
    "median": 3.3,
    "p90": 456.4
@@ -106,16 +106,16 @@
   "follow": 88.89,
   "drawings": 9,
   "gaps": 100.0,
-  "gap_pairs": 671,
-  "ragged_before": 27,
-  "ragged_after": 22
+  "gap_pairs": 670,
+  "ragged_before": 29,
+  "ragged_after": 24
  },
  "status": "ok",
  "scores": {
   "content": 98.67,
   "placement": 99.93,
-  "spacing": 98.51,
-  "breaks": 98.91,
+  "spacing": 97.73,
+  "breaks": 98.84,
   "strict": 77.69,
   "structure": 100.0,
   "paint": 100.0,

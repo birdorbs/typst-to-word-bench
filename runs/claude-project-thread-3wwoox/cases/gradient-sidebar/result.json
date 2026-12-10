@@ -21,7 +21,7 @@
   "breaks": 92.36,
   "drift_pt": {
    "median": 4.6,
-   "p90": 13.5
+   "p90": 14.3
   },
   "first_line_offset_pt": -3.0,
   "page_ratio": 1.0
@@ -56,7 +56,7 @@
   }
  },
  "visual": {
-  "paint": 99.4,
+  "paint": 99.52,
   "painted_cells_ref": 245,
   "painted_cells_out": 245
  },
@@ -87,7 +87,7 @@
   "gaps": 100.0,
   "gap_pairs": 10,
   "ragged_before": 0,
-  "ragged_after": 0
+  "ragged_after": 1
  },
  "status": "ok",
  "scores": {
@@ -97,7 +97,7 @@
   "breaks": 92.36,
   "strict": 74.68,
   "structure": 100.0,
-  "paint": 99.4,
+  "paint": 99.52,
   "shapes": 100.0,
   "follow": null,
   "gaps": 100.0,
