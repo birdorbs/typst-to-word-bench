@@ -74,7 +74,7 @@ def run(
             res["warnings"] = _warning_codes(d / "render.json")
             res["_fonts"] = tools.fontconfig_for(quill, d)
         except Exception as e:  # noqa: BLE001
-            _fail(res, e, log)
+            _fail(res, e, log, "convert")
         return res
 
     def render(case: corpus.Case, res: dict) -> None:
@@ -84,7 +84,7 @@ def run(
         try:
             rend().render(case.id, d / "out.docx", d / "out.pdf", d / "log.txt", res.get("_fonts"))
         except Exception as e:  # noqa: BLE001
-            _fail(res, e, d / "log.txt")
+            _fail(res, e, d / "log.txt", "render")
 
     def score(case: corpus.Case, res: dict) -> dict:
         res.pop("_fonts", None)
@@ -101,7 +101,7 @@ def run(
                 overlay.draw(ref_pdf, out_pdf, ref_doc, out_doc, png)
                 res["status"] = "ok"
             except Exception as e:  # noqa: BLE001
-                _fail(res, e, d / "log.txt")
+                _fail(res, e, d / "log.txt", "score")
         res["scores"] = summarize(res)
         (d / "result.json").write_text(json.dumps(res, indent=1, default=str))
         return res
@@ -116,7 +116,7 @@ def run(
             for cid, err in status.items():
                 res = converted[cid]
                 if err:
-                    res["status"], res["error"] = "failed", err
+                    res["status"], res["error"], res["failed_at"] = "failed", err, "render"
                 else:
                     import shutil
 
@@ -137,8 +137,12 @@ def run(
     return doc
 
 
-def _fail(res: dict, e: Exception, log: Path) -> None:
+def _fail(res: dict, e: Exception, log: Path, stage: str) -> None:
+    """A case that does not convert, or that the renderer cannot print, scores
+    0 on every layer: a Word file Word cannot save as PDF is a result, not a
+    gap in the data. `failed_at` says which step stopped it."""
     res["status"] = "failed"
+    res["failed_at"] = stage
     res["error"] = str(e)
     with log.open("a") as f:
         f.write(traceback.format_exc())

@@ -76,7 +76,7 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
     for cid, c in rows:
         out.append(f"<h2 id='{cid}'>{cid} <span class=muted>{html.escape(c['spec'])}</span></h2>")
         if c["status"] != "ok":
-            out.append(f"<p class=down>{html.escape(c.get('error', ''))}</p>")
+            out.append(f"<p class=down>Failed at {html.escape(c.get('failed_at', '?'))}: {html.escape(c.get('error', ''))}</p>")
             continue
         if c.get("issues"):
             out.append(

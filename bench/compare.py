@@ -25,6 +25,7 @@ def summary(doc: dict, split: str | None = None) -> dict:
     return {
         "cases": len(cases),
         "failed": sum(c["status"] != "ok" for c in cases),
+        "unprintable": sum(c.get("failed_at") == "render" for c in cases),
         **{k: median(c["scores"].get(k) for c in cases) for k in LAYERS},
     }
 
