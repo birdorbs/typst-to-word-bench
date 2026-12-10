@@ -299,6 +299,19 @@ def test_forced_break_lines_left_alone_are_not_newly_ragged():
     assert gaps(roster(200, 200), jumped)["gaps"] == 75.0
 
 
+def test_gradient_bands_and_shadings_are_one_drawing():
+    from bench.metrics.drawings import Drawing, merge
+
+    bands = [Drawing(0, "vector", (0x15 + k, 0x23 + 2 * k, 0x3b + 3 * k), 0, 28 * k, 177, 842) for k in range(20)]
+    assert [(round(d.y0), round(d.y1)) for d in merge(bands)] == [(0, 842)]
+    shadings = [Drawing(0, "vector", (20 + 10 * k, 35, 60), 0, 281 * k, 177, 281 * (k + 1), graded=True)
+                for k in range(3)]
+    assert len(merge(shadings)) == 1
+    zebra = [Drawing(0, "vector", (245, 245, 245) if k % 2 else (235, 235, 235), 72, 100 + 14 * k, 540, 114 + 14 * k)
+             for k in range(6)]
+    assert len(merge(zebra)) == 6
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 

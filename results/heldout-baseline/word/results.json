@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 26,
+  "metrics_version": 27,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T03:04:41+00:00",
   "finished": "2026-12-10T03:06:37+00:00",
-  "rescored": "2026-12-10T08:31:47+00:00"
+  "rescored": "2026-12-10T08:36:29+00:00"
  },
  "cases": {
   "arkheion": {
