@@ -17,8 +17,8 @@
   "order": 77.15,
   "recall": 86.86,
   "precision": 64.07,
-  "strict": 35.82,
-  "placement": 99.7,
+  "strict": 36.08,
+  "placement": 100.0,
   "spacing": 91.59,
   "breaks": 98.89,
   "drift_pt": {
@@ -48,7 +48,7 @@
    "pictures": 0,
    "shapes": 29,
    "text_boxes": 3,
-   "anchors_in_text_boxes": 10,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 2
    }
@@ -119,10 +119,10 @@
  "status": "ok",
  "scores": {
   "content": 73.74,
-  "placement": 99.7,
+  "placement": 100.0,
   "spacing": 91.59,
   "breaks": 98.89,
-  "strict": 35.82,
+  "strict": 36.08,
   "structure": 100.0,
   "paint": 86.67,
   "shapes": 94.76,

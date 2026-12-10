@@ -8,22 +8,44 @@ runs/ci/cases/definitely-not-isec-thesis/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/definitely-not-isec-thesis/2.0.1/quill --today 2026-01-01 -o runs/ci/cases/definitely-not-isec-thesis/out.docx --json
 [exit 0]
+QMDBG table 74 start=89.29 next=97.80 cols=[89.29133858267717, 97.79527559055119, 105.73228346456693, 499.65925196850395, 505.98425196850394] sizing=[Rel(8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(89.29133858267717, 99.12533858267717)] nodes=3 frames=Some((89.29133858267717, 99.12533858267717))
+QMDBG table 87 start=89.29 next=97.80 cols=[89.29133858267717, 97.79527559055119, 105.73228346456693, 499.65925196850395, 505.98425196850394] sizing=[Rel(8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(89.29133858267717, 99.12533858267717)] nodes=3 frames=Some((89.29133858267717, 99.12533858267717))
+QMDBG table 100 start=89.29 next=97.80 cols=[89.29133858267717, 97.79527559055119, 105.73228346456693, 499.65925196850395, 505.98425196850394] sizing=[Rel(8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(89.29133858267717, 99.12533858267717)] nodes=3 frames=Some((89.29133858267717, 99.12533858267717))
+QMDBG table 113 start=89.29 next=97.80 cols=[89.29133858267717, 97.79527559055119, 105.73228346456693, 499.65925196850395, 505.98425196850394] sizing=[Rel(8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(89.29133858267717, 99.12533858267717)] nodes=3 frames=Some((89.29133858267717, 99.12533858267717))
+QMDBG table 126 start=89.29 next=97.80 cols=[89.29133858267717, 97.79527559055119, 105.73228346456693, 499.65925196850395, 505.98425196850394] sizing=[Rel(8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(89.29133858267717, 99.12533858267717)] nodes=3 frames=Some((89.29133858267717, 99.12533858267717))
+QMDBG table 139 start=89.29 next=80.79 cols=[89.29133858267717, 80.78740157480316, 88.7244094488189, 499.65925196850395, 505.98425196850394] sizing=[Rel(-8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=None
+QMDBG table 152 start=89.29 next=80.79 cols=[89.29133858267717, 80.78740157480316, 88.7244094488189, 499.65925196850395, 505.98425196850394] sizing=[Rel(-8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=None
+QMDBG table 165 start=89.29 next=80.79 cols=[89.29133858267717, 80.78740157480316, 88.7244094488189, 499.65925196850395, 505.98425196850394] sizing=[Rel(-8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=None
+QMDBG table 178 start=89.29 next=97.80 cols=[89.29133858267717, 97.79527559055119, 105.73228346456693, 499.65925196850395, 505.98425196850394] sizing=[Rel(8.503937007874017pt), Rel(7.937007874015749pt), Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(89.29133858267717, 102.35933858267717)] nodes=3 frames=Some((89.29133858267717, 102.35933858267717))
+QMDBG table 268 start=89.29 next=128.98 cols=[89.29133858267717, 128.9763779527559, 144.5963779527559, 155.93496062992125, 399.71448818897636, 418.1396850393701, 418.1396850393701] sizing=[Rel(39.68503937007874pt), Rel(15.619999999999997pt), Rel(11.338582677165354pt), Rel(243.7795275590551pt), Rel(18.4251968503937pt), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=None
+QMDBG table 294 start=89.29 next=128.98 cols=[89.29133858267717, 128.9763779527559, 154.49637795275592, 165.83496062992126, 409.6144881889764, 428.0396850393701, 428.0396850393701] sizing=[Rel(39.68503937007874pt), Rel(25.52pt), Rel(11.338582677165354pt), Rel(243.7795275590551pt), Rel(18.4251968503937pt), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=None
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/definitely-not-isec-thesis/lo runs/ci/cases/definitely-not-isec-thesis/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-zsfz5ryr --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/definitely-not-isec-thesis/lo runs/ci/cases/definitely-not-isec-thesis/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/definitely-not-isec-thesis/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/definitely-not-isec-thesis/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/definitely-not-isec-thesis/lo runs/ci/cases/definitely-not-isec-thesis/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-zsfz5ryr --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/definitely-not-isec-thesis/lo runs/ci/cases/definitely-not-isec-thesis/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/definitely-not-isec-thesis/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/definitely-not-isec-thesis/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/definitely-not-isec-thesis/lo runs/ci/cases/definitely-not-isec-thesis/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-zsfz5ryr --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/definitely-not-isec-thesis/lo runs/ci/cases/definitely-not-isec-thesis/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/definitely-not-isec-thesis/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/definitely-not-isec-thesis/lo/inline.pdf using filter : writer_pdf_Export
 

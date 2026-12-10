@@ -27,22 +27,38 @@ runs/ci/cases/dashing-dept-news/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/dashing-dept-news/0.1.1/quill --today 2026-01-01 -o runs/ci/cases/dashing-dept-news/out.docx --json
 [exit 0]
+QMDBG table 4 start=70.87 next=392.17 cols=[70.86614173228347, 392.1732283464567, 549.9212598425197] sizing=[Fr(1.0fr), Rel(157.748031496063pt)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(70.86614173228347, 206.42814173228345), (70.86614173228347, 230.5551417322835)] nodes=2 frames=Some((70.86614173228347, 230.5551417322835))
+QMDBG  row=1 span=1 inset=0.0/0.0 lines=[] nodes=14 frames=Some((70.86614173228344, 495.7165354330709))
+QMDBG  row=2 span=1 inset=0.0/0.0 lines=[(70.86614173228347, 355.2363817322836), (70.86614173228347, 356.17322834645665), (70.86614173228347, 356.17322834645677), (70.86614173228347, 358.4040283464565), (70.86614173228347, 335.1541417322834), (75.66614173228346, 98.16614173228346), (99.66614173228346, 327.3732283464566), (143.5728850393701, 286.42328503937017), (256.4772283464567, 327.3732283464567), (70.86614173228347, 356.17322834645665), (70.86614173228347, 358.4040283464568), (70.86614173228347, 356.17322834645654), (70.86614173228347, 356.17322834645677), (70.86614173228347, 299.2261417322835), (70.86614173228347, 358.4040283464566), (70.86614173228347, 356.17322834645677), (70.86614173228347, 358.40402834645676), (70.86614173228347, 356.17322834645654), (70.86614173228347, 358.2852283464565), (70.86614173228347, 356.17322834645665), (70.86614173228347, 356.17322834645665), (70.86614173228347, 356.17322834645677), (70.86614173228347, 214.11014173228344), (121.32728503937007, 307.02728503937004), (70.86614173228347, 177.54134173228346), (70.86614173228347, 356.17322834645665), (70.86614173228347, 356.17322834645677), (70.86614173228347, 152.77814173228347), (70.86614173228347, 356.17322834645665), (70.86614173228347, 356.17322834645677), (70.86614173228347, 152.77814173228347), (70.86614173228347, 218.08454173228347), (70.86614173228347, 270.6601417322835), (70.86614173228347, 177.06734173228347)] nodes=43 frames=Some((70.86614173228347, 358.4040283464568))
+QMDBG table 10 start=70.87 next=483.72 cols=[70.86614173228347, 483.7165354330709, 512.0629921259842] sizing=[Rel(396.8503937007874pt), Rel(28.346456692913385pt)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=Some((70.86614173228344, 467.7165354330709))
+QMDBG table 15 start=483.72 next=495.72 cols=[483.7165354330709, 495.7165354330709] sizing=[]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=4 frames=Some((472.31653543307084, 495.7165354330709))
+QMDBG  row=1 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=Some((482.2165354330709, 485.2165354330709))
+QMDBG table 31 start=75.67 next=99.67 cols=[75.66614173228346, 99.66614173228346, 339.3732283464567, 351.3732283464567] sizing=[Rel(1.0em), Auto, Rel(1.0em)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(75.66614173228346, 98.16614173228346)] nodes=2 frames=Some((75.66614173228346, 98.16614173228346))
+QMDBG  row=1 span=1 inset=0.0/0.0 lines=[] nodes=1 frames=None
+QMDBG  row=2 span=1 inset=0.0/0.0 lines=[] nodes=1 frames=None
+QMDBG table 86 start=404.17 next=459.18 cols=[404.1732283464567, 459.1752440944882, 482.9192440944882, 537.9212598425197] sizing=[Fr(1.0fr), Auto, Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(426.2792440944882, 459.1752440944882)] nodes=3 frames=Some((426.2792440944882, 459.1752440944882))
+QMDBG  row=1 span=1 inset=0.0/0.0 lines=[(425.10724409448824, 459.1752440944882)] nodes=3 frames=Some((425.10724409448824, 459.1752440944882))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-gssouh4k --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/dashing-dept-news/lo runs/ci/cases/dashing-dept-news/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-arwfg0pk --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/dashing-dept-news/lo runs/ci/cases/dashing-dept-news/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/dashing-dept-news/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/dashing-dept-news/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-gssouh4k --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/dashing-dept-news/lo runs/ci/cases/dashing-dept-news/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-arwfg0pk --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/dashing-dept-news/lo runs/ci/cases/dashing-dept-news/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/dashing-dept-news/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/dashing-dept-news/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-gssouh4k --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/dashing-dept-news/lo runs/ci/cases/dashing-dept-news/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-arwfg0pk --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/dashing-dept-news/lo runs/ci/cases/dashing-dept-news/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/dashing-dept-news/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/dashing-dept-news/lo/inline.pdf using filter : writer_pdf_Export
 

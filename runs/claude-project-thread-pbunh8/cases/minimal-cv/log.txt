@@ -120,22 +120,120 @@ runs/ci/cases/minimal-cv/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/minimal-cv/0.2.0/quill --today 2026-01-01 -o runs/ci/cases/minimal-cv/out.docx --json
 [exit 0]
+QMDBG table 6 start=42.00 next=323.57 cols=[42.0, 323.5653543307086, 365.5653543307086, 553.2755905511812] sizing=[Fr(9.0fr), Rel(42.0pt), Fr(6.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(84.0, 228.3552), (34.894000000000005, 52.00000000000001), (33.964, 52.0), (84.0, 163.827), (172.8763543307086, 323.5653543307086), (84.0, 323.5653543307085), (84.0, 209.84), (101.72099999999999, 325.61025433070864), (101.72099999999999, 325.6102543307087), (101.72099999999999, 283.5729999999999), (101.72099999999999, 284.651), (101.72099999999999, 228.12199999999999), (33.964, 52.0), (84.0, 171.131), (192.02735433070862, 323.5653543307086), (84.0, 323.5653543307085), (84.0, 323.5653543307085), (84.0, 323.5653543307085), (84.0, 276.049), (33.964, 52.0), (84.0, 175.773), (192.96235433070862, 323.5653543307086), (84.0, 323.5653543307085), (84.0, 209.84), (33.964, 52.0), (84.0, 177.907), (198.94635433070863, 323.5653543307086), (84.0, 323.5653543307085), (84.0, 323.5653543307085), (84.0, 156.54500000000002), (42.0, 60.047), (84.0, 131.67399999999998), (178.7393543307086, 323.5653543307086), (84.0, 323.5653543307085), (84.0, 209.84), (84.0, 231.23280000000003), (42.0, 60.036), (84.0, 161.12099999999998), (191.91735433070863, 323.5653543307086), (84.0, 323.5653543307085), (84.0, 313.15199999999993), (33.964, 52.0), (33.964, 52.0), (84.0, 195.15499999999997), (198.94635433070863, 323.5653543307086), (84.0, 323.5653543307085), (84.0, 323.5653543307085), (84.0, 231.96099999999996)] nodes=180 frames=Some((33.964, 325.6102543307087))
+QMDBG table 10 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=4 frames=Some((65.0, 70.0))
+QMDBG table 19 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(34.894000000000005, 52.00000000000001), (33.964, 52.0)] nodes=11 frames=Some((33.964, 69.5))
+QMDBG table 32 start=84.00 next=172.88 cols=[84.0, 172.8763543307086, 323.5653543307086] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(84.0, 163.827)] nodes=3 frames=Some((84.0, 163.827))
+QMDBG table 50 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(33.964, 52.0)] nodes=9 frames=Some((33.964, 69.5))
+QMDBG table 61 start=84.00 next=192.03 cols=[84.0, 192.02735433070862, 323.5653543307086] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(84.0, 171.131)] nodes=3 frames=Some((84.0, 171.131))
+QMDBG table 71 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(33.964, 52.0)] nodes=9 frames=Some((33.964, 69.5))
+QMDBG table 82 start=84.00 next=192.96 cols=[84.0, 192.96235433070862, 323.5653543307086] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(84.0, 175.773)] nodes=3 frames=Some((84.0, 175.773))
+QMDBG table 92 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(33.964, 52.0)] nodes=9 frames=Some((33.964, 69.5))
+QMDBG table 103 start=84.00 next=198.95 cols=[84.0, 198.94635433070863, 323.5653543307086] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(84.0, 177.907)] nodes=3 frames=Some((84.0, 177.907))
+QMDBG table 113 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(42.0, 60.047)] nodes=2 frames=Some((42.0, 60.047))
+QMDBG table 117 start=84.00 next=178.74 cols=[84.0, 178.7393543307086, 323.5653543307086] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(84.0, 131.67399999999998)] nodes=3 frames=Some((84.0, 131.67399999999998))
+QMDBG table 127 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=4 frames=Some((65.0, 70.0))
+QMDBG table 136 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(42.0, 60.036)] nodes=2 frames=Some((42.0, 60.036))
+QMDBG table 140 start=84.00 next=191.92 cols=[84.0, 191.91735433070863, 323.5653543307086] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(84.0, 161.12099999999998)] nodes=3 frames=Some((84.0, 161.12099999999998))
+QMDBG table 150 start=42.00 next=84.00 cols=[42.0, 84.0, 323.5653543307086] sizing=[Rel(42.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(33.964, 52.0), (33.964, 52.0)] nodes=11 frames=Some((33.964, 69.5))
+QMDBG table 163 start=84.00 next=198.95 cols=[84.0, 198.94635433070863, 323.5653543307086] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(84.0, 195.15499999999997)] nodes=3 frames=Some((84.0, 195.15499999999997))
+QMDBG table 180 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 389.4093543307086)] nodes=2 frames=Some((365.5653543307086, 389.4093543307086))
+QMDBG table 184 start=411.57 next=553.28 cols=[411.5653543307086, 553.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 504.2073543307086)] nodes=3 frames=Some((411.5653543307086, 504.2073543307086))
+QMDBG table 192 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 389.9213543307086)] nodes=2 frames=Some((365.5653543307086, 389.9213543307086))
+QMDBG table 196 start=411.57 next=553.28 cols=[411.5653543307086, 553.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 485.1663543307086)] nodes=4 frames=Some((411.5653543307086, 485.1663543307086))
+QMDBG table 205 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 389.2723543307086)] nodes=2 frames=Some((365.5653543307086, 389.2723543307086))
+QMDBG table 209 start=411.57 next=553.28 cols=[411.5653543307086, 553.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 463.1993543307086)] nodes=4 frames=Some((411.5653543307086, 463.1993543307086))
+QMDBG table 218 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 400.49935433070857)] nodes=2 frames=Some((365.5653543307086, 400.49935433070857))
+QMDBG table 222 start=411.57 next=553.28 cols=[411.5653543307086, 553.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 470.0633543307086)] nodes=4 frames=Some((411.5653543307086, 470.0633543307086))
+QMDBG table 234 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 383.4633543307086)] nodes=2 frames=Some((365.5653543307086, 383.4633543307086))
+QMDBG table 238 start=411.57 next=553.28 cols=[411.5653543307086, 553.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 499.9173543307086)] nodes=3 frames=Some((411.5653543307086, 499.9173543307086))
+QMDBG table 250 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 391.6653543307086)] nodes=2 frames=Some((365.5653543307086, 391.6653543307086))
+QMDBG table 254 start=411.57 next=553.28 cols=[411.5653543307086, 553.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 484.6383543307086)] nodes=3 frames=Some((411.5653543307086, 484.6383543307086))
+QMDBG table 265 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 391.3673543307086)] nodes=2 frames=Some((365.5653543307086, 391.3673543307086))
+QMDBG table 269 start=411.57 next=553.28 cols=[411.5653543307086, 553.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 449.6693543307086)] nodes=3 frames=Some((411.5653543307086, 449.6693543307086))
+QMDBG table 280 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 381.1753543307086)] nodes=2 frames=Some((365.5653543307086, 381.1753543307086))
+QMDBG table 284 start=411.57 next=526.11 cols=[411.5653543307086, 526.1055905511811, 553.275590551181] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 483.5603543307086)] nodes=3 frames=Some((411.5653543307086, 483.5603543307086))
+QMDBG table 293 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=1 frames=None
+QMDBG table 297 start=411.57 next=514.30 cols=[411.5653543307086, 514.3025905511811, 553.275590551181] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 493.6033543307086)] nodes=3 frames=Some((411.5653543307086, 493.6033543307086))
+QMDBG table 306 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 388.3373543307086)] nodes=2 frames=Some((365.5653543307086, 388.3373543307086))
+QMDBG table 310 start=411.57 next=518.03 cols=[411.5653543307086, 518.031590551181, 553.275590551181] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 471.5373543307086)] nodes=3 frames=Some((411.5653543307086, 471.5373543307086))
+QMDBG table 319 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=1 frames=None
+QMDBG table 323 start=411.57 next=514.41 cols=[411.5653543307086, 514.4125905511811, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 498.9163543307086)] nodes=3 frames=Some((411.5653543307086, 498.9163543307086))
+QMDBG table 335 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 390.3673543307086)] nodes=2 frames=Some((365.5653543307086, 390.3673543307086))
+QMDBG table 339 start=411.57 next=498.09 cols=[411.5653543307086, 498.0885905511811, 553.275590551181] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 463.1443543307086)] nodes=3 frames=Some((411.5653543307086, 463.1443543307086))
+QMDBG table 348 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 402.6013543307086)] nodes=2 frames=Some((365.5653543307086, 402.6013543307086))
+QMDBG table 352 start=411.57 next=492.97 cols=[411.5653543307086, 492.9735905511811, 553.275590551181] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 465.75135433070864)] nodes=3 frames=Some((411.5653543307086, 465.75135433070864))
+QMDBG table 361 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=1 frames=None
+QMDBG table 365 start=411.57 next=531.28 cols=[411.5653543307086, 531.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 474.30935433070863)] nodes=3 frames=Some((411.5653543307086, 474.30935433070863))
+QMDBG table 373 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 386.2363543307086)] nodes=2 frames=Some((365.5653543307086, 386.2363543307086))
+QMDBG table 377 start=411.57 next=520.28 cols=[411.5653543307086, 520.2755905511812, 553.2755905511812] sizing=[Fr(1.0fr), Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(411.5653543307086, 469.1723543307086)] nodes=3 frames=Some((411.5653543307086, 469.1723543307086))
+QMDBG table 388 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 395.3563543307086)] nodes=2 frames=Some((365.5653543307086, 395.3563543307086))
+QMDBG table 393 start=365.57 next=411.57 cols=[365.5653543307086, 411.5653543307086, 553.2755905511812] sizing=[Rel(46.0pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(365.5653543307086, 386.2363543307086)] nodes=2 frames=Some((365.5653543307086, 386.2363543307086))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_zifft6t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_zifft6t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_zifft6t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-teqswil9 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/lo/inline.pdf using filter : writer_pdf_Export
 

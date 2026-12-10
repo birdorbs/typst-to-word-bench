@@ -56,22 +56,40 @@ runs/ci/cases/elsearticle/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/elsearticle/3.1.0/quill --today 2026-01-01 -o runs/ci/cases/elsearticle/out.docx --json
 [exit 0]
+QMDBG table 51 start=104.17 next=104.17 cols=[104.1732283464567, 104.1732283464567] sizing=[Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=6 frames=None
+QMDBG  row=1 span=1 inset=0.0/0.0 lines=[] nodes=6 frames=None
+QMDBG table 80 start=200.13 next=265.13 cols=[200.12579527559058, 265.13379527559056, 330.14179527559054, 395.1497952755905] sizing=[Auto, Auto, Auto]
+QMDBG  row=0 span=1 inset=5.0/5.0 lines=[(205.12579527559058, 260.13379527559056)] nodes=4 frames=Some((205.12579527559058, 260.13379527559056))
+QMDBG  row=1 span=1 inset=5.0/5.0 lines=[(216.05179527559056, 249.20779527559057)] nodes=3 frames=Some((216.05179527559056, 249.20779527559057))
+QMDBG  row=2 span=1 inset=5.0/5.0 lines=[(216.05179527559056, 249.20779527559057)] nodes=3 frames=Some((216.05179527559056, 249.20779527559057))
+QMDBG table 123 start=104.17 next=303.64 cols=[104.1732283464567, 303.6377952755906, 491.10236220472444] sizing=[Fr(1.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(190.23751181102364, 205.57351181102365)] nodes=6 frames=Some((104.1732283464567, 291.6377952755906))
+QMDBG table 162 start=104.17 next=303.64 cols=[104.1732283464567, 303.6377952755906, 491.10236220472444] sizing=[Fr(1.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(190.23751181102364, 205.57351181102365)] nodes=6 frames=Some((104.1732283464567, 291.6377952755906))
+QMDBG table 186 start=200.13 next=265.13 cols=[200.12579527559058, 265.13379527559056, 330.14179527559054, 395.1497952755905] sizing=[Auto, Auto, Auto]
+QMDBG  row=0 span=1 inset=5.0/5.0 lines=[(205.12579527559058, 260.13379527559056)] nodes=4 frames=Some((205.12579527559058, 260.13379527559056))
+QMDBG  row=1 span=1 inset=5.0/5.0 lines=[(216.05179527559056, 249.20779527559057)] nodes=3 frames=Some((216.05179527559056, 249.20779527559057))
+QMDBG  row=2 span=1 inset=5.0/5.0 lines=[(216.05179527559056, 249.20779527559057)] nodes=3 frames=Some((216.05179527559056, 249.20779527559057))
+QMDBG table 222 start=104.17 next=104.17 cols=[104.1732283464567, 104.1732283464567] sizing=[Auto]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=5 frames=None
+QMDBG  row=1 span=1 inset=0.0/0.0 lines=[] nodes=5 frames=None
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-zsfz5ryr --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-zsfz5ryr --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-zsfz5ryr --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/elsearticle/lo runs/ci/cases/elsearticle/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/elsearticle/lo/inline.pdf using filter : writer_pdf_Export
 

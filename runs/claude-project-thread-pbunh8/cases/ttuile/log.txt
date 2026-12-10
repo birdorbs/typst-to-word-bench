@@ -62,22 +62,37 @@ runs/ci/cases/ttuile/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/ttuile/0.2.0/quill --today 2026-01-01 -o runs/ci/cases/ttuile/out.docx --json
 [exit 0]
+QMDBG table 3 start=56.69 next=460.02 cols=[56.69291338582677, 460.01771653543307, 538.5826771653544] sizing=[Fr(5.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(56.69291338582677, 346.0204133858268)] nodes=3 frames=Some((56.69291338582677, 346.0204133858268))
+QMDBG table 72 start=56.69 next=110.24 cols=[56.69291338582677, 110.23622047244095, 163.7795275590551, 217.3228346456693, 270.86614173228344, 324.40944881889766, 377.9527559055118, 431.496062992126, 485.03937007874015, 538.5826771653544] sizing=[Fr(1.0fr), Fr(1.0fr), Fr(1.0fr), Fr(1.0fr), Fr(1.0fr), Fr(1.0fr), Fr(1.0fr), Fr(1.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=Some((60.36456692913386, 106.56456692913386))
+QMDBG  row=1 span=1 inset=0.0/0.0 lines=[] nodes=2 frames=Some((60.36456692913386, 106.56456692913386))
+QMDBG table 117 start=56.69 next=217.32 cols=[56.69291338582677, 217.3228346456693, 377.9527559055118, 538.5826771653544] sizing=[Fr(1.0fr), Fr(1.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(56.69291338582677, 93.91291338582677)] nodes=3 frames=Some((56.69291338582677, 93.91291338582677))
+QMDBG table 127 start=56.69 next=460.02 cols=[56.69291338582677, 460.01771653543307, 538.5826771653544] sizing=[Fr(5.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(56.69291338582677, 346.0204133858268)] nodes=3 frames=Some((56.69291338582677, 346.0204133858268))
+QMDBG table 161 start=56.69 next=217.32 cols=[56.69291338582677, 217.3228346456693, 377.9527559055118, 538.5826771653544] sizing=[Fr(1.0fr), Fr(1.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(56.69291338582677, 93.91291338582677)] nodes=3 frames=Some((56.69291338582677, 93.91291338582677))
+QMDBG table 171 start=56.69 next=460.02 cols=[56.69291338582677, 460.01771653543307, 538.5826771653544] sizing=[Fr(5.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(56.69291338582677, 346.0204133858268)] nodes=3 frames=Some((56.69291338582677, 346.0204133858268))
+QMDBG table 203 start=56.69 next=217.32 cols=[56.69291338582677, 217.3228346456693, 377.9527559055118, 538.5826771653544] sizing=[Fr(1.0fr), Fr(1.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(56.69291338582677, 93.91291338582677)] nodes=3 frames=Some((56.69291338582677, 93.91291338582677))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_zifft6t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ttuile/lo runs/ci/cases/ttuile/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ttuile/lo runs/ci/cases/ttuile/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ttuile/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ttuile/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_zifft6t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ttuile/lo runs/ci/cases/ttuile/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ttuile/lo runs/ci/cases/ttuile/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ttuile/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ttuile/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_zifft6t --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ttuile/lo runs/ci/cases/ttuile/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/ttuile/lo runs/ci/cases/ttuile/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ttuile/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/ttuile/lo/inline.pdf using filter : writer_pdf_Export
 

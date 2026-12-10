@@ -39,22 +39,53 @@ runs/ci/cases/sepia-memo/ref.pdf
 
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/sepia-memo/0.4.1/quill --today 2026-01-01 -o runs/ci/cases/sepia-memo/out.docx --json
 [exit 0]
+QMDBG table 8 start=182.69 next=266.63 cols=[182.68937007874015, 266.63385826771656, 303.3106299212598, 389.05299212598425] sizing=[Rel(19.0%), Rel(7.5%), Rel(19.0%)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=1 frames=Some((182.68937007874015, 260.78385826771654))
+QMDBG table 16 start=76.54 next=99.42 cols=[76.53543307086615, 99.41804324035766, 523.2755905511812] sizing=[Rel(18.882610169491524pt), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(76.53543307086615, 95.41804324035768)] nodes=2 frames=Some((76.53543307086615, 95.41804324035768))
+QMDBG table 36 start=76.54 next=220.11 cols=[76.53543307086615, 220.10724409448818, 343.9872440944882, 523.2755905511812] sizing=[Fr(1.0fr), Auto, Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=1 frames=None
+QMDBG table 41 start=76.54 next=158.74 cols=[76.53543307086615, 158.74015748031496, 240.9448818897638, 323.1496062992126, 405.3543307086614, 523.2755905511812] sizing=[Fr(1.0fr), Fr(1.0fr), Fr(1.0fr), Fr(1.0fr), Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=7.0/7.0 lines=[(83.60929527559054, 151.66629527559053), (96.52954527559055, 138.74604527559055), (86.78904527559057, 148.48654527559057)] nodes=2 frames=Some((83.60929527559054, 151.66629527559053))
+QMDBG  row=2 span=1 inset=7.0/7.0 lines=[(114.96404527559055, 120.31154527559055)] nodes=2 frames=Some((114.96404527559055, 120.31154527559055))
+QMDBG  row=3 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=4 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=5 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=6 span=1 inset=7.0/7.0 lines=[(83.53543307086615, 129.59952027559055)] nodes=2 frames=Some((83.53543307086615, 129.59952027559055))
+QMDBG  row=7 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=8 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=9 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=10 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=11 span=1 inset=7.0/7.0 lines=[(83.53543307086615, 129.47129527559056)] nodes=2 frames=Some((83.53543307086615, 129.47129527559056))
+QMDBG  row=12 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=13 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=14 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=15 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=16 span=1 inset=7.0/7.0 lines=[(83.53543307086615, 129.59952027559055)] nodes=2 frames=Some((83.53543307086615, 129.59952027559055))
+QMDBG  row=17 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=18 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=19 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG  row=20 span=1 inset=7.0/7.0 lines=[(112.29029527559055, 122.98529527559054)] nodes=2 frames=Some((112.29029527559055, 122.98529527559054))
+QMDBG table 157 start=76.54 next=220.11 cols=[76.53543307086615, 220.10724409448818, 343.9872440944882, 523.2755905511812] sizing=[Fr(1.0fr), Auto, Fr(1.0fr)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[] nodes=1 frames=None
+QMDBG table 162 start=76.54 next=504.57 cols=[76.53543307086615, 504.56692913385825, 572.5984251968504] sizing=[Fr(1.0fr), Rel(68.03149606299213pt)]
+QMDBG  row=0 span=1 inset=0.0/0.0 lines=[(76.53543307086615, 487.5590551181102), (76.53543307086615, 487.5590551181103), (76.53543307086615, 131.22643307086616)] nodes=4 frames=Some((76.53543307086615, 487.5590551181103))
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/sepia-memo/lo runs/ci/cases/sepia-memo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/sepia-memo/lo runs/ci/cases/sepia-memo/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/sepia-memo/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/sepia-memo/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/sepia-memo/lo runs/ci/cases/sepia-memo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/sepia-memo/lo runs/ci/cases/sepia-memo/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/sepia-memo/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/sepia-memo/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9iil8b_5 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/sepia-memo/lo runs/ci/cases/sepia-memo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f7m4tpte --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/sepia-memo/lo runs/ci/cases/sepia-memo/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/sepia-memo/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/sepia-memo/lo/inline.pdf using filter : writer_pdf_Export
 
