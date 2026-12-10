@@ -61,7 +61,7 @@
   }
  },
  "visual": {
-  "paint": 99.76,
+  "paint": 99.88,
   "painted_cells_ref": 10,
   "painted_cells_out": 10
  },
@@ -115,7 +115,7 @@
   "breaks": 99.48,
   "strict": 96.23,
   "structure": 100.0,
-  "paint": 99.76,
+  "paint": 99.88,
   "shapes": 89.05,
   "follow": 100.0,
   "gaps": 100.0,

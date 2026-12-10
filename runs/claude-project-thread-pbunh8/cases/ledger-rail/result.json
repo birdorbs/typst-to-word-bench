@@ -19,7 +19,7 @@
   "precision": 89.2,
   "strict": 89.18,
   "placement": 99.71,
-  "spacing": 82.06,
+  "spacing": 79.06,
   "breaks": 100.0,
   "drift_pt": {
    "median": 9.3,
@@ -59,7 +59,7 @@
   }
  },
  "visual": {
-  "paint": 91.43,
+  "paint": 91.31,
   "painted_cells_ref": 357,
   "painted_cells_out": 329
  },
@@ -110,11 +110,11 @@
  "scores": {
   "content": 89.31,
   "placement": 99.71,
-  "spacing": 82.06,
+  "spacing": 79.06,
   "breaks": 100.0,
   "strict": 89.18,
   "structure": 100.0,
-  "paint": 91.43,
+  "paint": 91.31,
   "shapes": 99.01,
   "follow": null,
   "gaps": 100.0,

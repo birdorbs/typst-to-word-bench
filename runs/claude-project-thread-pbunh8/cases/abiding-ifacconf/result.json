@@ -1,0 +1,127 @@
+{
+ "split": "tuning",
+ "spec": "@preview/abiding-ifacconf:0.2.1",
+ "issues": [],
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
+ "layout": {
+  "words_ref": 1386,
+  "words_out": 1398,
+  "words_matched": 1270,
+  "pages_ref": 3,
+  "pages_out": 3,
+  "content": 91.23,
+  "order": 78.35,
+  "recall": 91.63,
+  "precision": 90.84,
+  "strict": 10.68,
+  "placement": 92.29,
+  "spacing": 84.26,
+  "breaks": 91.96,
+  "drift_pt": {
+   "median": 274.0,
+   "p90": 508.0
+  },
+  "first_line_offset_pt": 196.4,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 23,
+   "list_items": 0,
+   "tables": 1,
+   "equations": 31,
+   "links": 14,
+   "footnotes": 2,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 87,
+   "headings": 23,
+   "tables": 2,
+   "equations": 31,
+   "links": 13,
+   "footnotes": 2,
+   "line_breaks": 2,
+   "pictures": 0,
+   "shapes": 2,
+   "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
+   "fields": {}
+  },
+  "structure": 98.57,
+  "kinds": {
+   "headings": 100.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 92.86,
+   "footnotes": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 91.53,
+  "shapes_by_size": 93.78,
+  "shapes_by_count": 89.28,
+  "drawings_ref": 12,
+  "drawings_out": 14,
+  "lost": [],
+  "changed": [
+   "p2 vector #000000 143\u00d70 at (95, 340) stroked 1 pt, not 0.5 pt",
+   "p2 vector #000000 143\u00d70 at (95, 315) stroked 1 pt, not 0.5 pt",
+   "p1 vector #000000 14\u00d70 at (401, 379) resized to 18\u00d71",
+   "p2 vector #000000 9\u00d70 at (339, 262) resized to 17\u00d71",
+   "p1 vector #000000 307\u00d70 at (42, 739) resized to 414\u00d70"
+  ],
+  "extra": [
+   "p1 vector #000000 414\u00d70 at (91, 261)",
+   "p1 vector #000000 62\u00d71 at (42, 727)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "DejaVuSansMono",
+   "NewCM10",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSans",
+   "DejaVuSansMono",
+   "LiberationSerif",
+   "NewCM10",
+   "OpenSymbol"
+  ],
+  "substituted": [
+   "NewCMMath"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 88.89,
+  "drawings": 9,
+  "gaps": 100.0,
+  "gap_pairs": 266,
+  "ragged_before": 29,
+  "ragged_after": 31
+ },
+ "status": "ok",
+ "scores": {
+  "content": 91.23,
+  "placement": 92.29,
+  "spacing": 84.26,
+  "breaks": 91.96,
+  "strict": 10.68,
+  "structure": 98.57,
+  "paint": 100.0,
+  "shapes": 91.53,
+  "follow": 88.89,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
