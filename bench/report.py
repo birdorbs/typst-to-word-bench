@@ -97,6 +97,9 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
                 + f" · pictures {st['converted'].get('pictures', 0)}, shapes {st['converted'].get('shapes', 0)}, "
                 f"text boxes {st['converted'].get('text_boxes', 0)}, line breaks {st['converted'].get('line_breaks', 0)}</p>"
             )
+        nested = (st.get("converted") or {}).get("anchors_in_text_boxes")
+        if nested:
+            out.append(f"<p class=down>{nested} drawings anchored inside a text box: Word for Mac does not draw them.</p>")
         if c.get("judge"):
             items = [
                 f"p{v['page']}: {v.get('score')} " + "; ".join(f"[{i['severity']} {i['kind']}] {i['description']}" for i in v.get("issues", []))

@@ -312,6 +312,33 @@ def test_gradient_bands_and_shadings_are_one_drawing():
     assert len(merge(zebra)) == 6
 
 
+def test_a_picture_stands_for_the_vectors_it_shows_only(tmp_path):
+    import zlib
+
+    import pikepdf
+
+    from bench.metrics.drawings import score
+
+    def page(ops: str, image: bool = False):
+        pdf = pikepdf.new()
+        pdf.add_blank_page(page_size=(595, 842))
+        pg = pdf.pages[0]
+        if image:
+            navy = bytes([0x15, 0x23, 0x3B]) * (16 * 16)
+            pg.Resources = pikepdf.Dictionary(XObject=pikepdf.Dictionary(Im0=pikepdf.Stream(pdf, zlib.compress(navy), {
+                "/Type": pikepdf.Name.XObject, "/Subtype": pikepdf.Name.Image, "/Width": 16, "/Height": 16,
+                "/ColorSpace": pikepdf.Name.DeviceRGB, "/BitsPerComponent": 8, "/Filter": pikepdf.Name.FlateDecode})))
+        pg.Contents = pdf.make_stream(ops.encode())
+        return pdf
+
+    sidebar = "0.082 0.137 0.231 rg 0 0 177 842 re f "
+    gold = "0.722 0.537 0.169 rg 20 700 38 38 re f 20 600 135 2 re f 20 560 135 2 re f"
+    page(sidebar + gold).save(tmp_path / "ref.pdf")
+    page("q 177 0 0 842 0 0 cm /Im0 Do Q", image=True).save(tmp_path / "out.pdf")
+    r = score(tmp_path / "ref.pdf", tmp_path / "out.pdf")
+    assert len(r["lost"]) == 3 and r["changed"] == ["p1 vector #15233b 177×842 at (0, 0) rasterized"]
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 
