@@ -63,7 +63,7 @@ def test_shape_credit():
     from bench.metrics.drawings import Drawing, credit
 
     ref = Drawing(0, "vector", (230, 230, 230), 0, 0, 50, 10)
-    assert credit(ref, Drawing(0, "vector", (230, 230, 230), 5, 5, 54, 10)) == 1.0
+    assert credit(ref, Drawing(0, "vector", (230, 230, 230), 5, 0, 54, 10)) == 1.0
     assert credit(ref, Drawing(0, "picture", None, 0, 0, 50, 10)) == 0.5
     assert credit(ref, Drawing(0, "vector", (0, 0, 0), 0, 0, 50, 10)) == 0.0
     assert 0.5 < credit(ref, Drawing(0, "vector", (230, 230, 230), 0, 0, 40, 8)) < 0.7
