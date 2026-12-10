@@ -6,21 +6,21 @@ runs/ci/cases/translucent-rounded-box/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/translucent-rounded-box/fixture/quill --today 2026-01-01 -o runs/ci/cases/translucent-rounded-box/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-h9fdyizt --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/translucent-rounded-box/lo runs/ci/cases/translucent-rounded-box/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-p7qitazc --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/translucent-rounded-box/lo runs/ci/cases/translucent-rounded-box/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/translucent-rounded-box/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/translucent-rounded-box/lo/out.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-h9fdyizt --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/translucent-rounded-box/lo runs/ci/cases/translucent-rounded-box/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-p7qitazc --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/translucent-rounded-box/lo runs/ci/cases/translucent-rounded-box/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/translucent-rounded-box/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/translucent-rounded-box/lo/edited.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-h9fdyizt --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/translucent-rounded-box/lo runs/ci/cases/translucent-rounded-box/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-p7qitazc --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir runs/ci/cases/translucent-rounded-box/lo runs/ci/cases/translucent-rounded-box/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/translucent-rounded-box/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/translucent-rounded-box/lo/inline.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
