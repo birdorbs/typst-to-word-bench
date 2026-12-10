@@ -77,7 +77,7 @@ Every score is a percentage, per case, and they are never added together.
 |---|---|
 | content | the reference's words found in the Word PDF (F1). A block read in another order still counts, through a second alignment pass; `order` reports the share found in order |
 | placement | line edges and the gaps between words where the reference sets them, on lines both documents set alike, so reflow costs nothing here; a gap filled by a leader (dots, underscores) is the writer's tab and is not scored |
-| spacing | the distance between two neighbouring lines, where both documents set them as neighbours; none below three such pairs |
+| spacing | the distance between two neighbouring lines, where both documents set them as neighbours: full credit within 2 pt or 15%, falling linearly to none at twice that; none below three such pairs |
 | breaks | line breaks in the same places |
 | strict | the #2733 metric: words on the same page within 3% of the page diagonal of their reference place |
 | structure | of the headings, list items, tables, equations, links and footnotes the reference PDF's tags hold, the share the `.docx` holds as Word's own |
@@ -120,7 +120,7 @@ so no converter's reading of the page decides them.
 - `pdfdir:<dir>`: reads `<dir>/<case>.pdf` printed elsewhere, so `.docx`
   files made in one place can be printed on a machine that has Word.
 
-Margin line numbers (Typst's line numbering or Word's own) leave every layer, in both documents: a column of at least five digit-only words outside the page's text, beside at least 60% of its lines, counting up by a fixed step. Row numbers beside a few table rows, or a column of figures, stay as content.
+Margin line numbers (Typst's line numbering or Word's own) leave every layer, in both documents: digit-only words outside the page's text that share a left or a right edge, of which a stretch of at least five, beside at least 60% of the page's lines, counts up by a fixed step (a page number below the column stays). Row numbers beside a few table rows, or a column of figures, stay as content.
 
 `bench rescore RUN --edits libreoffice` makes the edit pass again from each case's out.docx and prints it before scoring, so a hand-changed out.docx rescores `follow` and `gaps` too.
 

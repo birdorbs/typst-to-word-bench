@@ -174,6 +174,21 @@ def test_margin_line_numbers_leave_the_words(tmp_path):
     assert "12" in [w.token for w in d.words] and d.lines[0].x0 == 72
 
 
+def test_right_aligned_line_numbers_above_a_page_number_leave_the_words():
+    from bench.extract import Doc, Line, Page, Word, _drop_line_numbers
+
+    d = Doc(pages=[Page(612.0, 792.0)])
+    for li in range(12):
+        y, n = 72 + 14 * li, str(li + 1)
+        d.lines.append(Line(0, li, 40, y, 300, y + 10))
+        d.words.append(Word(n, n, 0, li, 97 - 3.5 * len(n), y, 97, y + 10))
+        d.words.append(Word("text", "text", 0, li, 108, y, 300, y + 10))
+    d.lines.append(Line(0, 12, 93, 733, 97, 743))
+    d.words.append(Word("1", "1", 0, 12, 93.5, 733, 97, 743))
+    _drop_line_numbers(d)
+    assert [w.token for w in d.words if w.token != "text"] == ["1"]
+
+
 def test_follow_groups_touching_paths():
     from bench.metrics.editability import _group
 
@@ -210,6 +225,18 @@ def test_follow_furniture_edges_logos_and_footnote_separator():
           (0, "path", (72, 500, 300, 560)), (0, "path", (72, 600, 520, 600.5))]
     assert _furniture(db, d, footnotes=True) == {0, 1, 2, 3}
     assert _furniture(db, d) == {0, 1, 2}
+
+
+def test_word_slabs_and_border_pieces_stack_into_one_box():
+    from bench.metrics.drawings import Drawing, merge
+
+    grey, black = (230, 230, 230), (0, 0, 0)
+    out = merge([Drawing(5, "vector", grey, 113, 172, 509, 188), Drawing(5, "vector", grey, 113, 188, 488, 204),
+                 Drawing(5, "vector", grey, 113, 204, 509, 220), Drawing(5, "vector", black, 113, 172, 114, 200),
+                 Drawing(5, "vector", black, 113, 200, 114, 230), Drawing(5, "vector", black, 300, 50, 320, 70),
+                 Drawing(5, "vector", black, 300, 70, 325, 90)])
+    boxes = sorted((round(d.x0), round(d.y0), round(d.x1), round(d.y1)) for d in out)
+    assert boxes == [(113, 172, 114, 230), (113, 172, 509, 220), (300, 50, 320, 70), (300, 70, 325, 90)]
 
 
 def test_font_face_names():
