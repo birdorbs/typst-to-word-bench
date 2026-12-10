@@ -11,9 +11,9 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from bench import corpus, extract, overlay, tools
-from bench.metrics import drawings, editability, layout, structure, visual
+from bench.metrics import drawings, editability, fonts, layout, structure, visual
 
-METRICS_VERSION = 17
+METRICS_VERSION = 18
 LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "shapes", "paint", "follow", "gaps")
 EDITS = ("edited", "inline")
 
@@ -108,6 +108,7 @@ def run(
                 res["structure"] = structure.score(ref_pdf, d / "out.docx")
                 res["visual"] = visual.score(ref_pdf, out_pdf)
                 res["drawings"] = drawings.score(ref_pdf, out_pdf)
+                res["fonts"] = fonts.compare(ref_pdf, out_pdf)
                 try:
                     ed = {}
                     if (d / "edited.pdf").exists():
@@ -215,7 +216,7 @@ def rescore(run_dir: Path, progress=print, edits_renderer: str | None = None) ->
         if not (d / "ref.pdf").exists() or not (d / "out.pdf").exists():
             continue
         edit_error = redo_edits(d, cid, renderer) if renderer and (d / "out.docx").exists() else None
-        for k in ("layout", "structure", "visual", "drawings", "editability", "edit_error"):
+        for k in ("layout", "structure", "visual", "drawings", "fonts", "editability", "edit_error"):
             res.pop(k, None)
         if res.get("failed_at") in ("score", None):
             res["status"] = "ok"
@@ -228,6 +229,7 @@ def rescore(run_dir: Path, progress=print, edits_renderer: str | None = None) ->
             res["structure"] = structure.score(ref_pdf, d / "out.docx")
             res["visual"] = visual.score(ref_pdf, out_pdf)
             res["drawings"] = drawings.score(ref_pdf, out_pdf)
+            res["fonts"] = fonts.compare(ref_pdf, out_pdf)
             ed = {}
             if (d / "edited.pdf").exists():
                 ed |= editability.score(out_pdf, d / "edited.pdf", out_doc, extract.read(d / "edited.pdf"))
