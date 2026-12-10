@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 29,
+  "metrics_version": 30,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T03:04:41+00:00",
   "finished": "2026-12-10T03:06:37+00:00",
-  "rescored": "2026-12-10T09:04:35+00:00"
+  "rescored": "2026-12-10T09:16:23+00:00"
  },
  "cases": {
   "arkheion": {
@@ -27,7 +27,7 @@
     "strict": 96.63,
     "structure": 97.32,
     "paint": 100.0,
-    "shapes": 81.99,
+    "shapes": 81.08,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -75,6 +75,7 @@
      "pictures": 2,
      "shapes": 1,
      "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
      }
@@ -94,9 +95,9 @@
     "painted_cells_out": 15
    },
    "drawings": {
-    "shapes": 81.99,
-    "shapes_by_size": 97.32,
-    "shapes_by_count": 66.66,
+    "shapes": 81.08,
+    "shapes_by_size": 97.28,
+    "shapes_by_count": 64.87,
     "drawings_ref": 28,
     "drawings_out": 21,
     "lost": [
@@ -105,10 +106,11 @@
      "p2 vector #000000 52\u00d70 at (246, 476)",
      "p2 vector #000000 52\u00d70 at (246, 493)",
      "p2 vector #000000 41\u00d70 at (296, 99)",
-     "p2 vector #000000 41\u00d70 at (296, 170)"
+     "p2 vector #000000 41\u00d70 at (296, 170)",
+     "p1 vector #ffffff 4\u00d73 at (222, 136)"
     ],
     "changed": [
-     "2 vectors p1 8\u00d78 at (220, 133) rasterized as one picture",
+     "p1 vector #a6ce39 8\u00d78 at (220, 133) rasterized",
      "p2 vector #000000 52\u00d70 at (297, 439) resized to 102\u00d70",
      "p2 vector #000000 52\u00d70 at (297, 456) resized to 102\u00d70",
      "p2 vector #000000 52\u00d70 at (297, 458) resized to 102\u00d70",
@@ -170,7 +172,7 @@
     "strict": 61.78,
     "structure": 68.44,
     "paint": 99.98,
-    "shapes": 78.12,
+    "shapes": 80.35,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -218,6 +220,7 @@
      "pictures": 15,
      "shapes": 10,
      "text_boxes": 8,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 4,
       "PAGE": 8
@@ -238,23 +241,17 @@
     "painted_cells_out": 1
    },
    "drawings": {
-    "shapes": 78.12,
-    "shapes_by_size": 87.94,
-    "shapes_by_count": 68.3,
+    "shapes": 80.35,
+    "shapes_by_size": 89.73,
+    "shapes_by_count": 70.96,
     "drawings_ref": 94,
     "drawings_out": 90,
     "lost": [
-     "p12 vector #388e3c 56\u00d737 at (270, 270)",
-     "p12 vector #4caf50 38\u00d733 at (279, 248)",
-     "p12 vector #66bb6a 24\u00d727 at (286, 230)",
      "p9 vector #f5f5f5 29\u00d713 at (89, 602)",
-     "p12 vector #a5d6a7 19\u00d74 at (286, 265)",
      "p8 vector #000000 51\u00d70 at (144, 413)",
-     "p12 vector #a5d6a7 10\u00d72 at (292, 244)",
      "p5 vector #993333 3\u00d73 at (241, 121)"
     ],
     "changed": [
-     "7 vectors p12 91\u00d7109 at (252, 283) rasterized as one picture",
      "p6 vector #f5f5f5 93\u00d713 at (109, 644) resized to 86\u00d717",
      "p4 vector #f5f5f5 90\u00d713 at (279, 738) resized to 52\u00d717",
      "p10 vector #f5f5f5 87\u00d713 at (228, 131) resized to 80\u00d717",
@@ -265,7 +262,8 @@
      "p6 vector #f5f5f5 75\u00d713 at (424, 288) resized to 69\u00d717",
      "p5 vector #f5f5f5 70\u00d713 at (317, 440) resized to 63\u00d717",
      "p11 vector #f5f5f5 70\u00d713 at (213, 180) resized to 63\u00d717",
-     "p11 vector #f5f5f5 70\u00d713 at (198, 366) resized to 63\u00d717"
+     "p11 vector #f5f5f5 70\u00d713 at (198, 366) resized to 63\u00d717",
+     "p8 vector #f5f5f5 64\u00d713 at (68, 171) resized to 97\u00d717"
     ],
     "extra": [
      "p2 picture 12\u00d712 at (377, 73)",
@@ -378,6 +376,7 @@
      "pictures": 1,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -495,6 +494,7 @@
      "pictures": 0,
      "shapes": 2,
      "text_boxes": 2,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
      }
@@ -605,6 +605,7 @@
      "pictures": 0,
      "shapes": 3,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -671,7 +672,7 @@
     "strict": 7.07,
     "structure": 82.81,
     "paint": 98.37,
-    "shapes": 53.87,
+    "shapes": 46.63,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.033
@@ -719,6 +720,7 @@
      "pictures": 15,
      "shapes": 56,
      "text_boxes": 29,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 3,
       "PAGE": 11
@@ -740,9 +742,9 @@
     "painted_cells_out": 288
    },
    "drawings": {
-    "shapes": 53.87,
-    "shapes_by_size": 65.86,
-    "shapes_by_count": 41.88,
+    "shapes": 46.63,
+    "shapes_by_size": 65.69,
+    "shapes_by_count": 27.56,
     "drawings_ref": 176,
     "drawings_out": 65,
     "lost": [
@@ -760,18 +762,18 @@
      "p1 vector #ff0000 26\u00d715 at (162, 520)"
     ],
     "changed": [
-     "71 vectors p18 138\u00d7137 at (213, 113) rasterized as one picture",
-     "p18 vector #000000 68\u00d71 at (308, 200) resized to 45\u00d70",
-     "p18 vector #000000 68\u00d71 at (308, 225) resized to 54\u00d70",
-     "p18 vector #000000 3\u00d75 at (366, 204) rasterized",
-     "p18 vector #000000 3\u00d73 at (362, 204) resized to 4\u00d70",
+     "22 vectors p18 138\u00d7137 at (213, 113) rasterized as one picture",
+     "p18 vector #000000 24\u00d73 at (311, 245) resized to 45\u00d70",
+     "p18 vector #000000 68\u00d71 at (308, 200) resized to 54\u00d70",
+     "p18 vector #000000 5\u00d76 at (245, 198) rasterized",
+     "p18 vector #000000 8\u00d73 at (332, 218) resized to 4\u00d70",
+     "p18 vector #000000 6\u00d73 at (346, 245) resized to 4\u00d70",
+     "p18 vector #000000 5\u00d74 at (244, 173) resized to 4\u00d70",
      "p25 vector #993333 3\u00d73 at (291, 379) rasterized",
      "p17 vector #993333 3\u00d73 at (199, 350) rasterized",
      "p30 vector #993333 3\u00d73 at (227, 373) rasterized",
      "p30 vector #993333 3\u00d73 at (236, 425) rasterized",
-     "p10 vector #993333 3\u00d73 at (277, 271) rasterized",
-     "p18 vector #000000 2\u00d72 at (359, 207) resized to 4\u00d70",
-     "p18 vector #000000 2\u00d72 at (369, 207) resized to 4\u00d70"
+     "p10 vector #993333 3\u00d73 at (277, 271) rasterized"
     ],
     "extra": [
      "p20 picture 203\u00d7152 at (105, 266)",
@@ -882,6 +884,7 @@
      "pictures": 2,
      "shapes": 7,
      "text_boxes": 6,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "PAGE": 1
      }
@@ -990,6 +993,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {}
     },
     "structure": 100.0,
@@ -1100,6 +1104,7 @@
      "pictures": 0,
      "shapes": 0,
      "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "NOTEREF": 1
      }
@@ -1213,6 +1218,7 @@
      "pictures": 0,
      "shapes": 4,
      "text_boxes": 4,
+     "anchors_in_text_boxes": 0,
      "fields": {
       "TOC": 1,
       "PAGE": 4
