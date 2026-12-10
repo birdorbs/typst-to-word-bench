@@ -1,8 +1,0 @@
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/runin-heading/fixture/quill --today 2026-01-01 -o runs/ci/cases/runin-heading/ref.pdf
-[exit 0]
-runs/ci/cases/runin-heading/ref.pdf
-
-
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/runin-heading/fixture/quill --today 2026-01-01 -o runs/ci/cases/runin-heading/out.docx --json
-[exit 0]
-

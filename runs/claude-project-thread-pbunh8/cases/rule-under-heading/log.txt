@@ -1,8 +1,0 @@
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/rule-under-heading/fixture/quill --today 2026-01-01 -o runs/ci/cases/rule-under-heading/ref.pdf
-[exit 0]
-runs/ci/cases/rule-under-heading/ref.pdf
-
-
-$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/rule-under-heading/fixture/quill --today 2026-01-01 -o runs/ci/cases/rule-under-heading/out.docx --json
-[exit 0]
-
