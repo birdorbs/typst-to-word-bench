@@ -15,6 +15,9 @@ NS = {"x": "http://www.w3.org/1999/xhtml"}
 DASHES = re.compile(r"[\-­‐‑‒–—−]")
 NON_WORD = re.compile(r"^[\W_]+|[\W_]+$")
 TOUCH_PT = 0.6
+LINE_NUMBER_GAP_PT = 4.0
+LINE_NUMBER_MIN = 5
+LINE_NUMBER_DENSITY = 0.6
 LEADER = re.compile(r"\.{3,}|\u2026{2,}|\u00b7{3,}|_{3,}")
 LEADER_ONLY = re.compile(r"^[.\u2026\u00b7_\s]+$")
 
@@ -114,7 +117,55 @@ def read(pdf: Path) -> Doc:
     _join_touching(doc)
     _join_hyphenated(doc)
     doc.words = [w for w in doc.words if w.token]
+    _drop_line_numbers(doc)
     return doc
+
+
+def _drop_line_numbers(doc: Doc) -> None:
+    """Margin line numbers, Typst's or Word's own line numbering, leave every
+    layer: the two writers number lines differently and renumber after an
+    edit, so counting them would score the numbering, not the text. A margin
+    number is a word of digits alone that starts or ends its line, outside the
+    page's text column, in a column of at least five such numbers that runs
+    beside most of the page's lines (row numbers beside a few table rows are
+    content and stay)."""
+    from collections import defaultdict
+    by_page = defaultdict(list)
+    for k, w in enumerate(doc.words):
+        by_page[w.page].append(k)
+    drop: set[int] = set()
+    for page, ks in by_page.items():
+        others = [doc.words[k] for k in ks if not doc.words[k].token.isdigit()]
+        if not others:
+            continue
+        left, right = min(w.x0 for w in others), max(w.x1 for w in others)
+        columns = defaultdict(list)
+        for k in ks:
+            w = doc.words[k]
+            if not w.token.isdigit() or len(w.token) > 4:
+                continue
+            if w.x1 < left - LINE_NUMBER_GAP_PT:
+                columns[("l", round(w.x1))].append(k)
+            elif w.x0 > right + LINE_NUMBER_GAP_PT:
+                columns[("r", round(w.x0))].append(k)
+        merged = defaultdict(list)
+        for (side, x), col in sorted(columns.items()):
+            key = next((m for m in merged if m[0] == side and abs(m[1] - x) <= 2), (side, x))
+            merged[key].extend(col)
+        text_lines = len({w.line for w in others})
+        for col in merged.values():
+            if len(col) >= max(LINE_NUMBER_MIN, LINE_NUMBER_DENSITY * text_lines):
+                drop.update(col)
+    if not drop:
+        return
+    doc.words = [w for k, w in enumerate(doc.words) if k not in drop]
+    spans = defaultdict(list)
+    for w in doc.words:
+        spans[w.line].append(w)
+    for li, line in enumerate(doc.lines):
+        ws = spans.get(li)
+        if ws:
+            line.x0, line.x1 = min(w.x0 for w in ws), max(w.x1 for w in ws)
 
 
 def _baselines(pdf: Path, doc: Doc) -> None:

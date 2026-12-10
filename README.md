@@ -34,7 +34,8 @@ bench run --cases probe,#2658 --quillmark-repo ../quillmark
 
 Where packages.typst.org is out of reach, CI fetches the corpus instead:
 push a branch of this repository whose `QUILLMARK_REF` file names the
-Quillmark branch or commit, and the `bench` workflow builds qmcli from it, runs
+Quillmark branch, tag or commit (a short sha is resolved to the full one
+through the GitHub API; one that does not resolve fails the run at once), and the `bench` workflow builds qmcli from it, runs
 the tuning, probe and fixture cases with `--edit` on LibreOffice, gates
 against `results/baseline/libreoffice/results.json`, and commits its results to
 the `ci-results` branch under `runs/<branch with / as ->/`:
@@ -118,6 +119,10 @@ so no converter's reading of the page decides them.
 - `cmd:<command>`: one file per call, `{docx}`, `{pdf}` and `{case}` replaced.
 - `pdfdir:<dir>`: reads `<dir>/<case>.pdf` printed elsewhere, so `.docx`
   files made in one place can be printed on a machine that has Word.
+
+Margin line numbers (Typst's line numbering or Word's own) leave every layer, in both documents: a column of at least five digit-only words outside the page's text, beside at least 60% of its lines. Row numbers beside a few table rows stay as content.
+
+`bench rescore RUN --edits libreoffice` makes the edit pass again from each case's out.docx and prints it before scoring, so a hand-changed out.docx rescores `follow` and `gaps` too.
 
 A case can mark layers that judge the renderer rather than Quillmark, per renderer, with `renderer_limited` in corpus.toml (equations on LibreOffice, whose math renderer draws its own fraction bars); compare.md marks them † and the gate skips them.
 
