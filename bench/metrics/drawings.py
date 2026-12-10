@@ -41,7 +41,7 @@ STACK_GAP_PT = 1.0
 RULE_GAP_PT = 2.0
 RULE_MAX_PT = 3.0
 RULE_MIN_PT = 10.0
-FAINT_ALPHA = 0.05
+FAINT_ALPHA = 0.06
 STACK_SHARE = 0.9
 SLAB_RATIO = 4.0
 PATTERN_MIN_PT = 20.0
@@ -126,7 +126,8 @@ def read(pdf: Path) -> list[Drawing]:
                     if stroke.value and obj.level == 0:
                         left, bottom, right, top = _stroked_bounds(obj, (left, bottom, right, top))
                     fill = stroke_colour = None
-                    if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
+                    if (fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a)
+                            and a.value * alpha >= FAINT_ALPHA * 255):
                         fill = _on_paper(r.value, g.value, b.value, a.value * alpha)
                     if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
                         stroke_colour = _on_paper(r.value, g.value, b.value, a.value * alpha)
@@ -661,18 +662,36 @@ def _hue_gap(d: Drawing, o: Drawing) -> int:
     return max(abs(x - y) for x, y in zip(d.colour, o.colour))
 
 
+def _cx(d: Drawing) -> float:
+    return (d.x0 + d.x1) / 2
+
+
+def _cy(d: Drawing) -> float:
+    return (d.y0 + d.y1) / 2
+
+
+def _union(ref: list[Drawing], group: list[int]) -> Drawing:
+    return Drawing(ref[group[0]].page, "vector", ref[group[0]].colour, min(ref[i].x0 for i in group),
+                   min(ref[i].y0 for i in group), max(ref[i].x1 for i in group), max(ref[i].y1 for i in group))
+
+
 def _pieces_of(ref, out, lost: list[int], used: set[int]):
     """Reference vectors drawn as one path apiece that the export draws as
     one path of many subpaths, as Word draws a word of outlined letters:
-    two or more lost ones of one colour inside one unmatched drawing."""
+    two or more lost ones of one colour inside one unmatched drawing, or
+    near it and together its size, when the export moved the word."""
     taken: set[int] = set()
     found = []
     for k, o in sorted(enumerate(out), key=lambda kv: -kv[1].weight):
         if k in used or o.kind != "vector":
             continue
-        group = [i for i in lost if i not in taken and ref[i].kind == "vector" and _inside(ref[i], o)
+        alike = [i for i in lost if i not in taken and ref[i].kind == "vector" and ref[i].page == o.page
                  and ref[i].colour and o.colour
                  and all(abs(x - y) <= COLOUR_TOLERANCE for x, y in zip(ref[i].colour, o.colour))]
+        group = [i for i in alike if _inside(ref[i], o)]
+        near = [i for i in alike if abs(_cx(ref[i]) - _cx(o)) <= o.w and abs(_cy(ref[i]) - _cy(o)) <= o.h]
+        if len(near) > len(group) and credit(_union(ref, near), o) >= 1:
+            group = near
         if len(group) >= 2:
             taken.update(group)
             found.append((k, group))
@@ -758,8 +777,7 @@ def score(ref_pdf: Path, out_pdf: Path) -> dict:
     for k, group in _pieces_of(ref, out, lost, used):
         used.add(k)
         o = out[k]
-        union = Drawing(o.page, "vector", ref[group[0]].colour, min(ref[i].x0 for i in group),
-                        min(ref[i].y0 for i in group), max(ref[i].x1 for i in group), max(ref[i].y1 for i in group))
+        union = _union(ref, group)
         found += sum(ref[i].weight for i in group) * credit(union, o)
         got_of.update((i, credit(union, o)) for i in group)
         lost = [i for i in lost if i not in group]
