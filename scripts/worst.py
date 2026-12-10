@@ -85,43 +85,59 @@ def row(cid: str, c: dict) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("run", help="run dir or results.json; ranks by this one")
-    ap.add_argument("--beside", help="a second run (results.json or dir) shown beside it")
+    ap.add_argument("--beside", action="append", default=[],
+                    help="another run (results.json or dir) shown beside it; repeat for more")
+    ap.add_argument("--label", action="append", default=[], help="column label for each --beside, in order")
     ap.add_argument("--n", type=int, default=25)
     a = ap.parse_args()
     doc = load(a.run)
-    other = load(a.beside) if a.beside else None
+    others = [load(b) for b in a.beside]
+    labels = [a.label[k] if k < len(a.label) else (o.get("meta", {}).get("renderer") or "other")
+              for k, o in enumerate(others)]
     rows = sorted((row(cid, c) for cid, c in doc["cases"].items()), key=lambda r: (r["low"], r["mean"]))
     meta = doc.get("meta", {})
-    om = other.get("meta", {}) if other else {}
     print(f"# Worst templates\n\nRanked by the lowest layer under {meta.get('renderer_version') or meta.get('renderer')} "
           f"(metrics v{meta.get('metrics_version')}, Quillmark {str(meta.get('quillmark_commit', ''))[:7]}), then mean, "
           f"over {len(rows)} cases. Layers below {LOW:.0f} are listed.")
-    if other:
-        print(f"The last column is the same case under {om.get('renderer_version') or om.get('renderer')} "
-              f"(metrics v{om.get('metrics_version')}).")
+    for lab, o in zip(labels, others):
+        om = o.get("meta", {})
+        print(f"The {lab} column is the same case under {om.get('renderer_version') or om.get('renderer')} "
+              f"(metrics v{om.get('metrics_version')}, Quillmark {str(om.get('quillmark_commit', ''))[:7]}).")
     print()
-    head = "| # | Template | Weak layers | Likely cause | Issues | Quillmark warnings |"
-    if other:
-        head += f" {om.get('renderer', 'other')} weak layers |"
-    print(head)
-    print("|---" * (7 if other else 6) + "|")
+    print("| # | Template | Weak layers | Likely cause | Issues | Quillmark warnings |" + "".join(f" {lab} |" for lab in labels))
+    print("|---" * (6 + len(others)) + "|")
     for k, r in enumerate(rows[: a.n], 1):
         line = (f"| {k} | {r['id']} ({r['split']}) | {', '.join(r['weak']) or '—'} | {'; '.join(r['causes']) or '—'} | "
                 f"{', '.join('#' + str(i) for i in r['issues']) or '—'} | {', '.join(r['warnings']) or '—'} |")
-        if other:
-            oc = other["cases"].get(r["id"])
-            line += f" {', '.join(row(r['id'], oc)['weak']) or '—' if oc else 'not run'} |"
+        for o in others:
+            oc = o["cases"].get(r["id"])
+            line += f" {(', '.join(row(r['id'], oc)['weak']) or '—') if oc else 'not run'} |"
         print(line)
     print("\n## Lowest per layer\n")
-    print("| Layer | Lowest three |" + (f" {om.get('renderer')} lowest three |" if other else ""))
-    print("|---|---|" + ("---|" if other else ""))
+    print("| Layer | Lowest three |" + "".join(f" {lab} |" for lab in labels))
+    print("|---|---|" + "---|" * len(others))
     for layer in LAYERS:
         cells = []
-        for d in [doc] + ([other] if other else []):
+        for d in [doc] + others:
             got = sorted((c["scores"][layer], cid) for cid, c in d["cases"].items()
                          if c.get("status") == "ok" and c["scores"].get(layer) is not None)
             cells.append(", ".join(f"{cid} {v:.0f}" for v, cid in got[:3]))
         print(f"| {layer} | " + " | ".join(cells) + " |")
+    for lab, o in zip(labels, others):
+        moves = []
+        for cid, c in doc["cases"].items():
+            oc = o["cases"].get(cid)
+            if not oc or c.get("status") != "ok" or oc.get("status") != "ok":
+                continue
+            for layer in LAYERS:
+                v, w = c["scores"].get(layer), oc["scores"].get(layer)
+                if v is not None and w is not None and abs(w - v) >= 10:
+                    moves.append((w - v, cid, layer, v, w))
+        if moves:
+            print(f"\n## Largest moves, {lab} against the ranked run\n")
+            print("| Template | Layer | From | To |\n|---|---|---|---|")
+            for dv, cid, layer, v, w in sorted(moves, key=lambda m: -abs(m[0]))[:20]:
+                print(f"| {cid} | {layer} | {v:.0f} | {w:.0f} |")
 
 
 if __name__ == "__main__":
