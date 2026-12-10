@@ -412,3 +412,19 @@ def test_font_face_names():
     assert _face("AQIPOK+LibertinusSerif-BoldItalic") == ("libertinusserif", True, True)
     assert _face("TimesNewRomanPSMT") == ("timesnewroman", False, False)
     assert _face("NewCMMath-Book") == ("newcmmath", False, False)
+
+
+def test_a_heading_wrapped_in_a_heading_counts_once(tmp_path):
+    import pikepdf
+
+    from bench.metrics.structure import reference
+
+    pdf = pikepdf.new()
+    pdf.add_blank_page(page_size=(595, 842))
+    inner = pdf.make_indirect(pikepdf.Dictionary(Type=pikepdf.Name.StructElem, S=pikepdf.Name.H1))
+    outer = pdf.make_indirect(pikepdf.Dictionary(Type=pikepdf.Name.StructElem, S=pikepdf.Name.H1, K=inner))
+    other = pdf.make_indirect(pikepdf.Dictionary(Type=pikepdf.Name.StructElem, S=pikepdf.Name.H2))
+    pdf.Root.StructTreeRoot = pdf.make_indirect(pikepdf.Dictionary(Type=pikepdf.Name.StructTreeRoot,
+                                                                   K=pikepdf.Array([outer, other])))
+    pdf.save(tmp_path / "ref.pdf")
+    assert reference(tmp_path / "ref.pdf")["headings"] == 2
