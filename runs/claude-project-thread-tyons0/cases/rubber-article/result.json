@@ -1,0 +1,96 @@
+{
+ "split": "tuning",
+ "spec": "@preview/rubber-article:0.5.2",
+ "issues": [],
+ "warnings": {},
+ "layout": {
+  "words_ref": 947,
+  "words_out": 951,
+  "words_matched": 941,
+  "pages_ref": 4,
+  "pages_out": 4,
+  "content": 99.16,
+  "order": 98.41,
+  "recall": 99.37,
+  "precision": 98.95,
+  "strict": 65.58,
+  "placement": 96.88,
+  "spacing": 100.0,
+  "breaks": 92.13,
+  "drift_pt": {
+   "median": 21.4,
+   "p90": 33.7
+  },
+  "first_line_offset_pt": 0.9,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 9,
+   "list_items": 0,
+   "tables": 1,
+   "equations": 2,
+   "links": 2,
+   "footnotes": 0,
+   "figures": 1
+  },
+  "converted": {
+   "paragraphs": 49,
+   "headings": 7,
+   "tables": 2,
+   "equations": 2,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 6,
+   "text_boxes": 5,
+   "fields": {
+    "TOC": 2,
+    "PAGE": 2
+   }
+  },
+  "structure": 69.44,
+  "kinds": {
+   "headings": 77.78,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 0.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 10,
+  "drawings_out": 10,
+  "lost": [],
+  "changed": [],
+  "extra": []
+ },
+ "editability": {
+  "follow": 80.0,
+  "drawings": 10,
+  "gaps": 100.0,
+  "gap_pairs": 107,
+  "ragged_before": 20,
+  "ragged_after": 20
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.16,
+  "placement": 96.88,
+  "spacing": 100.0,
+  "breaks": 92.13,
+  "strict": 65.58,
+  "structure": 69.44,
+  "paint": 100.0,
+  "shapes": 100.0,
+  "follow": 80.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}
