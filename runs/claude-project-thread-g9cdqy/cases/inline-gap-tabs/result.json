@@ -59,10 +59,10 @@
  "editability": {
   "follow": 100.0,
   "drawings": 1,
-  "gaps": 75.0,
+  "gaps": 100.0,
   "gap_pairs": 31,
   "ragged_before": 0,
-  "ragged_after": 1
+  "ragged_after": 0
  },
  "status": "ok",
  "scores": {
@@ -74,7 +74,7 @@
   "structure": null,
   "paint": 100.0,
   "follow": 100.0,
-  "gaps": 75.0,
+  "gaps": 100.0,
   "page_ratio": 1.0
  }
 }
