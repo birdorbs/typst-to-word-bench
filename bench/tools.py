@@ -96,7 +96,11 @@ def converter(spec: str, qmcli: Path | None):
 
 
 class LibreOffice:
+    """LibreOffice's PDF export drops the blank pages an odd- or even-page
+    section break inserts unless told not to; Word prints them."""
+
     name = "libreoffice"
+    FILTER = 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}'
 
     def __init__(self):
         self.binary = shutil.which("soffice") or shutil.which("libreoffice")
@@ -105,7 +109,8 @@ class LibreOffice:
         self.profile = Path(tempfile.mkdtemp(prefix="bench-lo-"))
 
     def version(self) -> str:
-        return subprocess.run([self.binary, "--version"], capture_output=True, text=True).stdout.strip()
+        out = subprocess.run([self.binary, "--version"], capture_output=True, text=True).stdout.strip()
+        return f"{out}, blank pages kept"
 
     def render(self, case_id: str, docx: Path, pdf: Path, log: Path, fonts: Path | None) -> None:
         outdir = pdf.parent / "lo"
@@ -119,7 +124,7 @@ class LibreOffice:
                 "--headless",
                 f"-env:UserInstallation=file://{self.profile}",
                 "--convert-to",
-                "pdf:writer_pdf_Export",
+                self.FILTER,
                 "--outdir",
                 str(outdir),
                 str(docx),
