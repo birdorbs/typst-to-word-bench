@@ -16,6 +16,8 @@ def _v(s: dict, k: str) -> float:
 
 
 def causes(c: dict) -> list[str]:
+    if c.get("status") != "ok":
+        return [f"failed at {c.get('failed_at')}: {str(c.get('error', ''))[:160]}"]
     s, lay = c["scores"], c.get("layout") or {}
     out = []
     pr, pages = lay.get("page_ratio"), (lay.get("pages_ref"), lay.get("pages_out"))
@@ -53,54 +55,73 @@ def causes(c: dict) -> list[str]:
         out.append(f"drawings stay put when text above them grows ({ed.get('drawings')} drawings)")
     if _v(s, "gaps") < LOW:
         out.append(f"inline gaps break on edit (ragged lines {ed.get('ragged_before')} → {ed.get('ragged_after')}; verify by eye, the ragged count is coarse)")
-    if c.get("status") != "ok":
-        out.append(f"failed at {c.get('failed_at')}: {str(c.get('error', ''))[:120]}")
     return out
+
+
+def load(path: str) -> dict:
+    p = Path(path)
+    doc = json.load(open(p / "results.json" if p.is_dir() else p))
+    for cid, c in doc["cases"].items():
+        res = p / "cases" / cid / "result.json" if p.is_dir() else None
+        if res and res.exists() and "layout" not in c:
+            doc["cases"][cid] = json.load(open(res))
+    return doc
+
+
+def row(cid: str, c: dict) -> dict:
+    s = c["scores"]
+    vals = {k: s[k] for k in LAYERS if s.get(k) is not None}
+    failed = c.get("status") != "ok"
+    worst = min(vals, key=vals.get) if vals else None
+    return {
+        "id": cid, "split": c.get("split"), "issues": c.get("issues") or [], "failed": failed,
+        "mean": statistics.mean(vals.values()) if vals else 0.0, "low": 0.0 if failed or not vals else vals[worst],
+        "weak": ["failed"] if failed else [f"{k} {v:.0f}" for k, v in sorted(vals.items(), key=lambda kv: kv[1]) if v < LOW],
+        "causes": causes(c),
+        "warnings": [k.split("::")[1] for k in (c.get("warnings") or {}) if k.startswith("docx::")],
+    }
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("run")
-    ap.add_argument("--n", type=int, default=20)
+    ap.add_argument("run", help="run dir or results.json; ranks by this one")
+    ap.add_argument("--beside", help="a second run (results.json or dir) shown beside it")
+    ap.add_argument("--n", type=int, default=25)
     a = ap.parse_args()
-    run = Path(a.run)
-    doc = json.load(open(run / "results.json"))
-    rows = []
-    for cid, c in doc["cases"].items():
-        res = run / "cases" / cid / "result.json"
-        full = json.load(open(res)) if res.exists() else c
-        s = full["scores"]
-        vals = {k: s[k] for k in LAYERS if s.get(k) is not None}
-        if not vals:
-            continue
-        worst = min(vals, key=vals.get)
-        rows.append({
-            "id": cid, "split": full.get("split"), "issues": full.get("issues") or [],
-            "mean": statistics.mean(vals.values()), "worst": worst, "low": vals[worst],
-            "weak": [f"{k} {v:.0f}" for k, v in sorted(vals.items(), key=lambda kv: kv[1]) if v < LOW],
-            "causes": causes(full),
-            "warnings": [k for k in (full.get("warnings") or {}) if k.startswith("docx::")],
-        })
-    rows.sort(key=lambda r: (r["low"], r["mean"]))
+    doc = load(a.run)
+    other = load(a.beside) if a.beside else None
+    rows = sorted((row(cid, c) for cid, c in doc["cases"].items()), key=lambda r: (r["low"], r["mean"]))
     meta = doc.get("meta", {})
-    print(f"# Worst templates\n\nRun: metrics v{meta.get('metrics_version')}, renderer {meta.get('renderer', '?')}, "
-          f"{len(rows)} cases. Ranked by lowest layer, then mean. Layers below {LOW:.0f} are listed.\n")
-    print("| # | Template | Weak layers | Likely cause | Issues | Quillmark warnings |")
-    print("|---|---|---|---|---|---|")
+    om = other.get("meta", {}) if other else {}
+    print(f"# Worst templates\n\nRanked by the lowest layer under {meta.get('renderer_version') or meta.get('renderer')} "
+          f"(metrics v{meta.get('metrics_version')}, Quillmark {str(meta.get('quillmark_commit', ''))[:7]}), then mean, "
+          f"over {len(rows)} cases. Layers below {LOW:.0f} are listed.")
+    if other:
+        print(f"The last column is the same case under {om.get('renderer_version') or om.get('renderer')} "
+              f"(metrics v{om.get('metrics_version')}).")
+    print()
+    head = "| # | Template | Weak layers | Likely cause | Issues | Quillmark warnings |"
+    if other:
+        head += f" {om.get('renderer', 'other')} weak layers |"
+    print(head)
+    print("|---" * (7 if other else 6) + "|")
     for k, r in enumerate(rows[: a.n], 1):
-        print(f"| {k} | {r['id']} ({r['split']}) | {', '.join(r['weak']) or '—'} | {'; '.join(r['causes']) or '—'} | "
-              f"{', '.join('#' + str(i) for i in r['issues']) or '—'} | {', '.join(w.split('::')[1] for w in r['warnings']) or '—'} |")
+        line = (f"| {k} | {r['id']} ({r['split']}) | {', '.join(r['weak']) or '—'} | {'; '.join(r['causes']) or '—'} | "
+                f"{', '.join('#' + str(i) for i in r['issues']) or '—'} | {', '.join(r['warnings']) or '—'} |")
+        if other:
+            oc = other["cases"].get(r["id"])
+            line += f" {', '.join(row(r['id'], oc)['weak']) or '—' if oc else 'not run'} |"
+        print(line)
     print("\n## Lowest per layer\n")
-    print("| Layer | Lowest three |")
-    print("|---|---|")
+    print("| Layer | Lowest three |" + (f" {om.get('renderer')} lowest three |" if other else ""))
+    print("|---|---|" + ("---|" if other else ""))
     for layer in LAYERS:
-        got = []
-        for cid, c in doc["cases"].items():
-            v = c["scores"].get(layer)
-            if v is not None:
-                got.append((v, cid))
-        got.sort()
-        print(f"| {layer} | " + ", ".join(f"{cid} {v:.0f}" for v, cid in got[:3]) + " |")
+        cells = []
+        for d in [doc] + ([other] if other else []):
+            got = sorted((c["scores"][layer], cid) for cid, c in d["cases"].items()
+                         if c.get("status") == "ok" and c["scores"].get(layer) is not None)
+            cells.append(", ".join(f"{cid} {v:.0f}" for v, cid in got[:3]))
+        print(f"| {layer} | " + " | ".join(cells) + " |")
 
 
 if __name__ == "__main__":
