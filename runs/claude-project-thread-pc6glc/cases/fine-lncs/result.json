@@ -51,6 +51,7 @@
    "pictures": 1,
    "shapes": 2,
    "text_boxes": 2,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "PAGE": 2
    }

@@ -45,6 +45,7 @@
    "pictures": 0,
    "shapes": 1,
    "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": null,

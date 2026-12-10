@@ -3,28 +3,27 @@
  "spec": "@preview/graceful-genetics:0.2.0",
  "issues": [],
  "warnings": {
-  "docx::ink_dropped": 1,
   "typst::compile": 7
  },
  "layout": {
   "words_ref": 660,
-  "words_out": 663,
-  "words_matched": 655,
+  "words_out": 664,
+  "words_matched": 656,
   "pages_ref": 2,
   "pages_out": 2,
-  "content": 99.01,
+  "content": 99.09,
   "order": 99.85,
-  "recall": 99.24,
-  "precision": 98.79,
+  "recall": 99.39,
+  "precision": 98.8,
   "strict": 80.3,
   "placement": 97.82,
-  "spacing": 59.7,
-  "breaks": 91.68,
+  "spacing": 60.61,
+  "breaks": 91.54,
   "drift_pt": {
    "median": 7.2,
-   "p90": 20.2
+   "p90": 20.3
   },
-  "first_line_offset_pt": 3.4,
+  "first_line_offset_pt": -14.1,
   "page_ratio": 1.0
  },
  "structure": {
@@ -38,7 +37,7 @@
    "figures": 1
   },
   "converted": {
-   "paragraphs": 23,
+   "paragraphs": 24,
    "headings": 5,
    "list_items": 3,
    "tables": 0,
@@ -47,8 +46,9 @@
    "footnotes": 0,
    "line_breaks": 2,
    "pictures": 1,
-   "shapes": 1,
-   "text_boxes": 0,
+   "shapes": 3,
+   "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": 100.0,
@@ -60,7 +60,7 @@
   }
  },
  "visual": {
-  "paint": 99.64,
+  "paint": 99.23,
   "painted_cells_ref": 15,
   "painted_cells_out": 16
  },
@@ -69,10 +69,12 @@
   "shapes_by_size": 100.0,
   "shapes_by_count": 100.0,
   "drawings_ref": 3,
-  "drawings_out": 3,
+  "drawings_out": 4,
   "lost": [],
   "changed": [],
-  "extra": []
+  "extra": [
+   "p1 vector #8c8c8c 103\u00d771 at (45, 9)"
+  ]
  },
  "fonts": {
   "ref": [
@@ -101,13 +103,13 @@
  },
  "status": "ok",
  "scores": {
-  "content": 99.01,
+  "content": 99.09,
   "placement": 97.82,
-  "spacing": 59.7,
-  "breaks": 91.68,
+  "spacing": 60.61,
+  "breaks": 91.54,
   "strict": 80.3,
   "structure": 100.0,
-  "paint": 99.64,
+  "paint": 99.23,
   "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,

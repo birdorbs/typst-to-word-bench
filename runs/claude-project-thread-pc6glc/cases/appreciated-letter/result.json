@@ -17,7 +17,7 @@
   "precision": 100.0,
   "strict": 100.0,
   "placement": 100.0,
-  "spacing": 55.56,
+  "spacing": 64.71,
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.5,
@@ -46,6 +46,7 @@
    "pictures": 0,
    "shapes": 0,
    "text_boxes": 0,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": null,
@@ -89,7 +90,7 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 55.56,
+  "spacing": 64.71,
   "breaks": 100.0,
   "strict": 100.0,
   "structure": null,

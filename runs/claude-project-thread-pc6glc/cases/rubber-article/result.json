@@ -45,6 +45,7 @@
    "pictures": 0,
    "shapes": 6,
    "text_boxes": 5,
+   "anchors_in_text_boxes": 0,
    "fields": {
     "TOC": 2,
     "PAGE": 2
@@ -90,7 +91,7 @@
   "ok": false
  },
  "editability": {
-  "follow": 75.0,
+  "follow": 100.0,
   "drawings": 4,
   "gaps": 100.0,
   "gap_pairs": 107,
@@ -107,7 +108,7 @@
   "structure": 94.44,
   "paint": 100.0,
   "shapes": 100.0,
-  "follow": 75.0,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }

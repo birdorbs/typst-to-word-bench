@@ -17,7 +17,7 @@
   "precision": 99.01,
   "strict": 99.01,
   "placement": 100.0,
-  "spacing": 88.89,
+  "spacing": 88.24,
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.9,
@@ -47,6 +47,7 @@
    "pictures": 2,
    "shapes": 0,
    "text_boxes": 0,
+   "anchors_in_text_boxes": 0,
    "fields": {}
   },
   "structure": 100.0,
@@ -82,7 +83,7 @@
   "ok": true
  },
  "editability": {
-  "follow": 85.71,
+  "follow": 100.0,
   "drawings": 7,
   "gaps": 100.0,
   "gap_pairs": 44,
@@ -93,13 +94,13 @@
  "scores": {
   "content": 99.01,
   "placement": 100.0,
-  "spacing": 88.89,
+  "spacing": 88.24,
   "breaks": 100.0,
   "strict": 99.01,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
-  "follow": 85.71,
+  "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
  }
