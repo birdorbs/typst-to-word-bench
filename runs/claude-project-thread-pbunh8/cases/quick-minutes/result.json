@@ -4,90 +4,19 @@
  "issues": [
   2656
  ],
- "warnings": {
-  "docx::rasterized": 1,
-  "docx::link_internal": 1,
-  "docx::unstructured_text": 1,
-  "typst::compile": 1
- },
- "layout": {
-  "words_ref": 424,
-  "words_out": 424,
-  "words_matched": 421,
-  "pages_ref": 4,
-  "pages_out": 4,
-  "content": 99.29,
-  "order": 94.06,
-  "recall": 99.29,
-  "precision": 99.29,
-  "strict": 69.1,
-  "placement": 96.2,
-  "spacing": 82.61,
-  "breaks": 100.0,
-  "drift_pt": {
-   "median": 10.0,
-   "p90": 52.0
-  },
-  "first_line_offset_pt": 10.0,
-  "page_ratio": 1.0
- },
- "structure": {
-  "reference": {
-   "headings": 22,
-   "list_items": 0,
-   "tables": 0,
-   "equations": 0,
-   "links": 12,
-   "footnotes": 0,
-   "figures": 0
-  },
-  "converted": {
-   "paragraphs": 111,
-   "headings": 8,
-   "tables": 26,
-   "equations": 0,
-   "links": 0,
-   "footnotes": 0,
-   "line_breaks": 6,
-   "pictures": 3,
-   "shapes": 15,
-   "text_boxes": 10,
-   "fields": {
-    "TOC": 1,
-    "PAGE": 1,
-    "SECTIONPAGES": 1
-   }
-  },
-  "structure": 18.18,
-  "kinds": {
-   "headings": 36.36,
-   "links": 0.0
-  }
- },
- "visual": {
-  "paint": 99.58,
-  "painted_cells_ref": 25,
-  "painted_cells_out": 25
- },
- "editability": {
-  "follow": 93.33,
-  "drawings": 30,
-  "gaps": 100.0,
-  "gap_pairs": 335,
-  "ragged_before": 12,
-  "ragged_after": 12
- },
- "status": "ok",
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "quick-minutes: adopt failed: npm error code ENOTEMPTY\nnpm error syscall rmdir\nnpm error path /home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/yaml/browser/dist\nnpm error errno -39\nnpm error ENOTEMPTY: directory not empty, rmdir '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/yaml/browser/dist'\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T04_00_29_562Z-debug-0.log",
  "scores": {
-  "content": 99.29,
-  "placement": 96.2,
-  "spacing": 82.61,
-  "breaks": 100.0,
-  "strict": 69.1,
-  "structure": 18.18,
-  "paint": 99.58,
-  "follow": 93.33,
-  "gaps": 100.0,
-  "page_ratio": 1.0
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
  }
 }

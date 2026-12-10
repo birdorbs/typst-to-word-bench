@@ -4,79 +4,19 @@
  "issues": [
   2655
  ],
- "warnings": {},
- "layout": {
-  "words_ref": 39,
-  "words_out": 39,
-  "words_matched": 37,
-  "pages_ref": 1,
-  "pages_out": 1,
-  "content": 94.87,
-  "order": 83.78,
-  "recall": 94.87,
-  "precision": 94.87,
-  "strict": 94.87,
-  "placement": 100.0,
-  "spacing": 60.0,
-  "breaks": 96.55,
-  "drift_pt": {
-   "median": 7.2,
-   "p90": 8.8
-  },
-  "first_line_offset_pt": 4.3,
-  "page_ratio": 1.0
- },
- "structure": {
-  "reference": {
-   "headings": 0,
-   "list_items": 0,
-   "tables": 1,
-   "equations": 0,
-   "links": 0,
-   "footnotes": 0,
-   "figures": 0
-  },
-  "converted": {
-   "paragraphs": 16,
-   "tables": 2,
-   "equations": 0,
-   "links": 0,
-   "footnotes": 0,
-   "line_breaks": 6,
-   "pictures": 0,
-   "shapes": 0,
-   "text_boxes": 0,
-   "fields": {}
-  },
-  "structure": 100.0,
-  "kinds": {
-   "tables": 100.0
-  }
- },
- "visual": {
-  "paint": 100.0,
-  "painted_cells_ref": 18,
-  "painted_cells_out": 18
- },
- "editability": {
-  "follow": 100.0,
-  "drawings": 17,
-  "gaps": 100.0,
-  "gap_pairs": 18,
-  "ragged_before": 2,
-  "ragged_after": 2
- },
- "status": "ok",
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "card-in-grid: adopt failed: nal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)\n    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {\n  code: 'ERR_MODULE_NOT_FOUND',\n  url: 'file:///home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/quillmark/dist/adopt.js'\n}\n\nNode.js v22.23.5",
  "scores": {
-  "content": 94.87,
-  "placement": 100.0,
-  "spacing": 60.0,
-  "breaks": 96.55,
-  "strict": 94.87,
-  "structure": 100.0,
-  "paint": 100.0,
-  "follow": 100.0,
-  "gaps": 100.0,
-  "page_ratio": 1.0
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
  }
 }

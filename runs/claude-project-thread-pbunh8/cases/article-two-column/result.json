@@ -4,87 +4,19 @@
  "issues": [
   2731
  ],
- "warnings": {},
- "layout": {
-  "words_ref": 321,
-  "words_out": 322,
-  "words_matched": 318,
-  "pages_ref": 1,
-  "pages_out": 1,
-  "content": 98.91,
-  "order": 93.08,
-  "recall": 99.07,
-  "precision": 98.76,
-  "strict": 55.14,
-  "placement": 96.21,
-  "spacing": 55.32,
-  "breaks": 91.03,
-  "drift_pt": {
-   "median": 1.7,
-   "p90": 44.2
-  },
-  "first_line_offset_pt": 3.5,
-  "page_ratio": 1.0
- },
- "structure": {
-  "reference": {
-   "headings": 4,
-   "list_items": 4,
-   "tables": 1,
-   "equations": 1,
-   "links": 5,
-   "footnotes": 0,
-   "figures": 0
-  },
-  "converted": {
-   "paragraphs": 27,
-   "headings": 4,
-   "list_items": 3,
-   "tables": 1,
-   "equations": 1,
-   "links": 3,
-   "footnotes": 1,
-   "line_breaks": 0,
-   "pictures": 0,
-   "shapes": 1,
-   "text_boxes": 1,
-   "fields": {
-    "PAGE": 1
-   }
-  },
-  "structure": 87.0,
-  "kinds": {
-   "headings": 100.0,
-   "list_items": 75.0,
-   "tables": 100.0,
-   "equations": 100.0,
-   "links": 60.0
-  }
- },
- "visual": {
-  "paint": 100.0,
-  "painted_cells_ref": 0,
-  "painted_cells_out": 0
- },
- "editability": {
-  "follow": 100.0,
-  "drawings": 10,
-  "gaps": 97.19,
-  "gap_pairs": 249,
-  "ragged_before": 1,
-  "ragged_after": 1
- },
- "status": "ok",
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "article-two-column: adopt failed: nal/modules/esm/loader:747:20)\n    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)\n    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {\n  code: 'ERR_MODULE_NOT_FOUND',\n  url: 'file:///home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/quillmark/dist/adopt.js'\n}\n\nNode.js v22.23.5",
  "scores": {
-  "content": 98.91,
-  "placement": 96.21,
-  "spacing": 55.32,
-  "breaks": 91.03,
-  "strict": 55.14,
-  "structure": 87.0,
-  "paint": 100.0,
-  "follow": 100.0,
-  "gaps": 97.19,
-  "page_ratio": 1.0
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
  }
 }
