@@ -59,12 +59,13 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 83.15,
+  "shapes": 78.33,
   "drawings_ref": 2,
   "drawings_out": 2,
   "lost": [],
   "changed": [
-   "p1 vector #000000 28\u00d71 at (207, 138) resized to 36\u00d71"
+   "p1 vector #000000 28\u00d71 at (207, 138) resized to 36\u00d71",
+   "p1 vector #000000 6\u00d71 at (324, 169) resized to 7\u00d71"
   ],
   "extra": []
  },
@@ -101,7 +102,7 @@
   "strict": 47.22,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 83.15,
+  "shapes": 78.33,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0

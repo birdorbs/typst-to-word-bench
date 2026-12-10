@@ -74,17 +74,17 @@
   "drawings_out": 31,
   "lost": [],
   "changed": [
-   "p3 vector #000000 426\u00d71 at (113, 217) resized to 313\u00d70"
+   "p3 vector #000000 426\u00d70 at (113, 217) resized to 313\u00d70"
   ],
   "extra": [
-   "p1 vector #000000 329\u00d70 at (210, 238)",
+   "p1 vector #000000 328\u00d70 at (210, 238)",
    "p1 vector #000000 301\u00d70 at (238, 385)",
    "p3 vector #000000 137\u00d70 at (257, 136)",
    "p3 vector #000000 137\u00d70 at (257, 136)",
    "p3 vector #000000 137\u00d70 at (401, 136)",
    "p3 vector #000000 137\u00d70 at (401, 136)",
-   "p3 vector #000000 137\u00d70 at (113, 136)",
-   "p3 vector #000000 137\u00d70 at (113, 136)"
+   "p3 vector #000000 137\u00d70 at (114, 136)",
+   "p3 vector #000000 137\u00d70 at (114, 136)"
   ]
  },
  "fonts": {

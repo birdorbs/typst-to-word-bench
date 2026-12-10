@@ -29,10 +29,10 @@
  "structure": {
   "reference": {
    "headings": 4,
-   "list_items": 2,
+   "list_items": 0,
    "tables": 1,
    "equations": 1,
-   "links": 10,
+   "links": 8,
    "footnotes": 0,
    "figures": 1
   },
@@ -49,13 +49,12 @@
    "text_boxes": 0,
    "fields": {}
   },
-  "structure": 76.0,
+  "structure": 100.0,
   "kinds": {
    "headings": 100.0,
-   "list_items": 0.0,
    "tables": 100.0,
    "equations": 100.0,
-   "links": 80.0
+   "links": 100.0
   }
  },
  "visual": {
@@ -111,7 +110,7 @@
   "spacing": 96.77,
   "breaks": 93.35,
   "strict": 26.12,
-  "structure": 76.0,
+  "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
   "follow": 100.0,
