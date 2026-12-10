@@ -187,8 +187,11 @@ def _drop_line_numbers(doc: Doc) -> None:
 
 def _baselines(pdf: Path, doc: Doc) -> None:
     """Each word's baseline and font size, from pdfium's character origins:
-    the median over the characters whose boxes centre inside the word's."""
+    the median over the characters whose boxes centre inside the word's. The
+    size is the font size scaled by the text matrix, since Word sets every
+    font at size 1 and scales it there."""
     import ctypes
+    import math
 
     import pypdfium2 as pdfium
     import pypdfium2.raw as raw
@@ -205,12 +208,15 @@ def _baselines(pdf: Path, doc: Doc) -> None:
                 tp = page.get_textpage()
                 chars = []
                 x, y = ctypes.c_double(), ctypes.c_double()
+                m = raw.FS_MATRIX()
                 l, r, b, t = (ctypes.c_double() for _ in range(4))
                 for k in range(tp.count_chars()):
                     if not raw.FPDFText_GetCharBox(tp.raw, k, l, r, b, t):
                         continue
                     raw.FPDFText_GetCharOrigin(tp.raw, k, x, y)
                     size = raw.FPDFText_GetFontSize(tp.raw, k)
+                    if raw.FPDFText_GetMatrix(tp.raw, k, m):
+                        size *= math.hypot(m.c, m.d) or 1.0
                     chars.append(((l.value + r.value) / 2, h - (b.value + t.value) / 2, h - y.value, size))
                 chars.sort(key=lambda c: c[1])
                 ys = [c[1] for c in chars]
