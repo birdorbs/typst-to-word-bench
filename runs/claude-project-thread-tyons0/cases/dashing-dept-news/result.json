@@ -19,7 +19,7 @@
   "precision": 99.14,
   "strict": 48.29,
   "placement": 98.14,
-  "spacing": 55.77,
+  "spacing": 53.59,
   "breaks": 93.77,
   "drift_pt": {
    "median": 25.3,
@@ -70,20 +70,20 @@
   "drawings_ref": 17,
   "drawings_out": 9,
   "lost": [
-   "p2 vector #ffffff 287\u00d782 at (70, 224)",
-   "p2 vector #ff7d79 285\u00d780 at (62, 236)",
-   "p1 vector #ffffff 159\u00d72 at (391, 522)",
-   "p2 vector #000000 287\u00d71 at (70, 305)",
-   "p1 vector #ffffff 143\u00d72 at (391, 541)",
-   "p2 vector #ffffff 111\u00d72 at (391, 276)",
-   "p2 vector #ffffff 94\u00d72 at (391, 86)",
    "p1 vector #ffffff 3\u00d747 at (482, 386)",
+   "p1 vector #ffffff 159\u00d72 at (391, 522)",
+   "p1 vector #ffffff 143\u00d72 at (391, 541)",
+   "p2 vector #000000 287\u00d71 at (70, 224)",
    "p2 vector #000000 1\u00d782 at (70, 224)",
-   "p2 vector #000000 1\u00d782 at (356, 224)"
+   "p2 vector #000000 1\u00d782 at (356, 224)",
+   "p2 vector #ff7d79 285\u00d780 at (62, 236)",
+   "p2 vector #ffffff 94\u00d72 at (391, 86)",
+   "p2 vector #ffffff 287\u00d782 at (70, 224)",
+   "p2 vector #ffffff 111\u00d72 at (391, 276)"
   ],
   "changed": [
    "p1 picture 397\u00d7284 at (71, 147) resized to 321\u00d7284",
-   "p2 vector #000000 287\u00d71 at (70, 224) resized to 228\u00d70"
+   "p2 vector #000000 287\u00d71 at (70, 305) resized to 228\u00d70"
   ],
   "extra": [
    "p1 picture 23\u00d7227 at (472, 148)",
@@ -113,7 +113,7 @@
  "scores": {
   "content": 98.85,
   "placement": 98.14,
-  "spacing": 55.77,
+  "spacing": 53.59,
   "breaks": 93.77,
   "strict": 48.29,
   "structure": 100.0,

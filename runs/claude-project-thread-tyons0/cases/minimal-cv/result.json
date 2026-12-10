@@ -19,7 +19,7 @@
   "precision": 81.76,
   "strict": 17.14,
   "placement": 97.88,
-  "spacing": 64.0,
+  "spacing": 65.09,
   "breaks": 93.93,
   "drift_pt": {
    "median": 1036.1,
@@ -66,28 +66,27 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 75.3,
+  "shapes": 76.11,
   "shapes_by_size": 81.38,
-  "shapes_by_count": 69.21,
+  "shapes_by_count": 70.83,
   "drawings_ref": 36,
   "drawings_out": 36,
   "lost": [
-   "p1 vector #99b9d6 188\u00d72 at (366, 567)",
-   "p1 vector #99b9d6 188\u00d72 at (366, 708)",
-   "p1 vector #99b9d6 1\u00d721 at (67, 399)",
-   "p1 vector #99b9d6 1\u00d717 at (67, 694)",
+   "p1 vector #99b9d6 4\u00d74 at (66, 433)",
+   "p1 vector #99b9d6 1\u00d735 at (67, 455)",
    "p1 vector #99b9d6 4\u00d74 at (66, 502)",
-   "p1 vector #99b9d6 4\u00d74 at (66, 678)",
-   "p1 vector #99b9d6 4\u00d74 at (66, 724)",
-   "p1 vector #cea1b7 4\u00d74 at (66, 377)"
+   "p1 vector #99b9d6 188\u00d72 at (366, 567)",
+   "p1 vector #99b9d6 5\u00d75 at (65, 589)",
+   "p1 vector #99b9d6 1\u00d717 at (67, 694)",
+   "p1 vector #99b9d6 188\u00d72 at (366, 708)",
+   "p1 vector #99b9d6 4\u00d74 at (66, 724)"
   ],
   "changed": [
-   "p1 vector #99b9d6 1\u00d735 at (67, 455) resized to 1\u00d721",
    "p1 vector #99b9d6 5\u00d75 at (65, 159) rasterized",
-   "p1 vector #99b9d6 5\u00d75 at (65, 589) rasterized",
-   "p1 vector #99b9d6 4\u00d74 at (66, 193) rasterized",
    "p1 vector #99b9d6 4\u00d74 at (66, 294) rasterized",
-   "p1 vector #99b9d6 4\u00d74 at (66, 433) rasterized"
+   "p1 vector #99b9d6 4\u00d74 at (66, 193) rasterized",
+   "p1 vector #99b9d6 4\u00d74 at (66, 678) rasterized",
+   "p1 vector #cea1b7 4\u00d74 at (66, 377) rasterized"
   ],
   "extra": [
    "p3 vector #99b9d6 188\u00d72 at (366, 194)",
@@ -127,12 +126,12 @@
  "scores": {
   "content": 85.52,
   "placement": 97.88,
-  "spacing": 64.0,
+  "spacing": 65.09,
   "breaks": 93.93,
   "strict": 17.14,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 75.3,
+  "shapes": 76.11,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 4.0

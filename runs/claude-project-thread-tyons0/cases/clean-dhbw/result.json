@@ -18,7 +18,7 @@
   "precision": 98.65,
   "strict": 5.43,
   "placement": 99.73,
-  "spacing": 68.8,
+  "spacing": 70.07,
   "breaks": 95.27,
   "drift_pt": {
    "median": 173.2,
@@ -80,9 +80,9 @@
   ],
   "changed": [
    "5 vectors p1 115\u00d748 at (255, 65) rasterized as one picture",
-   "p5 vector #3178c6 113\u00d7113 at (255, 261) rasterized",
    "p10 vector #000000 159\u00d71 at (113, 337) rasterized",
    "p12 vector #000000 159\u00d71 at (113, 369) rasterized",
+   "p5 vector #3178c6 113\u00d7113 at (255, 261) rasterized",
    "4 vectors rasterized as one picture, moved to p6 397\u00d7148 at (113, 113)"
   ],
   "extra": []
@@ -118,7 +118,7 @@
  "scores": {
   "content": 98.24,
   "placement": 99.73,
-  "spacing": 68.8,
+  "spacing": 70.07,
   "breaks": 95.27,
   "strict": 5.43,
   "structure": 77.61,

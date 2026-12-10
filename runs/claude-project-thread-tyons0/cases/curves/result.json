@@ -19,7 +19,7 @@
   "precision": 100.0,
   "strict": 100.0,
   "placement": 100.0,
-  "spacing": null,
+  "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
    "median": 0.0,
@@ -68,8 +68,8 @@
   "lost": [],
   "changed": [
    "p1 vector #cfe3f5 114\u00d758 at (240, 186) rasterized",
-   "p1 vector #dcdcdc 114\u00d758 at (240, 271) rasterized",
-   "p1 vector #000000 69\u00d769 at (263, 91) rasterized"
+   "p1 vector #000000 69\u00d769 at (263, 91) rasterized",
+   "p1 vector #dcdcdc 114\u00d758 at (240, 271) rasterized"
   ],
   "extra": []
  },
@@ -96,7 +96,7 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": null,
+  "spacing": 100.0,
   "breaks": 100.0,
   "strict": 100.0,
   "structure": null,
