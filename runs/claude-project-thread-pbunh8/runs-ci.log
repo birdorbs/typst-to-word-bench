@@ -30,7 +30,7 @@ minimal-cv                       ok     content=85.52 placement=97.88 spacing=61
 qm-numbered-letter               ok     content=100.0 placement=100.0 spacing=100.0 breaks=96.08 strict=98.18 structure=- shapes=- paint=100.0 follow=- gaps=100.0
 qm-roster-form                   ok     content=100.0 placement=100.0 spacing=88.89 breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=100.0 gaps=25.0
 qm-sample-memo                   ok     content=100.0 placement=100.0 spacing=96.77 breaks=100.0 strict=78.85 structure=100.0 shapes=99.91 paint=100.0 follow=100.0 gaps=100.0
-qm-status-report                 ok     content=100.0 placement=97.87 spacing=100.0 breaks=100.0 strict=95.74 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
+qm-status-report                 ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 qm-taro                          ok     content=100.0 placement=100.0 spacing=- breaks=100.0 strict=100.0 structure=- shapes=- paint=100.0 follow=- gaps=100.0
 page-tint                        ok     content=100.0 placement=100.0 spacing=66.67 breaks=100.0 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=- gaps=100.0
 card-in-grid                     ok     content=94.87 placement=100.0 spacing=60.0 breaks=96.55 strict=94.87 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
@@ -83,7 +83,7 @@ report: runs/ci/report.html
 | paragraphs-in-cell | 100 | 100 | 28.57 (-14.29) | 100 | 100 | – | 100 (+100) | 100 (+100) | – | 100 | 1 |
 | pro-letter | 100 | 100 (+0.53) | 66.67 (-2.08) | 96.79 (-1.61) | 81.15 (+0.52) | 100 | 62.11 (-30.32) | 100 | 100 (+90) | 100 | 1 |
 | qm-sample-memo | 100 | 100 | 96.77 | 100 | 78.85 | 100 | 99.91 (+10.12) | 100 | 100 | 100 | 1 |
-| qm-status-report | 100 | 97.87 | 100 | 100 | 95.74 | 100 | 100 (+50) | 100 | 100 | 100 | 1 |
+| qm-status-report | 100 | 100 (+2.13) | 100 | 100 | 100 (+4.26) | 100 | 100 (+50) | 100 | 100 | 100 | 1 |
 | quick-minutes | 100 (+42.27) | 98.08 (+2.35) | 81.58 (+15.67) | 100 | 83.25 (+65.8) | 51.52 (+33.34) | 99.52 (+97.97) | 99.35 (+0.09) | 93.33 (-4.04) | 100 | 1 |
 | repeat-leaders | 100 | 100 | – | 100 | 100 | – | 100 (+100) | 100 | – | 100 | 1 |
 | rubber-article | 99.16 | 97.11 (+0.23) | 100 | 92.13 | 65.58 | 94.44 (+25) | 100 | 100 | 90 (+10) | 100 | 1 |
