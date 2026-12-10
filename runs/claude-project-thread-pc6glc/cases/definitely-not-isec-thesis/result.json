@@ -1,0 +1,116 @@
+{
+ "split": "tuning",
+ "spec": "@preview/definitely-not-isec-thesis:2.0.1",
+ "issues": [],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::font_not_embedded": 1
+ },
+ "layout": {
+  "words_ref": 303,
+  "words_out": 367,
+  "words_matched": 295,
+  "pages_ref": 18,
+  "pages_out": 21,
+  "content": 88.06,
+  "order": 100.0,
+  "recall": 97.36,
+  "precision": 80.38,
+  "strict": 15.18,
+  "placement": 100.0,
+  "spacing": 97.12,
+  "breaks": 99.29,
+  "drift_pt": {
+   "median": 800.4,
+   "p90": 2482.0
+  },
+  "first_line_offset_pt": -0.1,
+  "page_ratio": 1.167
+ },
+ "structure": {
+  "reference": {
+   "headings": 16,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 9,
+   "footnotes": 0,
+   "figures": 1
+  },
+  "converted": {
+   "paragraphs": 68,
+   "headings": 9,
+   "tables": 2,
+   "equations": 0,
+   "links": 9,
+   "footnotes": 0,
+   "line_breaks": 3,
+   "pictures": 1,
+   "shapes": 8,
+   "text_boxes": 8,
+   "fields": {
+    "TOC": 1,
+    "PAGE": 1
+   }
+  },
+  "structure": 78.12,
+  "kinds": {
+   "headings": 56.25,
+   "links": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 67.81,
+  "shapes_by_size": 68.96,
+  "shapes_by_count": 66.67,
+  "drawings_ref": 3,
+  "drawings_out": 3,
+  "lost": [],
+  "changed": [
+   "2 vectors p1 91\u00d731 at (252, 50) rasterized as one picture"
+  ],
+  "extra": [
+   "p3 vector #000000 363\u00d70 at (116, 488)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "NewCM10",
+   "NewCMMath"
+  ],
+  "out": [
+   "DejaVuSans",
+   "NewCM10"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 1,
+  "gaps": 100.0,
+  "gap_pairs": 65,
+  "ragged_before": 20,
+  "ragged_after": 20
+ },
+ "status": "ok",
+ "scores": {
+  "content": 88.06,
+  "placement": 100.0,
+  "spacing": 97.12,
+  "breaks": 99.29,
+  "strict": 15.18,
+  "structure": 78.12,
+  "paint": 100.0,
+  "shapes": 67.81,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.167
+ }
+}
