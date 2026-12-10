@@ -1,0 +1,91 @@
+{
+ "split": "tuning",
+ "spec": "@preview/yagenda:0.1.0",
+ "issues": [
+  2657
+ ],
+ "warnings": {
+  "typst::compile": 2
+ },
+ "layout": {
+  "words_ref": 678,
+  "words_out": 678,
+  "words_matched": 658,
+  "pages_ref": 3,
+  "pages_out": 4,
+  "content": 97.05,
+  "order": 83.43,
+  "recall": 97.05,
+  "precision": 97.05,
+  "strict": 78.02,
+  "placement": 94.9,
+  "spacing": 74.67,
+  "breaks": 100.0,
+  "drift_pt": {
+   "median": 9.1,
+   "p90": 595.3
+  },
+  "first_line_offset_pt": 2.7,
+  "page_ratio": 1.333
+ },
+ "structure": {
+  "reference": {
+   "headings": 1,
+   "list_items": 55,
+   "tables": 1,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 137,
+   "list_items": 55,
+   "headings": 1,
+   "tables": 15,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 4,
+   "text_boxes": 2,
+   "fields": {
+    "PAGE": 2,
+    "NUMPAGES": 2
+   }
+  },
+  "structure": 100.0,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 100.0,
+   "tables": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "editability": {
+  "follow": 87.32,
+  "drawings": 71,
+  "gaps": 100.0,
+  "gap_pairs": 479,
+  "ragged_before": 1,
+  "ragged_after": 1
+ },
+ "status": "ok",
+ "scores": {
+  "content": 97.05,
+  "placement": 94.9,
+  "spacing": 74.67,
+  "breaks": 100.0,
+  "strict": 78.02,
+  "structure": 100.0,
+  "paint": 100.0,
+  "follow": 87.32,
+  "gaps": 100.0,
+  "page_ratio": 1.333
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "split": "tuning",
+ "spec": "@preview/quick-minutes:1.2.5",
+ "issues": [
+  2656
+ ],
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "quick-minutes: adopt failed: npm error code ENOTEMPTY\nnpm error syscall rmdir\nnpm error path /home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/fflate/lib\nnpm error errno -39\nnpm error ENOTEMPTY: directory not empty, rmdir '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/fflate/lib'\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T05_04_43_494Z-debug-0.log",
+ "scores": {
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null
+ }
+}
