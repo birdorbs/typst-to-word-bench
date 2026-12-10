@@ -1,0 +1,94 @@
+{
+ "split": "tuning",
+ "spec": "@preview/clean-math-thesis:0.4.0",
+ "issues": [
+  2642
+ ],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::spacing_dropped": 1
+ },
+ "layout": {
+  "words_ref": 1737,
+  "words_out": 1657,
+  "words_matched": 1645,
+  "pages_ref": 13,
+  "pages_out": 13,
+  "content": 96.94,
+  "order": 99.39,
+  "recall": 94.7,
+  "precision": 99.28,
+  "strict": 83.48,
+  "placement": 99.63,
+  "spacing": 65.38,
+  "breaks": 99.44,
+  "drift_pt": {
+   "median": 1.7,
+   "p90": 89.7
+  },
+  "first_line_offset_pt": 0.2,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 25,
+   "list_items": 8,
+   "tables": 3,
+   "equations": 30,
+   "links": 30,
+   "footnotes": 0,
+   "figures": 7
+  },
+  "converted": {
+   "paragraphs": 144,
+   "headings": 10,
+   "list_items": 7,
+   "tables": 7,
+   "equations": 18,
+   "links": 14,
+   "footnotes": 0,
+   "line_breaks": 2,
+   "pictures": 8,
+   "shapes": 12,
+   "text_boxes": 4,
+   "fields": {
+    "TOC": 3,
+    "PAGE": 3
+   }
+  },
+  "structure": 66.83,
+  "kinds": {
+   "headings": 40.0,
+   "list_items": 87.5,
+   "tables": 100.0,
+   "equations": 60.0,
+   "links": 46.67
+  }
+ },
+ "visual": {
+  "paint": 99.83,
+  "painted_cells_ref": 76,
+  "painted_cells_out": 95
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 78,
+  "gaps": 100.0,
+  "gap_pairs": 1370,
+  "ragged_before": 6,
+  "ragged_after": 6
+ },
+ "status": "ok",
+ "scores": {
+  "content": 96.94,
+  "placement": 99.63,
+  "spacing": 65.38,
+  "breaks": 99.44,
+  "strict": 83.48,
+  "structure": 66.83,
+  "paint": 99.83,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0
+ }
+}

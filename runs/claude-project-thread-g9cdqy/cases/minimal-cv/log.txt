@@ -1,0 +1,144 @@
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/minimal-cv/0.2.0/quill --today 2026-01-01 -o runs/ci/cases/minimal-cv/ref.pdf
+[exit 0]
+runs/ci/cases/minimal-cv/ref.pdf
+
+[WARN] not PDF/UA-1: the text `"🇭"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:49:58
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇰"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:49:58
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇺"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:63:56
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇸"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:63:56
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇩"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:69:55
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇪"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:69:55
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇺"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:75:52
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇸"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:75:52
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇺"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:82:56
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇸"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:82:56
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"서"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:95:22
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"울"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:95:22
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"대"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:95:22
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"학"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:95:22
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"교"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:95:22
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇰"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:95:54
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇷"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:95:54
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇺"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:101:52
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇸"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:101:52
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇺"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:208:20
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇸"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:208:20
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇩"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:214:20
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇪"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:214:20
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇨"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:220:20
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇳"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:220:20
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"恭"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:218:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"喜"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:218:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"發"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:218:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"財"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:218:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇯"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:226:20
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"🇵"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:226:20
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"い"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:224:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"た"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:224:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"だ"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:224:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"き"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:224:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"ま"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:224:19
+  hint: try using a different font
+[WARN] not PDF/UA-1: the text `"す"` could not be displayed with font `"Libertinus Serif"` (typst::pdf_ua)
+  --> main.typ:224:19
+  hint: try using a different font
+[WARN] unknown font family: inria sans (typst::compile)
+  --> @preview/minimal-cv:0.2.0/package.typ:140:18
+[WARN] no loaded font has a glyph for `い` (U+3044), `き` (U+304D), `す` (U+3059), `た` (U+305F), `だ` (U+3060), `ま` (U+307E), `喜` (U+559C), `恭` (U+606D), 18 more; the page draws an empty box in its place (typst::missing_glyph)
+  hint: bundle a font that covers these characters under the quill's `assets/fonts/`
+
+$ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/minimal-cv/0.2.0/quill --today 2026-01-01 -o runs/ci/cases/minimal-cv/out.docx --json
+[exit 0]
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-817o3ss0 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/out.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-817o3ss0 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/edited.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-817o3ss0 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/minimal-cv/lo runs/ci/cases/minimal-cv/inline.docx
+[exit 0]
+convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/minimal-cv/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+Fontconfig error: Cannot load default config file: No such file: (null)
+
