@@ -246,6 +246,24 @@ def test_translucent_fill_reads_as_it_shows_on_paper():
     assert _on_paper(10, 20, 30, 255) == (10, 20, 30)
 
 
+def test_libreoffice_rounded_box_is_a_frame_and_bounded_by_its_points(tmp_path):
+    import pikepdf
+
+    from bench.metrics.drawings import read
+
+    pdf = pikepdf.new()
+    pdf.add_blank_page(page_size=(595, 842))
+    ops = ["1 0 0 RG 1 w 199.4 740 m 199.4 740 l 199.4 742 200.1 742.9 202.2 745 c 205.1 745.7 l",
+           "390.1 745.7 l 390.1 745.7 l 393 745 395.6 742 395.9 740 c 396 732.2 l 396 732.2 l",
+           "395.2 729.3 392.2 726.7 390.2 726.5 c 205.1 726.4 l 205.1 726.4 l",
+           "202.2 727.2 199.6 730.2 199.4 732.2 c 199.4 740 l S"]
+    pdf.pages[0].Contents = pdf.make_stream(" ".join(ops).encode())
+    pdf.save(tmp_path / "box.pdf")
+    edges = read(tmp_path / "box.pdf")
+    assert len(edges) == 4 and all(e.edge for e in edges)
+    assert min(e.y0 for e in edges) > 95 and max(e.y1 for e in edges) < 117
+
+
 def test_font_face_names():
     from bench.metrics.fonts import _face
 
