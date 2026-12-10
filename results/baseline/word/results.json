@@ -1,6 +1,6 @@
 {
  "meta": {
-  "metrics_version": 10,
+  "metrics_version": 18,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "word",
@@ -8,7 +8,7 @@
   "quillmark_commit": "ae26c90d947baa6b83a02f93254698163348111f",
   "started": "2026-12-10T02:57:42+00:00",
   "finished": "2026-12-10T03:04:41+00:00",
-  "rescored": "2026-12-10T04:27:36+00:00"
+  "rescored": "2026-12-10T06:16:21+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -91,6 +91,19 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -117,7 +130,7 @@
     "structure": 87.0,
     "paint": 100.0,
     "shapes": 70.99,
-    "follow": 98.28,
+    "follow": 50.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -208,9 +221,29 @@
      "p1 vector #000000 1\u00d716 at (181, 569)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "ArialMT",
+     "CambriaMath",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 98.28,
-    "drawings": 58,
+    "follow": 50.0,
+    "drawings": 2,
     "gaps": 100.0,
     "gap_pairs": 42,
     "ragged_before": 1,
@@ -317,9 +350,22 @@
      "p1 vector #000000 1\u00d717 at (540, 109)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "TimesNewRomanPS"
+    ],
+    "substituted": [
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 55,
+    "drawings": 1,
     "gaps": 100.0,
     "gap_pairs": 3,
     "ragged_before": 3,
@@ -343,7 +389,7 @@
     "structure": 100.0,
     "paint": 100.0,
     "shapes": 100.0,
-    "follow": 0.0,
+    "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -411,9 +457,24 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "Cambria",
+     "LibertinusSerif",
+     "TimesNewRomanPS"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 0.0,
-    "drawings": 2,
+    "follow": null,
+    "drawings": 0,
     "gaps": 100.0,
     "gap_pairs": 76,
     "ragged_before": 0,
@@ -504,6 +565,23 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "out": [
+     "ArialMT",
+     "NewCM10",
+     "TimesNewRomanPS"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "NewCM10 Italic",
+     "NewCM10 Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 12,
@@ -523,11 +601,11 @@
    },
    "status": "ok",
    "scores": {
-    "content": 97.33,
-    "placement": 99.96,
-    "spacing": 99.79,
-    "breaks": 97.6,
-    "strict": 6.6,
+    "content": 96.47,
+    "placement": 99.8,
+    "spacing": 100.0,
+    "breaks": 97.55,
+    "strict": 7.33,
     "structure": 96.54,
     "paint": 100.0,
     "shapes": 41.42,
@@ -536,24 +614,24 @@
     "page_ratio": 1.692
    },
    "layout": {
-    "words_ref": 5728,
-    "words_out": 5722,
-    "words_matched": 5572,
+    "words_ref": 5215,
+    "words_out": 5502,
+    "words_matched": 5169,
     "pages_ref": 13,
     "pages_out": 22,
-    "content": 97.33,
-    "order": 91.56,
-    "recall": 97.28,
-    "precision": 97.38,
-    "strict": 6.6,
-    "placement": 99.96,
-    "spacing": 99.79,
-    "breaks": 97.6,
+    "content": 96.47,
+    "order": 98.39,
+    "recall": 99.12,
+    "precision": 93.95,
+    "strict": 7.33,
+    "placement": 99.8,
+    "spacing": 100.0,
+    "breaks": 97.55,
     "drift_pt": {
      "median": 1585.3,
-     "p90": 1596.1
+     "p90": 1586.0
     },
-    "first_line_offset_pt": 0.9,
+    "first_line_offset_pt": 248.4,
     "page_ratio": 1.692
    },
    "structure": {
@@ -609,13 +687,32 @@
      "p1 vector #000000 399\u00d74 at (107, 80)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "NewCMMath",
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "ArialMT",
+     "CambriaMath",
+     "DejaVuSansMono",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath",
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 20,
+    "drawings": 7,
     "gaps": 100.0,
     "gap_pairs": 1068,
-    "ragged_before": 26,
-    "ragged_after": 26
+    "ragged_before": 28,
+    "ragged_after": 28
    }
   },
   "brilliant-cv": {
@@ -631,7 +728,7 @@
    "status": "ok",
    "scores": {
     "content": 98.36,
-    "placement": 96.71,
+    "placement": 96.7,
     "spacing": 87.06,
     "breaks": 96.59,
     "strict": 20.82,
@@ -653,7 +750,7 @@
     "recall": 98.36,
     "precision": 98.36,
     "strict": 20.82,
-    "placement": 96.71,
+    "placement": 96.7,
     "spacing": 87.06,
     "breaks": 96.59,
     "drift_pt": {
@@ -723,6 +820,25 @@
      "p2 picture 34\u00d79 at (40, 329)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "out": [
+     "ArialMT",
+     "CambriaMath",
+     "LibertinusSerif",
+     "NewCM10",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 93.55,
     "drawings": 31,
@@ -754,7 +870,7 @@
     "structure": 83.33,
     "paint": 99.8,
     "shapes": 28.11,
-    "follow": 20.0,
+    "follow": 33.33,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -831,9 +947,27 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "out": [
+     "ArialMT",
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 20.0,
-    "drawings": 5,
+    "follow": 33.33,
+    "drawings": 3,
     "gaps": 100.0,
     "gap_pairs": 54,
     "ragged_before": 6,
@@ -941,9 +1075,22 @@
      "p1 vector #000000 1\u00d715 at (452, 185)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 74,
+    "drawings": 2,
     "gaps": 100.0,
     "gap_pairs": 15,
     "ragged_before": 2,
@@ -960,7 +1107,7 @@
    "status": "ok",
    "scores": {
     "content": 100.0,
-    "placement": 98.42,
+    "placement": 100.0,
     "spacing": 95.65,
     "breaks": 100.0,
     "strict": 100.0,
@@ -982,7 +1129,7 @@
     "recall": 100.0,
     "precision": 100.0,
     "strict": 100.0,
-    "placement": 98.42,
+    "placement": 100.0,
     "spacing": 95.65,
     "breaks": 100.0,
     "drift_pt": {
@@ -1035,6 +1182,19 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
    },
    "editability": {
     "follow": null,
@@ -1149,9 +1309,25 @@
      "p2 vector #efefef 32\u00d79 at (115, 215)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "NewCMMath",
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "CambriaMath",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath",
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 39,
+    "drawings": 7,
     "gaps": 100.0,
     "gap_pairs": 83,
     "ragged_before": 12,
@@ -1178,8 +1354,8 @@
     "strict": 2.8,
     "structure": null,
     "paint": 100.0,
-    "shapes": 69.55,
-    "follow": 98.33,
+    "shapes": 61.2,
+    "follow": 90.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -1235,15 +1411,13 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 69.55,
+    "shapes": 61.2,
     "drawings_ref": 18,
     "drawings_out": 24,
     "lost": [],
     "changed": [
+     "4 vectors p1 527\u00d71 at (34, 76) rasterized as one picture",
      "p1 vector #fff2a8 254\u00d711 at (34, 611) resized to 261\u00d715",
-     "p1 vector #fff2a8 254\u00d711 at (308, 76) resized to 259\u00d715",
-     "p1 vector #1b3a6b 527\u00d71 at (34, 67) rasterized",
-     "p1 vector #1b3a6b 254\u00d71 at (34, 84) rasterized",
      "p1 vector #1b3a6b 254\u00d71 at (34, 202) rasterized",
      "p1 vector #1b3a6b 254\u00d71 at (34, 275) rasterized",
      "p1 vector #1b3a6b 254\u00d71 at (34, 426) rasterized",
@@ -1254,17 +1428,35 @@
      "p1 vector #c0202a 1\u00d724 at (288, 378) resized to 1\u00d713"
     ],
     "extra": [
+     "p1 vector #fff2a8 259\u00d715 at (306, 212)",
      "p1 vector #fff2a8 260\u00d70 at (33, 682)",
      "p1 vector #fff2a8 260\u00d70 at (33, 697)",
+     "p1 vector #c0202a 260\u00d71 at (306, 245)",
      "p1 vector #fff2a8 259\u00d70 at (306, 212)",
      "p1 vector #fff2a8 259\u00d70 at (306, 227)",
+     "p1 picture 254\u00d71 at (308, 156)",
      "p1 vector #c0202a 1\u00d713 at (32, 434)",
      "p1 vector #c0202a 1\u00d713 at (289, 434)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "Cambria",
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 98.33,
-    "drawings": 60,
+    "follow": 90.0,
+    "drawings": 10,
     "gaps": 100.0,
     "gap_pairs": 116,
     "ragged_before": 45,
@@ -1288,7 +1480,7 @@
     "structure": 100.0,
     "paint": 99.88,
     "shapes": 93.85,
-    "follow": 94.74,
+    "follow": 85.71,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -1357,9 +1549,24 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "Cambria",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 94.74,
-    "drawings": 19,
+    "follow": 85.71,
+    "drawings": 7,
     "gaps": 100.0,
     "gap_pairs": 51,
     "ragged_before": 0,
@@ -1383,8 +1590,8 @@
     "strict": 54.26,
     "structure": 76.0,
     "paint": 99.97,
-    "shapes": 83.61,
-    "follow": 97.5,
+    "shapes": 53.39,
+    "follow": 100.0,
     "gaps": 98.24,
     "page_ratio": 1.0
    },
@@ -1451,25 +1658,49 @@
     "painted_cells_out": 10
    },
    "drawings": {
-    "shapes": 83.61,
+    "shapes": 53.39,
     "drawings_ref": 32,
     "drawings_out": 24,
-    "lost": [
-     "p5 vector #ffffff 86\u00d757 at (273, 309)"
-    ],
+    "lost": [],
     "changed": [
      "5 vectors p1 115\u00d748 at (254, 65) rasterized as one picture",
-     "p5 vector #3178c6 113\u00d7113 at (255, 261) rasterized",
+     "2 vectors p5 113\u00d7113 at (255, 267) rasterized as one picture",
+     "5 vectors p6 397\u00d7148 at (113, 176) rasterized as one picture",
      "p10 vector #000000 159\u00d71 at (113, 337) rasterized",
      "p12 vector #000000 159\u00d71 at (113, 369) rasterized",
-     "p5 vector #000000 16\u00d71 at (309, 629) resized to 13\u00d71",
-     "4 vectors rasterized as one picture, moved to p6 397\u00d7148 at (113, 176)"
+     "p5 vector #000000 16\u00d71 at (309, 629) resized to 13\u00d71"
     ],
-    "extra": []
+    "extra": [
+     "p6 vector #fafafa 397\u00d7148 at (113, 172)"
+    ]
+   },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "ArialMT",
+     "Cambria",
+     "CambriaMath",
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)",
+     "LibertinusSerif Bold Italic (stroked)"
+    ],
+    "ok": false
    },
    "editability": {
-    "follow": 97.5,
-    "drawings": 40,
+    "follow": 100.0,
+    "drawings": 11,
     "gaps": 98.24,
     "gap_pairs": 850,
     "ragged_before": 4,
@@ -1495,7 +1726,7 @@
     "strict": 64.19,
     "structure": 64.43,
     "paint": 99.98,
-    "shapes": 61.42,
+    "shapes": 53.37,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -1563,7 +1794,7 @@
     "painted_cells_out": 76
    },
    "drawings": {
-    "shapes": 61.42,
+    "shapes": 53.37,
     "drawings_ref": 131,
     "drawings_out": 69,
     "lost": [
@@ -1581,37 +1812,60 @@
      "p9 vector #800080 31\u00d732 at (230, 134)"
     ],
     "changed": [
-     "10 vectors p1 88\u00d788 at (115, 71) rasterized as one picture",
-     "10 vectors p1 88\u00d788 at (392, 71) rasterized as one picture",
-     "6 vectors p7 454\u00d782 at (71, 283) rasterized as one picture",
+     "11 vectors p1 88\u00d788 at (115, 71) rasterized as one picture",
+     "11 vectors p1 88\u00d788 at (392, 71) rasterized as one picture",
+     "7 vectors p7 454\u00d782 at (71, 283) rasterized as one picture",
      "7 vectors p7 454\u00d768 at (71, 422) rasterized as one picture",
-     "3 vectors p7 454\u00d755 at (71, 588) rasterized as one picture",
+     "5 vectors p7 454\u00d726 at (71, 534) rasterized as one picture",
+     "7 vectors p7 454\u00d755 at (71, 588) rasterized as one picture",
      "2 vectors p9 201\u00d7201 at (82, 245) rasterized as one picture",
      "p3 vector #000000 395\u00d72 at (122, 240) resized to 395\u00d73",
      "p3 vector #000000 379\u00d72 at (138, 290) resized to 379\u00d73",
      "p3 vector #000000 374\u00d72 at (144, 254) resized to 374\u00d73",
      "p3 vector #000000 370\u00d72 at (147, 131) resized to 370\u00d73",
-     "p3 vector #000000 350\u00d72 at (167, 269) resized to 350\u00d73",
-     "p3 vector #000000 346\u00d72 at (171, 153) resized to 346\u00d73"
+     "p3 vector #000000 350\u00d72 at (167, 269) resized to 350\u00d73"
     ],
     "extra": [
      "p7 vector #fff2f2 454\u00d781 at (71, 283)",
+     "p7 vector #f2e6f2 454\u00d754 at (71, 517)",
      "p8 picture 288\u00d759 at (71, 368)",
      "p7 picture 454\u00d726 at (71, 686)",
      "p7 vector #f2e6f2 454\u00d725 at (71, 458)",
+     "p7 vector #fff6e6 454\u00d725 at (71, 583)",
      "p7 picture 58\u00d729 at (71, 504)",
      "p7 picture 50\u00d728 at (71, 393)",
      "p8 picture 117\u00d712 at (71, 554)",
      "p9 vector #2ecc40 61\u00d714 at (280, 597)",
      "p9 vector #2ecc40 72\u00d73 at (275, 612)",
-     "p9 vector #2ecc40 71\u00d71 at (275, 597)",
-     "p9 vector #000000 0\u00d717 at (274, 562)",
-     "p9 vector #000000 0\u00d717 at (274, 597)"
+     "p9 vector #2ecc40 71\u00d71 at (275, 597)"
     ]
+   },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "ArialMT",
+     "CambriaMath",
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "SegoeUISymbol",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 81,
+    "drawings": 34,
     "gaps": 100.0,
     "gap_pairs": 1143,
     "ragged_before": 8,
@@ -1704,6 +1958,17 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 3,
@@ -1732,7 +1997,7 @@
     "structure": 100.0,
     "paint": 93.57,
     "shapes": 99.84,
-    "follow": 88.24,
+    "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -1808,9 +2073,23 @@
      "p1 picture 23\u00d7227 at (472, 148)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 88.24,
-    "drawings": 17,
+    "follow": 100.0,
+    "drawings": 3,
     "gaps": 100.0,
     "gap_pairs": 64,
     "ragged_before": 1,
@@ -1827,34 +2106,34 @@
    },
    "status": "ok",
    "scores": {
-    "content": 88.56,
+    "content": 87.07,
     "placement": 100.0,
-    "spacing": 92.31,
-    "breaks": 97.26,
-    "strict": 14.42,
+    "spacing": 92.45,
+    "breaks": 97.14,
+    "strict": 14.85,
     "structure": 9.38,
     "paint": 100.0,
-    "shapes": 0.3,
+    "shapes": 68.97,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.167
    },
    "layout": {
-    "words_ref": 312,
+    "words_ref": 303,
     "words_out": 370,
-    "words_matched": 302,
+    "words_matched": 293,
     "pages_ref": 18,
     "pages_out": 21,
-    "content": 88.56,
+    "content": 87.07,
     "order": 100.0,
-    "recall": 96.79,
-    "precision": 81.62,
-    "strict": 14.42,
+    "recall": 96.7,
+    "precision": 79.19,
+    "strict": 14.85,
     "placement": 100.0,
-    "spacing": 92.31,
-    "breaks": 97.26,
+    "spacing": 92.45,
+    "breaks": 97.14,
     "drift_pt": {
-     "median": 800.7,
+     "median": 800.6,
      "p90": 2482.4
     },
     "first_line_offset_pt": 0.0,
@@ -1898,20 +2177,34 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 0.3,
-    "drawings_ref": 4,
+    "shapes": 68.97,
+    "drawings_ref": 3,
     "drawings_out": 2,
-    "lost": [
-     "p1 vector #f70146 768\u00d7284 at (21, 509)"
-    ],
+    "lost": [],
     "changed": [
      "2 vectors p1 91\u00d731 at (252, 50) rasterized as one picture"
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "Cambria",
+     "NewCM10",
+     "TimesNewRomanPS"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "NewCM10 Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 2,
+    "drawings": 1,
     "gaps": 100.0,
     "gap_pairs": 68,
     "ragged_before": 18,
@@ -1935,8 +2228,8 @@
     "strict": 36.46,
     "structure": 64.28,
     "paint": 99.9,
-    "shapes": 25.11,
-    "follow": 99.03,
+    "shapes": 30.2,
+    "follow": 91.67,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -2001,30 +2294,30 @@
     "painted_cells_out": 2
    },
    "drawings": {
-    "shapes": 25.11,
+    "shapes": 30.2,
     "drawings_ref": 241,
     "drawings_out": 63,
     "lost": [
      "p5 vector #1cc6b5 72\u00d772 at (264, 150)",
      "p5 vector #ffffff 72\u00d772 at (267, 145)",
-     "p4 vector #1cc6b5 70\u00d770 at (165, 339)",
-     "p5 vector #1cc6b5 70\u00d770 at (165, 345)",
-     "p5 vector #1cc6b5 70\u00d770 at (364, 345)",
      "p5 vector #269daf 61\u00d761 at (272, 150)",
      "p5 vector #1cc6b5 50\u00d763 at (224, 172)",
      "p5 vector #ffffff 50\u00d763 at (227, 166)",
      "p5 vector #1cc6b5 48\u00d761 at (326, 366)",
      "p5 vector #ffffff 48\u00d761 at (129, 360)",
      "p5 vector #ffffff 48\u00d761 at (329, 360)",
-     "p5 vector #1cc6b5 48\u00d761 at (126, 366)"
+     "p5 vector #1cc6b5 48\u00d761 at (126, 366)",
+     "p4 vector #ffffff 48\u00d761 at (129, 355)",
+     "p4 vector #1cc6b5 48\u00d761 at (126, 361)",
+     "p5 vector #269daf 40\u00d753 at (232, 171)"
     ],
     "changed": [
-     "10 vectors p4 187\u00d7105 at (104, 299) rasterized as one picture",
-     "10 vectors p4 187\u00d7105 at (304, 299) rasterized as one picture",
-     "10 vectors p5 187\u00d7105 at (104, 305) rasterized as one picture",
-     "10 vectors p5 187\u00d7105 at (304, 305) rasterized as one picture",
+     "14 vectors p4 187\u00d7105 at (104, 299) rasterized as one picture",
+     "14 vectors p4 187\u00d7105 at (304, 299) rasterized as one picture",
+     "14 vectors p5 187\u00d7105 at (104, 305) rasterized as one picture",
+     "14 vectors p5 187\u00d7105 at (304, 305) rasterized as one picture",
      "37 vectors rasterized as one picture, moved to p4 193\u00d7109 at (201, 515)",
-     "27 vectors rasterized as one picture, moved to p3 193\u00d7109 at (201, 501)"
+     "23 vectors rasterized as one picture, moved to p3 193\u00d7109 at (201, 501)"
     ],
     "extra": [
      "p3 picture 236\u00d748 at (179, 145)",
@@ -2041,9 +2334,28 @@
      "p3 vector #000000 1\u00d716 at (265, 420)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "CambriaMath",
+     "NewCM10",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "NewCM10 Italic",
+     "NewCM10 Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 99.03,
-    "drawings": 103,
+    "follow": 91.67,
+    "drawings": 12,
     "gaps": 100.0,
     "gap_pairs": 139,
     "ragged_before": 4,
@@ -2131,6 +2443,21 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "CambriaMath",
+     "LibertinusSerif"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
    },
    "editability": {
     "follow": 100.0,
@@ -2227,6 +2554,17 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 3,
@@ -2250,13 +2588,13 @@
    "status": "ok",
    "scores": {
     "content": 97.01,
-    "placement": 99.63,
+    "placement": 99.62,
     "spacing": 97.44,
     "breaks": 95.0,
     "strict": 16.24,
     "structure": 75.76,
     "paint": 100.0,
-    "shapes": 1.96,
+    "shapes": 1.99,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2272,7 +2610,7 @@
     "recall": 97.09,
     "precision": 96.93,
     "strict": 16.24,
-    "placement": 99.63,
+    "placement": 99.62,
     "spacing": 97.44,
     "breaks": 95.0,
     "drift_pt": {
@@ -2323,7 +2661,7 @@
     "painted_cells_out": 0
    },
    "drawings": {
-    "shapes": 1.96,
+    "shapes": 1.99,
     "drawings_ref": 37,
     "drawings_out": 30,
     "lost": [
@@ -2341,7 +2679,7 @@
      "p1 vector #000000 58\u00d71 at (134, 653)"
     ],
     "changed": [
-     "10 vectors p2 353\u00d7143 at (135, 333) rasterized as one picture"
+     "11 vectors p2 353\u00d7143 at (135, 333) rasterized as one picture"
     ],
     "extra": [
      "p1 vector #000000 144\u00d70 at (135, 649)",
@@ -2358,9 +2696,31 @@
      "p2 vector #000000 0\u00d712 at (208, 213)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "CambriaMath",
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "NewCM10 Italic",
+     "NewCM10 Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 50,
+    "drawings": 4,
     "gaps": 100.0,
     "gap_pairs": 196,
     "ragged_before": 19,
@@ -2451,6 +2811,19 @@
     ],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
    },
    "editability": {
     "follow": null,
@@ -2548,6 +2921,26 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "ArialMT",
+     "CambriaMath",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
    },
    "editability": {
     "follow": 66.67,
@@ -2648,6 +3041,29 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "ArialMT",
+     "Cambria",
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "SegoeUISymbol",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 8,
@@ -2739,9 +3155,22 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "out": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 6,
+    "drawings": 5,
     "gaps": 25.0,
     "gap_pairs": 8,
     "ragged_before": 6,
@@ -2830,6 +3259,19 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "out": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 1,
@@ -2859,7 +3301,7 @@
     "structure": 100.0,
     "paint": 82.74,
     "shapes": 24.16,
-    "follow": 97.12,
+    "follow": 85.71,
     "gaps": 100.0,
     "page_ratio": 2.0
    },
@@ -2928,12 +3370,10 @@
      "p1 vector #b8892b 1\u00d717 at (564, 102)"
     ],
     "changed": [
-     "17 vectors p1 177\u00d7842 at (0, 0) rasterized as one picture",
-     "p1 vector #b8892b 2\u00d755 at (206, 146) rasterized",
+     "19 vectors p1 177\u00d7842 at (0, 0) rasterized as one picture",
      "p1 vector #d9b45c 1\u00d767 at (384, 555) rasterized",
      "p1 vector #d3d9e1 1\u00d761 at (326, 661) rasterized",
-     "p1 vector #d3d9e1 1\u00d749 at (444, 661) rasterized",
-     "p1 vector #b8892b 4\u00d74 at (207, 663) rasterized"
+     "p1 vector #d3d9e1 1\u00d749 at (444, 661) rasterized"
     ],
     "extra": [
      "p2 picture 177\u00d7842 at (0, 0)",
@@ -2950,9 +3390,25 @@
      "p1 vector #e9edf2 185\u00d711 at (216, 517)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "Cambria",
+     "CambriaMath",
+     "LibertinusSerif",
+     "TimesNewRomanPS"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 97.12,
-    "drawings": 208,
+    "follow": 85.71,
+    "drawings": 14,
     "gaps": 100.0,
     "gap_pairs": 324,
     "ragged_before": 0,
@@ -3066,6 +3522,19 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
    },
    "editability": {
     "follow": null,
@@ -3193,9 +3662,32 @@
      "p4 picture 11\u00d711 at (412, 503)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "out": [
+     "AppleColorEmoji",
+     "ArialMT",
+     "Batang",
+     "Cambria",
+     "LibertinusSerif",
+     "MS",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCM10"
+    ],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 31,
+    "drawings": 22,
     "gaps": 100.0,
     "gap_pairs": 90,
     "ragged_before": 1,
@@ -3296,6 +3788,25 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10"
+    ],
+    "out": [
+     "ArialMT",
+     "Cambria",
+     "CambriaMath",
+     "LibertinusSerif",
+     "NewCM10",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 25.0,
     "drawings": 4,
@@ -3384,6 +3895,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 0.0,
@@ -3480,6 +4002,19 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -3571,6 +4106,19 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -3593,7 +4141,7 @@
    "status": "ok",
    "scores": {
     "content": 100.0,
-    "placement": 99.47,
+    "placement": 99.46,
     "spacing": 87.5,
     "breaks": 98.4,
     "strict": 80.63,
@@ -3615,7 +4163,7 @@
     "recall": 100.0,
     "precision": 100.0,
     "strict": 80.63,
-    "placement": 99.47,
+    "placement": 99.46,
     "spacing": 87.5,
     "breaks": 98.4,
     "drift_pt": {
@@ -3673,6 +4221,21 @@
      "p2 vector #000000 37\u00d71 at (108, 79) resized to 23\u00d72"
     ],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "Cambria",
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
    },
    "editability": {
     "follow": 10.0,
@@ -3762,6 +4325,19 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "Roboto"
+    ],
+    "out": [
+     "ArialMT"
+    ],
+    "substituted": [
+     "Roboto"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -3848,6 +4424,17 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "Roboto"
+    ],
+    "out": [
+     "Roboto"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
    },
    "editability": {
     "follow": 100.0,
@@ -3944,9 +4531,24 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "CopperplateCCBold",
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "Cambria",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 14,
+    "drawings": 3,
     "gaps": 100.0,
     "gap_pairs": 96,
     "ragged_before": 2,
@@ -4038,6 +4640,17 @@
     ],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "Roboto"
+    ],
+    "out": [
+     "Roboto"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 1,
@@ -4124,6 +4737,19 @@
     "lost": [],
     "changed": [],
     "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "Figtree"
+    ],
+    "out": [
+     "Figtree"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "Figtree Bold (stroked)"
+    ],
+    "ok": false
    },
    "editability": {
     "follow": null,
@@ -4243,6 +4869,17 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -4335,6 +4972,21 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif",
+     "TimesNewRomanPS"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -4352,14 +5004,14 @@
    "status": "ok",
    "scores": {
     "content": 99.63,
-    "placement": 99.33,
+    "placement": 99.55,
     "spacing": 99.12,
     "breaks": 95.07,
     "strict": 58.39,
     "structure": 69.44,
     "paint": 100.0,
     "shapes": 96.23,
-    "follow": 94.74,
+    "follow": 75.0,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -4374,7 +5026,7 @@
     "recall": 99.58,
     "precision": 99.68,
     "strict": 58.39,
-    "placement": 99.33,
+    "placement": 99.55,
     "spacing": 99.12,
     "breaks": 95.07,
     "drift_pt": {
@@ -4441,9 +5093,26 @@
      "p3 vector #000000 0\u00d72 at (296, 552)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "CambriaMath",
+     "NewCM10"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "NewCM10 Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 94.74,
-    "drawings": 38,
+    "follow": 75.0,
+    "drawings": 4,
     "gaps": 100.0,
     "gap_pairs": 108,
     "ragged_before": 1,
@@ -4539,6 +5208,21 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "ArialMT",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -4631,6 +5315,19 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": null,
     "drawings": 0,
@@ -4662,8 +5359,8 @@
     "strict": 41.77,
     "structure": 87.5,
     "paint": 0.0,
-    "shapes": 21.67,
-    "follow": 100.0,
+    "shapes": 19.6,
+    "follow": null,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -4725,40 +5422,61 @@
     "painted_cells_out": 66
    },
    "drawings": {
-    "shapes": 21.67,
+    "shapes": 19.6,
     "drawings_ref": 24,
     "drawings_out": 16,
     "lost": [
+     "p2 vector #f4ebdd 595\u00d7842 at (0, 0)",
      "p2 vector #ffffff 595\u00d7842 at (0, 0)",
      "p3 vector #bfbfbf 595\u00d7842 at (0, 0)",
      "p3 vector #bfbfbf 595\u00d7842 at (0, 0)",
      "p3 vector #f4ebdd 595\u00d7842 at (0, 0)",
-     "p3 vector #ffffff 595\u00d7842 at (0, 0)",
-     "p3 vector #65594c 408\u00d7104 at (79, 422)",
-     "p3 vector #65594c 408\u00d7104 at (78, 421)",
-     "p3 vector #ffffff 408\u00d7104 at (78, 420)"
+     "p3 vector #ffffff 595\u00d7842 at (0, 0)"
     ],
     "changed": [
      "3 vectors p1 451\u00d7842 at (0, 0) rasterized as one picture",
-     "3 vectors p3 451\u00d7842 at (0, 0) rasterized as one picture",
+     "3 vectors p2 451\u00d7842 at (0, 0) rasterized as one picture",
+     "6 vectors p3 451\u00d7842 at (0, 0) rasterized as one picture",
      "p1 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
      "p1 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
      "p1 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized",
      "p1 vector #ffffff 595\u00d7842 at (0, 0) rasterized",
      "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-     "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized",
-     "p2 vector #f4ebdd 595\u00d7842 at (0, 0) rasterized"
+     "p2 vector #bfbfbf 595\u00d7842 at (0, 0) rasterized"
     ],
     "extra": [
+     "p2 vector #000000 422\u00d70 at (76, 508)",
+     "p2 vector #000000 422\u00d70 at (76, 104)",
+     "p2 vector #000000 422\u00d70 at (76, 169)",
      "p1 vector #231f1a 33\u00d73 at (266, 132)",
      "p1 vector #231f1a 79\u00d71 at (182, 133)",
      "p1 vector #231f1a 79\u00d71 at (303, 133)",
      "p3 vector #000000 7\u00d71 at (257, 154)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "Cambria",
+     "CambriaMath",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "LibertinusSerif Italic",
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 100.0,
-    "drawings": 29,
+    "follow": null,
+    "drawings": 0,
     "gaps": 100.0,
     "gap_pairs": 112,
     "ragged_before": 6,
@@ -4848,6 +5566,20 @@
     "changed": [],
     "extra": []
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
     "drawings": 2,
@@ -4875,7 +5607,7 @@
     "structure": 100.0,
     "paint": 100.0,
     "shapes": 90.0,
-    "follow": 90.08,
+    "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 0.833
    },
@@ -4967,9 +5699,23 @@
      "p3 vector #000000 1\u00d730 at (72, 645)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "TeXGyreTermes"
+    ],
+    "out": [
+     "ArialMT",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "TeXGyreTermes"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
    "editability": {
-    "follow": 90.08,
-    "drawings": 121,
+    "follow": 100.0,
+    "drawings": 9,
     "gaps": 100.0,
     "gap_pairs": 670,
     "ragged_before": 24,
@@ -4988,14 +5734,14 @@
    "status": "ok",
    "scores": {
     "content": 99.65,
-    "placement": 97.63,
+    "placement": 99.1,
     "spacing": 96.88,
     "breaks": 95.19,
     "strict": 97.47,
     "structure": 70.0,
     "paint": 99.6,
     "shapes": 99.65,
-    "follow": 98.33,
+    "follow": 97.22,
     "gaps": 100.0,
     "page_ratio": 1.0
    },
@@ -5010,7 +5756,7 @@
     "recall": 99.72,
     "precision": 99.58,
     "strict": 97.47,
-    "placement": 97.63,
+    "placement": 99.1,
     "spacing": 96.88,
     "breaks": 95.19,
     "drift_pt": {
@@ -5092,9 +5838,34 @@
      "p3 picture 12\u00d712 at (416, 333)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "AppleColorEmoji",
+     "AppleSymbols",
+     "ArialMT",
+     "Cambria",
+     "CambriaMath",
+     "DejaVuSansMono",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)",
+     "LibertinusSerif Bold Italic (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 98.33,
-    "drawings": 60,
+    "follow": 97.22,
+    "drawings": 36,
     "gaps": 100.0,
     "gap_pairs": 203,
     "ragged_before": 15,
@@ -5211,9 +5982,31 @@
      "p2 vector #000000 1\u00d715 at (461, 223)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif",
+     "NewCM10",
+     "NewCMMath"
+    ],
+    "out": [
+     "CambriaMath",
+     "LibertinusSerif",
+     "NewCM10",
+     "SegoeUISymbol",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [
+     "NewCM10 Italic",
+     "NewCM10 Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
     "follow": 100.0,
-    "drawings": 58,
+    "drawings": 13,
     "gaps": 100.0,
     "gap_pairs": 135,
     "ragged_before": 12,
@@ -5239,7 +6032,7 @@
     "structure": 100.0,
     "paint": 100.0,
     "shapes": 87.87,
-    "follow": 90.5,
+    "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.333
    },
@@ -5338,9 +6131,24 @@
      "p1 vector #000000 1\u00d770 at (219, 159)"
     ]
    },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "ArialMT",
+     "LibertinusSerif",
+     "TimesNewRomanPSMT"
+    ],
+    "substituted": [],
+    "synthesized": [
+     "LibertinusSerif Bold (stroked)"
+    ],
+    "ok": false
+   },
    "editability": {
-    "follow": 90.5,
-    "drawings": 200,
+    "follow": 100.0,
+    "drawings": 37,
     "gaps": 100.0,
     "gap_pairs": 370,
     "ragged_before": 1,
