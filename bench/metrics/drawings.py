@@ -27,6 +27,7 @@ SIZE_MIN_PT = 2.0
 MIN_SIZE_RATIO = 0.5
 RASTERIZED_CREDIT = 0.5
 NEAR_PT = 200.0
+FRAME_MIN_PT = 6.0
 MIN_WEIGHT = 2.0
 
 
@@ -72,21 +73,55 @@ def read(pdf: Path) -> list[Drawing]:
                     if obj.type == raw.FPDF_PAGEOBJ_IMAGE:
                         out.append(Drawing(p, "picture", None, left, h - top, right, h - bottom))
                         continue
-                    colour = None
-                    if raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke):
-                        if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
-                            colour = (r.value, g.value, b.value)
-                        elif stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
-                            colour = (r.value, g.value, b.value)
-                    if colour is None:
+                    if not raw.FPDFPath_GetDrawMode(obj.raw, fillmode, stroke):
                         continue
-                    d = Drawing(p, "vector", colour, left, h - top, right, h - bottom)
-                    if d.weight >= MIN_WEIGHT:
-                        out.append(d)
+                    fill = stroke_colour = None
+                    if fillmode.value and raw.FPDFPageObj_GetFillColor(obj.raw, r, g, b, a) and a.value:
+                        fill = (r.value, g.value, b.value)
+                    if stroke.value and raw.FPDFPageObj_GetStrokeColor(obj.raw, r, g, b, a) and a.value:
+                        stroke_colour = (r.value, g.value, b.value)
+                    box = Drawing(p, "vector", fill or stroke_colour, left, h - top, right, h - bottom)
+                    if stroke_colour and _is_frame(obj, box):
+                        if fill:
+                            out.append(box)
+                        out.extend(_edges(box, stroke_colour, _stroke_width(obj)))
+                    elif box.colour and box.weight >= MIN_WEIGHT:
+                        out.append(box)
                 out.extend(_underscore_rules(page, p, h))
         finally:
             doc.close()
     return out
+
+
+def _is_frame(obj, box: Drawing) -> bool:
+    """A stroked rectangle: straight segments only, big enough in both
+    directions to read as a frame rather than a rule."""
+    if box.w < FRAME_MIN_PT or box.h < FRAME_MIN_PT:
+        return False
+    n = raw.FPDFPath_CountSegments(obj.raw)
+    if not 4 <= n <= 6:
+        return False
+    return all(
+        raw.FPDFPathSegment_GetType(raw.FPDFPath_GetPathSegment(obj.raw, i)) != raw.FPDF_SEGMENT_BEZIERTO
+        for i in range(n)
+    )
+
+
+def _stroke_width(obj) -> float:
+    w = ctypes.c_float()
+    return w.value if raw.FPDFPageObj_GetStrokeWidth(obj.raw, w) and w.value > 0 else 1.0
+
+
+def _edges(box: Drawing, colour: tuple, sw: float) -> list[Drawing]:
+    """A frame drawn as one stroked rectangle and one drawn as four border
+    lines, as Word draws paragraph borders, both become their four edges."""
+    p, x0, y0, x1, y1 = box.page, box.x0, box.y0, box.x1, box.y1
+    return [
+        Drawing(p, "vector", colour, x0, y0, x1, y0 + sw),
+        Drawing(p, "vector", colour, x0, y1 - sw, x1, y1),
+        Drawing(p, "vector", colour, x0, y0, x0 + sw, y1),
+        Drawing(p, "vector", colour, x1 - sw, y0, x1, y1),
+    ]
 
 
 def _underscore_rules(page, p: int, h: float) -> list[Drawing]:

@@ -95,3 +95,16 @@ def test_compare_leaves_out_infra_failures():
                                        "scores": {"content": 0.0}}, "b": ok}}
     r = compare.compare(base, new)
     assert r["regressions"] == [] and list(r["infra"]) == ["a"] and r["summary_new"]["cases"] == 1
+
+
+def test_frame_edges_match_border_lines():
+    from bench.metrics.drawings import Drawing, _edges, credit, merge
+
+    frame = _edges(Drawing(0, "vector", (0, 0, 0), 50, 100, 533, 148), (0, 0, 0), 0.5)
+    borders = merge([
+        Drawing(0, "vector", (0, 0, 0), 50, 100, 300, 100.6), Drawing(0, "vector", (0, 0, 0), 300, 100, 533, 100.6),
+        Drawing(0, "vector", (0, 0, 0), 50, 147.4, 533, 148),
+        Drawing(0, "vector", (0, 0, 0), 50, 100, 50.6, 148), Drawing(0, "vector", (0, 0, 0), 532.4, 100, 533, 148),
+    ])
+    assert len(borders) == 4
+    assert all(max(credit(e, b) for b in borders) == 1.0 for e in frame)
