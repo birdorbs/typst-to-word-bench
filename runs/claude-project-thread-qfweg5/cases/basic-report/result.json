@@ -61,6 +61,14 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 2,
+  "drawings_out": 2,
+  "lost": [],
+  "changed": [],
+  "extra": []
+ },
  "editability": {
   "follow": 50.0,
   "drawings": 2,
@@ -78,6 +86,7 @@
   "strict": 32.38,
   "structure": 100.0,
   "paint": 100.0,
+  "shapes": 100.0,
   "follow": 50.0,
   "gaps": 100.0,
   "page_ratio": 1.0

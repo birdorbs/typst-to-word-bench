@@ -1,5 +1,0 @@
-npm error code EJSONPARSE
-npm error JSON.parse Invalid package.json: JSONParseError: Unexpected end of JSON input while parsing empty string
-npm error JSON.parse Failed to parse JSON data.
-npm error JSON.parse Note: package.json must be actual JSON, not just JavaScript.
-npm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T03_33_12_782Z-debug-0.log

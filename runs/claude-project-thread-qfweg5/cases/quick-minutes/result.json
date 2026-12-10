@@ -4,19 +4,105 @@
  "issues": [
   2656
  ],
- "status": "failed",
- "failed_at": "convert",
- "error": "quick-minutes: adopt failed: npm error code EJSONPARSE\nnpm error JSON.parse Invalid package.json: JSONParseError: Unexpected end of JSON input while parsing empty string\nnpm error JSON.parse Failed to parse JSON data.\nnpm error JSON.parse Note: package.json must be actual JSON, not just JavaScript.\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T03_33_12_782Z-debug-0.log",
+ "warnings": {
+  "docx::link_internal": 1,
+  "docx::unstructured_text": 1,
+  "typst::compile": 1
+ },
+ "layout": {
+  "words_ref": 424,
+  "words_out": 424,
+  "words_matched": 424,
+  "pages_ref": 4,
+  "pages_out": 4,
+  "content": 100.0,
+  "order": 97.64,
+  "recall": 100.0,
+  "precision": 100.0,
+  "strict": 85.14,
+  "placement": 96.23,
+  "spacing": 81.01,
+  "breaks": 100.0,
+  "drift_pt": {
+   "median": 10.0,
+   "p90": 14.4
+  },
+  "first_line_offset_pt": 10.0,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 22,
+   "list_items": 0,
+   "tables": 0,
+   "equations": 0,
+   "links": 12,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 108,
+   "headings": 11,
+   "tables": 26,
+   "equations": 0,
+   "links": 8,
+   "footnotes": 0,
+   "line_breaks": 6,
+   "pictures": 0,
+   "shapes": 18,
+   "text_boxes": 10,
+   "fields": {
+    "TOC": 1,
+    "PAGE": 1,
+    "SECTIONPAGES": 1
+   }
+  },
+  "structure": 58.34,
+  "kinds": {
+   "headings": 50.0,
+   "links": 66.67
+  }
+ },
+ "visual": {
+  "paint": 99.55,
+  "painted_cells_ref": 25,
+  "painted_cells_out": 26
+ },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 16,
+  "drawings_out": 22,
+  "lost": [],
+  "changed": [],
+  "extra": [
+   "p1 vector #000000 329\u00d70 at (210, 238)",
+   "p2 vector #000000 314\u00d70 at (225, 535)",
+   "p1 vector #000000 301\u00d70 at (237, 385)",
+   "p3 vector #000000 138\u00d71 at (257, 136)",
+   "p3 vector #000000 138\u00d71 at (113, 136)",
+   "p3 vector #000000 138\u00d71 at (401, 136)"
+  ]
+ },
+ "editability": {
+  "follow": 93.33,
+  "drawings": 30,
+  "gaps": 100.0,
+  "gap_pairs": 240,
+  "ragged_before": 8,
+  "ragged_after": 8
+ },
+ "status": "ok",
  "scores": {
-  "content": 0.0,
-  "placement": 0.0,
-  "spacing": 0.0,
-  "breaks": 0.0,
-  "strict": 0.0,
-  "structure": 0.0,
-  "paint": 0.0,
-  "follow": null,
-  "gaps": null,
-  "page_ratio": null
+  "content": 100.0,
+  "placement": 96.23,
+  "spacing": 81.01,
+  "breaks": 100.0,
+  "strict": 85.14,
+  "structure": 58.34,
+  "paint": 99.55,
+  "shapes": 100.0,
+  "follow": 93.33,
+  "gaps": 100.0,
+  "page_ratio": 1.0
  }
 }

@@ -60,6 +60,16 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 1
  },
+ "drawings": {
+  "shapes": 93.85,
+  "drawings_ref": 7,
+  "drawings_out": 7,
+  "lost": [],
+  "changed": [
+   "p1 vector #ffffff 44\u00d744 at (303, 521) rasterized"
+  ],
+  "extra": []
+ },
  "editability": {
   "follow": 85.71,
   "drawings": 7,
@@ -77,6 +87,7 @@
   "strict": 99.01,
   "structure": 100.0,
   "paint": 99.88,
+  "shapes": 93.85,
   "follow": 85.71,
   "gaps": 100.0,
   "page_ratio": 1.0

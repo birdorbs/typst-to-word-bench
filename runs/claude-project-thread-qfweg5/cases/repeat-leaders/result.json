@@ -10,7 +10,7 @@
   "pages_ref": 1,
   "pages_out": 1,
   "content": 100.0,
-  "order": 80.0,
+  "order": 100.0,
   "recall": 100.0,
   "precision": 100.0,
   "strict": 100.0,
@@ -54,13 +54,21 @@
   "painted_cells_ref": 0,
   "painted_cells_out": 0
  },
+ "drawings": {
+  "shapes": 100.0,
+  "drawings_ref": 1,
+  "drawings_out": 1,
+  "lost": [],
+  "changed": [],
+  "extra": []
+ },
  "editability": {
   "follow": null,
   "drawings": 0,
-  "gaps": null,
-  "gap_pairs": 0,
-  "ragged_before": 0,
-  "ragged_after": 0
+  "gaps": 100.0,
+  "gap_pairs": 1,
+  "ragged_before": 1,
+  "ragged_after": 1
  },
  "status": "ok",
  "scores": {
@@ -71,8 +79,9 @@
   "strict": 100.0,
   "structure": null,
   "paint": 100.0,
+  "shapes": 100.0,
   "follow": null,
-  "gaps": null,
+  "gaps": 100.0,
   "page_ratio": 1.0
  }
 }

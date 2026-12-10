@@ -58,6 +58,18 @@
   "painted_cells_ref": 7,
   "painted_cells_out": 7
  },
+ "drawings": {
+  "shapes": 50.0,
+  "drawings_ref": 3,
+  "drawings_out": 3,
+  "lost": [],
+  "changed": [
+   "p1 vector #dcdcdc 117\u00d760 at (240, 270) rasterized",
+   "p1 vector #cfe3f5 115\u00d759 at (240, 186) rasterized",
+   "p1 vector #000000 70\u00d770 at (263, 90) rasterized"
+  ],
+  "extra": []
+ },
  "editability": {
   "follow": 100.0,
   "drawings": 3,
@@ -75,6 +87,7 @@
   "strict": 100.0,
   "structure": null,
   "paint": 100.0,
+  "shapes": 50.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0
