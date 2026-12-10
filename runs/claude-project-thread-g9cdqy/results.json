@@ -5,9 +5,9 @@
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "d48f7991d3b8e9977bb7d39658db835273125e9e",
-  "started": "2026-12-10T05:04:43+00:00",
-  "finished": "2026-12-10T05:07:25+00:00"
+  "quillmark_commit": "b66966aed0cd5d59a86e8d5f3be0b12cecd58ec2",
+  "started": "2026-12-10T05:15:26+00:00",
+  "finished": "2026-12-10T05:18:08+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -2700,7 +2700,7 @@
     "precision": 100.0,
     "strict": 12.47,
     "placement": 99.74,
-    "spacing": 44.74,
+    "spacing": 50.0,
     "breaks": 98.94,
     "drift_pt": {
      "median": 66.8,
@@ -2757,7 +2757,7 @@
    "scores": {
     "content": 96.53,
     "placement": 99.74,
-    "spacing": 44.74,
+    "spacing": 50.0,
     "breaks": 98.94,
     "strict": 12.47,
     "structure": 95.83,
@@ -3028,13 +3028,13 @@
     "pages_ref": 2,
     "pages_out": 2,
     "content": 100.0,
-    "order": 98.43,
+    "order": 100.0,
     "recall": 100.0,
     "precision": 100.0,
-    "strict": 81.15,
+    "strict": 100.0,
     "placement": 100.0,
-    "spacing": 66.67,
-    "breaks": 96.79,
+    "spacing": 74.29,
+    "breaks": 100.0,
     "drift_pt": {
      "median": 2.8,
      "p90": 20.6
@@ -3079,9 +3079,9 @@
    },
    "editability": {
     "follow": 100.0,
-    "drawings": 2,
+    "drawings": 16,
     "gaps": 100.0,
-    "gap_pairs": 111,
+    "gap_pairs": 107,
     "ragged_before": 0,
     "ragged_after": 0
    },
@@ -3089,9 +3089,9 @@
    "scores": {
     "content": 100.0,
     "placement": 100.0,
-    "spacing": 66.67,
-    "breaks": 96.79,
-    "strict": 81.15,
+    "spacing": 74.29,
+    "breaks": 100.0,
+    "strict": 100.0,
     "structure": 100.0,
     "paint": 100.0,
     "follow": 100.0,
@@ -3509,20 +3509,90 @@
    "issues": [
     2656
    ],
-   "status": "failed",
-   "failed_at": "convert",
-   "error": "quick-minutes: adopt failed: npm error code ENOTEMPTY\nnpm error syscall rmdir\nnpm error path /home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/fflate/lib\nnpm error errno -39\nnpm error ENOTEMPTY: directory not empty, rmdir '/home/runner/.npm/_npx/f9eda0618c9e20d0/node_modules/fflate/lib'\nnpm error A complete log of this run can be found in: /home/runner/.npm/_logs/2026-12-10T05_04_43_494Z-debug-0.log",
+   "warnings": {
+    "docx::link_internal": 1,
+    "docx::unstructured_text": 1,
+    "typst::compile": 1
+   },
+   "layout": {
+    "words_ref": 424,
+    "words_out": 424,
+    "words_matched": 424,
+    "pages_ref": 4,
+    "pages_out": 4,
+    "content": 100.0,
+    "order": 97.41,
+    "recall": 100.0,
+    "precision": 100.0,
+    "strict": 83.25,
+    "placement": 96.23,
+    "spacing": 81.58,
+    "breaks": 100.0,
+    "drift_pt": {
+     "median": 10.0,
+     "p90": 21.9
+    },
+    "first_line_offset_pt": 10.0,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 22,
+     "list_items": 0,
+     "tables": 0,
+     "equations": 0,
+     "links": 12,
+     "footnotes": 0,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 108,
+     "headings": 8,
+     "tables": 26,
+     "equations": 0,
+     "links": 8,
+     "footnotes": 0,
+     "line_breaks": 6,
+     "pictures": 0,
+     "shapes": 18,
+     "text_boxes": 10,
+     "fields": {
+      "TOC": 1,
+      "PAGE": 1,
+      "SECTIONPAGES": 1
+     }
+    },
+    "structure": 51.52,
+    "kinds": {
+     "headings": 36.36,
+     "links": 66.67
+    }
+   },
+   "visual": {
+    "paint": 99.35,
+    "painted_cells_ref": 25,
+    "painted_cells_out": 33
+   },
+   "editability": {
+    "follow": 93.33,
+    "drawings": 30,
+    "gaps": 100.0,
+    "gap_pairs": 335,
+    "ragged_before": 8,
+    "ragged_after": 8
+   },
+   "status": "ok",
    "scores": {
-    "content": 0.0,
-    "placement": 0.0,
-    "spacing": 0.0,
-    "breaks": 0.0,
-    "strict": 0.0,
-    "structure": 0.0,
-    "paint": 0.0,
-    "follow": null,
-    "gaps": null,
-    "page_ratio": null
+    "content": 100.0,
+    "placement": 96.23,
+    "spacing": 81.58,
+    "breaks": 100.0,
+    "strict": 83.25,
+    "structure": 51.52,
+    "paint": 99.35,
+    "follow": 93.33,
+    "gaps": 100.0,
+    "page_ratio": 1.0
    }
   },
   "repeat-leaders": {
