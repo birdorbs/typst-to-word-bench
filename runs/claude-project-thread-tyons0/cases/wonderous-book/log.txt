@@ -8,7 +8,7 @@ runs/ci/cases/wonderous-book/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/wonderous-book/0.1.2/quill --today 2026-01-01 -o runs/ci/cases/wonderous-book/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-brikts4r --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/wonderous-book/lo runs/ci/cases/wonderous-book/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mb_obgnt --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/wonderous-book/lo runs/ci/cases/wonderous-book/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/wonderous-book/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/wonderous-book/lo/out.pdf using filter : writer_pdf_Export
 
@@ -17,14 +17,14 @@ Fontconfig error: Cannot load default config file: No such file: (null)
 Fontconfig error: No writable cache directories
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-brikts4r --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/wonderous-book/lo runs/ci/cases/wonderous-book/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mb_obgnt --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/wonderous-book/lo runs/ci/cases/wonderous-book/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/wonderous-book/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/wonderous-book/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-brikts4r --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/wonderous-book/lo runs/ci/cases/wonderous-book/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mb_obgnt --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/wonderous-book/lo runs/ci/cases/wonderous-book/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/wonderous-book/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/wonderous-book/lo/inline.pdf using filter : writer_pdf_Export
 

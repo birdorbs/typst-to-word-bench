@@ -18,8 +18,8 @@
   "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 9.1,
-   "p90": 9.2
+   "median": 10.8,
+   "p90": 11.1
   },
   "first_line_offset_pt": 10.3,
   "page_ratio": 1.0
@@ -70,10 +70,10 @@
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 552\u00d70 at (21, 110)",
-   "p1 vector #000000 552\u00d70 at (21, 178)",
-   "p1 vector #000000 552\u00d70 at (21, 772)",
-   "p1 vector #000000 552\u00d70 at (21, 564)"
+   "p1 vector #000000 552\u00d70 at (21, 111)",
+   "p1 vector #000000 552\u00d70 at (21, 179)",
+   "p1 vector #000000 552\u00d70 at (21, 775)",
+   "p1 vector #000000 552\u00d70 at (21, 566)"
   ]
  },
  "fonts": {
@@ -89,7 +89,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 8,
+  "drawings": 7,
   "gaps": 100.0,
   "gap_pairs": 244,
   "ragged_before": 22,

@@ -33,21 +33,21 @@ runs/ci/cases/silky-report-insa/ref.pdf
 $ /home/runner/work/typst-to-word-bench/typst-to-word-bench/quillmark/target/release/qmcli render /home/runner/work/typst-to-word-bench/typst-to-word-bench/work/cases/silky-report-insa/0.5.3/quill --today 2026-01-01 -o runs/ci/cases/silky-report-insa/out.docx --json
 [exit 0]
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_cae1y81 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/silky-report-insa/lo runs/ci/cases/silky-report-insa/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-ig8xgin1 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/silky-report-insa/lo runs/ci/cases/silky-report-insa/out.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/silky-report-insa/out.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/silky-report-insa/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_cae1y81 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/silky-report-insa/lo runs/ci/cases/silky-report-insa/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-ig8xgin1 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/silky-report-insa/lo runs/ci/cases/silky-report-insa/edited.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/silky-report-insa/edited.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/silky-report-insa/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 Fontconfig error: Cannot load default config file: No such file: (null)
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-_cae1y81 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/silky-report-insa/lo runs/ci/cases/silky-report-insa/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-ig8xgin1 --convert-to pdf:writer_pdf_Export --outdir runs/ci/cases/silky-report-insa/lo runs/ci/cases/silky-report-insa/inline.docx
 [exit 0]
 convert /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/silky-report-insa/inline.docx as a Writer document -> /home/runner/work/typst-to-word-bench/typst-to-word-bench/runs/ci/cases/silky-report-insa/lo/inline.pdf using filter : writer_pdf_Export
 

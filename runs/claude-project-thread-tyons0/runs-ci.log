@@ -1,17 +1,17 @@
 simple-technical-resume          ok     content=100.0 placement=99.2 spacing=100.0 breaks=100.0 strict=100.0 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
 letter-pro                       ok     content=100.0 placement=100.0 spacing=91.22 breaks=98.15 strict=97.25 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
-wonderous-book                   ok     content=99.8 placement=99.55 spacing=100.0 breaks=88.91 strict=0.16 structure=62.5 shapes=- paint=100.0 follow=- gaps=100.0
-ilm                              ok     content=98.32 placement=99.52 spacing=95.99 breaks=98.18 strict=60.87 structure=69.15 shapes=82.52 paint=99.98 follow=100.0 gaps=100.0
-arkheion                         ok     content=98.82 placement=98.6 spacing=95.41 breaks=98.1 strict=77.57 structure=98.75 shapes=82.61 paint=99.7 follow=100.0 gaps=100.0
-starter-journal-article          ok     content=99.15 placement=100.0 spacing=100.0 breaks=99.42 strict=99.15 structure=100.0 shapes=83.08 paint=100.0 follow=- gaps=100.0
-kunskap                          ok     content=100.0 placement=100.0 spacing=94.12 breaks=100.0 strict=100.0 structure=100.0 shapes=- paint=100.0 follow=- gaps=100.0
-silky-report-insa                ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=- shapes=96.66 paint=100.0 follow=- gaps=100.0
-invoice-maker                    ok     content=83.49 placement=97.8 spacing=88.0 breaks=100.0 strict=9.17 structure=100.0 shapes=100.0 paint=100.0 follow=100.0 gaps=100.0
-scholarly-epfl-thesis            ok     content=96.98 placement=99.12 spacing=97.1 breaks=92.94 strict=5.86 structure=84.47 shapes=44.33 paint=98.35 follow=100.0 gaps=100.0
+wonderous-book                   ok     content=99.8 placement=99.55 spacing=100.0 breaks=88.91 strict=0.16 structure=100.0 shapes=- paint=100.0 follow=- gaps=100.0
+ilm                              ok     content=98.44 placement=99.52 spacing=99.2 breaks=98.12 strict=69.17 structure=89.05 shapes=88.56 paint=99.98 follow=100.0 gaps=100.0
+arkheion                         ok     content=98.82 placement=98.6 spacing=97.67 breaks=98.1 strict=77.57 structure=98.75 shapes=93.2 paint=99.7 follow=100.0 gaps=100.0
+starter-journal-article          ok     content=98.3 placement=100.0 spacing=99.88 breaks=99.41 strict=98.3 structure=100.0 shapes=83.08 paint=100.0 follow=- gaps=100.0
+kunskap                          ok     content=100.0 placement=100.0 spacing=100.0 breaks=99.33 strict=100.0 structure=100.0 shapes=- paint=100.0 follow=- gaps=100.0
+silky-report-insa                ok     content=100.0 placement=100.0 spacing=100.0 breaks=100.0 strict=100.0 structure=- shapes=100.0 paint=100.0 follow=- gaps=100.0
+invoice-maker                    ok     content=79.45 placement=97.7 spacing=88.0 breaks=100.0 strict=9.17 structure=100.0 shapes=95.85 paint=100.0 follow=100.0 gaps=100.0
+scholarly-epfl-thesis            ok     content=97.83 placement=98.8 spacing=96.29 breaks=93.07 strict=24.75 structure=99.12 shapes=89.21 paint=99.01 follow=100.0 gaps=100.0
 
 report: runs/ci/report.html
 | case | content | placement | spacing | breaks | strict | structure | shapes | paint | follow | gaps | pages |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **median** | 99.47 (-0.09) | 99.53 (-0.47) | 96.54 (-2.03) | 98.8 (-0.6) | 87.41 (+9.14) | 100 | 89.87 (+17.02) | 100 | 100 | 100 | |
+| **median** | 99.31 (-0.25) | 99.53 (-0.47) | 99.54 (+0.97) | 98.74 (-0.66) | 87.41 (+9.14) | 100 | 94.53 (+21.68) | 100 | 100 | 100 | |
 
 No case lost more than the threshold on any layer.

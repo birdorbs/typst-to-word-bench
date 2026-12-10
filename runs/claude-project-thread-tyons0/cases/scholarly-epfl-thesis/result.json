@@ -9,24 +9,24 @@
  },
  "layout": {
   "words_ref": 3467,
-  "words_out": 3431,
-  "words_matched": 3345,
+  "words_out": 3427,
+  "words_matched": 3372,
   "pages_ref": 30,
-  "pages_out": 31,
-  "content": 96.98,
-  "order": 96.62,
-  "recall": 96.48,
-  "precision": 97.49,
-  "strict": 5.86,
-  "placement": 99.12,
-  "spacing": 97.1,
-  "breaks": 92.94,
+  "pages_out": 29,
+  "content": 97.83,
+  "order": 96.03,
+  "recall": 97.26,
+  "precision": 98.4,
+  "strict": 24.75,
+  "placement": 98.8,
+  "spacing": 96.29,
+  "breaks": 93.07,
   "drift_pt": {
-   "median": 724.5,
-   "p90": 1628.8
+   "median": 84.3,
+   "p90": 727.4
   },
   "first_line_offset_pt": -0.1,
-  "page_ratio": 1.033
+  "page_ratio": 0.967
  },
  "structure": {
   "reference": {
@@ -40,11 +40,11 @@
   },
   "converted": {
    "paragraphs": 187,
-   "headings": 14,
+   "headings": 20,
    "list_items": 3,
    "tables": 4,
    "equations": 3,
-   "links": 14,
+   "links": 36,
    "footnotes": 2,
    "line_breaks": 16,
    "pictures": 15,
@@ -56,68 +56,64 @@
     "PAGE": 11
    }
   },
-  "structure": 84.47,
+  "structure": 99.12,
   "kinds": {
-   "headings": 70.0,
+   "headings": 100.0,
    "list_items": 100.0,
    "tables": 100.0,
    "equations": 100.0,
-   "links": 36.84,
+   "links": 94.74,
    "footnotes": 100.0
   }
  },
  "visual": {
-  "paint": 98.35,
-  "painted_cells_ref": 288,
-  "painted_cells_out": 291
+  "paint": 99.01,
+  "painted_cells_ref": 284,
+  "painted_cells_out": 298
  },
  "drawings": {
-  "shapes": 44.33,
-  "shapes_by_size": 68.78,
-  "shapes_by_count": 19.87,
+  "shapes": 89.21,
+  "shapes_by_size": 95.26,
+  "shapes_by_count": 83.15,
   "drawings_ref": 173,
-  "drawings_out": 52,
+  "drawings_out": 157,
   "lost": [
-   "p1 vector #ff0000 29\u00d736 at (128, 520)",
-   "p1 vector #ff0000 26\u00d715 at (162, 520)",
-   "p1 vector #ff0000 26\u00d736 at (194, 520)",
-   "p1 vector #ff0000 17\u00d77 at (170, 535)",
-   "p1 vector #ff0000 8\u00d715 at (162, 542)",
    "p9 vector #000000 100\u00d744 at (-31, 185)",
    "p16 vector #000000 417\u00d70 at (105, 79)",
    "p17 vector #000000 417\u00d70 at (74, 79)",
-   "p18 picture 203\u00d7152 at (105, 500)",
-   "p18 picture 203\u00d7152 at (318, 500)",
    "p18 vector #000000 417\u00d70 at (105, 79)",
-   "p18 vector #000000 2\u00d75 at (259, 115)"
+   "p18 vector #000000 1\u00d7118 at (381, 116)",
+   "p18 vector #000000 0\u00d7117 at (264, 117)",
+   "p18 vector #000000 117\u00d70 at (264, 117)",
+   "p18 vector #000000 0\u00d7117 at (293, 117)",
+   "p18 vector #000000 0\u00d7117 at (352, 117)",
+   "p18 vector #000000 0\u00d7117 at (322, 117)",
+   "p18 vector #000000 117\u00d70 at (264, 146)",
+   "p18 vector #000000 117\u00d70 at (264, 175)"
   ],
   "changed": [
-   "p13 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
-   "p23 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt",
-   "p14 vector #000000 417\u00d70 at (105, 79) stroked 1 pt, not 0.5 pt",
-   "p26 vector #000000 417\u00d70 at (105, 79) stroked 1 pt, not 0.5 pt",
+   "p25 vector #000000 125\u00d71 at (74, 677) resized to 104\u00d71",
    "p6 vector #000000 100\u00d744 at (0, 185) resized to 69\u00d744",
    "p8 vector #000000 100\u00d744 at (0, 185) resized to 69\u00d744",
+   "p21 vector #000000 31\u00d71 at (271, 295) resized to 40\u00d71",
+   "p17 vector #993333 3\u00d73 at (199, 350) resized to 2\u00d72",
    "p11 vector #000000 100\u00d744 at (-31, 185) resized to 69\u00d744",
    "p15 vector #000000 100\u00d744 at (-31, 185) resized to 69\u00d744",
-   "p17 vector #993333 3\u00d73 at (199, 350) rasterized",
-   "p18 vector #000000 118\u00d7118 at (264, 116) rasterized",
-   "p16 vector #993333 3\u00d73 at (229, 612) rasterized",
-   "p27 vector #000000 417\u00d70 at (74, 79) stroked 1 pt, not 0.5 pt"
+   "p25 vector #000000 100\u00d744 at (-31, 185) resized to 69\u00d744",
+   "p18 vector #000000 4\u00d75 at (340, 216) resized to 5\u00d75",
+   "p25 vector #993333 3\u00d73 at (291, 379) resized to 2\u00d72",
+   "p22 vector #993333 3\u00d73 at (322, 387) resized to 2\u00d72",
+   "p21 vector #000000 31\u00d71 at (240, 318) resized to 40\u00d71"
   ],
   "extra": [
-   "p20 picture 203\u00d7152 at (105, 266)",
-   "p20 picture 203\u00d7152 at (318, 266)",
    "p4 vector #000000 69\u00d744 at (0, 185)",
-   "p27 vector #000000 69\u00d744 at (0, 185)",
-   "p23 vector #000000 133\u00d71 at (210, 263)",
-   "p27 vector #000000 104\u00d71 at (74, 674)",
-   "p27 vector #000080 77\u00d70 at (94, 688)",
-   "p23 vector #000000 70\u00d71 at (354, 263)",
-   "p23 vector #000000 40\u00d71 at (293, 243)",
-   "p23 vector #000000 40\u00d71 at (264, 284)",
-   "p22 vector #000000 12\u00d71 at (257, 587)",
-   "p27 picture 3\u00d73 at (290, 302)"
+   "p18 vector #666666 117\u00d70 at (233, 146)",
+   "p18 vector #666666 117\u00d70 at (233, 175)",
+   "p18 vector #666666 117\u00d70 at (233, 204)",
+   "p18 vector #666666 0\u00d7117 at (233, 117)",
+   "p18 vector #666666 0\u00d7117 at (292, 117)",
+   "p18 vector #666666 0\u00d7117 at (321, 117)",
+   "p25 vector #000080 77\u00d70 at (94, 688)"
   ]
  },
  "fonts": {
@@ -139,24 +135,24 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 23,
+  "drawings": 29,
   "gaps": 100.0,
-  "gap_pairs": 664,
-  "ragged_before": 23,
-  "ragged_after": 24
+  "gap_pairs": 650,
+  "ragged_before": 25,
+  "ragged_after": 26
  },
  "status": "ok",
  "scores": {
-  "content": 96.98,
-  "placement": 99.12,
-  "spacing": 97.1,
-  "breaks": 92.94,
-  "strict": 5.86,
-  "structure": 84.47,
-  "paint": 98.35,
-  "shapes": 44.33,
+  "content": 97.83,
+  "placement": 98.8,
+  "spacing": 96.29,
+  "breaks": 93.07,
+  "strict": 24.75,
+  "structure": 99.12,
+  "paint": 99.01,
+  "shapes": 89.21,
   "follow": 100.0,
   "gaps": 100.0,
-  "page_ratio": 1.033
+  "page_ratio": 0.967
  }
 }

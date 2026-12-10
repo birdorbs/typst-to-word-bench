@@ -21,7 +21,7 @@
   "breaks": 88.91,
   "drift_pt": {
    "median": 2136.7,
-   "p90": 2153.1
+   "p90": 2155.2
   },
   "first_line_offset_pt": -85.0,
   "page_ratio": 0.786
@@ -41,7 +41,7 @@
    "headings": 4,
    "tables": 0,
    "equations": 0,
-   "links": 1,
+   "links": 4,
    "footnotes": 0,
    "line_breaks": 2,
    "pictures": 0,
@@ -53,10 +53,10 @@
     "PAGE": 4
    }
   },
-  "structure": 62.5,
+  "structure": 100.0,
   "kinds": {
    "headings": 100.0,
-   "links": 25.0
+   "links": 100.0
   }
  },
  "visual": {
@@ -100,7 +100,7 @@
   "spacing": 100.0,
   "breaks": 88.91,
   "strict": 0.16,
-  "structure": 62.5,
+  "structure": 100.0,
   "paint": 100.0,
   "shapes": null,
   "follow": null,
