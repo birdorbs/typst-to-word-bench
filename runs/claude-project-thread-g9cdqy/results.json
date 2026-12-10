@@ -1,13 +1,13 @@
 {
  "meta": {
-  "metrics_version": 35,
+  "metrics_version": 37,
   "converter": "quillmark",
   "converter_version": "qmcli 0.149.0 (Typst 0.15.1)",
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2)",
-  "quillmark_commit": "0bd51d4685acb0d7d0d2e7d9f73a2af0552d7599",
-  "started": "2026-12-10T11:49:03+00:00",
-  "finished": "2026-12-10T11:51:57+00:00"
+  "quillmark_commit": "0f94ddff01fcb6b9c2339bf04248e89492564790",
+  "started": "2026-12-10T12:03:07+00:00",
+  "finished": "2026-12-10T12:05:32+00:00"
  },
  "cases": {
   "appreciated-letter": {
@@ -1075,7 +1075,7 @@
     },
     "converted": {
      "paragraphs": 13,
-     "headings": 3,
+     "headings": 4,
      "tables": 0,
      "equations": 0,
      "links": 3,
@@ -1089,9 +1089,9 @@
       "TOC": 1
      }
     },
-    "structure": 87.5,
+    "structure": 100.0,
     "kinds": {
-     "headings": 75.0,
+     "headings": 100.0,
      "links": 100.0
     }
    },
@@ -1136,7 +1136,7 @@
     "spacing": 72.73,
     "breaks": 100.0,
     "strict": 96.32,
-    "structure": 87.5,
+    "structure": 100.0,
     "paint": 100.0,
     "shapes": null,
     "follow": null,
@@ -1534,7 +1534,7 @@
     },
     "converted": {
      "paragraphs": 134,
-     "headings": 12,
+     "headings": 16,
      "list_items": 14,
      "tables": 4,
      "equations": 6,
@@ -1550,9 +1550,9 @@
       "PAGE": 8
      }
     },
-    "structure": 92.27,
+    "structure": 97.27,
     "kinds": {
-     "headings": 75.0,
+     "headings": 100.0,
      "list_items": 100.0,
      "tables": 100.0,
      "equations": 100.0,
@@ -1620,7 +1620,7 @@
     "spacing": 69.53,
     "breaks": 95.27,
     "strict": 5.26,
-    "structure": 92.27,
+    "structure": 97.27,
     "paint": 99.82,
     "shapes": 100.0,
     "follow": 100.0,
@@ -1661,7 +1661,7 @@
    },
    "structure": {
     "reference": {
-     "headings": 25,
+     "headings": 15,
      "list_items": 7,
      "tables": 3,
      "equations": 30,
@@ -1671,7 +1671,7 @@
     },
     "converted": {
      "paragraphs": 140,
-     "headings": 10,
+     "headings": 15,
      "list_items": 7,
      "tables": 6,
      "equations": 21,
@@ -1687,9 +1687,9 @@
       "PAGE": 3
      }
     },
-    "structure": 79.93,
+    "structure": 91.93,
     "kinds": {
-     "headings": 40.0,
+     "headings": 100.0,
      "list_items": 100.0,
      "tables": 100.0,
      "equations": 70.0,
@@ -1702,24 +1702,13 @@
     "painted_cells_out": 76
    },
    "drawings": {
-    "shapes": 93.67,
-    "shapes_by_size": 97.71,
-    "shapes_by_count": 89.62,
+    "shapes": 99.39,
+    "shapes_by_size": 99.99,
+    "shapes_by_count": 98.78,
     "drawings_ref": 131,
-    "drawings_out": 226,
+    "drawings_out": 222,
     "lost": [
-     "p3 vector #000000 369\u00d71 at (148, 132)",
-     "p3 vector #000000 345\u00d71 at (171, 153)",
-     "p3 vector #000000 223\u00d71 at (294, 168)",
-     "p3 vector #000000 328\u00d71 at (189, 182)",
-     "p3 vector #000000 228\u00d71 at (289, 197)",
-     "p3 vector #000000 306\u00d71 at (211, 218)",
-     "p3 vector #000000 394\u00d71 at (122, 240)",
-     "p3 vector #000000 373\u00d71 at (144, 255)",
-     "p3 vector #000000 349\u00d71 at (168, 269)",
-     "p3 vector #000000 378\u00d71 at (138, 291)",
-     "p4 vector #000000 288\u00d71 at (229, 132)",
-     "p5 vector #000000 275\u00d71 at (241, 132)"
+     "p8 vector #aaaaaa 2\u00d71 at (234, 547)"
     ],
     "changed": [
      "p8 vector #aaaaaa 1\u00d725 at (235, 523) resized to 1\u00d735",
@@ -1727,17 +1716,17 @@
     ],
     "extra": [
      "p7 vector #f2e6f2 454\u00d754 at (71, 516)",
-     "p9 vector #fff2f2 133\u00d7120 at (85, 89)",
-     "p9 vector #fff2f2 133\u00d7120 at (309, 89)",
-     "p1 vector #fff2f2 58\u00d753 at (393, 79)",
-     "p1 vector #fff2f2 58\u00d753 at (116, 79)",
      "p9 vector #2ecc40 71\u00d718 at (275, 422)",
      "p9 vector #008002 35\u00d735 at (119, 144)",
      "p9 vector #008002 35\u00d735 at (343, 144)",
      "p9 vector #008002 34\u00d735 at (405, 91)",
      "p9 vector #008002 34\u00d735 at (181, 91)",
      "p7 vector #660066 455\u00d71 at (70, 517)",
-     "p7 vector #660066 455\u00d71 at (70, 570)"
+     "p7 vector #660066 455\u00d71 at (70, 570)",
+     "p1 vector #800080 455\u00d71 at (70, 184)",
+     "p3 vector #0000ff 454\u00d71 at (71, 71)",
+     "p3 vector #0000ff 454\u00d71 at (71, 110)",
+     "p4 vector #0000ff 454\u00d71 at (71, 71)"
     ]
    },
    "fonts": {
@@ -1775,9 +1764,9 @@
     "spacing": 68.12,
     "breaks": 99.5,
     "strict": 87.05,
-    "structure": 79.93,
+    "structure": 91.93,
     "paint": 100.0,
-    "shapes": 93.67,
+    "shapes": 99.39,
     "follow": 100.0,
     "gaps": 100.0,
     "page_ratio": 1.0
@@ -2168,7 +2157,7 @@
     },
     "converted": {
      "paragraphs": 68,
-     "headings": 9,
+     "headings": 16,
      "tables": 2,
      "equations": 0,
      "links": 9,
@@ -2183,9 +2172,9 @@
       "PAGE": 1
      }
     },
-    "structure": 78.12,
+    "structure": 100.0,
     "kinds": {
-     "headings": 56.25,
+     "headings": 100.0,
      "links": 100.0
     }
    },
@@ -2235,7 +2224,7 @@
     "spacing": 95.87,
     "breaks": 99.29,
     "strict": 15.18,
-    "structure": 78.12,
+    "structure": 100.0,
     "paint": 100.0,
     "shapes": 100.0,
     "follow": 100.0,
@@ -5200,7 +5189,7 @@
    },
    "structure": {
     "reference": {
-     "headings": 22,
+     "headings": 11,
      "list_items": 0,
      "tables": 0,
      "equations": 0,
@@ -5210,7 +5199,7 @@
     },
     "converted": {
      "paragraphs": 108,
-     "headings": 8,
+     "headings": 11,
      "tables": 26,
      "equations": 0,
      "links": 8,
@@ -5226,9 +5215,9 @@
       "SECTIONPAGES": 1
      }
     },
-    "structure": 51.52,
+    "structure": 83.34,
     "kinds": {
-     "headings": 36.36,
+     "headings": 100.0,
      "links": 66.67
     }
    },
@@ -5281,7 +5270,7 @@
     "spacing": 85.97,
     "breaks": 100.0,
     "strict": 87.03,
-    "structure": 51.52,
+    "structure": 83.34,
     "paint": 99.38,
     "shapes": 100.0,
     "follow": 100.0,
@@ -5650,7 +5639,7 @@
     },
     "converted": {
      "paragraphs": 49,
-     "headings": 7,
+     "headings": 9,
      "tables": 2,
      "equations": 2,
      "links": 2,
@@ -5665,9 +5654,9 @@
       "PAGE": 2
      }
     },
-    "structure": 94.44,
+    "structure": 100.0,
     "kinds": {
-     "headings": 77.78,
+     "headings": 100.0,
      "tables": 100.0,
      "equations": 100.0,
      "links": 100.0
@@ -5719,7 +5708,7 @@
     "spacing": 100.0,
     "breaks": 92.13,
     "strict": 65.58,
-    "structure": 94.44,
+    "structure": 100.0,
     "paint": 100.0,
     "shapes": 100.0,
     "follow": 100.0,
@@ -6585,7 +6574,7 @@
     },
     "converted": {
      "paragraphs": 56,
-     "headings": 9,
+     "headings": 10,
      "list_items": 2,
      "tables": 1,
      "equations": 3,
@@ -6602,9 +6591,9 @@
       "NUMPAGES": 1
      }
     },
-    "structure": 88.0,
+    "structure": 90.0,
     "kinds": {
-     "headings": 90.0,
+     "headings": 100.0,
      "list_items": 100.0,
      "equations": 50.0,
      "links": 100.0,
@@ -6682,7 +6671,7 @@
     "spacing": 70.04,
     "breaks": 99.57,
     "strict": 97.47,
-    "structure": 88.0,
+    "structure": 90.0,
     "paint": 97.7,
     "shapes": 95.44,
     "follow": 100.0,
