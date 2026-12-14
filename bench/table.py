@@ -65,6 +65,18 @@ def markdown(docs: list[dict], select: str | None = None) -> str:
         row.append(f"{same}/{len(cases)}")
         out.append("| " + " | ".join(row) + " |")
     out.append("")
+    out.append("The same scores over only the cases each converter converted, so a converter that refuses what it cannot do is not drowned by its refusals. The cases differ from row to row, so read this beside the table above, not alone.")
+    out.append("")
+    out.append("| Converter | Cases | " + " | ".join(LABELS[k] for k in HEADLINES) + " |")
+    out.append("|---" * (len(HEADLINES) + 2) + "|")
+    for d, name in zip(docs, names):
+        cases = [d["cases"][i] for i in ids if d["cases"][i].get("status") == "ok"]
+        row = [name, str(len(cases))]
+        for k in HEADLINES:
+            vals = [v for v in (_score(c, k) for c in cases) if v is not None]
+            row.append(_fmt(statistics.median(vals)) if vals else "–")
+        out.append("| " + " | ".join(row) + " |")
+    out.append("")
     out.append("| Score | What it measures |")
     out.append("|---|---|")
     for k in HEADLINES:
