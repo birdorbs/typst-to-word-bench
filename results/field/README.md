@@ -21,6 +21,6 @@ A failure is the converter's own error with its default settings, in the same en
 - **typ2docx** sets the page closest to Typst's on the probes (Layout 99), because it rebuilds the page from Typst's PDF, and keeps no Word structure (Structure 0): headings are not Heading styles and lists are not Word lists.
 - **typst-html-pandoc** keeps most of the text and, on the probes, all the structure, in a flowing document that ignores the page: Layout near 0, and 10 of 40 templates on the reference's page count.
 - **pandoc** where it runs keeps the text and the structure, without the layout.
-- **quillmark** keeps text and structure, and sets 60% of the tuning templates' words within 3% of the page diagonal of their place (median). It is the only converter that converted every case.
+- **quillmark** keeps text and structure, and sets 78% of a tuning template's words within 3% of the page diagonal of their place (median). It is the only converter that converted every case, and it scores 100 on every probe, which were written from its own fixed issues.
 
 Editability is 100 for most converters because a flowing document has nothing to drift: it measures how a page-faithful export holds up once someone types, and a converter that does not try to hold the page passes it trivially.
