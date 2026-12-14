@@ -196,19 +196,19 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/dashing-dept
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-u3d631db --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/dashing-dept-news/out.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-u3d631db --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/dashing-dept-news/edited.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-u3d631db --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/dashing-dept-news/inline.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/inline.pdf using filter : writer_pdf_Export
 

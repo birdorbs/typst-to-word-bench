@@ -14,19 +14,19 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/qm-status-re
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9sc7gbsk --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/qm-status-report/out.docx as a Writer document -> /bench/runs/ci/cases/qm-status-report/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9sc7gbsk --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/qm-status-report/edited.docx as a Writer document -> /bench/runs/ci/cases/qm-status-report/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9sc7gbsk --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/qm-status-report/inline.docx as a Writer document -> /bench/runs/ci/cases/qm-status-report/lo/inline.pdf using filter : writer_pdf_Export
 

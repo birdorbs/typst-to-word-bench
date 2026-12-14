@@ -37,19 +37,19 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/smallcaps-he
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smallcaps-heading-rule/lo /bench/runs/ci/cases/smallcaps-heading-rule/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-u3d631db --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smallcaps-heading-rule/lo /bench/runs/ci/cases/smallcaps-heading-rule/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/smallcaps-heading-rule/out.docx as a Writer document -> /bench/runs/ci/cases/smallcaps-heading-rule/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smallcaps-heading-rule/lo /bench/runs/ci/cases/smallcaps-heading-rule/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-u3d631db --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smallcaps-heading-rule/lo /bench/runs/ci/cases/smallcaps-heading-rule/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/smallcaps-heading-rule/edited.docx as a Writer document -> /bench/runs/ci/cases/smallcaps-heading-rule/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smallcaps-heading-rule/lo /bench/runs/ci/cases/smallcaps-heading-rule/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-u3d631db --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smallcaps-heading-rule/lo /bench/runs/ci/cases/smallcaps-heading-rule/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/smallcaps-heading-rule/inline.docx as a Writer document -> /bench/runs/ci/cases/smallcaps-heading-rule/lo/inline.pdf using filter : writer_pdf_Export
 
