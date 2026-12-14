@@ -1,0 +1,262 @@
+name: bench
+
+# Every push: builds the bench's image (only when Dockerfile or pyproject.toml change),
+# lays out any Universe case not yet committed as a project, scores every converter on
+# the tuning and probe cases with LibreOffice, and writes the results table. A Quillmark
+# job also builds qmcli from the ref QUILLMARK_REF names and gates it against Quillmark's
+# committed baseline. Results land on the ci-results branch under runs/<branch>/.
+on:
+  push:
+    branches-ignore: [ci-results]
+    paths-ignore: ["**.md", "results/**", "docs/**"]
+  workflow_dispatch:
+    inputs:
+      quillmark_ref:
+        description: birdorbs/quillmark branch, tag or commit for the Quillmark gate
+        default: main
+      cases:
+        description: cases to run (see `bench run --help`)
+        default: tuning,probe
+
+permissions:
+  contents: write
+  packages: write
+
+concurrency:
+  group: bench-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  IMAGE: ghcr.io/${{ github.repository }}
+
+jobs:
+  image:
+    runs-on: ubuntu-24.04
+    outputs:
+      ref: ${{ steps.tag.outputs.ref }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: tag
+        run: |
+          tag="$(cat Dockerfile pyproject.toml | sha256sum | cut -c1-16)"
+          echo "ref=${IMAGE,,}:$tag" >> "$GITHUB_OUTPUT"
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - name: Build unless it exists
+        run: |
+          if docker manifest inspect "${{ steps.tag.outputs.ref }}" >/dev/null 2>&1; then
+            echo "Image ${{ steps.tag.outputs.ref }} exists."; exit 0
+          fi
+          docker build -t "${{ steps.tag.outputs.ref }}" .
+          for attempt in 1 2 3 4; do docker push "${{ steps.tag.outputs.ref }}" && exit 0; sleep $((attempt * 15)); done
+          exit 1
+
+  vendor:
+    needs: image
+    runs-on: ubuntu-24.04
+    container:
+      image: ${{ needs.image.outputs.ref }}
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ github.token }}
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+      cases: ${{ steps.cases.outputs.cases }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: cases
+        run: |
+          cases="${{ github.event.inputs.cases }}"
+          if [ -z "$cases" ] && [ -f BENCH_CASES ]; then cases="$(tr -d '[:space:]' < BENCH_CASES)"; fi
+          echo "cases=${cases:-tuning,probe}" >> "$GITHUB_OUTPUT"
+      - name: Pin and lay out the corpus
+        run: |
+          bench lock
+          bench vendor --cases all | tee vendor.json
+      - name: Commit the laid-out projects
+        id: commit
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git config user.name bench-ci && git config user.email bench-ci@users.noreply.github.com
+          git add corpus
+          if git diff --cached --quiet; then
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git commit -q -m "corpus: lay out Universe cases [skip ci]"
+          git push -q origin "HEAD:${GITHUB_REF_NAME}"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vendor
+          path: vendor.json
+
+  field:
+    needs: [image, vendor]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        converter: [quillmark, pandoc, typst-html-pandoc, typlite, typ2docx]
+    container:
+      image: ${{ needs.image.outputs.ref }}
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.vendor.outputs.sha }}
+      - name: Run
+        run: |
+          bench converters
+          bench run --converter ${{ matrix.converter }} --cases "${{ needs.vendor.outputs.cases }}" \
+            --out runs/${{ matrix.converter }} --jobs 4 --edit --baseline none | tee runs-${{ matrix.converter }}.log
+          rm -rf runs/${{ matrix.converter }}/cases/*/env
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: field-${{ matrix.converter }}
+          path: runs/${{ matrix.converter }}
+          retention-days: 30
+
+  table:
+    needs: [image, vendor, field]
+    if: always() && needs.vendor.result == 'success'
+    runs-on: ubuntu-24.04
+    container:
+      image: ${{ needs.image.outputs.ref }}
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.vendor.outputs.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: field-*
+          path: runs
+      - name: Table
+        run: |
+          set -- $(for c in quillmark pandoc typst-html-pandoc typlite typ2docx; do
+            [ -f runs/field-$c/results.json ] && echo runs/field-$c; done)
+          { echo "# Typst to Word converters"; echo
+            echo "Generated by CI at ${{ needs.vendor.outputs.sha }} on $(date -u +%Y-%m-%d)."; echo
+            echo "## Typst Universe templates (tuning split)"; echo
+            echo "Quillmark's authors tuned Quillmark against these templates, so they favour it. The held-out split, which nobody tunes against, is scored for a published table."; echo
+            bench table --cases tuning "$@"
+            echo; echo "## Probes"; echo
+            echo "Small projects that each isolate one pattern a Quillmark Word export issue named. They show where each converter stands on those patterns, and were written with Quillmark's failures in mind."; echo
+            bench table --cases probe "$@"; } | tee table.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish to the ci-results branch
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          dest="runs/${BRANCH//\//-}/field"
+          mkdir -p /tmp/pub/"$dest"
+          cp table.md /tmp/pub/"$dest"/
+          for d in runs/field-*/; do
+            c="${d#runs/field-}"; c="${c%/}"
+            mkdir -p /tmp/pub/"$dest"/"$c"
+            cp "$d"results.json "$d"report.html /tmp/pub/"$dest"/"$c"/ 2>/dev/null || true
+          done
+          echo "${{ needs.vendor.outputs.sha }}" > /tmp/pub/"$dest"/SOURCE
+          sh scripts/publish-results.sh /tmp/pub "$dest" "field: $BRANCH at ${{ needs.vendor.outputs.sha }}"
+        shell: bash
+        continue-on-error: true
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+
+  quillmark-gate:
+    needs: [image, vendor]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.vendor.outputs.sha }}
+      - name: Pick the Quillmark ref
+        id: ref
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ref="${{ github.event.inputs.quillmark_ref }}"
+          if [ -z "$ref" ] && [ -f QUILLMARK_REF ]; then ref="$(tr -d '[:space:]' < QUILLMARK_REF)"; fi
+          ref="${ref:-main}"
+          if [[ "$ref" =~ ^[0-9a-f]{7,39}$ ]]; then
+            full="$(gh api "repos/birdorbs/quillmark/commits/$ref" --jq .sha 2>/dev/null || true)"
+            if [ -z "$full" ]; then
+              echo "::error::QUILLMARK_REF '$ref' looks like a short sha that birdorbs/quillmark does not resolve; give a full 40-character sha or a branch name."
+              exit 1
+            fi
+            ref="$full"
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: birdorbs/quillmark
+          ref: ${{ steps.ref.outputs.ref }}
+          path: quillmark
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: quillmark
+      - name: Build qmcli
+        env:
+          CARGO_INCREMENTAL: 0
+          CARGO_PROFILE_RELEASE_DEBUG: 0
+        run: cargo build -p quillmark-cli --release --locked --manifest-path quillmark/Cargo.toml
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - name: Run and gate
+        id: gate
+        continue-on-error: true
+        run: |
+          docker run --rm -v "$PWD:/bench" -w /bench "${{ needs.image.outputs.ref }}" sh -c '
+            bench run --converter quillmark --qmcli quillmark/target/release/qmcli --quillmark-repo quillmark \
+              --cases tuning,probe,quillmark --out runs/ci --jobs 4 --edit --no-gate | tee runs-ci.log
+            base=results/quillmark/baseline/libreoffice/results.json
+            if [ -f "$base" ]; then bench compare "$base" runs/ci/results.json > runs/ci/compare.md; fi'
+          cat runs/ci/compare.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          if [ -f results/quillmark/baseline/libreoffice/results.json ]; then
+            docker run --rm -v "$PWD:/bench" -w /bench "${{ needs.image.outputs.ref }}" \
+              bench compare results/quillmark/baseline/libreoffice/results.json runs/ci/results.json >/dev/null
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quillmark-gate
+          path: runs/ci
+          retention-days: 14
+      - name: Publish to the ci-results branch
+        if: always()
+        env:
+          BRANCH: ${{ github.ref_name }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          dest="runs/${BRANCH//\//-}/quillmark-gate"
+          sudo chown -R "$(id -u)" runs || true
+          mkdir -p /tmp/pub/"$dest"
+          cp runs/ci/results.json runs/ci/report.html runs-ci.log /tmp/pub/"$dest"/ 2>/dev/null || true
+          cp runs/ci/compare.md /tmp/pub/"$dest"/ 2>/dev/null || true
+          for d in runs/ci/cases/*/; do
+            id="$(basename "$d")"
+            mkdir -p /tmp/pub/"$dest"/cases/"$id"
+            cp "$d"/result.json "$d"/log.txt /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
+            cp -r "$d"/pages /tmp/pub/"$dest"/cases/"$id"/ 2>/dev/null || true
+          done
+          echo "${{ needs.vendor.outputs.sha }} quillmark=${{ steps.ref.outputs.ref }}" > /tmp/pub/"$dest"/SOURCE
+          sh scripts/publish-results.sh /tmp/pub "$dest" "results: $BRANCH at ${{ needs.vendor.outputs.sha }}"
+      - name: Fail on regressions
+        if: steps.gate.outcome == 'failure'
+        run: exit 1
