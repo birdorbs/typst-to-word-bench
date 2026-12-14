@@ -454,31 +454,31 @@ excluded = "adopt failed in CI on 2026-12-10 (no such package, or it does not la
 id = "qm-numbered-letter"
 source = "quillmark-fixture"
 path = "numbered_letter/0.1.0"
-split = "tuning"
+split = "quillmark"
 
 [[case]]
 id = "qm-roster-form"
 source = "quillmark-fixture"
 path = "roster_form/0.1.0"
-split = "tuning"
+split = "quillmark"
 
 [[case]]
 id = "qm-sample-memo"
 source = "quillmark-fixture"
 path = "sample_memo/0.2.0"
-split = "tuning"
+split = "quillmark"
 
 [[case]]
 id = "qm-status-report"
 source = "quillmark-fixture"
 path = "status_report/0.2.0"
-split = "tuning"
+split = "quillmark"
 
 [[case]]
 id = "qm-taro"
 source = "quillmark-fixture"
 path = "taro/0.1.0"
-split = "tuning"
+split = "quillmark"
 [[case]]
 id = "page-tint"
 source = "local"

@@ -1,22 +1,36 @@
 """The corpus: cases read from corpus/corpus.toml, with Universe versions
-pinned by corpus/corpus.lock.toml, and each case laid out as a Typst project
-in the work directory."""
+pinned by corpus/corpus.lock.toml.
+
+Every case a converter sees is a plain Typst project: a directory with an
+entry file, the Typst Universe packages it imports under corpus/packages, and
+the fonts it names under corpus/fonts. No converter's own tooling lays a case
+out, so every converter starts from the same files.
+
+`vendor` builds those projects from Typst Universe once; they are committed,
+so a run needs no network."""
 
 from __future__ import annotations
 
-import os
+import io
+import json
 import re
 import shutil
-import subprocess
-import threading
-import time
+import tarfile
 import tomllib
+import urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CORPUS = ROOT / "corpus" / "corpus.toml"
 LOCK = ROOT / "corpus" / "corpus.lock.toml"
+PROJECTS = ROOT / "corpus" / "projects"
+PACKAGES = ROOT / "corpus" / "packages"
+FONTS = ROOT / "corpus" / "fonts"
+
+UNIVERSE = "https://packages.typst.org/preview"
+GOOGLE_FONTS = "https://raw.githubusercontent.com/google/fonts/main"
+IMPORT = re.compile(r"@preview/([a-z0-9][a-z0-9-]*):(\d+\.\d+\.\d+)")
 
 
 @dataclass
@@ -39,6 +53,26 @@ class Case:
             return self.path
         return f"quillmark-fixture:{self.path}"
 
+    @property
+    def project(self) -> Path | None:
+        """The committed Typst project; None for a Quillmark fixture, which
+        lives in a Quillmark checkout."""
+        if self.source == "universe":
+            return PROJECTS / self.id
+        if self.source == "local":
+            return ROOT / self.path
+        return None
+
+    @property
+    def entry(self) -> str:
+        """The project's main file, relative to the project: a Universe
+        template's own entrypoint, else main.typ."""
+        if self.source == "universe" and self.version:
+            manifest = PACKAGES / "preview" / self.package / self.version / "typst.toml"
+            if manifest.exists():
+                return tomllib.loads(manifest.read_text()).get("template", {}).get("entrypoint", "main.typ")
+        return "main.typ"
+
 
 def load(select: str | None = None) -> list[Case]:
     cases = [Case(**c) for c in tomllib.loads(CORPUS.read_text())["case"]]
@@ -51,11 +85,12 @@ def load(select: str | None = None) -> list[Case]:
 
 def filter_cases(cases: list[Case], select: str | None) -> list[Case]:
     """`select` is a comma list of split names, source names, case ids, or
-    `all`; the default is the tuning split."""
+    `all`; the default is the tuning split. `all` leaves out the quillmark
+    split, which only Quillmark's converter can run."""
     if not select:
         select = "tuning"
     if select == "all":
-        return [c for c in cases if c.excluded is None]
+        return [c for c in cases if c.excluded is None and c.split != "quillmark"]
     keys = {s.strip() for s in select.split(",") if s.strip()}
     picked = [
         c
@@ -75,94 +110,153 @@ def filter_cases(cases: list[Case], select: str | None) -> list[Case]:
     return picked
 
 
-ADOPT = threading.Lock()
-"""npx installs its package on first use, and two installs at once break each
-other, so adopt runs one at a time."""
-
-
-def quillmark_cli() -> list[str]:
-    """The `quillmark` npm CLI that adopts a Universe template, pinned.
-    BENCH_QUILLMARK_CMD names an installed one instead."""
-    cmd = os.environ.get("BENCH_QUILLMARK_CMD")
-    if cmd:
-        return cmd.split()
-    return ["npx", "-y", f"quillmark@{os.environ.get('BENCH_QUILLMARK_NPM', '0.201.0')}"]
-
-
-ADOPT_TRIES = 3
-
-
 class InfraError(RuntimeError):
-    """The tooling around the case failed (fetching, npm), not the export
-    under test; compare leaves such a case out instead of scoring it 0."""
+    """The tooling around the case failed (a missing project, a fetch), not
+    the export under test; compare leaves such a case out instead of scoring
+    it 0."""
 
 
-def _adopt(case_id: str, args: list[str], **kw) -> subprocess.CompletedProcess:
-    for attempt in range(ADOPT_TRIES):
-        if attempt:
-            time.sleep(5 * 3**attempt)
-        with ADOPT:
-            proc = subprocess.run([*quillmark_cli(), "adopt", *args], capture_output=True, text=True, **kw)
-        if proc.returncode == 0:
-            return proc
-    raise InfraError(f"{case_id}: adopt failed {ADOPT_TRIES} times: {proc.stderr.strip()[-400:]}")
-
-
-def prepare(case: Case, work: Path, quillmark_repo: Path | None) -> Path:
-    """The case's project as a quill directory, laid out once under `work`."""
-    dest = work / "cases" / case.id / (case.version or "fixture")
-    marker = dest / ".ready"
-    if marker.exists():
-        return dest / "quill"
+def prepare(case: Case, dest: Path, quillmark_repo: Path | None) -> Path:
+    """A fresh copy of the case's project in `dest`, so a converter that
+    writes beside its input cannot change what the next one reads."""
     if dest.exists():
         shutil.rmtree(dest)
-    dest.mkdir(parents=True)
-    quill = dest / "quill"
-    if case.source == "universe":
-        if not case.version:
-            raise RuntimeError(f"{case.id}: no pinned version; run `bench lock` first")
-        proc = _adopt(case.id, [case.spec, "-o", str(quill), "--json"])
-        (dest / "adopt.json").write_text(proc.stdout)
-        (dest / "adopt.stderr").write_text(proc.stderr)
-    elif case.source == "local":
-        shutil.copytree(ROOT / case.path, quill)
-        proc = _adopt(case.id, ["main.typ", "--json"], cwd=quill)
-        (dest / "adopt.json").write_text(proc.stdout)
-    elif case.source == "quillmark-fixture":
+    if case.source == "quillmark-fixture":
         if quillmark_repo is None:
-            raise RuntimeError(f"{case.id}: needs --quillmark-repo")
+            raise InfraError(f"{case.id}: needs --quillmark-repo")
         src = quillmark_repo / "crates" / "fixtures" / "resources" / "quills" / case.path
-        shutil.copytree(src, quill)
     else:
-        raise RuntimeError(f"{case.id}: unknown source {case.source}")
-    marker.write_text("")
-    return quill
+        src = case.project
+        if src is None or not (src / case.entry).exists():
+            raise InfraError(f"{case.id}: no project at {src}; run `bench vendor`")
+    shutil.copytree(src, dest)
+    return dest
 
 
-def lock(work: Path) -> dict:
-    """Resolves each unpinned Universe case to the version `adopt` lays out
-    today, and writes corpus.lock.toml. Cases that do not adopt are listed,
-    not pinned."""
+def _get(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": "typst-to-word-bench"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+
+def _fetch_package(name: str, version: str) -> Path:
+    dest = PACKAGES / "preview" / name / version
+    if (dest / "typst.toml").exists():
+        return dest
+    data = _get(f"{UNIVERSE}/{name}-{version}.tar.gz")
+    dest.mkdir(parents=True, exist_ok=True)
+    with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tar:
+        tar.extractall(dest, filter="data")
+    return dest
+
+
+def _imports(root: Path) -> set[tuple[str, str]]:
+    found = set()
+    for f in root.rglob("*.typ"):
+        found |= set(IMPORT.findall(f.read_text(errors="replace")))
+    return found
+
+
+def _vendor_imports(root: Path, seen: set[tuple[str, str]]) -> None:
+    for name, version in sorted(_imports(root) - seen):
+        seen.add((name, version))
+        try:
+            pkg = _fetch_package(name, version)
+        except OSError:
+            continue
+        _vendor_imports(pkg, seen)
+
+
+def _template_manifest(name: str, version: str) -> dict:
+    return tomllib.loads((PACKAGES / "preview" / name / version / "typst.toml").read_text())
+
+
+def vendor(select: str | None = None, progress=print) -> dict:
+    """Lays out each selected Universe case as a project under
+    corpus/projects/<id>: the template directory as `typst init` copies it,
+    every package it imports under corpus/packages, and each font family the
+    reference compile cannot find fetched from Google Fonts into corpus/fonts.
+    A case already laid out is kept."""
+    from bench import reference
+
+    report = {"vendored": [], "kept": [], "failed": {}, "fonts": {}, "missing_fonts": {}}
+    for case in load(select or "all"):
+        if case.source != "universe":
+            continue
+        if not case.version:
+            report["failed"][case.id] = "no pinned version; run `bench lock`"
+            continue
+        dest = PROJECTS / case.id
+        try:
+            if (dest / case.entry).exists():
+                report["kept"].append(case.id)
+            else:
+                pkg = _fetch_package(case.package, case.version)
+                tmpl = _template_manifest(case.package, case.version).get("template")
+                if not tmpl:
+                    raise InfraError(f"{case.spec} is not a template")
+                if dest.exists():
+                    shutil.rmtree(dest)
+                shutil.copytree(pkg / tmpl.get("path", "template"), dest)
+                report["vendored"].append(case.id)
+            _vendor_imports(dest, set())
+            missing = reference.missing_fonts(case)
+            for family in missing:
+                got = _fetch_google_font(family)
+                if got:
+                    report["fonts"][family] = got
+                else:
+                    report["missing_fonts"].setdefault(family, []).append(case.id)
+        except Exception as e:  # noqa: BLE001
+            report["failed"][case.id] = str(e)[-300:]
+        progress(f"{case.id:32} {'failed' if case.id in report['failed'] else 'ok'}")
+    return report
+
+
+def _fetch_google_font(family: str) -> list[str] | None:
+    """The family's files from the Google Fonts repository, or None when it
+    has no such family."""
+    slug = re.sub(r"[^a-z0-9]", "", family.lower())
+    dest = FONTS / slug
+    if dest.exists() and any(dest.iterdir()):
+        return sorted(p.name for p in dest.iterdir())
+    for licence in ("ofl", "apache", "ufl"):
+        try:
+            meta = _get(f"{GOOGLE_FONTS}/{licence}/{slug}/METADATA.pb").decode()
+        except OSError:
+            continue
+        files = sorted(set(re.findall(r'filename: "([^"]+)"', meta)))
+        dest.mkdir(parents=True, exist_ok=True)
+        for f in files:
+            (dest / f).write_bytes(_get(f"{GOOGLE_FONTS}/{licence}/{slug}/{f}"))
+        for extra in ("OFL.txt", "LICENSE.txt"):
+            try:
+                (dest / extra).write_bytes(_get(f"{GOOGLE_FONTS}/{licence}/{slug}/{extra}"))
+            except OSError:
+                pass
+        return files
+    return None
+
+
+def lock() -> dict:
+    """Pins each unpinned Universe case to the newest version Typst Universe
+    lists, and writes corpus.lock.toml."""
     cases = [Case(**c) for c in tomllib.loads(CORPUS.read_text())["case"]]
     old = tomllib.loads(LOCK.read_text()).get("version", {}) if LOCK.exists() else {}
     pinned, failed = dict(old), {}
-    for c in cases:
-        if c.source != "universe" or c.version or c.id in pinned or c.excluded:
-            continue
-        tmp = work / "lock" / c.id
-        if tmp.exists():
-            shutil.rmtree(tmp)
-        tmp.parent.mkdir(parents=True, exist_ok=True)
-        try:
-            proc = _adopt(c.id, [c.spec, "-o", str(tmp), "--json"])
-        except InfraError as e:
-            failed[c.id] = str(e)[-300:]
-            continue
-        version = _version_from(tmp, proc.stdout, c.package)
-        if version:
-            pinned[c.id] = version
-        else:
-            failed[c.id] = (proc.stderr or proc.stdout).strip()[-300:]
+    todo = [c for c in cases if c.source == "universe" and not c.version and c.id not in pinned and not c.excluded]
+    if todo:
+        index = json.loads(_get(f"{UNIVERSE}/index.json"))
+        newest: dict[str, str] = {}
+        for p in index:
+            v = p["version"]
+            if p["name"] not in newest or _vkey(v) > _vkey(newest[p["name"]]):
+                newest[p["name"]] = v
+        for c in todo:
+            if c.package in newest:
+                pinned[c.id] = newest[c.package]
+            else:
+                failed[c.id] = f"Typst Universe has no package named {c.package}"
     lines = [
         "# Written by `bench lock`: the version each unpinned Universe case was resolved to.",
         "[version]",
@@ -173,14 +267,5 @@ def lock(work: Path) -> dict:
     return {"pinned": pinned, "failed": failed}
 
 
-def _version_from(quill: Path, report: str, name: str) -> str | None:
-    """The template version `adopt` laid out: named in its report, else the
-    package directory it vendored."""
-    m = re.search(rf"@preview/{re.escape(name)}:(\d+\.\d+\.\d+)", report)
-    if m:
-        return m.group(1)
-    versions = sorted(
-        (p.name for p in (quill / "packages" / "preview" / name).glob("*") if p.is_dir()),
-        key=lambda v: tuple(int(x) for x in v.split(".") if x.isdigit()),
-    )
-    return versions[-1] if versions else None
+def _vkey(v: str) -> tuple[int, ...]:
+    return tuple(int(x) for x in v.split(".") if x.isdigit())

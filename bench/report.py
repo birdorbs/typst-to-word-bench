@@ -34,15 +34,16 @@ def write(run_dir: Path, doc: dict, base: dict | None, dest: Path) -> Path:
     out = [f"<!doctype html><meta charset=utf-8><title>Typst to Word bench</title><style>{STYLE}</style>"]
     out.append("<h1>Typst to Word bench</h1>")
     out.append(
-        f"<p class=muted>{html.escape(m['converter_version'])} · renderer {html.escape(m['renderer'])} "
-        f"({html.escape(m['renderer_version'])}) · quillmark {html.escape(str(m.get('quillmark_commit'))[:10])} · "
-        f"metrics v{m['metrics_version']} · {m['started']}</p>"
+        f"<p class=muted>{html.escape(m.get('converter', ''))}: {html.escape(m['converter_version'])} · "
+        f"renderer {html.escape(m['renderer'])} ({html.escape(m['renderer_version'])}) · "
+        + (f"quillmark {html.escape(str(m['quillmark_commit'])[:10])} · " if m.get("quillmark_commit") else "")
+        + f"reference {html.escape(m.get('reference', 'Typst'))} · metrics v{m['metrics_version']} · {m['started']}</p>"
     )
     out.append(
         "<p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). "
         "<b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. "
         "<b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. "
-        "<b>strict</b>: words on the same page within 3% of the diagonal (#2733's metric). "
+        "<b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). "
         "<b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. "
         "<b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. "
         "<b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>"

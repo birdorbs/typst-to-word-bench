@@ -127,7 +127,7 @@ def test_renderer_limited_layers_are_not_gated():
 
     from bench import compare
 
-    base = json.loads(Path("results/baseline/libreoffice/results.json").read_text())
+    base = json.loads(Path("results/quillmark/baseline/libreoffice/results.json").read_text())
     new = json.loads(json.dumps(base))
     new["cases"]["equations"]["scores"]["shapes"] = 0.0
     assert compare.compare(base, new)["regressions"] == []

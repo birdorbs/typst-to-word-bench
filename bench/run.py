@@ -5,16 +5,22 @@ from __future__ import annotations
 import datetime as dt
 import json
 import subprocess
+import shutil
 import threading
 import traceback
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from bench import corpus, extract, overlay, tools
+from bench import converters, corpus, extract, overlay, reference, tools
+from bench import env as benv
 from bench.metrics import drawings, editability, fonts, layout, structure, visual
 
-METRICS_VERSION = 40
+METRICS_VERSION = 41
 LAYERS = ("content", "placement", "spacing", "breaks", "strict", "structure", "shapes", "paint", "follow", "gaps")
+HEADLINES = ("text", "layout", "structure", "editability")
+"""The four scores a results table shows. `text` is the content layer,
+`layout` the strict layer, `structure` the structure layer, and
+`editability` the mean of follow and gaps where a run has them."""
 EDITS = ("edited", "inline")
 
 
@@ -36,14 +42,12 @@ def run(
     renderer_spec: str,
     qmcli: Path | None,
     quillmark_repo: Path | None,
-    work: Path,
     jobs: int,
     progress=print,
     edit: bool = False,
 ) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
-    conv = tools.converter(converter_spec, qmcli)
-    reference = tools.Quillmark(qmcli) if qmcli else None
+    conv = converters.converter(converter_spec, qmcli)
     local = threading.local()
 
     def rend():
@@ -55,11 +59,14 @@ def run(
         "metrics_version": METRICS_VERSION,
         "converter": converter_spec,
         "converter_version": conv.version(),
+        "reference": reference.version(),
         "renderer": renderer_spec,
         "renderer_version": rend().version(),
-        "quillmark_commit": git_head(quillmark_repo),
+        "today": benv.TODAY.isoformat(),
         "started": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
     }
+    if converter_spec == "quillmark":
+        meta["quillmark_commit"] = git_head(quillmark_repo)
 
     def convert(case: corpus.Case) -> dict:
         d = out_dir / "cases" / case.id
@@ -68,16 +75,22 @@ def run(
         log.write_text("")
         res: dict = {"split": case.split, "spec": case.spec, "issues": case.issues}
         try:
-            quill = corpus.prepare(case, work, quillmark_repo)
-            if reference is None:
-                raise tools.ToolError("the reference PDF needs --qmcli")
-            reference.reference(quill, d / "ref.pdf", log)
-            conv.convert(quill, d / "out.docx", log)
+            project = corpus.prepare(case, d / "project", quillmark_repo)
+            e = benv.build(project, d / "env")
+            if case.source == "quillmark-fixture":
+                if not isinstance(conv, converters.Quillmark):
+                    raise corpus.InfraError(f"{case.id}: a Quillmark fixture runs only with the quillmark converter")
+                _quill_reference(conv, project, d / "ref.pdf", log, e)
+            else:
+                res["reference_warnings"] = reference.compile_pdf(case, project, d / "ref.pdf")
+            conv.convert(project, case.entry, d / "out.docx", log, e)
+            if not (d / "out.docx").exists():
+                raise converters.ToolError("the converter wrote no .docx")
             if edit:
                 editability.insert_paragraphs(d / "out.docx", d / "edited.docx")
                 editability.insert_inline(d / "out.docx", d / "inline.docx")
-            res["warnings"] = _warning_codes(d / "render.json")
-            res["_fonts"] = tools.fontconfig_for(quill, d)
+            res["warnings"] = conv.warnings(d / "out.docx")
+            res["_fonts"] = Path(e["FONTCONFIG_FILE"])
         except Exception as e:  # noqa: BLE001
             _fail(res, e, log, "convert")
         return res
@@ -129,6 +142,7 @@ def run(
                 _fail(res, e, d / "log.txt", "score")
         res["scores"] = summarize(res)
         (d / "result.json").write_text(json.dumps(res, indent=1, default=str))
+        shutil.rmtree(d / "project", ignore_errors=True)
         return res
 
     results = {}
@@ -151,16 +165,12 @@ def run(
                     if err:
                         converted[base]["edit_error"] = err
                     else:
-                        import shutil
-
                         shutil.copyfile(out_dir / "render" / "pdf" / f"{cid}.pdf", out_dir / "cases" / base / f"{kind}.pdf")
                     continue
                 res = converted[cid]
                 if err:
                     res["status"], res["error"], res["failed_at"] = "failed", err, "render"
                 else:
-                    import shutil
-
                     shutil.copyfile(out_dir / "render" / "pdf" / f"{cid}.pdf", out_dir / "cases" / cid / "out.pdf")
         else:
             list(pool.map(lambda c: render(c, converted[c.id]), cases))
@@ -193,7 +203,7 @@ def _fail(res: dict, e: Exception, log: Path, stage: str) -> None:
 def redo_edits(d: Path, case_id: str, renderer) -> str | None:
     """Makes the edited and inline copies of the case's out.docx again and has
     `renderer` print them, so a changed out.docx rescores whole."""
-    fonts = d / "fonts.conf"
+    fonts = d / "env" / "fonts.conf"
     try:
         editability.insert_paragraphs(d / "out.docx", d / "edited.docx")
         editability.insert_inline(d / "out.docx", d / "inline.docx")
@@ -258,9 +268,9 @@ def rescore(run_dir: Path, progress=print, edits_renderer: str | None = None) ->
 
 def summarize(res: dict) -> dict:
     if res.get("status") != "ok":
-        return {k: 0.0 for k in LAYERS} | {"page_ratio": None, "follow": None, "gaps": None}
+        return {k: 0.0 for k in LAYERS} | {"page_ratio": None, "follow": None, "gaps": None} | headlines({})
     lay = res["layout"]
-    return {
+    layers = {
         "content": lay["content"],
         "placement": lay["placement"],
         "spacing": lay["spacing"],
@@ -273,25 +283,21 @@ def summarize(res: dict) -> dict:
         "gaps": (res.get("editability") or {}).get("gaps"),
         "page_ratio": lay["page_ratio"],
     }
+    return layers | headlines(layers)
 
 
-def _warning_codes(report: Path) -> dict:
-    try:
-        data = json.loads(report.read_text())
-    except (OSError, json.JSONDecodeError):
-        return {}
-    codes: dict[str, int] = {}
+def headlines(layers: dict) -> dict:
+    if not layers:
+        return {"text": 0.0, "layout": 0.0, "editability": None}
+    edit = [layers[k] for k in ("follow", "gaps") if layers.get(k) is not None]
+    return {
+        "text": layers["content"],
+        "layout": layers["strict"],
+        "editability": round(sum(edit) / len(edit), 2) if edit else None,
+    }
 
-    def walk(x):
-        if isinstance(x, dict):
-            c = x.get("code")
-            if isinstance(c, str) and x.get("severity", "warning").lower().startswith("warn"):
-                codes[c] = codes.get(c, 0) + 1
-            for v in x.values():
-                walk(v)
-        elif isinstance(x, list):
-            for v in x:
-                walk(v)
 
-    walk(data)
-    return codes
+def _quill_reference(conv, quill: Path, pdf: Path, log: Path, env: dict) -> None:
+    """A Quillmark fixture's reference: its own render to PDF, which is Typst's."""
+    render = [str(conv.qmcli)] if conv.qmcli else conv.cli()
+    converters.run([*render, "render", str(quill), "--today", benv.TODAY.isoformat(), "-o", str(pdf)], log, env=env)

@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 from bench import compare as cmp
-from bench import corpus, report, run
+from bench import converters, corpus, report, run, table
 
 ROOT = corpus.ROOT
 
@@ -32,12 +32,11 @@ def main(argv=None):
 
     r = sub.add_parser("run", help="convert, render and score the selected cases")
     r.add_argument("--cases", default=None, help="comma list of ids, splits (tuning, heldout), sources, #issue, or all")
-    r.add_argument("--converter", default="quillmark")
+    r.add_argument("--converter", default="quillmark", help="a name from `bench converters`, or cmd:<command>")
     r.add_argument("--renderer", default=os.environ.get("BENCH_RENDERER", "libreoffice"))
     r.add_argument("--qmcli", default=os.environ.get("QMCLI"))
     r.add_argument("--quillmark-repo", default=os.environ.get("QUILLMARK_REPO"))
-    r.add_argument("--out", default=None, help="run directory (default runs/<renderer>-latest)")
-    r.add_argument("--work", default=str(ROOT / "work"))
+    r.add_argument("--out", default=None, help="run directory (default runs/<converter>-<renderer>)")
     r.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) // 2))
     r.add_argument("--baseline", default=None, help="results.json or run dir to compare and gate against")
     r.add_argument("--threshold", type=float, default=2.0)
@@ -54,8 +53,16 @@ def main(argv=None):
     h.add_argument("run_dir")
     h.add_argument("--baseline", default=None)
 
-    lk = sub.add_parser("lock", help="pin each unpinned Universe case to its current version")
-    lk.add_argument("--work", default=str(ROOT / "work"))
+    sub.add_parser("lock", help="pin each unpinned Universe case to its newest version")
+
+    v = sub.add_parser("vendor", help="lay out Universe cases as committed Typst projects, with packages and fonts")
+    v.add_argument("--cases", default="all")
+
+    sub.add_parser("converters", help="list the converters and their versions here")
+
+    t = sub.add_parser("table", help="the headline table across runs of several converters")
+    t.add_argument("runs", nargs="+", help="results.json files or run directories, one per converter")
+    t.add_argument("--cases", default=None, help="only these cases (default: those in every run)")
 
     j = sub.add_parser("judge", help="ask Claude to compare each case's pages (needs credentials)")
     j.add_argument("run_dir")
@@ -78,16 +85,30 @@ def main(argv=None):
         return 0
 
     if a.cmd == "lock":
-        res = corpus.lock(Path(a.work))
+        print(json.dumps(corpus.lock(), indent=1))
+        return 0
+
+    if a.cmd == "vendor":
+        res = corpus.vendor(a.cases)
         print(json.dumps(res, indent=1))
+        return 1 if res["failed"] else 0
+
+    if a.cmd == "converters":
+        for name, cls in converters.REGISTRY.items():
+            print(f"{name:20} {cls().version():40} {cls.description}")
+        return 0
+
+    if a.cmd == "table":
+        docs = [cmp.load(Path(r)) for r in a.runs]
+        print(table.markdown(docs, a.cases))
         return 0
 
     if a.cmd == "run":
         qmcli, repo = _paths(a)
         cases = corpus.load(a.cases)
-        out = Path(a.out) if a.out else ROOT / "runs" / f"{a.renderer.split(':')[0]}-latest"
-        doc = run.run(out, cases, a.converter, a.renderer, qmcli, repo, Path(a.work), a.jobs, edit=a.edit)
-        base = _baseline(a.baseline, a.renderer)
+        out = Path(a.out) if a.out else ROOT / "runs" / f"{a.converter.split(':')[0]}-{a.renderer.split(':')[0]}"
+        doc = run.run(out, cases, a.converter, a.renderer, qmcli, repo, a.jobs, edit=a.edit)
+        base = _baseline(a.baseline, a.converter, a.renderer)
         page = report.write(out, doc, base, out / "report.html")
         print(f"\nreport: {page}")
         if base:
@@ -127,12 +148,12 @@ def main(argv=None):
     return 2
 
 
-def _baseline(arg: str | None, renderer: str) -> dict | None:
+def _baseline(arg: str | None, converter: str, renderer: str) -> dict | None:
     if arg == "none":
         return None
     if arg:
         return cmp.load(Path(arg))
-    default = ROOT / "results" / "baseline" / renderer.split(":")[0] / "results.json"
+    default = ROOT / "results" / converter.split(":")[0] / "baseline" / renderer.split(":")[0] / "results.json"
     return cmp.load(default) if default.exists() else None
 
 
