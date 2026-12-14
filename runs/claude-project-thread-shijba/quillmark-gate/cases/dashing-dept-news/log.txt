@@ -1,0 +1,216 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/dashing-dept-news-0.1.1/LICENSE",
+    "packages/dashing-dept-news-0.1.1/README.md",
+    "packages/dashing-dept-news-0.1.1/lib.typ",
+    "packages/dashing-dept-news-0.1.1/template/main.typ",
+    "packages/dashing-dept-news-0.1.1/template/newsletter-cover.jpg",
+    "packages/dashing-dept-news-0.1.1/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "main.typ",
+      "line": 54,
+      "col": 31,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 39,
+      "col": 24,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 42,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 92,
+      "col": 16,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne tactile",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 109,
+      "col": 54,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 143,
+      "col": 26,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 154,
+      "col": 46,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: syne",
+      "code": "typst::compile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 68,
+      "col": 24,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/dashing-dept-news:0.1.1",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/dashing-dept-news/project --today 2026-01-01 -o /bench/runs/ci/cases/dashing-dept-news/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/dashing-dept-news/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "1 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::spacing_dropped",
+      "message": "1 fractional spacing(s) on page 2, such as `v(1fr)`, are left out, so what they push to the bottom of a page or cell follows the text before it"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: syne",
+      "file": "main.typ",
+      "line": 54,
+      "col": 31
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: barlow",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 39,
+      "col": 24
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: syne",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 42,
+      "col": 32
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: syne",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 92,
+      "col": 16
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: syne tactile",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 109,
+      "col": 54
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: syne",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 143,
+      "col": 26
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: barlow",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 154,
+      "col": 46
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: syne",
+      "file": "@preview/dashing-dept-news:0.1.1/lib.typ",
+      "line": 68,
+      "col": 24
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/dashing-dept-news/out.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/dashing-dept-news/edited.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/dashing-dept-news/inline.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

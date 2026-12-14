@@ -1,0 +1,132 @@
+{
+ "split": "tuning",
+ "spec": "@preview/ledger-rail:0.1.0",
+ "issues": [
+  2655
+ ],
+ "reference_warnings": [],
+ "warnings": {
+  "typst::compile": 7
+ },
+ "layout": {
+  "words_ref": 420,
+  "words_out": 389,
+  "words_matched": 345,
+  "pages_ref": 1,
+  "pages_out": 1,
+  "content": 85.29,
+  "order": 78.26,
+  "recall": 82.14,
+  "precision": 88.69,
+  "strict": 73.33,
+  "placement": 98.79,
+  "spacing": 85.82,
+  "breaks": 98.17,
+  "drift_pt": {
+   "median": 9.0,
+   "p90": 16.5
+  },
+  "first_line_offset_pt": 2.3,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 0,
+   "tables": 1,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "paragraphs": 97,
+   "tables": 12,
+   "equations": 0,
+   "links": 0,
+   "footnotes": 0,
+   "line_breaks": 9,
+   "pictures": 0,
+   "shapes": 29,
+   "text_boxes": 3,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "PAGE": 2
+   }
+  },
+  "structure": 100.0,
+  "kinds": {
+   "tables": 100.0
+  }
+ },
+ "visual": {
+  "paint": 87.74,
+  "painted_cells_ref": 371,
+  "painted_cells_out": 329
+ },
+ "drawings": {
+  "shapes": 98.78,
+  "shapes_by_size": 99.94,
+  "shapes_by_count": 97.61,
+  "drawings_ref": 50,
+  "drawings_out": 59,
+  "lost": [],
+  "changed": [
+   "p1 vector #d3d9e1 1\u00d763 at (444, 686) resized to 1\u00d749",
+   "p1 vector #15233b 84\u00d719 at (480, 31) with square corners",
+   "p1 vector #e3c785 5\u00d75 at (22, 325) resized to 4\u00d74",
+   "p1 vector #e3c785 5\u00d75 at (22, 352) resized to 4\u00d74"
+  ],
+  "extra": [
+   "p1 vector #15233b 72\u00d70 at (492, 50)",
+   "p1 vector #15233b 72\u00d70 at (492, 50)",
+   "p1 vector #15233b 72\u00d70 at (492, 32)",
+   "p1 vector #15233b 72\u00d70 at (492, 32)",
+   "p1 vector #b8892b 33\u00d71 at (531, 112)",
+   "p1 vector #b8892b 33\u00d71 at (531, 127)",
+   "p1 vector #15233b 0\u00d719 at (492, 31)",
+   "p1 vector #b8892b 1\u00d716 at (531, 111)",
+   "p1 vector #b8892b 1\u00d716 at (563, 111)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "Inter",
+   "PlayfairDisplay"
+  ],
+  "out": [
+   "LibertinusSerif"
+  ],
+  "substituted": [
+   "Inter",
+   "PlayfairDisplay"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": null,
+  "drawings": 0,
+  "gaps": 100.0,
+  "gap_pairs": 233,
+  "ragged_before": 1,
+  "ragged_after": 1
+ },
+ "status": "ok",
+ "scores": {
+  "content": 85.29,
+  "placement": 98.79,
+  "spacing": 85.82,
+  "breaks": 98.17,
+  "strict": 73.33,
+  "structure": 100.0,
+  "paint": 87.74,
+  "shapes": 98.78,
+  "follow": null,
+  "gaps": 100.0,
+  "page_ratio": 1.0,
+  "text": 85.29,
+  "layout": 73.33,
+  "editability": 100.0
+ }
+}

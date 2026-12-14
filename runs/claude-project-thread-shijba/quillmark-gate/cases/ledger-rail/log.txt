@@ -1,0 +1,188 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/ledger-rail-0.1.0/LICENSE",
+    "packages/ledger-rail-0.1.0/README.md",
+    "packages/ledger-rail-0.1.0/lib.typ",
+    "packages/ledger-rail-0.1.0/template/main.typ",
+    "packages/ledger-rail-0.1.0/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: inter",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 193,
+      "col": 22,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: playfair display",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 200,
+      "col": 19,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: playfair display",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 208,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: inter",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 145,
+      "col": 20,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: inter",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 265,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: playfair display",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 145,
+      "col": 20,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: playfair display",
+      "code": "typst::compile",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 321,
+      "col": 20,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/ledger-rail:0.1.0",
+      "license": "MIT AND MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/ledger-rail/project --today 2026-01-01 -o /bench/runs/ci/cases/ledger-rail/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/ledger-rail/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: inter",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 193,
+      "col": 22
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: playfair display",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 200,
+      "col": 19
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: playfair display",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 208,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: inter",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 145,
+      "col": 20
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: inter",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 265,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: playfair display",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 145,
+      "col": 20
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: playfair display",
+      "file": "@preview/ledger-rail:0.1.0/lib.typ",
+      "line": 321,
+      "col": 20
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/ledger-rail/out.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/ledger-rail/edited.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/ledger-rail/inline.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

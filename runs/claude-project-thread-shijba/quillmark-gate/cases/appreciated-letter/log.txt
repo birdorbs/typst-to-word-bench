@@ -1,0 +1,86 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/appreciated-letter-0.1.0/LICENSE",
+    "packages/appreciated-letter-0.1.0/README.md",
+    "packages/appreciated-letter-0.1.0/lib.typ",
+    "packages/appreciated-letter-0.1.0/template/main.typ",
+    "packages/appreciated-letter-0.1.0/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: pt sans",
+      "code": "typst::compile",
+      "file": "@preview/appreciated-letter:0.1.0/lib.typ",
+      "line": 24,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/appreciated-letter:0.1.0",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/appreciated-letter/project --today 2026-01-01 -o /bench/runs/ci/cases/appreciated-letter/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/appreciated-letter/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: pt sans",
+      "file": "@preview/appreciated-letter:0.1.0/lib.typ",
+      "line": 24,
+      "col": 18
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-4m1v5ls6 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/appreciated-letter/out.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-4m1v5ls6 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/appreciated-letter/edited.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-4m1v5ls6 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/appreciated-letter/inline.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

@@ -1,0 +1,173 @@
+$ quillmark adopt template.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/imprecv-1.0.1/LICENSE",
+    "packages/imprecv-1.0.1/README.md",
+    "packages/imprecv-1.0.1/assets/thumbnail.2.png",
+    "packages/imprecv-1.0.1/cv.typ",
+    "packages/imprecv-1.0.1/cv.typ.schema.json",
+    "packages/imprecv-1.0.1/template/template.typ",
+    "packages/imprecv-1.0.1/template/template.yml",
+    "packages/imprecv-1.0.1/typst.toml",
+    "packages/imprecv-1.0.1/utils.typ",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt",
+    "assets/fonts/DejaVuSansMono-Bold.ttf",
+    "assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "assets/fonts/DejaVuSansMono.ttf",
+    "assets/fonts/Typst-LICENSES.txt",
+    "assets/fonts/NewCMMath-Bold.otf",
+    "assets/fonts/NewCMMath-Book.otf",
+    "assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: linux libertine",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 106,
+      "col": 21,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: consolas",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 372,
+      "col": 40,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: linux libertine",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 6,
+      "col": 15,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: linux libertine",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 44,
+      "col": 25,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: linux libertine",
+      "code": "typst::compile",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 31,
+      "col": 25,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "template.typ"
+  },
+  "source": "template.typ",
+  "packages": [
+    {
+      "spec": "@preview/imprecv:1.0.1",
+      "license": "Apache-2.0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "DejaVu Sans Mono",
+    "NewComputerModern Math"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/imprecv/project --today 2026-01-01 -o /bench/runs/ci/cases/imprecv/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/imprecv/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern Math without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: linux libertine",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 106,
+      "col": 21
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: consolas",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 372,
+      "col": 40
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: linux libertine",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 6,
+      "col": 15
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: linux libertine",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 44,
+      "col": 25
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: linux libertine",
+      "file": "@preview/imprecv:1.0.1/cv.typ",
+      "line": 31,
+      "col": 25
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/imprecv/out.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/imprecv/edited.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7c7hzttc --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/imprecv/inline.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

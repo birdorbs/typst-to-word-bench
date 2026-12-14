@@ -1,0 +1,128 @@
+{
+ "split": "tuning",
+ "spec": "@preview/minimal-cv:0.2.0",
+ "issues": [],
+ "reference_warnings": [],
+ "warnings": {
+  "typst::compile": 1,
+  "typst::missing_glyph": 1
+ },
+ "layout": {
+  "words_ref": 280,
+  "words_out": 282,
+  "words_matched": 246,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 87.54,
+  "order": 85.77,
+  "recall": 87.86,
+  "precision": 87.23,
+  "strict": 48.93,
+  "placement": 98.67,
+  "spacing": 92.41,
+  "breaks": 92.45,
+  "drift_pt": {
+   "median": 21.5,
+   "p90": 62.2
+  },
+  "first_line_offset_pt": 22.3,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 30,
+   "list_items": 3,
+   "tables": 0,
+   "equations": 0,
+   "links": 3,
+   "footnotes": 0,
+   "figures": 0
+  },
+  "converted": {
+   "headings": 30,
+   "paragraphs": 133,
+   "list_items": 3,
+   "tables": 49,
+   "equations": 0,
+   "links": 3,
+   "footnotes": 0,
+   "line_breaks": 0,
+   "pictures": 0,
+   "shapes": 25,
+   "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
+   "fields": {}
+  },
+  "structure": 100.0,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 100.0,
+   "links": 100.0
+  }
+ },
+ "visual": {
+  "paint": 100.0,
+  "painted_cells_ref": 0,
+  "painted_cells_out": 0
+ },
+ "drawings": {
+  "shapes": 97.61,
+  "shapes_by_size": 99.07,
+  "shapes_by_count": 96.15,
+  "drawings_ref": 36,
+  "drawings_out": 38,
+  "lost": [],
+  "changed": [
+   "p1 vector #cea1b7 1\u00d763 at (67, 319) resized to 1\u00d748",
+   "p1 vector #99b9d6 5\u00d75 at (65, 161) resized to 4\u00d74",
+   "p1 vector #99b9d6 1\u00d731 at (67, 728) resized to 1\u00d717",
+   "p1 vector #99b9d6 5\u00d75 at (65, 608) resized to 4\u00d74"
+  ],
+  "extra": [
+   "p1 vector #6697c1 5\u00d75 at (65, 154)",
+   "p1 vector #6697c1 5\u00d75 at (65, 651)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "EBGaramond",
+   "InriaSans",
+   "LibertinusSerif"
+  ],
+  "out": [
+   "DejaVuSans",
+   "EBGaramond",
+   "LibertinusSerif"
+  ],
+  "substituted": [
+   "InriaSans"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 94.74,
+  "drawings": 19,
+  "gaps": 100.0,
+  "gap_pairs": 69,
+  "ragged_before": 2,
+  "ragged_after": 2
+ },
+ "status": "ok",
+ "scores": {
+  "content": 87.54,
+  "placement": 98.67,
+  "spacing": 92.41,
+  "breaks": 92.45,
+  "strict": 48.93,
+  "structure": 100.0,
+  "paint": 100.0,
+  "shapes": 97.61,
+  "follow": 94.74,
+  "gaps": 100.0,
+  "page_ratio": 1.0,
+  "text": 87.54,
+  "layout": 48.93,
+  "editability": 97.37
+ }
+}

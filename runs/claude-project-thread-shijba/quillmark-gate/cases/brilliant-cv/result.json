@@ -1,0 +1,132 @@
+{
+ "split": "tuning",
+ "spec": "@preview/brilliant-cv:4.1.1",
+ "issues": [],
+ "reference_warnings": [
+  "unknown font family: font awesome 7 free",
+  "unknown font family: font awesome 7 brands",
+  "unknown font family: font awesome 7 free solid"
+ ],
+ "warnings": {
+  "docx::rasterized": 1,
+  "docx::link_internal": 1,
+  "typst::compile": 6,
+  "typst::missing_glyph": 1
+ },
+ "layout": {
+  "words_ref": 610,
+  "words_out": 610,
+  "words_matched": 608,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 99.67,
+  "order": 93.75,
+  "recall": 99.67,
+  "precision": 99.67,
+  "strict": 94.92,
+  "placement": 97.5,
+  "spacing": 92.59,
+  "breaks": 98.59,
+  "drift_pt": {
+   "median": 2.4,
+   "p90": 17.1
+  },
+  "first_line_offset_pt": 1.6,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 0,
+   "list_items": 28,
+   "tables": 48,
+   "equations": 0,
+   "links": 12,
+   "footnotes": 0,
+   "figures": 6
+  },
+  "converted": {
+   "paragraphs": 157,
+   "list_items": 28,
+   "tables": 48,
+   "equations": 0,
+   "links": 20,
+   "footnotes": 0,
+   "line_breaks": 1,
+   "pictures": 11,
+   "shapes": 11,
+   "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
+   "fields": {}
+  },
+  "structure": 100.0,
+  "kinds": {
+   "list_items": 100.0,
+   "tables": 100.0,
+   "links": 100.0
+  }
+ },
+ "visual": {
+  "paint": 99.82,
+  "painted_cells_ref": 10,
+  "painted_cells_out": 9
+ },
+ "drawings": {
+  "shapes": 92.01,
+  "shapes_by_size": 90.72,
+  "shapes_by_count": 93.3,
+  "drawings_ref": 31,
+  "drawings_out": 31,
+  "lost": [],
+  "changed": [
+   "p2 vector #ededee 65\u00d716 at (137, 443) resized to 59\u00d711, with square corners",
+   "p2 vector #ededee 78\u00d716 at (210, 443) resized to 70\u00d711, with square corners",
+   "p2 vector #ededee 78\u00d716 at (295, 443) resized to 68\u00d711, with square corners",
+   "p2 vector #ededee 66\u00d716 at (380, 443) resized to 57\u00d711, with square corners"
+  ],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCM10",
+   "Roboto",
+   "SourceSans3",
+   "Ubuntu"
+  ],
+  "out": [
+   "LibertinusSerif",
+   "NewCM10",
+   "Ubuntu"
+  ],
+  "substituted": [
+   "SourceSans3"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 22,
+  "gaps": 100.0,
+  "gap_pairs": 294,
+  "ragged_before": 5,
+  "ragged_after": 5
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.67,
+  "placement": 97.5,
+  "spacing": 92.59,
+  "breaks": 98.59,
+  "strict": 94.92,
+  "structure": 100.0,
+  "paint": 99.82,
+  "shapes": 92.01,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0,
+  "text": 99.67,
+  "layout": 94.92,
+  "editability": 100.0
+ }
+}

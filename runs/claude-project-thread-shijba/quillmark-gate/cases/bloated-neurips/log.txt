@@ -1,0 +1,122 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/bloated-neurips-0.8.0/LICENSE",
+    "packages/bloated-neurips-0.8.0/README.md",
+    "packages/bloated-neurips-0.8.0/natbib.csl",
+    "packages/bloated-neurips-0.8.0/neurips.typ",
+    "packages/bloated-neurips-0.8.0/neurips2023.typ",
+    "packages/bloated-neurips-0.8.0/neurips2024.typ",
+    "packages/bloated-neurips-0.8.0/neurips2025.typ",
+    "packages/bloated-neurips-0.8.0/neurips2026.typ",
+    "packages/bloated-neurips-0.8.0/template/appendix.typ",
+    "packages/bloated-neurips-0.8.0/template/checklist.typ",
+    "packages/bloated-neurips-0.8.0/template/logo.typ",
+    "packages/bloated-neurips-0.8.0/template/main.bib",
+    "packages/bloated-neurips-0.8.0/template/main.typ",
+    "packages/bloated-neurips-0.8.0/typst.toml",
+    "assets/fonts/DejaVuSansMono-Bold.ttf",
+    "assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "assets/fonts/DejaVuSansMono.ttf",
+    "assets/fonts/Typst-LICENSES.txt",
+    "assets/fonts/NewCMMath-Bold.otf",
+    "assets/fonts/NewCMMath-Book.otf",
+    "assets/fonts/NewCMMath-Regular.otf",
+    "assets/fonts/texgyretermes-regular.otf",
+    "assets/fonts/texgyretermes-italic.otf",
+    "assets/fonts/texgyretermes-bold.otf",
+    "assets/fonts/texgyretermes-bolditalic.otf",
+    "assets/fonts/GUST-FONT-LICENSE.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: times new roman",
+      "code": "typst::compile",
+      "file": "@preview/bloated-neurips:0.8.0/neurips2023.typ",
+      "line": 303,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: nimbus roman",
+      "code": "typst::compile",
+      "file": "@preview/bloated-neurips:0.8.0/neurips2023.typ",
+      "line": 303,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/bloated-neurips:0.8.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "DejaVu Sans Mono",
+    "NewComputerModern Math",
+    "TeX Gyre Termes"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/bloated-neurips/project --today 2026-01-01 -o /bench/runs/ci/cases/bloated-neurips/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/bloated-neurips/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: times new roman",
+      "file": "@preview/bloated-neurips:0.8.0/neurips2023.typ",
+      "line": 303,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: nimbus roman",
+      "file": "@preview/bloated-neurips:0.8.0/neurips2023.typ",
+      "line": 303,
+      "col": 18
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6ed7lkii --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bloated-neurips/lo /bench/runs/ci/cases/bloated-neurips/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/bloated-neurips/out.docx as a Writer document -> /bench/runs/ci/cases/bloated-neurips/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6ed7lkii --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bloated-neurips/lo /bench/runs/ci/cases/bloated-neurips/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/bloated-neurips/edited.docx as a Writer document -> /bench/runs/ci/cases/bloated-neurips/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6ed7lkii --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bloated-neurips/lo /bench/runs/ci/cases/bloated-neurips/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/bloated-neurips/inline.docx as a Writer document -> /bench/runs/ci/cases/bloated-neurips/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

@@ -1,0 +1,154 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/classic-jmlr-0.7.0/LICENSE",
+    "packages/classic-jmlr-0.7.0/README.md",
+    "packages/classic-jmlr-0.7.0/jmlr.typ",
+    "packages/classic-jmlr-0.7.0/template/appendix.typ",
+    "packages/classic-jmlr-0.7.0/template/blindtext.typ",
+    "packages/classic-jmlr-0.7.0/template/main.bib",
+    "packages/classic-jmlr-0.7.0/template/main.typ",
+    "packages/classic-jmlr-0.7.0/typst.toml",
+    "assets/fonts/DejaVuSansMono-Bold.ttf",
+    "assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "assets/fonts/DejaVuSansMono.ttf",
+    "assets/fonts/Typst-LICENSES.txt",
+    "assets/fonts/NewCM10-Bold.ttf",
+    "assets/fonts/NewCM10-BoldItalic.ttf",
+    "assets/fonts/NewCM10-Italic.ttf",
+    "assets/fonts/NewCM10-Regular.ttf",
+    "assets/fonts/NewCMMath-Bold.otf",
+    "assets/fonts/NewCMMath-Book.otf",
+    "assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: times new roman",
+      "code": "typst::compile",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: latin modern roman",
+      "code": "typst::compile",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: cmu serif",
+      "code": "typst::compile",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: serif",
+      "code": "typst::compile",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/classic-jmlr:0.7.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "DejaVu Sans Mono",
+    "New Computer Modern",
+    "NewComputerModern Math"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/classic-jmlr/project --today 2026-01-01 -o /bench/runs/ci/cases/classic-jmlr/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/classic-jmlr/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::page_number_frozen",
+      "message": "1 page(s) print their own number in a header or footer, but not as a pattern the export can tell is the page number or as a number Word can count, so it stays as printed text"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: times new roman",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: latin modern roman",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: cmu serif",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: serif",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-g1xsbm1b --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/classic-jmlr/out.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-g1xsbm1b --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/classic-jmlr/edited.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-g1xsbm1b --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/classic-jmlr/inline.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

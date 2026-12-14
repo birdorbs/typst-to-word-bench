@@ -1,0 +1,258 @@
+$ quillmark adopt cv.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/brilliant-cv-4.1.1/LICENSE",
+    "packages/brilliant-cv-4.1.1/README.md",
+    "packages/brilliant-cv-4.1.1/src/cv.typ",
+    "packages/brilliant-cv-4.1.1/src/letter.typ",
+    "packages/brilliant-cv-4.1.1/src/lib.typ",
+    "packages/brilliant-cv-4.1.1/src/utils/injection.typ",
+    "packages/brilliant-cv-4.1.1/src/utils/styles.typ",
+    "packages/brilliant-cv-4.1.1/template/assets/avatar.png",
+    "packages/brilliant-cv-4.1.1/template/assets/logos/abc_company.png",
+    "packages/brilliant-cv-4.1.1/template/assets/logos/aurora_state.png",
+    "packages/brilliant-cv-4.1.1/template/assets/logos/pqr_corp.png",
+    "packages/brilliant-cv-4.1.1/template/assets/logos/xyz_corp.png",
+    "packages/brilliant-cv-4.1.1/template/assets/publications.bib",
+    "packages/brilliant-cv-4.1.1/template/assets/signature.png",
+    "packages/brilliant-cv-4.1.1/template/cv.typ",
+    "packages/brilliant-cv-4.1.1/template/letter.typ",
+    "packages/brilliant-cv-4.1.1/template/metadata.toml.schema.json",
+    "packages/brilliant-cv-4.1.1/template/profile_de/certificates.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_de/education.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_de/metadata.toml",
+    "packages/brilliant-cv-4.1.1/template/profile_de/professional.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_de/projects.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_de/publications.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_de/skills.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_en/certificates.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_en/education.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_en/metadata.toml",
+    "packages/brilliant-cv-4.1.1/template/profile_en/professional.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_en/projects.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_en/publications.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_en/skills.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_fr/certificates.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_fr/education.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_fr/metadata.toml",
+    "packages/brilliant-cv-4.1.1/template/profile_fr/professional.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_fr/projects.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_fr/publications.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_fr/skills.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_it/certificates.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_it/education.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_it/metadata.toml",
+    "packages/brilliant-cv-4.1.1/template/profile_it/professional.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_it/projects.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_it/publications.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_it/skills.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_zh/certificates.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_zh/education.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_zh/metadata.toml",
+    "packages/brilliant-cv-4.1.1/template/profile_zh/professional.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_zh/projects.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_zh/publications.typ",
+    "packages/brilliant-cv-4.1.1/template/profile_zh/skills.typ",
+    "packages/brilliant-cv-4.1.1/typst.toml",
+    "packages/fontawesome-0.6.2/LICENSE",
+    "packages/fontawesome-0.6.2/README.md",
+    "packages/fontawesome-0.6.2/lib-gen-func.typ",
+    "packages/fontawesome-0.6.2/lib-gen-map.typ",
+    "packages/fontawesome-0.6.2/lib-impl.typ",
+    "packages/fontawesome-0.6.2/lib.typ",
+    "packages/fontawesome-0.6.2/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt",
+    "assets/fonts/NewCM10-Bold.ttf",
+    "assets/fonts/NewCM10-BoldItalic.ttf",
+    "assets/fonts/NewCM10-Italic.ttf",
+    "assets/fonts/NewCM10-Regular.ttf",
+    "assets/fonts/Typst-LICENSES.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: source sans 3",
+      "code": "typst::compile",
+      "file": "@preview/brilliant-cv:4.1.1/src/lib.typ",
+      "line": 163,
+      "col": 11,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: roboto",
+      "code": "typst::compile",
+      "file": "@preview/brilliant-cv:4.1.1/src/cv.typ",
+      "line": 40,
+      "col": 11,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: roboto",
+      "code": "typst::compile",
+      "file": "@preview/brilliant-cv:4.1.1/src/cv.typ",
+      "line": 46,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 free",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.2/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 brands",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.2/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 free solid",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.2/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "no loaded font has a glyph for `` (U+F08C), `` (U+F092), `` (U+F095), `` (U+F0A3), `` (U+F0E0), `` (U+F111), `` (U+F19D), `` (U+F3C5), 2 more; the page draws an empty box in its place",
+      "code": "typst::missing_glyph",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "cv.typ"
+  },
+  "source": "cv.typ",
+  "packages": [
+    {
+      "spec": "@preview/brilliant-cv:4.1.1",
+      "license": "Apache-2.0"
+    },
+    {
+      "spec": "@preview/fontawesome:0.6.2",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "New Computer Modern"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/brilliant-cv/project --today 2026-01-01 -o /bench/runs/ci/cases/brilliant-cv/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/brilliant-cv/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "5 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::link_internal",
+      "message": "3 link(s) to a place in the document are carried as plain text"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: source sans 3",
+      "file": "@preview/brilliant-cv:4.1.1/src/lib.typ",
+      "line": 163,
+      "col": 11
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: roboto",
+      "file": "@preview/brilliant-cv:4.1.1/src/cv.typ",
+      "line": 40,
+      "col": 11
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: roboto",
+      "file": "@preview/brilliant-cv:4.1.1/src/cv.typ",
+      "line": 46,
+      "col": 32
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: font awesome 7 free",
+      "file": "@preview/fontawesome:0.6.2/lib-impl.typ",
+      "line": 80,
+      "col": 13
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: font awesome 7 brands",
+      "file": "@preview/fontawesome:0.6.2/lib-impl.typ",
+      "line": 80,
+      "col": 13
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: font awesome 7 free solid",
+      "file": "@preview/fontawesome:0.6.2/lib-impl.typ",
+      "line": 80,
+      "col": 13
+    },
+    {
+      "severity": "warning",
+      "code": "typst::missing_glyph",
+      "message": "no loaded font has a glyph for `` (U+F08C), `` (U+F092), `` (U+F095), `` (U+F0A3), `` (U+F0E0), `` (U+F111), `` (U+F19D), `` (U+F3C5), 2 more; the page draws an empty box in its place",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-4m1v5ls6 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/brilliant-cv/lo /bench/runs/ci/cases/brilliant-cv/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/brilliant-cv/out.docx as a Writer document -> /bench/runs/ci/cases/brilliant-cv/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-4m1v5ls6 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/brilliant-cv/lo /bench/runs/ci/cases/brilliant-cv/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/brilliant-cv/edited.docx as a Writer document -> /bench/runs/ci/cases/brilliant-cv/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-4m1v5ls6 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/brilliant-cv/lo /bench/runs/ci/cases/brilliant-cv/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/brilliant-cv/inline.docx as a Writer document -> /bench/runs/ci/cases/brilliant-cv/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
