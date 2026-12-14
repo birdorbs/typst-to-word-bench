@@ -51,7 +51,8 @@ jobs:
             echo "Image ${{ steps.tag.outputs.ref }} exists."; exit 0
           fi
           docker build -t "${{ steps.tag.outputs.ref }}" .
-          docker push "${{ steps.tag.outputs.ref }}"
+          for attempt in 1 2 3 4; do docker push "${{ steps.tag.outputs.ref }}" && exit 0; sleep $((attempt * 15)); done
+          exit 1
 
   vendor:
     needs: image
