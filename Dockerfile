@@ -27,7 +27,7 @@ ARG QUILLMARK_NPM=0.202.0
 ENV DEBIAN_FRONTEND=noninteractive LANG=C.UTF-8 TYPLITE_VERSION=${TYPLITE_VERSION} TYP2DOCX_VERSION=${TYP2DOCX_VERSION}
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
-      ca-certificates curl git xz-utils unzip zip python3 python3-venv \
+      ca-certificates curl git xz-utils unzip zip rsync python3 python3-venv \
       libreoffice-writer-nogui libreoffice-math poppler-utils fontconfig \
       fonts-liberation fonts-crosextra-carlito fonts-crosextra-caladea fonts-dejavu-core \
       fonts-texgyre \

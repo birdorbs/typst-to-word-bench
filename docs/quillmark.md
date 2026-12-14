@@ -31,7 +31,7 @@ A `BENCH_CASES` file names other cases, such as `heldout`. A commit that touches
 
 ## The held-out split
 
-The held-out ten were scored once on Quillmark ae26c90, before any fix, in `results/quillmark/heldout-baseline/` (metrics v40, under the old Quillmark-made reference). They are scored again only on a release. Only their summary by layer is shared with work that changes Quillmark, never their per-case detail, so no fix is shaped to one of them.
+The held-out ten were scored once on Quillmark ae26c90, before any fix, in `results/quillmark/v40/heldout-baseline/` (metrics v40, under the old Quillmark-made reference). They are scored again only on a release. Only their summary by layer is shared with work that changes Quillmark, never their per-case detail, so no fix is shaped to one of them.
 
 ## Probes and issues
 
@@ -39,4 +39,4 @@ The `probe` cases in `cases/` each isolate a pattern a Quillmark Word export iss
 
 ## Baselines
 
-`results/quillmark/baseline/` holds metrics v40 scores of Quillmark ae26c90, from before the reference moved to Typst's own compile (v41). They are kept as a record and do not gate a v41 run; the first v41 run of Quillmark main replaces the LibreOffice one.
+`results/quillmark/baseline/libreoffice/results.json` is Quillmark main at 16f063e (qmcli 0.150.0) under metrics v41, from CI. The gate compares against it. `results/quillmark/v40/` keeps the v40 scores of ae26c90, made before the reference moved to Typst's own compile, as a record; they gate nothing.
