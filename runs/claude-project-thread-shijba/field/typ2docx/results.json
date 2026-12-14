@@ -7,8 +7,8 @@
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks",
   "today": "2026-01-01",
-  "started": "2026-12-14T19:23:30+00:00",
-  "finished": "2026-12-14T19:24:00+00:00"
+  "started": "2026-12-14T19:50:35+00:00",
+  "finished": "2026-12-14T19:51:04+00:00"
  },
  "cases": {
   "abiding-ifacconf": {
@@ -18,7 +18,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.79s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: g pages...\u001b[0m\n[INFO] (1/3) Page 1\n[INFO] (2/3) Page 2\n[INFO] (3/3) Page 3\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/3) Page 1\n[INFO] (2/3) Page 2\n[INFO] (3/3) Page 3\n[INFO] Terminated in 0.89s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -43,7 +43,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.10s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.13s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -70,7 +70,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.30s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.39s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -98,7 +98,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.16s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ing pages...\u001b[0m\n[INFO] (1/8) Page 1\n[INFO] (2/8) Page 2\n[INFO] (3/8) Page 3\n[INFO] (4/8) Page 4\n[INFO] (5/8) Page 5\n[INFO] (6/8) Page 6\n[INFO] (7/8) Page 7\n[INFO] (8/8) Page 8\n[INFO] Terminated in 0.16s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -125,7 +125,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.08s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.16s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -175,7 +175,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.25s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.32s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -203,7 +203,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 4.89s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: INFO] (7/14) Page 7\n[INFO] (8/14) Page 8\n[INFO] (9/14) Page 9\n[INFO] (10/14) Page 10\n[INFO] (11/14) Page 11\n[INFO] (12/14) Page 12\n[INFO] (13/14) Page 13\n[INFO] (14/14) Page 14\n[INFO] Terminated in 4.63s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -230,7 +230,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: amed>' (966) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: \"unable to get the current date\", trace: [Import, Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: amed>' (965) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: \"unable to get the current date\", trace: [Import, Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -259,7 +259,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (598) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (602) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -288,7 +288,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (535) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (526) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -315,7 +315,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.10s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.10s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -342,7 +342,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.11s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.16s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -369,7 +369,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.72s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: cument...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] Terminated in 0.78s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -399,7 +399,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.61s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.59s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -429,7 +429,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.54s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\nunzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ] (2/4) Page 2\n[INFO] (3/4) Page 3\n[INFO] (4/4) Page 4\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/4) Page 1\n[INFO] (2/4) Page 2\n[INFO] (3/4) Page 3\n[INFO] (4/4) Page 4\n[INFO] Terminated in 0.53s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -454,7 +454,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.29s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.19s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -479,7 +479,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (666) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (676) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -506,7 +506,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (587) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (590) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -533,7 +533,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.08s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.09s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -558,7 +558,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.08s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.08s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -585,7 +585,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.17s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.11s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -610,7 +610,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.62s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ue to overlap\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] Terminated in 0.58s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -635,7 +635,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.30s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: (11/18) Page 11\n[INFO] (12/18) Page 12\n[INFO] (13/18) Page 13\n[INFO] (14/18) Page 14\n[INFO] (15/18) Page 15\n[INFO] (16/18) Page 16\n[INFO] (17/18) Page 17\n[INFO] (18/18) Page 18\n[INFO] Terminated in 0.27s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -691,7 +691,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.05s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.05s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -716,7 +716,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: nnamed>' (1121) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: \"unable to get the current date\", trace: [Call(Some(\"thesis\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: nnamed>' (1101) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: \"unable to get the current date\", trace: [Call(Some(\"thesis\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -744,7 +744,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.05s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.05s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -773,7 +773,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.66s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: g pages...\u001b[0m\n[INFO] (1/3) Page 1\n[INFO] (2/3) Page 2\n[INFO] (3/3) Page 3\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/3) Page 1\n[INFO] (2/3) Page 2\n[INFO] (3/3) Page 3\n[INFO] Terminated in 0.84s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -803,7 +803,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.19s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\nunzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.21s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -853,7 +853,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.21s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\nunzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.19s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -878,7 +878,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ad '<unnamed>' (1055) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: \"unable to get the current date\", trace: [Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ad '<unnamed>' (1081) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: \"unable to get the current date\", trace: [Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -903,7 +903,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.08s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.08s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -934,7 +934,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: unnamed>' (610) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: \"unable to get the current date\", trace: [Call(Some(\"endnote\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: unnamed>' (623) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: \"unable to get the current date\", trace: [Call(Some(\"endnote\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -961,7 +961,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.09s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.10s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -988,7 +988,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.10s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.10s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1015,7 +1015,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 2.01s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 2.03s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1042,7 +1042,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.09s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.06s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1069,7 +1069,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.13s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.09s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1094,7 +1094,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 5.90s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\nunzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: cument...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] Terminated in 5.69s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1125,7 +1125,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (507) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (508) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1153,7 +1153,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (963) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (985) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1178,7 +1178,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 5.31s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: (24/31) Page 24\n[INFO] (25/31) Page 25\n[INFO] (26/31) Page 26\n[INFO] (27/31) Page 27\n[INFO] (28/31) Page 28\n[INFO] (29/31) Page 29\n[INFO] (30/31) Page 30\n[INFO] (31/31) Page 31\n[INFO] Terminated in 5.56s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1205,7 +1205,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.06s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.08s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1230,7 +1230,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.18s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: cument...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] Terminated in 0.18s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1258,7 +1258,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.09s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\nunzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.07s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1285,7 +1285,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.09s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.07s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1348,7 +1348,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.16s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\nunzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: cument...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] Terminated in 0.17s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1377,7 +1377,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (229) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (232) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1402,7 +1402,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.13s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\nunzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ] (4/5) Page 4\n[INFO] (5/5) Page 5\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/5) Page 1\n[INFO] (2/5) Page 2\n[INFO] (3/5) Page 3\n[INFO] (4/5) Page 4\n[INFO] (5/5) Page 5\n[INFO] Terminated in 0.18s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1427,7 +1427,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.05s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.05s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1454,7 +1454,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.07s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.06s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1479,7 +1479,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.11s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.10s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1504,7 +1504,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (705) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (710) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1531,7 +1531,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.06s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\nunzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.06s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1558,7 +1558,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.07s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.07s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1614,7 +1614,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.08s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.06s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1651,7 +1651,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (856) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (879) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1676,7 +1676,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.63s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.66s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1728,7 +1728,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.09s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: ...\u001b[0m\n[INFO] \u001b[1;36m[2/4] Analyzing document...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/1) Page 1\n[INFO] Terminated in 0.10s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1757,7 +1757,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (670) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (680) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1784,7 +1784,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 0.57s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: cument...\u001b[0m\n[INFO] \u001b[1;36m[3/4] Parsing pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/2) Page 1\n[INFO] (2/2) Page 2\n[INFO] Terminated in 0.40s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1814,7 +1814,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ed in 1.55s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
+   "error": "typ2docx exited 1: g pages...\u001b[0m\n[INFO] (1/3) Page 1\n[INFO] (2/3) Page 2\n[INFO] (3/3) Page 3\n[INFO] \u001b[1;36m[4/4] Creating pages...\u001b[0m\n[INFO] (1/3) Page 1\n[INFO] (2/3) Page 2\n[INFO] (3/3) Page 3\n[INFO] Terminated in 1.48s.\n/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found",
    "scores": {
     "content": 0.0,
     "placement": 0.0,

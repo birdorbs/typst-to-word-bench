@@ -7,7 +7,7 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>typ2docx: typ2docx 0.8.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-14T19:23:30+00:00</p>
+<p class=muted>typ2docx: typ2docx 0.8.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-14T19:50:35+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 40 cases, 40 failed · medians content 0.0, placement 0.0, spacing 0.0, breaks 0.0, strict 0.0, structure 0.0, shapes 0.0, paint 0.0, follow None, gaps None</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
@@ -80,126 +80,211 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#yagenda'>yagenda</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 </table>
 <h2 id='abiding-ifacconf'>abiding-ifacconf <span class=muted>@preview/abiding-ifacconf:0.2.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.79s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: g pages...[0m
+[INFO] (1/3) Page 1
+[INFO] (2/3) Page 2
+[INFO] (3/3) Page 3
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/3) Page 1
+[INFO] (2/3) Page 2
+[INFO] (3/3) Page 3
+[INFO] Terminated in 0.89s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='appreciated-letter'>appreciated-letter <span class=muted>@preview/appreciated-letter:0.1.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.10s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.13s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='article-two-column'>article-two-column <span class=muted>cases/article-two-column</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.30s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.39s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='athena-tu-darmstadt-thesis'>athena-tu-darmstadt-thesis <span class=muted>@preview/athena-tu-darmstadt-thesis:0.1.2</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.16s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ing pages...[0m
+[INFO] (1/8) Page 1
+[INFO] (2/8) Page 2
+[INFO] (3/8) Page 3
+[INFO] (4/8) Page 4
+[INFO] (5/8) Page 5
+[INFO] (6/8) Page 6
+[INFO] (7/8) Page 7
+[INFO] (8/8) Page 8
+[INFO] Terminated in 0.16s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='auto-columns'>auto-columns <span class=muted>cases/auto-columns</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.08s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.16s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='basic-report'>basic-report <span class=muted>@preview/basic-report:0.5.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: .rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(4262331485236308), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;compact-title&quot;)), Call(Some(&quot;basic-report&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='basic-resume'>basic-resume <span class=muted>@preview/basic-resume:0.2.10</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.25s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.32s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='bloated-neurips'>bloated-neurips <span class=muted>@preview/bloated-neurips:0.8.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 4.89s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: INFO] (7/14) Page 7
+[INFO] (8/14) Page 8
+[INFO] (9/14) Page 9
+[INFO] (10/14) Page 10
+[INFO] (11/14) Page 11
+[INFO] (12/14) Page 12
+[INFO] (13/14) Page 13
+[INFO] (14/14) Page 14
+[INFO] Terminated in 4.63s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='bookly'>bookly <span class=muted>@preview/bookly:5.3.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: amed&gt;&#x27; (966) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: amed&gt;&#x27; (965) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: &quot;unable to get the current date&quot;, trace: [Import, Import, Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='brilliant-cv'>brilliant-cv <span class=muted>@preview/brilliant-cv:4.1.1</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (598) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (602) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bubble'>bubble <span class=muted>@preview/bubble:0.2.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (535) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (526) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='card-in-grid'>card-in-grid <span class=muted>cases/card-in-grid</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.10s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.10s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='chapter-heading'>chapter-heading <span class=muted>cases/chapter-heading</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.11s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.16s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='charged-ieee'>charged-ieee <span class=muted>@preview/charged-ieee:0.1.4</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.72s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: cument...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] Terminated in 0.78s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='check-six'>check-six <span class=muted>@preview/check-six:0.1.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.61s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.59s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='classic-jmlr'>classic-jmlr <span class=muted>@preview/classic-jmlr:0.7.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.54s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ] (2/4) Page 2
+[INFO] (3/4) Page 3
+[INFO] (4/4) Page 4
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/4) Page 1
+[INFO] (2/4) Page 2
+[INFO] (3/4) Page 3
+[INFO] (4/4) Page 4
+[INFO] Terminated in 0.53s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='classy-german-invoice'>classy-german-invoice <span class=muted>@preview/classy-german-invoice:0.3.2</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.29s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.19s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='clean-dhbw'>clean-dhbw <span class=muted>@preview/clean-dhbw:0.6.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (666) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (676) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='clean-math-thesis'>clean-math-thesis <span class=muted>@preview/clean-math-thesis:0.4.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (587) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (590) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='content-sized-cells'>content-sized-cells <span class=muted>cases/content-sized-cells</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.08s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.09s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='cover-svg'>cover-svg <span class=muted>cases/cover-svg</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.08s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.08s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='curves'>curves <span class=muted>cases/curves</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.17s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.11s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='dashing-dept-news'>dashing-dept-news <span class=muted>@preview/dashing-dept-news:0.1.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.62s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ue to overlap
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] Terminated in 0.58s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='definitely-not-isec-thesis'>definitely-not-isec-thesis <span class=muted>@preview/definitely-not-isec-thesis:2.0.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.30s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: (11/18) Page 11
+[INFO] (12/18) Page 12
+[INFO] (13/18) Page 13
+[INFO] (14/18) Page 14
+[INFO] (15/18) Page 15
+[INFO] (16/18) Page 16
+[INFO] (17/18) Page 17
+[INFO] (18/18) Page 18
+[INFO] Terminated in 0.27s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='elsearticle'>elsearticle <span class=muted>@preview/elsearticle:3.1.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1:             ^^^^^^^^
@@ -210,28 +295,46 @@ warning: unknown font family: xits
 101 │   set math.equation(numbering: (..n) =&gt; text(font: textfont, numbering(&quot;(1a)&quot;, ..n)) , supplement: none)
     │                                                    ^^^^^^^^</p>
 <h2 id='equations'>equations <span class=muted>cases/equations</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.05s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.05s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='fh-joanneum-iit-thesis'>fh-joanneum-iit-thesis <span class=muted>@preview/fh-joanneum-iit-thesis:2.4.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: nnamed&gt;&#x27; (1121) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: nnamed&gt;&#x27; (1101) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;thesis&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='fill-in-lines'>fill-in-lines <span class=muted>cases/fill-in-lines</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.05s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.05s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='fine-lncs'>fine-lncs <span class=muted>@preview/fine-lncs:0.6.5</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.66s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: g pages...[0m
+[INFO] (1/3) Page 1
+[INFO] (2/3) Page 2
+[INFO] (3/3) Page 3
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/3) Page 1
+[INFO] (2/3) Page 2
+[INFO] (3/3) Page 3
+[INFO] Terminated in 0.84s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='fireside'>fireside <span class=muted>@preview/fireside:1.0.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.19s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.21s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='graceful-genetics'>graceful-genetics <span class=muted>@preview/graceful-genetics:0.2.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
@@ -239,183 +342,293 @@ unzip: not found
 &quot;b.typ&quot; (line 1, column 65):
 Identifier &quot;physica&quot; not found</p>
 <h2 id='gradient-sidebar'>gradient-sidebar <span class=muted>cases/gradient-sidebar</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.21s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.19s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='grape-suite'>grape-suite <span class=muted>@preview/grape-suite:4.0.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ad &#x27;&lt;unnamed&gt;&#x27; (1055) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: ad &#x27;&lt;unnamed&gt;&#x27; (1081) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: &quot;unable to get the current date&quot;, trace: [Import, Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='half-point-column'>half-point-column <span class=muted>cases/half-point-column</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.08s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.08s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='imprecv'>imprecv <span class=muted>@preview/imprecv:1.0.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: unnamed&gt;&#x27; (610) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: unnamed&gt;&#x27; (623) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;endnote&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='inline-box-gaps'>inline-box-gaps <span class=muted>cases/inline-box-gaps</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.09s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.10s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='inline-gap-tabs'>inline-gap-tabs <span class=muted>cases/inline-gap-tabs</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.10s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.10s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='ledger-rail'>ledger-rail <span class=muted>@preview/ledger-rail:0.1.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 2.01s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 2.03s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.09s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.06s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='margin-row-numbers'>margin-row-numbers <span class=muted>cases/margin-row-numbers</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.13s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.09s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='minimal-cv'>minimal-cv <span class=muted>@preview/minimal-cv:0.2.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 5.90s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: cument...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] Terminated in 5.69s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='modern-cv'>modern-cv <span class=muted>@preview/modern-cv:0.10.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (507) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (508) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='moderner-cv'>moderner-cv <span class=muted>@preview/moderner-cv:0.2.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (963) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (985) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='orange-book'>orange-book <span class=muted>@preview/orange-book:0.7.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 5.31s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: (24/31) Page 24
+[INFO] (25/31) Page 25
+[INFO] (26/31) Page 26
+[INFO] (27/31) Page 27
+[INFO] (28/31) Page 28
+[INFO] (29/31) Page 29
+[INFO] (30/31) Page 30
+[INFO] (31/31) Page 31
+[INFO] Terminated in 5.56s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='page-anchored-shapes'>page-anchored-shapes <span class=muted>cases/page-anchored-shapes</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.06s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.08s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='page-own-callout'>page-own-callout <span class=muted>cases/page-own-callout</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.18s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: cument...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] Terminated in 0.18s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='page-tint'>page-tint <span class=muted>cases/page-tint</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.09s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.07s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='paragraphs-in-cell'>paragraphs-in-cell <span class=muted>cases/paragraphs-in-cell</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.09s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.07s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='pesha'>pesha <span class=muted>@preview/pesha:0.5.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1:  panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(282085816503865), message: &quot;package requires Typst 0.15.0 or newer (current version is 0.14.1)&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='pro-letter'>pro-letter <span class=muted>@preview/pro-letter:0.1.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.16s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: cument...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] Terminated in 0.17s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='quick-minutes'>quick-minutes <span class=muted>@preview/quick-minutes:1.2.5</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (229) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (232) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='red-agora'>red-agora <span class=muted>@preview/red-agora:0.2.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.13s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ] (4/5) Page 4
+[INFO] (5/5) Page 5
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/5) Page 1
+[INFO] (2/5) Page 2
+[INFO] (3/5) Page 3
+[INFO] (4/5) Page 4
+[INFO] (5/5) Page 5
+[INFO] Terminated in 0.18s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='repeat-leaders'>repeat-leaders <span class=muted>cases/repeat-leaders</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.05s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.05s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='right-column-dates'>right-column-dates <span class=muted>cases/right-column-dates</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.07s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.06s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='rounded-pills'>rounded-pills <span class=muted>cases/rounded-pills</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.11s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.10s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='rubber-article'>rubber-article <span class=muted>@preview/rubber-article:0.5.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (705) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (710) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='rule-under-heading'>rule-under-heading <span class=muted>cases/rule-under-heading</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.06s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.06s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='runin-heading'>runin-heading <span class=muted>cases/runin-heading</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.07s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.07s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='sepia-memo'>sepia-memo <span class=muted>@preview/sepia-memo:0.4.1</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1:  panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(282175550491183), message: &quot;package requires Typst 0.15.0 or newer (current version is 0.14.1)&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='smallcaps-heading-rule'>smallcaps-heading-rule <span class=muted>cases/smallcaps-heading-rule</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.08s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.06s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='smooth-tmlr'>smooth-tmlr <span class=muted>@preview/smooth-tmlr:0.7.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (856) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (879) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='tiled-background'>tiled-background <span class=muted>cases/tiled-background</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.63s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.66s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo <span class=muted>@preview/tonguetoquill-usaf-memo:5.2.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1:  panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(281780750512122), message: &quot;package requires Typst 0.15.0 or newer (current version is 0.14.1)&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='translucent-rounded-box'>translucent-rounded-box <span class=muted>cases/translucent-rounded-box</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.09s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: ...[0m
+[INFO] [1;36m[2/4] Analyzing document...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/1) Page 1
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/1) Page 1
+[INFO] Terminated in 0.10s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='ttuile'>ttuile <span class=muted>@preview/ttuile:0.2.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (670) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (680) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='unequivocal-ams'>unequivocal-ams <span class=muted>@preview/unequivocal-ams:0.1.2</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 0.57s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: cument...[0m
+[INFO] [1;36m[3/4] Parsing pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/2) Page 1
+[INFO] (2/2) Page 2
+[INFO] Terminated in 0.40s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
 <h2 id='yagenda'>yagenda <span class=muted>@preview/yagenda:0.1.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ed in 1.55s.
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 5: unzip: not found
-/root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 4: unzip: not found
+<p class=down>Failed at convert: typ2docx exited 1: g pages...[0m
+[INFO] (1/3) Page 1
+[INFO] (2/3) Page 2
+[INFO] (3/3) Page 3
+[INFO] [1;36m[4/4] Creating pages...[0m
+[INFO] (1/3) Page 1
+[INFO] (2/3) Page 2
+[INFO] (3/3) Page 3
+[INFO] Terminated in 1.48s.
 /root/.local/share/uv/tools/typ2docx/lib/python3.11/site-packages/merge.sh: 7: rsync: not found</p>
