@@ -81,7 +81,7 @@ A Universe adopt that fails is retried twice; if it still fails the case is mark
 
 ## Fonts
 
-A face the renderer lacks is replaced, which moves widths, line breaks and pages for reasons that are not the converter's. So every tool in a run sees the same fonts: those the image installs (Liberation, Carlito, Caladea, DejaVu, TeX Gyre), Typst's own defaults in `corpus/fonts/typst`, and each family a Universe template names that Typst cannot find, which `bench vendor` fetches from Google Fonts into `corpus/fonts/<family>`. The reference compile, the converters and LibreOffice all get them (`bench/env.py`). A font a template ships in its own folder is added for that case.
+A face the renderer lacks is replaced, which moves widths, line breaks and pages for reasons that are not the converter's. So every tool in a run sees the same fonts: those the image installs (Liberation, Carlito, Caladea, DejaVu, TeX Gyre), Typst's own defaults in `corpus/fonts/typst`, and each family a Universe template names that Typst cannot find, which `bench vendor` fetches from Google Fonts into `corpus/fonts/<family>`. The reference compile, the converters and LibreOffice all get them (`bench/env.py`). A font a template ships in its own folder, or in a package it imports, is added for that case. Quillmark sets a named family only from fonts a quill ships, so its adapter copies the case's fonts into the quill before `quillmark adopt`.
 
 A converter that embeds fonts in the .docx carries them to a Word machine that lacks them; one that does not depends on Word's own. On a Word renderer, install every family in `corpus/fonts` and TeX Gyre Termes before a run counts.
 
