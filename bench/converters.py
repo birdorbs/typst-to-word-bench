@@ -172,7 +172,8 @@ class Typlite(Converter):
     description = "Typlite (Tinymist), typlite main.typ out.docx"
 
     def version(self) -> str:
-        return _first_line(["typlite", "--version"])
+        v = os.environ.get("TYPLITE_VERSION")
+        return f"typlite {v}" if v else ("typlite" if shutil.which("typlite") else "not installed")
 
     def convert(self, project: Path, entry: str, docx: Path, log: Path, env: dict) -> None:
         fonts = [a for d in benv.font_dirs(project) for a in ("--font-path", str(d))]
@@ -188,7 +189,8 @@ class Typ2docx(Converter):
     description = "typ2docx -e pdf2docx (layout from the PDF, structure from Pandoc)"
 
     def version(self) -> str:
-        return _first_line(["typ2docx", "--version"]) if shutil.which("typ2docx") else "not installed"
+        v = os.environ.get("TYP2DOCX_VERSION")
+        return f"typ2docx {v}" if v else ("typ2docx" if shutil.which("typ2docx") else "not installed")
 
     def convert(self, project: Path, entry: str, docx: Path, log: Path, env: dict) -> None:
         fonts = [a for d in benv.font_dirs(project) for a in ("--font-path", str(d))]

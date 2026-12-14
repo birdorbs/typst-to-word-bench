@@ -18,11 +18,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends python3-pip pyt
  && cd typ2docx-* && /opt/maturin/bin/maturin build --release -i python3.11 --compatibility manylinux_2_28 --auditwheel skip -o /opt/wheels
 
 FROM ubuntu:${UBUNTU}
+ARG TYPLITE_VERSION=0.15.2
+ARG TYP2DOCX_VERSION=0.8.0
 ARG PANDOC_VERSION=3.10.1
 ARG TYPST_VERSION=0.15.1
 ARG NODE_MAJOR=22
 ARG QUILLMARK_NPM=0.202.0
-ENV DEBIAN_FRONTEND=noninteractive LANG=C.UTF-8
+ENV DEBIAN_FRONTEND=noninteractive LANG=C.UTF-8 TYPLITE_VERSION=${TYPLITE_VERSION} TYP2DOCX_VERSION=${TYP2DOCX_VERSION}
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
       ca-certificates curl git xz-utils python3 python3-venv \

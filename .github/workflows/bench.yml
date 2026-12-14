@@ -237,7 +237,7 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          dest="runs/${BRANCH//\//-}"
+          dest="runs/${BRANCH//\//-}/quillmark-gate"
           sudo chown -R "$(id -u)" runs || true
           mkdir -p /tmp/pub/"$dest"
           cp runs/ci/results.json runs/ci/report.html runs-ci.log /tmp/pub/"$dest"/ 2>/dev/null || true

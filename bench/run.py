@@ -46,6 +46,7 @@ def run(
     progress=print,
     edit: bool = False,
 ) -> dict:
+    out_dir = out_dir.resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
     conv = converters.converter(converter_spec, qmcli)
     local = threading.local()

@@ -16,12 +16,27 @@ FONT_SUFFIXES = (".ttf", ".otf", ".ttc", ".otc")
 
 
 def font_dirs(project: Path | None) -> list[Path]:
-    """The corpus's shared fonts, then each directory of the project that
-    holds a font file."""
+    """The corpus's shared fonts, then each directory holding a font file in
+    the project or in a package it imports: a template that ships its fonts
+    expects them installed."""
     dirs = [corpus.FONTS] if corpus.FONTS.exists() else []
     if project is not None:
-        dirs += sorted({p.parent for p in project.rglob("*") if p.suffix.lower() in FONT_SUFFIXES})
+        roots = [project, *_packages(project)]
+        dirs += sorted({p.parent for r in roots for p in r.rglob("*") if p.suffix.lower() in FONT_SUFFIXES})
     return dirs
+
+
+def _packages(root: Path, seen: set | None = None) -> list[Path]:
+    seen = set() if seen is None else seen
+    out = []
+    for f in root.rglob("*.typ"):
+        for name, version in corpus.IMPORT.findall(f.read_text(errors="replace")):
+            pkg = corpus.PACKAGES / "preview" / name / version
+            if pkg in seen or not pkg.exists():
+                continue
+            seen.add(pkg)
+            out += [pkg, *_packages(pkg, seen)]
+    return out
 
 
 def build(project: Path | None, scratch: Path) -> dict[str, str]:
