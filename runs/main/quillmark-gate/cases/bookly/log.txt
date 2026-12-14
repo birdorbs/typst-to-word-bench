@@ -1,0 +1,231 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/bookly-5.3.1/LICENSE",
+    "packages/bookly-5.3.1/README.md",
+    "packages/bookly-5.3.1/src/bookly-components.typ",
+    "packages/bookly-5.3.1/src/bookly-defaults.typ",
+    "packages/bookly-5.3.1/src/bookly-deps.typ",
+    "packages/bookly-5.3.1/src/bookly-environments.typ",
+    "packages/bookly-5.3.1/src/bookly-helper.typ",
+    "packages/bookly-5.3.1/src/bookly-outlines.typ",
+    "packages/bookly-5.3.1/src/bookly-themes.typ",
+    "packages/bookly-5.3.1/src/bookly-tufte.typ",
+    "packages/bookly-5.3.1/src/bookly.typ",
+    "packages/bookly-5.3.1/src/resources/i18n/de.json",
+    "packages/bookly-5.3.1/src/resources/i18n/en.json",
+    "packages/bookly-5.3.1/src/resources/i18n/es.json",
+    "packages/bookly-5.3.1/src/resources/i18n/fr.json",
+    "packages/bookly-5.3.1/src/resources/i18n/it.json",
+    "packages/bookly-5.3.1/src/resources/i18n/pt.json",
+    "packages/bookly-5.3.1/src/resources/i18n/zh.json",
+    "packages/bookly-5.3.1/src/resources/images/icons/alert.svg",
+    "packages/bookly-5.3.1/src/resources/images/icons/code.svg",
+    "packages/bookly-5.3.1/src/resources/images/icons/info.svg",
+    "packages/bookly-5.3.1/src/resources/images/icons/question.svg",
+    "packages/bookly-5.3.1/src/resources/images/icons/report.svg",
+    "packages/bookly-5.3.1/src/resources/images/icons/stop.svg",
+    "packages/bookly-5.3.1/src/resources/images/icons/tip.svg",
+    "packages/bookly-5.3.1/src/resources/short_ref.csl",
+    "packages/bookly-5.3.1/src/themes/classic.typ",
+    "packages/bookly-5.3.1/src/themes/fancy.typ",
+    "packages/bookly-5.3.1/src/themes/modern.typ",
+    "packages/bookly-5.3.1/src/themes/obook.typ",
+    "packages/bookly-5.3.1/src/themes/orly.typ",
+    "packages/bookly-5.3.1/src/themes/pretty.typ",
+    "packages/bookly-5.3.1/template/appendix/app1.typ",
+    "packages/bookly-5.3.1/template/appendix/app2.typ",
+    "packages/bookly-5.3.1/template/appendix/app_main.typ",
+    "packages/bookly-5.3.1/template/bibliography/sample.bib",
+    "packages/bookly-5.3.1/template/bibliography/sample.yml",
+    "packages/bookly-5.3.1/template/chapters/ch1.typ",
+    "packages/bookly-5.3.1/template/chapters/ch2.typ",
+    "packages/bookly-5.3.1/template/chapters/ch_main.typ",
+    "packages/bookly-5.3.1/template/chapters/conclusion.typ",
+    "packages/bookly-5.3.1/template/chapters/intro.typ",
+    "packages/bookly-5.3.1/template/custom-theme.typ",
+    "packages/bookly-5.3.1/template/front_matter/abstract.typ",
+    "packages/bookly-5.3.1/template/front_matter/acknowledgments.typ",
+    "packages/bookly-5.3.1/template/front_matter/front_main.typ",
+    "packages/bookly-5.3.1/template/images/book-cover.jpg",
+    "packages/bookly-5.3.1/template/images/typst-logo.svg",
+    "packages/bookly-5.3.1/template/main.typ",
+    "packages/bookly-5.3.1/typst.toml",
+    "packages/marginalia-0.3.1/README.md",
+    "packages/marginalia-0.3.1/UNLICENSE",
+    "packages/marginalia-0.3.1/lib.typ",
+    "packages/marginalia-0.3.1/typst.toml",
+    "packages/suboutline-0.3.1/LICENSE",
+    "packages/suboutline-0.3.1/README.md",
+    "packages/suboutline-0.3.1/lib.typ",
+    "packages/suboutline-0.3.1/typst.toml",
+    "packages/equate-0.3.3/LICENSE",
+    "packages/equate-0.3.3/README.md",
+    "packages/equate-0.3.3/src/equate.typ",
+    "packages/equate-0.3.3/src/lib.typ",
+    "packages/equate-0.3.3/typst.toml",
+    "packages/hydra-0.6.3/CHANGELOG.md",
+    "packages/hydra-0.6.3/CONTRIBUTING.md",
+    "packages/hydra-0.6.3/LICENSE",
+    "packages/hydra-0.6.3/README.md",
+    "packages/hydra-0.6.3/src/_pkgs.typ",
+    "packages/hydra-0.6.3/src/core.typ",
+    "packages/hydra-0.6.3/src/lib.typ",
+    "packages/hydra-0.6.3/src/selectors.typ",
+    "packages/hydra-0.6.3/src/util/assert.typ",
+    "packages/hydra-0.6.3/src/util/core.typ",
+    "packages/hydra-0.6.3/src/util.typ",
+    "packages/hydra-0.6.3/typst.toml",
+    "packages/showybox-2.0.4/LICENSE",
+    "packages/showybox-2.0.4/README.md",
+    "packages/showybox-2.0.4/lib/func.typ",
+    "packages/showybox-2.0.4/lib/id.typ",
+    "packages/showybox-2.0.4/lib/pre-rendering.typ",
+    "packages/showybox-2.0.4/lib/sections.typ",
+    "packages/showybox-2.0.4/lib/shadows.typ",
+    "packages/showybox-2.0.4/showy.typ",
+    "packages/showybox-2.0.4/typst.toml",
+    "packages/subpar-0.2.2/CHANGELOG.md",
+    "packages/subpar-0.2.2/LICENSE",
+    "packages/subpar-0.2.2/README.md",
+    "packages/subpar-0.2.2/assets/i18n.toml",
+    "packages/subpar-0.2.2/assets/manual.pdf",
+    "packages/subpar-0.2.2/assets/showcase.png",
+    "packages/subpar-0.2.2/src/default.typ",
+    "packages/subpar-0.2.2/src/lib.typ",
+    "packages/subpar-0.2.2/src/util.typ",
+    "packages/subpar-0.2.2/typst.toml",
+    "packages/unichar-0.4.0/LICENSE",
+    "packages/unichar-0.4.0/README.md",
+    "packages/unichar-0.4.0/UNICODE.LICENSE",
+    "packages/unichar-0.4.0/internals.typ",
+    "packages/unichar-0.4.0/lib.typ",
+    "packages/unichar-0.4.0/plugin.wasm",
+    "packages/unichar-0.4.0/typst.toml",
+    "packages/oxifmt-1.0.0/LICENSE",
+    "packages/oxifmt-1.0.0/LICENSE-APACHE",
+    "packages/oxifmt-1.0.0/LICENSE-MIT",
+    "packages/oxifmt-1.0.0/README.md",
+    "packages/oxifmt-1.0.0/lib.typ",
+    "packages/oxifmt-1.0.0/oxifmt.typ",
+    "packages/oxifmt-1.0.0/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: lete sans math",
+      "code": "typst::compile",
+      "file": "@preview/bookly:5.3.1/src/bookly.typ",
+      "line": 65,
+      "col": 38,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/bookly:5.3.1",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/marginalia:0.3.1",
+      "license": "Unlicense"
+    },
+    {
+      "spec": "@preview/suboutline:0.3.1",
+      "license": "GPL-3.0-only"
+    },
+    {
+      "spec": "@preview/equate:0.3.3",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/hydra:0.6.3",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/showybox:2.0.4",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/subpar:0.2.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/unichar:0.4.0",
+      "license": "MIT AND Unicode-3.0"
+    },
+    {
+      "spec": "@preview/oxifmt:1.0.0",
+      "license": "MIT OR Apache-2.0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/bookly/project --today 2026-01-01 -o /bench/runs/ci/cases/bookly/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/bookly/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "22 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::spacing_dropped",
+      "message": "1 fractional spacing(s) on page 3, such as `v(1fr)`, are left out, so what they push to the bottom of a page or cell follows the text before it"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: lete sans math",
+      "file": "@preview/bookly:5.3.1/src/bookly.typ",
+      "line": 65,
+      "col": 38
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/bookly/lo /bench/runs/ci/cases/bookly/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/bookly/out.docx as a Writer document -> /bench/runs/ci/cases/bookly/lo/out.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/bookly/lo /bench/runs/ci/cases/bookly/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/bookly/edited.docx as a Writer document -> /bench/runs/ci/cases/bookly/lo/edited.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/bookly/lo /bench/runs/ci/cases/bookly/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/bookly/inline.docx as a Writer document -> /bench/runs/ci/cases/bookly/lo/inline.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+
+Warning: failed to launch javaldx - java may not function correctly
+

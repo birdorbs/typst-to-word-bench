@@ -1,0 +1,84 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/abiding-ifacconf-0.2.1/CSL/LICENSE.md",
+    "packages/abiding-ifacconf-0.2.1/CSL/ifac-conference-citep.csl",
+    "packages/abiding-ifacconf-0.2.1/CSL/ifac-conference.csl",
+    "packages/abiding-ifacconf-0.2.1/LICENSE.MD",
+    "packages/abiding-ifacconf-0.2.1/README.md",
+    "packages/abiding-ifacconf-0.2.1/ifacconf.pdf",
+    "packages/abiding-ifacconf-0.2.1/lib.typ",
+    "packages/abiding-ifacconf-0.2.1/template/main.typ",
+    "packages/abiding-ifacconf-0.2.1/template/refs.bib",
+    "packages/abiding-ifacconf-0.2.1/typst.toml",
+    "packages/ctheorems-1.1.3/LICENSE",
+    "packages/ctheorems-1.1.3/README.md",
+    "packages/ctheorems-1.1.3/lib.typ",
+    "packages/ctheorems-1.1.3/typst.toml"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/abiding-ifacconf:0.2.1",
+      "license": "MIT-0"
+    },
+    {
+      "spec": "@preview/ctheorems:1.1.3",
+      "license": "MIT"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/abiding-ifacconf/project --today 2026-01-01 -o /bench/runs/ci/cases/abiding-ifacconf/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/abiding-ifacconf/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern Math without embedding it, so Word substitutes another where it is not installed"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/abiding-ifacconf/lo /bench/runs/ci/cases/abiding-ifacconf/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/abiding-ifacconf/out.docx as a Writer document -> /bench/runs/ci/cases/abiding-ifacconf/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/abiding-ifacconf/lo /bench/runs/ci/cases/abiding-ifacconf/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/abiding-ifacconf/edited.docx as a Writer document -> /bench/runs/ci/cases/abiding-ifacconf/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/abiding-ifacconf/lo /bench/runs/ci/cases/abiding-ifacconf/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/abiding-ifacconf/inline.docx as a Writer document -> /bench/runs/ci/cases/abiding-ifacconf/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

@@ -1,0 +1,72 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/dashing-dept-news-0.1.1/LICENSE",
+    "packages/dashing-dept-news-0.1.1/README.md",
+    "packages/dashing-dept-news-0.1.1/lib.typ",
+    "packages/dashing-dept-news-0.1.1/template/main.typ",
+    "packages/dashing-dept-news-0.1.1/template/newsletter-cover.jpg",
+    "packages/dashing-dept-news-0.1.1/typst.toml"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/dashing-dept-news:0.1.1",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/dashing-dept-news/project --today 2026-01-01 -o /bench/runs/ci/cases/dashing-dept-news/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/dashing-dept-news/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "1 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::spacing_dropped",
+      "message": "1 fractional spacing(s) on page 2, such as `v(1fr)`, are left out, so what they push to the bottom of a page or cell follows the text before it"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-idktwb5w --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/dashing-dept-news/out.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-idktwb5w --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/dashing-dept-news/edited.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-idktwb5w --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/dashing-dept-news/lo /bench/runs/ci/cases/dashing-dept-news/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/dashing-dept-news/inline.docx as a Writer document -> /bench/runs/ci/cases/dashing-dept-news/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

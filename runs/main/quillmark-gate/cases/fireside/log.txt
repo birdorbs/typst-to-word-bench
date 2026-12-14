@@ -1,0 +1,102 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/fireside-1.0.0/LICENSE",
+    "packages/fireside-1.0.0/README.md",
+    "packages/fireside-1.0.0/lib.typ",
+    "packages/fireside-1.0.0/template/main.typ",
+    "packages/fireside-1.0.0/typst.toml"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: hk grotesk",
+      "code": "typst::compile",
+      "file": "@preview/fireside:1.0.0/lib.typ",
+      "line": 13,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "`show par: set block(spacing: ..)` has no effect anymore",
+      "code": "typst::compile",
+      "file": "@preview/fireside:1.0.0/lib.typ",
+      "line": 17,
+      "col": 6,
+      "hint": "write `set par(spacing: ..)` instead"
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/fireside:1.0.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/fireside/project --today 2026-01-01 -o /bench/runs/ci/cases/fireside/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/fireside/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::spacing_dropped",
+      "message": "2 fractional spacing(s) on page 1, such as `v(1fr)`, are left out, so what they push to the bottom of a page or cell follows the text before it"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: hk grotesk",
+      "file": "@preview/fireside:1.0.0/lib.typ",
+      "line": 13,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "`show par: set block(spacing: ..)` has no effect anymore",
+      "file": "@preview/fireside:1.0.0/lib.typ",
+      "line": 17,
+      "col": 6,
+      "hint": "write `set par(spacing: ..)` instead"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fireside/lo /bench/runs/ci/cases/fireside/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/fireside/out.docx as a Writer document -> /bench/runs/ci/cases/fireside/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fireside/lo /bench/runs/ci/cases/fireside/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/fireside/edited.docx as a Writer document -> /bench/runs/ci/cases/fireside/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fireside/lo /bench/runs/ci/cases/fireside/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/fireside/inline.docx as a Writer document -> /bench/runs/ci/cases/fireside/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

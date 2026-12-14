@@ -1,0 +1,94 @@
+$ quillmark adopt usaf-template.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/tonguetoquill-usaf-memo-5.2.0/LICENSE",
+    "packages/tonguetoquill-usaf-memo-5.2.0/LICENSE-MIT-0",
+    "packages/tonguetoquill-usaf-memo-5.2.0/README.md",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/backmatter.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/body.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/config.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/frontmatter.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/indorsement.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/lib.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/mainmatter.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/primitives.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/src/utils.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/template/README.md",
+    "packages/tonguetoquill-usaf-memo-5.2.0/template/assets/dow_seal.png",
+    "packages/tonguetoquill-usaf-memo-5.2.0/template/assets/starkindustries_seal.png",
+    "packages/tonguetoquill-usaf-memo-5.2.0/template/daf-template.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/template/starkindustries.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/template/usaf-template.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/template/ussf-template.typ",
+    "packages/tonguetoquill-usaf-memo-5.2.0/typst.toml"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: copperplate cc",
+      "code": "typst::compile",
+      "file": "@preview/tonguetoquill-usaf-memo:5.2.0/src/primitives.typ",
+      "line": 52,
+      "col": 33,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "usaf-template.typ"
+  },
+  "source": "usaf-template.typ",
+  "packages": [
+    {
+      "spec": "@preview/tonguetoquill-usaf-memo:5.2.0",
+      "license": "Apache-2.0 AND MIT-0"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/tonguetoquill-usaf-memo/project --today 2026-01-01 -o /bench/runs/ci/cases/tonguetoquill-usaf-memo/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/tonguetoquill-usaf-memo/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: copperplate cc",
+      "file": "@preview/tonguetoquill-usaf-memo:5.2.0/src/primitives.typ",
+      "line": 52,
+      "col": 33
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tonguetoquill-usaf-memo/lo /bench/runs/ci/cases/tonguetoquill-usaf-memo/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/tonguetoquill-usaf-memo/out.docx as a Writer document -> /bench/runs/ci/cases/tonguetoquill-usaf-memo/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tonguetoquill-usaf-memo/lo /bench/runs/ci/cases/tonguetoquill-usaf-memo/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/tonguetoquill-usaf-memo/edited.docx as a Writer document -> /bench/runs/ci/cases/tonguetoquill-usaf-memo/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tonguetoquill-usaf-memo/lo /bench/runs/ci/cases/tonguetoquill-usaf-memo/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/tonguetoquill-usaf-memo/inline.docx as a Writer document -> /bench/runs/ci/cases/tonguetoquill-usaf-memo/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

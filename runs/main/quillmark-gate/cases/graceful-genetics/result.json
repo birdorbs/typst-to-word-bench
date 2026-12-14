@@ -1,0 +1,123 @@
+{
+ "split": "tuning",
+ "spec": "@preview/graceful-genetics:0.2.0",
+ "issues": [],
+ "reference_warnings": [],
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
+ "layout": {
+  "words_ref": 660,
+  "words_out": 664,
+  "words_matched": 656,
+  "pages_ref": 2,
+  "pages_out": 2,
+  "content": 99.09,
+  "order": 99.85,
+  "recall": 99.39,
+  "precision": 98.8,
+  "strict": 77.42,
+  "placement": 97.8,
+  "spacing": 97.3,
+  "breaks": 90.77,
+  "drift_pt": {
+   "median": 13.4,
+   "p90": 17.1
+  },
+  "first_line_offset_pt": -6.1,
+  "page_ratio": 1.0
+ },
+ "structure": {
+  "reference": {
+   "headings": 5,
+   "list_items": 3,
+   "tables": 0,
+   "equations": 1,
+   "links": 3,
+   "footnotes": 0,
+   "figures": 1
+  },
+  "converted": {
+   "paragraphs": 24,
+   "headings": 5,
+   "list_items": 3,
+   "tables": 0,
+   "equations": 1,
+   "links": 3,
+   "footnotes": 0,
+   "line_breaks": 2,
+   "pictures": 1,
+   "shapes": 3,
+   "text_boxes": 1,
+   "anchors_in_text_boxes": 0,
+   "fields": {}
+  },
+  "structure": 100.0,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 100.0,
+   "equations": 100.0,
+   "links": 100.0
+  }
+ },
+ "visual": {
+  "paint": 98.99,
+  "painted_cells_ref": 17,
+  "painted_cells_out": 15
+ },
+ "drawings": {
+  "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
+  "drawings_ref": 3,
+  "drawings_out": 3,
+  "lost": [],
+  "changed": [],
+  "extra": []
+ },
+ "fonts": {
+  "ref": [
+   "NewCMMath",
+   "TeXGyreHeros",
+   "TeXGyrePagella"
+  ],
+  "out": [
+   "DejaVuSerif",
+   "LiberationSans",
+   "LiberationSerif",
+   "OpenSymbol",
+   "TeXGyrePagella"
+  ],
+  "substituted": [
+   "NewCMMath",
+   "TeXGyreHeros"
+  ],
+  "synthesized": [],
+  "ok": false
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 2,
+  "gaps": 100.0,
+  "gap_pairs": 78,
+  "ragged_before": 0,
+  "ragged_after": 0
+ },
+ "status": "ok",
+ "scores": {
+  "content": 99.09,
+  "placement": 97.8,
+  "spacing": 97.3,
+  "breaks": 90.77,
+  "strict": 77.42,
+  "structure": 100.0,
+  "paint": 98.99,
+  "shapes": 100.0,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.0,
+  "text": 99.09,
+  "layout": 77.42,
+  "editability": 100.0
+ }
+}

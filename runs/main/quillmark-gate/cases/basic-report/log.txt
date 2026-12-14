@@ -1,0 +1,89 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/basic-report-0.5.0/LICENSE",
+    "packages/basic-report-0.5.0/README.md",
+    "packages/basic-report-0.5.0/lib.typ",
+    "packages/basic-report-0.5.0/template/assets/aerospace-engineering.png",
+    "packages/basic-report-0.5.0/template/main.typ",
+    "packages/basic-report-0.5.0/thumbnailCompact.png",
+    "packages/basic-report-0.5.0/titlepage.typ",
+    "packages/basic-report-0.5.0/typst.toml",
+    "packages/hydra-0.6.2/CHANGELOG.md",
+    "packages/hydra-0.6.2/LICENSE",
+    "packages/hydra-0.6.2/README.md",
+    "packages/hydra-0.6.2/src/_pkgs.typ",
+    "packages/hydra-0.6.2/src/core.typ",
+    "packages/hydra-0.6.2/src/lib.typ",
+    "packages/hydra-0.6.2/src/selectors.typ",
+    "packages/hydra-0.6.2/src/util/assert.typ",
+    "packages/hydra-0.6.2/src/util/core.typ",
+    "packages/hydra-0.6.2/src/util.typ",
+    "packages/hydra-0.6.2/typst.toml",
+    "packages/oxifmt-1.0.0/LICENSE",
+    "packages/oxifmt-1.0.0/LICENSE-APACHE",
+    "packages/oxifmt-1.0.0/LICENSE-MIT",
+    "packages/oxifmt-1.0.0/README.md",
+    "packages/oxifmt-1.0.0/lib.typ",
+    "packages/oxifmt-1.0.0/oxifmt.typ",
+    "packages/oxifmt-1.0.0/typst.toml"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/basic-report:0.5.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/hydra:0.6.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/oxifmt:1.0.0",
+      "license": "MIT OR Apache-2.0"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/basic-report/project --today 2026-01-01 -o /bench/runs/ci/cases/basic-report/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/basic-report/out.docx"
+  ],
+  "diagnostics": []
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-idktwb5w --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/basic-report/out.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-idktwb5w --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/basic-report/edited.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-idktwb5w --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/basic-report/inline.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

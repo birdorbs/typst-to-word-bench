@@ -1,0 +1,150 @@
+{
+ "split": "tuning",
+ "spec": "@preview/athena-tu-darmstadt-thesis:0.1.2",
+ "issues": [],
+ "reference_warnings": [
+  "unknown font family: xcharter",
+  "unknown font family: xcharter"
+ ],
+ "warnings": {
+  "docx::rasterized": 1,
+  "typst::compile": 2
+ },
+ "layout": {
+  "words_ref": 97,
+  "words_out": 96,
+  "words_matched": 93,
+  "pages_ref": 8,
+  "pages_out": 9,
+  "content": 96.38,
+  "order": 100.0,
+  "recall": 95.88,
+  "precision": 96.88,
+  "strict": 47.42,
+  "placement": 95.65,
+  "spacing": 100.0,
+  "breaks": 98.88,
+  "drift_pt": {
+   "median": 665.7,
+   "p90": 831.7
+  },
+  "first_line_offset_pt": 1.0,
+  "page_ratio": 1.125
+ },
+ "structure": {
+  "reference": {
+   "headings": 9,
+   "list_items": 2,
+   "tables": 1,
+   "equations": 2,
+   "links": 8,
+   "footnotes": 2,
+   "figures": 2
+  },
+  "converted": {
+   "headings": 9,
+   "paragraphs": 38,
+   "list_items": 2,
+   "tables": 3,
+   "equations": 2,
+   "links": 2,
+   "footnotes": 2,
+   "line_breaks": 4,
+   "pictures": 1,
+   "shapes": 19,
+   "text_boxes": 5,
+   "anchors_in_text_boxes": 0,
+   "fields": {
+    "PAGE": 1
+   }
+  },
+  "structure": 87.5,
+  "kinds": {
+   "headings": 100.0,
+   "list_items": 100.0,
+   "tables": 100.0,
+   "equations": 100.0,
+   "links": 25.0,
+   "footnotes": 100.0
+  }
+ },
+ "visual": {
+  "paint": 89.88,
+  "painted_cells_ref": 337,
+  "painted_cells_out": 343
+ },
+ "drawings": {
+  "shapes": 96.59,
+  "shapes_by_size": 99.52,
+  "shapes_by_count": 93.66,
+  "drawings_ref": 41,
+  "drawings_out": 58,
+  "lost": [],
+  "changed": [
+   "p1 vector #ff4136 456\u00d71 at (70, 152) with square corners",
+   "p1 vector #ff4136 456\u00d71 at (70, 70) with square corners",
+   "p3 vector #000000 418\u00d71 at (89, 100) resized to 510\u00d71",
+   "p1 vector #ff4136 1\u00d783 at (524, 70) resized to 1\u00d755, with square corners",
+   "p1 vector #ff4136 1\u00d783 at (70, 70) resized to 1\u00d755, with square corners",
+   "p3 vector #b90f22 417\u00d711 at (89, 85) resized to 510\u00d711",
+   "p7 vector #000000 167\u00d70 at (89, 623) resized to 104\u00d71",
+   "p3 vector #000000 417\u00d71 at (89, 669) resized to 511\u00d71, stroked 1.2 pt, not 0.6 pt"
+  ],
+  "extra": [
+   "p9 vector #b90f22 417\u00d711 at (89, 85)",
+   "p3 vector #000000 96\u00d79 at (423, 200)",
+   "p9 vector #000000 418\u00d71 at (89, 100)",
+   "p1 vector #ff4136 454\u00d71 at (71, 71)",
+   "p1 vector #ff4136 454\u00d71 at (71, 152)",
+   "p6 vector #000000 417\u00d71 at (89, 153)",
+   "p6 vector #000000 417\u00d71 at (89, 153)",
+   "p9 vector #000000 417\u00d71 at (89, 153)",
+   "p9 vector #000000 417\u00d71 at (89, 153)",
+   "p9 vector #000000 417\u00d71 at (89, 669)",
+   "p4 vector #000000 142\u00d70 at (364, 247)",
+   "p1 vector #ff4136 1\u00d755 at (71, 70)"
+  ]
+ },
+ "fonts": {
+  "ref": [
+   "LibertinusSerif",
+   "NewCMMath",
+   "Roboto",
+   "RobotoSlab"
+  ],
+  "out": [
+   "LiberationSerif",
+   "LibertinusSerif",
+   "Roboto",
+   "RobotoSlab"
+  ],
+  "substituted": [],
+  "synthesized": [],
+  "ok": true
+ },
+ "editability": {
+  "follow": 100.0,
+  "drawings": 8,
+  "gaps": 100.0,
+  "gap_pairs": 43,
+  "ragged_before": 0,
+  "ragged_after": 0
+ },
+ "status": "ok",
+ "scores": {
+  "content": 96.38,
+  "placement": 95.65,
+  "spacing": 100.0,
+  "breaks": 98.88,
+  "strict": 47.42,
+  "structure": 87.5,
+  "paint": 89.88,
+  "shapes": 96.59,
+  "follow": 100.0,
+  "gaps": 100.0,
+  "page_ratio": 1.125,
+  "text": 96.38,
+  "layout": 47.42,
+  "editability": 100.0
+ }
+}

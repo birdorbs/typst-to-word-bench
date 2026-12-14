@@ -1,0 +1,116 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/fine-lncs-0.6.5/LICENSE",
+    "packages/fine-lncs-0.6.5/README.md",
+    "packages/fine-lncs-0.6.5/VERSION",
+    "packages/fine-lncs-0.6.5/src/lib.typ",
+    "packages/fine-lncs-0.6.5/src/theorem_proof_cnf.typ",
+    "packages/fine-lncs-0.6.5/template/fig1.svg",
+    "packages/fine-lncs-0.6.5/template/main.typ",
+    "packages/fine-lncs-0.6.5/template/refs.bib",
+    "packages/fine-lncs-0.6.5/typst.toml",
+    "packages/lemmify-0.1.8/LICENSE",
+    "packages/lemmify-0.1.8/README.md",
+    "packages/lemmify-0.1.8/src/lib.typ",
+    "packages/lemmify-0.1.8/src/styles.typ",
+    "packages/lemmify-0.1.8/src/translations.typ",
+    "packages/lemmify-0.1.8/src/util.typ",
+    "packages/lemmify-0.1.8/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: new computer modern mono",
+      "code": "typst::compile",
+      "file": "@preview/fine-lncs:0.6.5/src/lib.typ",
+      "line": 289,
+      "col": 19,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/fine-lncs:0.6.5",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/lemmify:0.1.8",
+      "license": "GPL-3.0-only"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/fine-lncs/project --today 2026-01-01 -o /bench/runs/ci/cases/fine-lncs/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/fine-lncs/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "1 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::unstructured_text",
+      "message": "5 line(s) of text that no element tags are set as a paragraph each, as printed"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: new computer modern mono",
+      "file": "@preview/fine-lncs:0.6.5/src/lib.typ",
+      "line": 289,
+      "col": 19
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/fine-lncs/out.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/fine-lncs/edited.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/fine-lncs/inline.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

@@ -1,0 +1,153 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/elsearticle-3.1.0/LICENSE",
+    "packages/elsearticle-3.1.0/README.md",
+    "packages/elsearticle-3.1.0/src/els-environment.typ",
+    "packages/elsearticle-3.1.0/src/els-globals.typ",
+    "packages/elsearticle-3.1.0/src/els-paper.typ",
+    "packages/elsearticle-3.1.0/src/els-template-info.typ",
+    "packages/elsearticle-3.1.0/src/els-utils.typ",
+    "packages/elsearticle-3.1.0/src/elsearticle.typ",
+    "packages/elsearticle-3.1.0/template/images/typst-logo.svg",
+    "packages/elsearticle-3.1.0/template/main.typ",
+    "packages/elsearticle-3.1.0/template/refs.bib",
+    "packages/elsearticle-3.1.0/typst.toml",
+    "packages/subpar-0.2.2/CHANGELOG.md",
+    "packages/subpar-0.2.2/LICENSE",
+    "packages/subpar-0.2.2/README.md",
+    "packages/subpar-0.2.2/assets/i18n.toml",
+    "packages/subpar-0.2.2/assets/manual.pdf",
+    "packages/subpar-0.2.2/assets/showcase.png",
+    "packages/subpar-0.2.2/src/default.typ",
+    "packages/subpar-0.2.2/src/lib.typ",
+    "packages/subpar-0.2.2/src/util.typ",
+    "packages/subpar-0.2.2/typst.toml",
+    "packages/equate-0.3.2/LICENSE",
+    "packages/equate-0.3.2/README.md",
+    "packages/equate-0.3.2/src/equate.typ",
+    "packages/equate-0.3.2/src/lib.typ",
+    "packages/equate-0.3.2/typst.toml"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: xits",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 52,
+      "col": 42,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: xits math",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 100,
+      "col": 38,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: xits",
+      "code": "typst::compile",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 101,
+      "col": 52,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/elsearticle:3.1.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/subpar:0.2.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/equate:0.3.2",
+      "license": "MIT"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/elsearticle/project --today 2026-01-01 -o /bench/runs/ci/cases/elsearticle/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/elsearticle/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "8 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: xits",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 52,
+      "col": 42
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: xits math",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 100,
+      "col": 38
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: xits",
+      "file": "@preview/elsearticle:3.1.0/src/elsearticle.typ",
+      "line": 101,
+      "col": 52
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/elsearticle/lo /bench/runs/ci/cases/elsearticle/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/elsearticle/out.docx as a Writer document -> /bench/runs/ci/cases/elsearticle/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/elsearticle/lo /bench/runs/ci/cases/elsearticle/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/elsearticle/edited.docx as a Writer document -> /bench/runs/ci/cases/elsearticle/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/elsearticle/lo /bench/runs/ci/cases/elsearticle/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/elsearticle/inline.docx as a Writer document -> /bench/runs/ci/cases/elsearticle/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

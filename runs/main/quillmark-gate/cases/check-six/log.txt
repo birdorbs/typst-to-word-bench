@@ -1,0 +1,101 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/check-six-0.1.0/LICENSE",
+    "packages/check-six-0.1.0/README.md",
+    "packages/check-six-0.1.0/lib.typ",
+    "packages/check-six-0.1.0/template/main.typ",
+    "packages/check-six-0.1.0/typst.toml"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: arial",
+      "code": "typst::compile",
+      "file": "@preview/check-six:0.1.0/lib.typ",
+      "line": 214,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: helvetica",
+      "code": "typst::compile",
+      "file": "@preview/check-six:0.1.0/lib.typ",
+      "line": 214,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/check-six:0.1.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/check-six/project --today 2026-01-01 -o /bench/runs/ci/cases/check-six/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/check-six/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::page_number_frozen",
+      "message": "1 page(s) print their own number in a header or footer, but not as a pattern the export can tell is the page number or as a number Word can count, so it stays as printed text"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: arial",
+      "file": "@preview/check-six:0.1.0/lib.typ",
+      "line": 214,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: helvetica",
+      "file": "@preview/check-six:0.1.0/lib.typ",
+      "line": 214,
+      "col": 18
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-k5jyvv2b --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/check-six/lo /bench/runs/ci/cases/check-six/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/check-six/out.docx as a Writer document -> /bench/runs/ci/cases/check-six/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-k5jyvv2b --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/check-six/lo /bench/runs/ci/cases/check-six/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/check-six/edited.docx as a Writer document -> /bench/runs/ci/cases/check-six/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-k5jyvv2b --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/check-six/lo /bench/runs/ci/cases/check-six/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/check-six/inline.docx as a Writer document -> /bench/runs/ci/cases/check-six/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

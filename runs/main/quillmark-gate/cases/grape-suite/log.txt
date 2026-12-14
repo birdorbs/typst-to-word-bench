@@ -1,0 +1,95 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/grape-suite-4.0.0/LICENSE",
+    "packages/grape-suite-4.0.0/README.md",
+    "packages/grape-suite-4.0.0/src/citation-style.csl",
+    "packages/grape-suite-4.0.0/src/citation.typ",
+    "packages/grape-suite-4.0.0/src/colors.typ",
+    "packages/grape-suite-4.0.0/src/elements.typ",
+    "packages/grape-suite-4.0.0/src/exercise.typ",
+    "packages/grape-suite-4.0.0/src/german-dates.typ",
+    "packages/grape-suite-4.0.0/src/library.typ",
+    "packages/grape-suite-4.0.0/src/seminar-paper.typ",
+    "packages/grape-suite-4.0.0/src/slides.typ",
+    "packages/grape-suite-4.0.0/src/subtypes.typ",
+    "packages/grape-suite-4.0.0/src/tasks.typ",
+    "packages/grape-suite-4.0.0/src/template/main.typ",
+    "packages/grape-suite-4.0.0/src/todo.typ",
+    "packages/grape-suite-4.0.0/typst.toml",
+    "packages/polylux-0.4.0/LICENSE",
+    "packages/polylux-0.4.0/README.md",
+    "packages/polylux-0.4.0/src/logic.typ",
+    "packages/polylux-0.4.0/src/polylux.typ",
+    "packages/polylux-0.4.0/src/toolbox/pdfpc.typ",
+    "packages/polylux-0.4.0/src/toolbox/toolbox-impl.typ",
+    "packages/polylux-0.4.0/src/toolbox/toolbox.typ",
+    "packages/polylux-0.4.0/typst.toml"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/grape-suite:4.0.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/polylux:0.4.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/grape-suite/project --today 2026-01-01 -o /bench/runs/ci/cases/grape-suite/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/grape-suite/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::probes_disabled",
+      "message": "the layout probes the Word export adds moved the document's ink, so the Word file is read without them and carries less structure",
+      "hint": "A `linebreak(justify: true)` does this, since the line break probe cannot keep its `justify`."
+    },
+    {
+      "severity": "warning",
+      "code": "docx::margins_assumed",
+      "message": "7 page(s) carry no page probe, so their margins are taken as 1 in"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/grape-suite/lo /bench/runs/ci/cases/grape-suite/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/grape-suite/out.docx as a Writer document -> /bench/runs/ci/cases/grape-suite/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/grape-suite/lo /bench/runs/ci/cases/grape-suite/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/grape-suite/edited.docx as a Writer document -> /bench/runs/ci/cases/grape-suite/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/grape-suite/lo /bench/runs/ci/cases/grape-suite/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/grape-suite/inline.docx as a Writer document -> /bench/runs/ci/cases/grape-suite/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

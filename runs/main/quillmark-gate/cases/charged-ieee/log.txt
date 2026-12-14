@@ -1,0 +1,61 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/charged-ieee-0.1.4/LICENSE",
+    "packages/charged-ieee-0.1.4/README.md",
+    "packages/charged-ieee-0.1.4/lib.typ",
+    "packages/charged-ieee-0.1.4/template/main.typ",
+    "packages/charged-ieee-0.1.4/template/refs.bib",
+    "packages/charged-ieee-0.1.4/typst.toml"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/charged-ieee:0.1.4",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/charged-ieee/project --today 2026-01-01 -o /bench/runs/ci/cases/charged-ieee/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/charged-ieee/out.docx"
+  ],
+  "diagnostics": []
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/charged-ieee/lo /bench/runs/ci/cases/charged-ieee/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/charged-ieee/out.docx as a Writer document -> /bench/runs/ci/cases/charged-ieee/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/charged-ieee/lo /bench/runs/ci/cases/charged-ieee/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/charged-ieee/edited.docx as a Writer document -> /bench/runs/ci/cases/charged-ieee/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-66ex9la1 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/charged-ieee/lo /bench/runs/ci/cases/charged-ieee/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/charged-ieee/inline.docx as a Writer document -> /bench/runs/ci/cases/charged-ieee/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
