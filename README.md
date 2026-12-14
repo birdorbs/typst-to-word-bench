@@ -6,7 +6,7 @@ Each case is a Typst project. Every converter turns the same project into a `.do
 
 ## Results
 
-The current table, every converter on the tuning and probe cases printed by LibreOffice, is in [`results/field/table.md`](results/field/table.md). CI regenerates it on every push.
+The first run of every converter on the tuning and probe cases, printed by LibreOffice, is in [`results/field/table.md`](results/field/table.md), with why each failed case failed in [`results/field/README.md`](results/field/README.md). CI regenerates the table on every push. It is not yet a published comparison: Quillmark's authors tuned Quillmark on those cases, so they favour it. A published table is printed by Word, on the held-out split, after the other converters' authors have checked how their tools are run.
 
 Four scores lead, each a percentage per case and never added together:
 

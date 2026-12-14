@@ -52,6 +52,12 @@ def _first_line(cmd: list[str]) -> str:
     return text.splitlines()[0] if text else "unknown"
 
 
+def font_files(project: Path) -> list[Path]:
+    """Every font file the bench gives a case, for a tool that takes fonts
+    one file at a time rather than from a directory or fontconfig."""
+    return sorted(p for d in benv.font_dirs(project) for p in d.rglob("*") if p.suffix.lower() in benv.FONT_SUFFIXES)
+
+
 class Converter:
     name = ""
     description = ""
@@ -93,7 +99,8 @@ class Quillmark(Converter):
         if not (project / "Quill.yaml").exists():
             run([*self.cli(), "adopt", entry, "--json"], log, env=env, cwd=project)
         render = [str(self.qmcli)] if self.qmcli else [*self.cli()]
-        cmd = [*render, "render", str(project), "--today", benv.TODAY.isoformat(), "-o", str(docx), "--json"]
+        fonts = [a for f in font_files(project) for a in ("--font", str(f))]
+        cmd = [*render, "render", str(project), "--today", benv.TODAY.isoformat(), "-o", str(docx), "--json", *fonts]
         proc = run(cmd, log, env=env, cwd=project)
         (docx.parent / "render.json").write_text(proc.stdout)
         if not docx.exists():
