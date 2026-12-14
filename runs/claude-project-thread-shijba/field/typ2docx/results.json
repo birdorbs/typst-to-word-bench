@@ -7,8 +7,8 @@
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks",
   "today": "2026-01-01",
-  "started": "2026-12-14T20:12:27+00:00",
-  "finished": "2026-12-14T20:13:50+00:00"
+  "started": "2026-12-14T20:24:51+00:00",
+  "finished": "2026-12-14T20:26:23+00:00"
  },
  "cases": {
   "abiding-ifacconf": {
@@ -927,7 +927,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: med>' (1050) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: \"unable to get the current date\", trace: [Import, Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: med>' (1054) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: \"unable to get the current date\", trace: [Import, Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -956,7 +956,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (668) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (631) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -985,7 +985,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (563) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (587) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1756,7 +1756,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (737) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (740) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1783,7 +1783,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (612) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (613) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -2539,7 +2539,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: nnamed>' (1223) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: \"unable to get the current date\", trace: [Call(Some(\"thesis\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: nnamed>' (1222) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: \"unable to get the current date\", trace: [Call(Some(\"thesis\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -3073,7 +3073,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ad '<unnamed>' (1173) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: \"unable to get the current date\", trace: [Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ad '<unnamed>' (1197) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: \"unable to get the current date\", trace: [Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -3211,7 +3211,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: unnamed>' (675) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: \"unable to get the current date\", trace: [Call(Some(\"endnote\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: unnamed>' (671) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: \"unable to get the current date\", trace: [Call(Some(\"endnote\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -3958,7 +3958,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (550) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (533) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -3986,7 +3986,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ngs.warn(\n\nthread '<unnamed>' (1070) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ngs.warn(\n\nthread '<unnamed>' (1079) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -4775,7 +4775,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (232) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (229) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -5254,7 +5254,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (757) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (778) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -5652,7 +5652,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (940) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (946) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -5925,7 +5925,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (710) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (744) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
