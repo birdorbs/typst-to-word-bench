@@ -29,7 +29,7 @@ def git_head(repo: Path | None) -> str | None:
         return None
     try:
         return subprocess.run(
-            ["git", "-C", str(repo), "rev-parse", "HEAD"], capture_output=True, text=True, check=True
+            ["git", "-c", "safe.directory=*", "-C", str(repo), "rev-parse", "HEAD"], capture_output=True, text=True, check=True
         ).stdout.strip()
     except (subprocess.CalledProcessError, OSError):
         return None
