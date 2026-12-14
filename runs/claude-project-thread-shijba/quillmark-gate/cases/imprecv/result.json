@@ -10,7 +10,6 @@
   "unknown font family: linux libertine"
  ],
  "warnings": {
-  "docx::font_not_embedded": 1,
   "typst::compile": 5
  },
  "layout": {
@@ -28,7 +27,7 @@
   "spacing": 100.0,
   "breaks": 99.53,
   "drift_pt": {
-   "median": 1.2,
+   "median": 0.9,
    "p90": 3.8
   },
   "first_line_offset_pt": 2.7,
@@ -86,7 +85,7 @@
   ],
   "extra": [
    "p1 vector #000000 542\u00d71 at (35, 119)",
-   "p1 vector #000000 542\u00d71 at (35, 410)",
+   "p1 vector #000000 542\u00d71 at (35, 409)",
    "p1 vector #000000 542\u00d71 at (35, 512)",
    "p1 vector #000000 542\u00d71 at (35, 683)",
    "p2 vector #000000 542\u00d71 at (35, 51)",
@@ -103,8 +102,7 @@
   ],
   "out": [
    "DejaVuSansMono",
-   "LibertinusSerif",
-   "NewCMMath"
+   "LibertinusSerif"
   ],
   "substituted": [],
   "synthesized": [],

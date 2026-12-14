@@ -9,27 +9,27 @@
  ],
  "warnings": {
   "docx::rasterized": 1,
-  "typst::compile": 2
+  "typst::compile": 1
  },
  "layout": {
   "words_ref": 1101,
-  "words_out": 1099,
-  "words_matched": 1019,
+  "words_out": 1117,
+  "words_matched": 1085,
   "pages_ref": 3,
   "pages_out": 3,
-  "content": 92.63,
-  "order": 95.58,
-  "recall": 92.55,
-  "precision": 92.72,
-  "strict": 16.8,
-  "placement": 99.44,
-  "spacing": 96.85,
-  "breaks": 88.1,
+  "content": 97.84,
+  "order": 99.82,
+  "recall": 98.55,
+  "precision": 97.14,
+  "strict": 84.11,
+  "placement": 99.61,
+  "spacing": 99.35,
+  "breaks": 96.28,
   "drift_pt": {
-   "median": 43.0,
-   "p90": 98.2
+   "median": 7.8,
+   "p90": 25.8
   },
-  "first_line_offset_pt": -0.1,
+  "first_line_offset_pt": null,
   "page_ratio": 1.0
  },
  "structure": {
@@ -67,7 +67,7 @@
   }
  },
  "visual": {
-  "paint": 99.96,
+  "paint": 100.0,
   "painted_cells_ref": 2520,
   "painted_cells_out": 2520
  },
@@ -88,9 +88,9 @@
    "p3 vector #e6ddce 595\u00d7842 at (0, 0) rasterized"
   ],
   "extra": [
-   "p3 vector #e9e8e6 408\u00d7104 at (79, 422)",
-   "p3 vector #e6dcce 312\u00d786 at (78, 438)",
-   "p3 vector #e6dbcc 294\u00d760 at (78, 464)",
+   "p3 vector #e9e0d3 409\u00d7103 at (78, 351)",
+   "p3 vector #e6dcce 311\u00d786 at (78, 369)",
+   "p3 vector #e6dbcc 293\u00d760 at (78, 395)",
    "p1 picture 67\u00d767 at (0, 67)",
    "p1 picture 67\u00d767 at (67, 67)",
    "p1 picture 67\u00d767 at (134, 67)",
@@ -109,12 +109,12 @@
    "NewCMMath"
   ],
   "out": [
+   "EBGaramond",
    "LiberationSerif",
-   "LibertinusSerif",
    "OpenSymbol"
   ],
   "substituted": [
-   "EBGaramond",
+   "LibertinusSerif",
    "NewCMMath"
   ],
   "synthesized": [],
@@ -124,25 +124,25 @@
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 314,
-  "ragged_before": 6,
+  "gap_pairs": 283,
+  "ragged_before": 5,
   "ragged_after": 6
  },
  "status": "ok",
  "scores": {
-  "content": 92.63,
-  "placement": 99.44,
-  "spacing": 96.85,
-  "breaks": 88.1,
-  "strict": 16.8,
+  "content": 97.84,
+  "placement": 99.61,
+  "spacing": 99.35,
+  "breaks": 96.28,
+  "strict": 84.11,
   "structure": 100.0,
-  "paint": 99.96,
+  "paint": 100.0,
   "shapes": 77.06,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 92.63,
-  "layout": 16.8,
+  "text": 97.84,
+  "layout": 84.11,
   "editability": 100.0
  }
 }

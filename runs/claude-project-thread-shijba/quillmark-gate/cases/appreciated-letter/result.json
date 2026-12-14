@@ -3,9 +3,7 @@
  "spec": "@preview/appreciated-letter:0.1.0",
  "issues": [],
  "reference_warnings": [],
- "warnings": {
-  "typst::compile": 1
- },
+ "warnings": {},
  "layout": {
   "words_ref": 137,
   "words_out": 137,
@@ -16,15 +14,15 @@
   "order": 100.0,
   "recall": 100.0,
   "precision": 100.0,
-  "strict": 37.96,
+  "strict": 100.0,
   "placement": 100.0,
   "spacing": 100.0,
-  "breaks": 89.71,
+  "breaks": 100.0,
   "drift_pt": {
-   "median": 5.1,
-   "p90": 19.9
+   "median": 0.0,
+   "p90": 0.0
   },
-  "first_line_offset_pt": 3.1,
+  "first_line_offset_pt": 3.4,
   "page_ratio": 1.0
  },
  "structure": {
@@ -73,19 +71,17 @@
    "PTSans"
   ],
   "out": [
-   "LibertinusSerif"
-  ],
-  "substituted": [
    "PTSans"
   ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 85,
+  "gap_pairs": 81,
   "ragged_before": 2,
   "ragged_after": 2
  },
@@ -94,8 +90,8 @@
   "content": 100.0,
   "placement": 100.0,
   "spacing": 100.0,
-  "breaks": 89.71,
-  "strict": 37.96,
+  "breaks": 100.0,
+  "strict": 100.0,
   "structure": null,
   "paint": 100.0,
   "shapes": null,
@@ -103,7 +99,7 @@
   "gaps": 100.0,
   "page_ratio": 1.0,
   "text": 100.0,
-  "layout": 37.96,
+  "layout": 100.0,
   "editability": 100.0
  }
 }

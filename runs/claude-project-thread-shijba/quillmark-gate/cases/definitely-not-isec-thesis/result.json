@@ -5,7 +5,7 @@
  "reference_warnings": [],
  "warnings": {
   "docx::rasterized": 1,
-  "docx::font_not_embedded": 1
+  "docx::font_not_embedded": 2
  },
  "layout": {
   "words_ref": 303,

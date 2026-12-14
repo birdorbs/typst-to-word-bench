@@ -3,7 +3,9 @@
  "spec": "@preview/rubber-article:0.5.2",
  "issues": [],
  "reference_warnings": [],
- "warnings": {},
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
  "layout": {
   "words_ref": 947,
   "words_out": 951,

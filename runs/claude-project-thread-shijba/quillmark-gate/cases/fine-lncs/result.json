@@ -10,6 +10,7 @@
  "warnings": {
   "docx::rasterized": 1,
   "docx::unstructured_text": 1,
+  "docx::font_not_embedded": 1,
   "typst::compile": 1
  },
  "layout": {

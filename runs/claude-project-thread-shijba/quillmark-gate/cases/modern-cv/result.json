@@ -10,28 +10,29 @@
   "unknown font family: font awesome 7 brands"
  ],
  "warnings": {
-  "typst::compile": 5,
+  "docx::font_not_embedded": 1,
+  "typst::compile": 3,
   "typst::missing_glyph": 1
  },
  "layout": {
   "words_ref": 417,
-  "words_out": 417,
-  "words_matched": 416,
+  "words_out": 419,
+  "words_matched": 411,
   "pages_ref": 2,
   "pages_out": 2,
-  "content": 99.76,
-  "order": 98.32,
-  "recall": 99.76,
-  "precision": 99.76,
-  "strict": 93.05,
+  "content": 98.32,
+  "order": 97.32,
+  "recall": 98.56,
+  "precision": 98.09,
+  "strict": 97.84,
   "placement": 100.0,
-  "spacing": 94.79,
-  "breaks": 98.78,
+  "spacing": 94.98,
+  "breaks": 100.0,
   "drift_pt": {
-   "median": 4.8,
-   "p90": 17.5
+   "median": 3.5,
+   "p90": 4.7
   },
-  "first_line_offset_pt": 2.3,
+  "first_line_offset_pt": 3.0,
   "page_ratio": 1.0
  },
  "structure": {
@@ -90,38 +91,37 @@
   ],
   "out": [
    "LibertinusSerif",
-   "NewCM10"
-  ],
-  "substituted": [
+   "NewCM10",
    "Roboto",
    "SourceSans3"
   ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
   "drawings": 1,
   "gaps": 100.0,
-  "gap_pairs": 209,
+  "gap_pairs": 251,
   "ragged_before": 12,
   "ragged_after": 12
  },
  "status": "ok",
  "scores": {
-  "content": 99.76,
+  "content": 98.32,
   "placement": 100.0,
-  "spacing": 94.79,
-  "breaks": 98.78,
-  "strict": 93.05,
+  "spacing": 94.98,
+  "breaks": 100.0,
+  "strict": 97.84,
   "structure": 100.0,
   "paint": 99.7,
   "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 99.76,
-  "layout": 93.05,
+  "text": 98.32,
+  "layout": 97.84,
   "editability": 100.0
  }
 }

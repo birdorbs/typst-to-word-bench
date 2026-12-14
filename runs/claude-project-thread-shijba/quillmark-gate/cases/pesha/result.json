@@ -6,27 +6,27 @@
   "unknown font family: hk grotesk"
  ],
  "warnings": {
-  "typst::compile": 3
+  "typst::compile": 1
  },
  "layout": {
   "words_ref": 241,
-  "words_out": 293,
-  "words_matched": 224,
+  "words_out": 244,
+  "words_matched": 238,
   "pages_ref": 2,
   "pages_out": 2,
-  "content": 83.9,
-  "order": 95.98,
-  "recall": 92.95,
-  "precision": 76.45,
-  "strict": 92.53,
+  "content": 98.15,
+  "order": 96.22,
+  "recall": 98.76,
+  "precision": 97.54,
+  "strict": 98.34,
   "placement": 100.0,
   "spacing": 100.0,
-  "breaks": 99.03,
+  "breaks": 99.11,
   "drift_pt": {
-   "median": 20.0,
-   "p90": 22.5
+   "median": 1.3,
+   "p90": 2.5
   },
-  "first_line_offset_pt": -1.9,
+  "first_line_offset_pt": 2.8,
   "page_ratio": 1.0
  },
  "structure": {
@@ -78,9 +78,9 @@
   "lost": [],
   "changed": [],
   "extra": [
-   "p1 vector #000000 429\u00d70 at (83, 171)",
-   "p1 vector #000000 429\u00d70 at (83, 329)",
-   "p1 vector #000000 429\u00d70 at (83, 501)",
+   "p1 vector #000000 429\u00d70 at (83, 187)",
+   "p1 vector #000000 429\u00d70 at (83, 347)",
+   "p1 vector #000000 429\u00d70 at (83, 523)",
    "p2 vector #000000 429\u00d70 at (83, 109)"
   ]
  },
@@ -90,37 +90,36 @@
    "LibertinusSerif"
   ],
   "out": [
+   "Cantarell",
    "LibertinusSerif"
   ],
-  "substituted": [
-   "Cantarell"
-  ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
   "drawings": 3,
   "gaps": 100.0,
-  "gap_pairs": 140,
+  "gap_pairs": 87,
   "ragged_before": 2,
   "ragged_after": 2
  },
  "status": "ok",
  "scores": {
-  "content": 83.9,
+  "content": 98.15,
   "placement": 100.0,
   "spacing": 100.0,
-  "breaks": 99.03,
-  "strict": 92.53,
+  "breaks": 99.11,
+  "strict": 98.34,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 83.9,
-  "layout": 92.53,
+  "text": 98.15,
+  "layout": 98.34,
   "editability": 100.0
  }
 }

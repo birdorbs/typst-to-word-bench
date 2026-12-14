@@ -10,7 +10,7 @@
  "warnings": {
   "docx::list_marker_replaced": 1,
   "docx::spacing_dropped": 1,
-  "typst::compile": 4
+  "typst::compile": 1
  },
  "layout": {
   "words_ref": 218,
@@ -27,8 +27,8 @@
   "spacing": 96.97,
   "breaks": 98.16,
   "drift_pt": {
-   "median": 1.0,
-   "p90": 3.5
+   "median": 0.1,
+   "p90": 0.1
   },
   "first_line_offset_pt": -0.0,
   "page_ratio": 1.0
@@ -93,20 +93,19 @@
    "LibertinusSerif"
   ],
   "out": [
+   "Barlow",
    "DejaVuSansMono",
    "LibertinusSerif"
   ],
-  "substituted": [
-   "Barlow"
-  ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
   "drawings": 1,
   "gaps": 100.0,
-  "gap_pairs": 48,
+  "gap_pairs": 59,
   "ragged_before": 6,
   "ragged_after": 6
  },

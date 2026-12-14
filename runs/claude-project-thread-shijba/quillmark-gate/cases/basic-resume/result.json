@@ -3,7 +3,9 @@
  "spec": "@preview/basic-resume:0.2.10",
  "issues": [],
  "reference_warnings": [],
- "warnings": {},
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
  "layout": {
   "words_ref": 452,
   "words_out": 452,

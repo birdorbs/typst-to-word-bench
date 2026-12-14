@@ -10,6 +10,7 @@
  ],
  "warnings": {
   "docx::page_number_frozen": 1,
+  "docx::font_not_embedded": 1,
   "typst::compile": 4
  },
  "layout": {

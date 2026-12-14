@@ -4,29 +4,29 @@
  "issues": [],
  "reference_warnings": [],
  "warnings": {
-  "docx::spacing_dropped": 1,
-  "typst::compile": 3
+  "docx::probes_disabled": 1,
+  "docx::margins_assumed": 1
  },
  "layout": {
   "words_ref": 1673,
-  "words_out": 1678,
-  "words_matched": 1657,
+  "words_out": 1662,
+  "words_matched": 1643,
   "pages_ref": 7,
-  "pages_out": 7,
-  "content": 98.89,
-  "order": 98.37,
-  "recall": 99.04,
-  "precision": 98.75,
-  "strict": 6.4,
+  "pages_out": 6,
+  "content": 98.53,
+  "order": 98.23,
+  "recall": 98.21,
+  "precision": 98.86,
+  "strict": 4.72,
   "placement": 100.0,
-  "spacing": 99.35,
-  "breaks": 86.77,
+  "spacing": 97.39,
+  "breaks": 96.78,
   "drift_pt": {
-   "median": 73.5,
-   "p90": 223.6
+   "median": 686.7,
+   "p90": 724.4
   },
-  "first_line_offset_pt": -0.0,
-  "page_ratio": 1.0
+  "first_line_offset_pt": -1.1,
+  "page_ratio": 0.857
  },
  "structure": {
   "reference": {
@@ -39,21 +39,19 @@
    "figures": 0
   },
   "converted": {
-   "paragraphs": 41,
+   "paragraphs": 50,
    "headings": 8,
    "tables": 1,
    "equations": 0,
    "links": 6,
    "footnotes": 0,
-   "line_breaks": 9,
+   "line_breaks": 0,
    "pictures": 0,
-   "shapes": 8,
-   "text_boxes": 4,
+   "shapes": 16,
+   "text_boxes": 8,
    "anchors_in_text_boxes": 0,
    "fields": {
-    "TOC": 1,
-    "PAGE": 1,
-    "SECTIONPAGES": 1
+    "TOC": 1
    }
   },
   "structure": 100.0,
@@ -69,12 +67,18 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 95.64,
-  "shapes_by_size": 99.04,
-  "shapes_by_count": 92.24,
+  "shapes": 63.12,
+  "shapes_by_size": 61.9,
+  "shapes_by_count": 64.34,
   "drawings_ref": 18,
-  "drawings_out": 18,
-  "lost": [],
+  "drawings_out": 13,
+  "lost": [
+   "p3 vector #2b2f78 412\u00d71 at (70, 792)",
+   "p4 vector #2b2f78 412\u00d71 at (70, 792)",
+   "p5 vector #2b2f78 412\u00d71 at (70, 792)",
+   "p6 vector #2b2f78 412\u00d71 at (70, 792)",
+   "p7 vector #2b2f78 412\u00d71 at (70, 49)"
+  ],
   "changed": [
    "p7 vector #ffffff 1\u00d738 at (121, 392) resized to 1\u00d752",
    "p7 vector #ffffff 1\u00d738 at (255, 392) resized to 1\u00d752",
@@ -89,37 +93,35 @@
    "AtkinsonHyperlegibleNext"
   ],
   "out": [
-   "LibertinusSerif"
-  ],
-  "substituted": [
    "AtkinsonHyperlegibleNext"
   ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
-  "follow": 100.0,
-  "drawings": 1,
-  "gaps": 99.93,
-  "gap_pairs": 1472,
+  "follow": null,
+  "drawings": 0,
+  "gaps": 99.86,
+  "gap_pairs": 1438,
   "ragged_before": 3,
   "ragged_after": 3
  },
  "status": "ok",
  "scores": {
-  "content": 98.89,
+  "content": 98.53,
   "placement": 100.0,
-  "spacing": 99.35,
-  "breaks": 86.77,
-  "strict": 6.4,
+  "spacing": 97.39,
+  "breaks": 96.78,
+  "strict": 4.72,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 95.64,
-  "follow": 100.0,
-  "gaps": 99.93,
-  "page_ratio": 1.0,
-  "text": 98.89,
-  "layout": 6.4,
-  "editability": 99.97
+  "shapes": 63.12,
+  "follow": null,
+  "gaps": 99.86,
+  "page_ratio": 0.857,
+  "text": 98.53,
+  "layout": 4.72,
+  "editability": 99.86
  }
 }

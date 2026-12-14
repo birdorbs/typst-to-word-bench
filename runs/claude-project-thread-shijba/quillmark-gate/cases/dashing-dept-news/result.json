@@ -5,28 +5,27 @@
  "reference_warnings": [],
  "warnings": {
   "docx::rasterized": 1,
-  "docx::spacing_dropped": 1,
-  "typst::compile": 8
+  "docx::spacing_dropped": 1
  },
  "layout": {
   "words_ref": 350,
   "words_out": 348,
-  "words_matched": 348,
+  "words_matched": 347,
   "pages_ref": 2,
   "pages_out": 2,
-  "content": 99.71,
-  "order": 95.11,
-  "recall": 99.43,
-  "precision": 100.0,
-  "strict": 42.86,
-  "placement": 100.0,
-  "spacing": 94.99,
-  "breaks": 88.86,
+  "content": 99.42,
+  "order": 93.95,
+  "recall": 99.14,
+  "precision": 99.71,
+  "strict": 47.14,
+  "placement": 97.18,
+  "spacing": 94.34,
+  "breaks": 92.58,
   "drift_pt": {
-   "median": 34.9,
-   "p90": 56.6
+   "median": 26.2,
+   "p90": 39.3
   },
-  "first_line_offset_pt": 8.8,
+  "first_line_offset_pt": 16.0,
   "page_ratio": 1.0
  },
  "structure": {
@@ -48,7 +47,7 @@
    "footnotes": 0,
    "line_breaks": 4,
    "pictures": 2,
-   "shapes": 10,
+   "shapes": 9,
    "text_boxes": 0,
    "anchors_in_text_boxes": 0,
    "fields": {}
@@ -60,16 +59,16 @@
   }
  },
  "visual": {
-  "paint": 88.87,
+  "paint": 89.29,
   "painted_cells_ref": 714,
-  "painted_cells_out": 716
+  "painted_cells_out": 713
  },
  "drawings": {
-  "shapes": 63.09,
+  "shapes": 63.59,
   "shapes_by_size": 86.94,
-  "shapes_by_count": 39.24,
+  "shapes_by_count": 40.25,
   "drawings_ref": 18,
-  "drawings_out": 27,
+  "drawings_out": 26,
   "lost": [
    "p1 vector #ffffff 138\u00d72 at (391, 522)",
    "p1 vector #ffffff 84\u00d72 at (391, 542)",
@@ -83,24 +82,23 @@
    "p2 vector #ffffff 287\u00d782 at (70, 284)"
   ],
   "changed": [
-   "p1 picture 397\u00d7284 at (71, 148) resized to 321\u00d7284",
-   "p1 vector #ffffff 3\u00d756 at (482, 376) resized to 3\u00d747",
+   "p1 picture 397\u00d7284 at (71, 148) resized to 321\u00d7283",
    "p1 vector #000000 229\u00d71 at (99, 614) stroked 0.5 pt, not 1 pt",
-   "p2 vector #000000 287\u00d71 at (70, 365) resized to 230\u00d70, stroked 0.5 pt, not 1 pt"
+   "p2 vector #000000 287\u00d71 at (70, 365) resized to 228\u00d70, stroked 0.5 pt, not 1 pt"
   ],
   "extra": [
-   "p1 vector #ffffff 16\u00d717 at (478, 148)",
-   "p1 vector #ffffff 18\u00d712 at (478, 203)",
-   "p1 vector #ffffff 11\u00d718 at (478, 163)",
-   "p1 vector #ffffff 11\u00d718 at (478, 224)",
-   "p1 vector #ffffff 17\u00d711 at (472, 284)",
-   "p1 vector #ffffff 11\u00d713 at (478, 270)",
-   "p1 vector #ffffff 11\u00d713 at (478, 341)",
-   "p1 vector #ffffff 11\u00d713 at (478, 250)",
-   "p1 vector #ffffff 11\u00d710 at (478, 183)",
-   "p1 vector #ffffff 11\u00d79 at (478, 330)",
-   "p1 vector #ffffff 11\u00d79 at (478, 365)",
-   "p1 vector #ffffff 11\u00d79 at (478, 312)"
+   "p1 vector #ffffff 19\u00d714 at (473, 280)",
+   "p1 vector #ffffff 15\u00d718 at (478, 163)",
+   "p1 vector #ffffff 15\u00d718 at (478, 227)",
+   "p1 vector #ffffff 17\u00d714 at (478, 148)",
+   "p1 vector #ffffff 14\u00d717 at (478, 300)",
+   "p1 vector #ffffff 19\u00d711 at (478, 205)",
+   "p1 vector #ffffff 14\u00d711 at (478, 251)",
+   "p1 vector #ffffff 14\u00d711 at (478, 335)",
+   "p1 vector #ffffff 14\u00d711 at (478, 270)",
+   "p1 vector #ffffff 14\u00d711 at (477, 193)",
+   "p1 vector #ffffff 14\u00d711 at (478, 182)",
+   "p1 vector #ffffff 14\u00d79 at (478, 324)"
   ]
  },
  "fonts": {
@@ -110,38 +108,36 @@
    "SyneTactile"
   ],
   "out": [
-   "LibertinusSerif"
-  ],
-  "substituted": [
    "Barlow",
    "Syne"
   ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
   "drawings": 2,
   "gaps": 100.0,
-  "gap_pairs": 57,
+  "gap_pairs": 65,
   "ragged_before": 1,
   "ragged_after": 1
  },
  "status": "ok",
  "scores": {
-  "content": 99.71,
-  "placement": 100.0,
-  "spacing": 94.99,
-  "breaks": 88.86,
-  "strict": 42.86,
+  "content": 99.42,
+  "placement": 97.18,
+  "spacing": 94.34,
+  "breaks": 92.58,
+  "strict": 47.14,
   "structure": 100.0,
-  "paint": 88.87,
-  "shapes": 63.09,
+  "paint": 89.29,
+  "shapes": 63.59,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 99.71,
-  "layout": 42.86,
+  "text": 99.42,
+  "layout": 47.14,
   "editability": 100.0
  }
 }

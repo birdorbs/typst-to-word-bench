@@ -9,7 +9,7 @@
  ],
  "warnings": {
   "docx::font_not_embedded": 1,
-  "typst::compile": 8,
+  "typst::compile": 3,
   "typst::missing_glyph": 1
  },
  "layout": {
@@ -27,10 +27,10 @@
   "spacing": 100.0,
   "breaks": 100.0,
   "drift_pt": {
-   "median": 0.4,
+   "median": 0.2,
    "p90": 6.6
   },
-  "first_line_offset_pt": -0.0,
+  "first_line_offset_pt": 0.0,
   "page_ratio": 1.0
  },
  "structure": {
@@ -77,11 +77,11 @@
   "painted_cells_out": 31
  },
  "drawings": {
-  "shapes": 98.36,
-  "shapes_by_size": 99.6,
-  "shapes_by_count": 97.13,
+  "shapes": 98.42,
+  "shapes_by_size": 99.61,
+  "shapes_by_count": 97.23,
   "drawings_ref": 113,
-  "drawings_out": 127,
+  "drawings_out": 123,
   "lost": [
    "p2 vector #00a933 74\u00d71 at (401, 81)",
    "p2 vector #3465a4 3\u00d71 at (401, 104)"
@@ -89,22 +89,22 @@
   "changed": [
    "p1 vector #000000 145\u00d71 at (56, 748) resized to 121\u00d71",
    "p2 vector #00a933 317\u00d71 at (76, 81) resized to 399\u00d71",
-   "p1 vector #000000 1\u00d748 at (539, 70) resized to 1\u00d727",
-   "p1 vector #000000 1\u00d748 at (56, 70) resized to 1\u00d727"
+   "p1 vector #000000 1\u00d748 at (539, 70) resized to 1\u00d730",
+   "p1 vector #000000 1\u00d748 at (56, 70) resized to 1\u00d730"
   ],
   "extra": [
-   "p1 vector #000000 497\u00d71 at (42, 98)",
-   "p1 vector #000000 497\u00d71 at (42, 98)",
-   "p1 vector #000000 497\u00d71 at (42, 129)",
-   "p1 vector #000000 497\u00d71 at (42, 129)",
    "p3 vector #000000 484\u00d71 at (56, 71)",
    "p3 vector #000000 484\u00d71 at (56, 100)",
    "p1 vector #000000 482\u00d71 at (57, 71)",
-   "p1 vector #000000 482\u00d71 at (57, 97)",
-   "p1 vector #000000 1\u00d732 at (42, 97)",
-   "p1 vector #000000 1\u00d732 at (42, 97)",
-   "p1 vector #000000 1\u00d732 at (538, 97)",
-   "p1 vector #000000 1\u00d732 at (538, 97)"
+   "p1 vector #000000 482\u00d71 at (57, 120)",
+   "p3 vector #000000 1\u00d731 at (56, 70)",
+   "p3 vector #000000 1\u00d731 at (539, 70)",
+   "p1 vector #000000 1\u00d730 at (57, 91)",
+   "p1 vector #000000 1\u00d730 at (538, 91)",
+   "p1 vector #000000 1\u00d722 at (57, 70)",
+   "p1 vector #000000 1\u00d722 at (57, 70)",
+   "p1 vector #000000 1\u00d722 at (538, 70)",
+   "p1 vector #000000 1\u00d722 at (538, 70)"
   ]
  },
  "fonts": {
@@ -123,10 +123,8 @@
    "TeXGyreAdventor"
   ],
   "substituted": [],
-  "synthesized": [
-   "LiberationSerif Bold"
-  ],
-  "ok": false
+  "synthesized": [],
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
@@ -145,7 +143,7 @@
   "strict": 97.89,
   "structure": 90.0,
   "paint": 99.01,
-  "shapes": 98.36,
+  "shapes": 98.42,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,

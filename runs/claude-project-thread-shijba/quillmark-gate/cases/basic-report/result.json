@@ -3,9 +3,7 @@
  "spec": "@preview/basic-report:0.5.0",
  "issues": [],
  "reference_warnings": [],
- "warnings": {
-  "typst::compile": 7
- },
+ "warnings": {},
  "layout": {
   "words_ref": 905,
   "words_out": 903,
@@ -13,18 +11,18 @@
   "pages_ref": 3,
   "pages_out": 3,
   "content": 99.67,
-  "order": 99.67,
+  "order": 99.78,
   "recall": 99.56,
   "precision": 99.78,
-  "strict": 24.42,
-  "placement": 97.17,
+  "strict": 85.97,
+  "placement": 98.15,
   "spacing": 100.0,
-  "breaks": 86.38,
+  "breaks": 96.43,
   "drift_pt": {
-   "median": 10.7,
-   "p90": 19.4
+   "median": 3.8,
+   "p90": 5.5
   },
-  "first_line_offset_pt": 0.7,
+  "first_line_offset_pt": -0.0,
   "page_ratio": 1.0
  },
  "structure": {
@@ -79,30 +77,28 @@
    "Vollkorn"
   ],
   "out": [
-   "LibertinusSerif"
-  ],
-  "substituted": [
    "Ubuntu",
    "Vollkorn"
   ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 87,
+  "gap_pairs": 191,
   "ragged_before": 1,
   "ragged_after": 1
  },
  "status": "ok",
  "scores": {
   "content": 99.67,
-  "placement": 97.17,
+  "placement": 98.15,
   "spacing": 100.0,
-  "breaks": 86.38,
-  "strict": 24.42,
+  "breaks": 96.43,
+  "strict": 85.97,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
@@ -110,7 +106,7 @@
   "gaps": 100.0,
   "page_ratio": 1.0,
   "text": 99.67,
-  "layout": 24.42,
+  "layout": 85.97,
   "editability": 100.0
  }
 }
