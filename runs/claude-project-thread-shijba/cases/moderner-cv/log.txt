@@ -1,0 +1,105 @@
+$ quillmark adopt cv.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/moderner-cv-0.2.2/LICENSE",
+    "packages/moderner-cv-0.2.2/README.md",
+    "packages/moderner-cv-0.2.2/lib.typ",
+    "packages/moderner-cv-0.2.2/template/LICENSE",
+    "packages/moderner-cv-0.2.2/template/cv.typ",
+    "packages/moderner-cv-0.2.2/typst.toml",
+    "packages/fontawesome-0.6.2/LICENSE",
+    "packages/fontawesome-0.6.2/README.md",
+    "packages/fontawesome-0.6.2/lib-gen-func.typ",
+    "packages/fontawesome-0.6.2/lib-gen-map.typ",
+    "packages/fontawesome-0.6.2/lib-impl.typ",
+    "packages/fontawesome-0.6.2/lib.typ",
+    "packages/fontawesome-0.6.2/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt",
+    "assets/fonts/NewCM10-Bold.ttf",
+    "assets/fonts/NewCM10-BoldItalic.ttf",
+    "assets/fonts/NewCM10-Italic.ttf",
+    "assets/fonts/NewCM10-Regular.ttf",
+    "assets/fonts/Typst-LICENSES.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 free",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.2/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 brands",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.2/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "no loaded font has a glyph for `` (U+F015), `` (U+F08C), `` (U+F09B), `` (U+F0C1), `` (U+F0E0); the page draws an empty box in its place",
+      "code": "typst::missing_glyph",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "cv.typ"
+  },
+  "source": "cv.typ",
+  "packages": [
+    {
+      "spec": "@preview/moderner-cv:0.2.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/fontawesome:0.6.2",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "New Computer Modern"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/moderner-cv/project --today 2026-01-01 -o runs/ci/cases/moderner-cv/out.docx --json
+[exit 1]
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "quill::load_failed",
+      "message": "Failed to load quill: Quill directory not found: runs/ci/cases/moderner-cv/project"
+    }
+  ]
+}
+
+
+Traceback (most recent call last):
+  File "/bench/bench/run.py", line 86, in convert
+    conv.convert(project, case.entry, d / "out.docx", log, e)
+  File "/bench/bench/converters.py", line 97, in convert
+    proc = run(cmd, log, env=env, cwd=project)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bench/bench/converters.py", line 42, in run
+    raise ToolError(f"{Path(cmd[0]).name} exited {proc.returncode}: {proc.stderr.strip()[-300:]}")
+bench.converters.ToolError: qmcli exited 1: 

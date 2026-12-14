@@ -1,0 +1,111 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/classic-jmlr-0.7.0/LICENSE",
+    "packages/classic-jmlr-0.7.0/README.md",
+    "packages/classic-jmlr-0.7.0/jmlr.typ",
+    "packages/classic-jmlr-0.7.0/template/appendix.typ",
+    "packages/classic-jmlr-0.7.0/template/blindtext.typ",
+    "packages/classic-jmlr-0.7.0/template/main.bib",
+    "packages/classic-jmlr-0.7.0/template/main.typ",
+    "packages/classic-jmlr-0.7.0/typst.toml",
+    "assets/fonts/DejaVuSansMono-Bold.ttf",
+    "assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "assets/fonts/DejaVuSansMono.ttf",
+    "assets/fonts/Typst-LICENSES.txt",
+    "assets/fonts/NewCM10-Bold.ttf",
+    "assets/fonts/NewCM10-BoldItalic.ttf",
+    "assets/fonts/NewCM10-Italic.ttf",
+    "assets/fonts/NewCM10-Regular.ttf",
+    "assets/fonts/NewCMMath-Bold.otf",
+    "assets/fonts/NewCMMath-Book.otf",
+    "assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: times new roman",
+      "code": "typst::compile",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: latin modern roman",
+      "code": "typst::compile",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: cmu serif",
+      "code": "typst::compile",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: serif",
+      "code": "typst::compile",
+      "file": "@preview/classic-jmlr:0.7.0/jmlr.typ",
+      "line": 324,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/classic-jmlr:0.7.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "DejaVu Sans Mono",
+    "New Computer Modern",
+    "NewComputerModern Math"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/classic-jmlr/project --today 2026-01-01 -o runs/ci/cases/classic-jmlr/out.docx --json
+[exit 1]
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "quill::load_failed",
+      "message": "Failed to load quill: Quill directory not found: runs/ci/cases/classic-jmlr/project"
+    }
+  ]
+}
+
+
+Traceback (most recent call last):
+  File "/bench/bench/run.py", line 86, in convert
+    conv.convert(project, case.entry, d / "out.docx", log, e)
+  File "/bench/bench/converters.py", line 97, in convert
+    proc = run(cmd, log, env=env, cwd=project)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bench/bench/converters.py", line 42, in run
+    raise ToolError(f"{Path(cmd[0]).name} exited {proc.returncode}: {proc.stderr.strip()[-300:]}")
+bench.converters.ToolError: qmcli exited 1: 

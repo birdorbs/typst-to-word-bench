@@ -1,0 +1,84 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/abiding-ifacconf-0.2.1/CSL/LICENSE.md",
+    "packages/abiding-ifacconf-0.2.1/CSL/ifac-conference-citep.csl",
+    "packages/abiding-ifacconf-0.2.1/CSL/ifac-conference.csl",
+    "packages/abiding-ifacconf-0.2.1/LICENSE.MD",
+    "packages/abiding-ifacconf-0.2.1/README.md",
+    "packages/abiding-ifacconf-0.2.1/ifacconf.pdf",
+    "packages/abiding-ifacconf-0.2.1/lib.typ",
+    "packages/abiding-ifacconf-0.2.1/template/main.typ",
+    "packages/abiding-ifacconf-0.2.1/template/refs.bib",
+    "packages/abiding-ifacconf-0.2.1/typst.toml",
+    "packages/ctheorems-1.1.3/LICENSE",
+    "packages/ctheorems-1.1.3/README.md",
+    "packages/ctheorems-1.1.3/lib.typ",
+    "packages/ctheorems-1.1.3/typst.toml",
+    "assets/fonts/DejaVuSansMono-Bold.ttf",
+    "assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "assets/fonts/DejaVuSansMono.ttf",
+    "assets/fonts/Typst-LICENSES.txt",
+    "assets/fonts/NewCM10-Bold.ttf",
+    "assets/fonts/NewCM10-BoldItalic.ttf",
+    "assets/fonts/NewCM10-Italic.ttf",
+    "assets/fonts/NewCM10-Regular.ttf",
+    "assets/fonts/NewCMMath-Bold.otf",
+    "assets/fonts/NewCMMath-Book.otf",
+    "assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/abiding-ifacconf:0.2.1",
+      "license": "MIT-0"
+    },
+    {
+      "spec": "@preview/ctheorems:1.1.3",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "DejaVu Sans Mono",
+    "New Computer Modern",
+    "NewComputerModern Math"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/abiding-ifacconf/project --today 2026-01-01 -o runs/ci/cases/abiding-ifacconf/out.docx --json
+[exit 1]
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "quill::load_failed",
+      "message": "Failed to load quill: Quill directory not found: runs/ci/cases/abiding-ifacconf/project"
+    }
+  ]
+}
+
+
+Traceback (most recent call last):
+  File "/bench/bench/run.py", line 86, in convert
+    conv.convert(project, case.entry, d / "out.docx", log, e)
+  File "/bench/bench/converters.py", line 97, in convert
+    proc = run(cmd, log, env=env, cwd=project)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bench/bench/converters.py", line 42, in run
+    raise ToolError(f"{Path(cmd[0]).name} exited {proc.returncode}: {proc.stderr.strip()[-300:]}")
+bench.converters.ToolError: qmcli exited 1: 

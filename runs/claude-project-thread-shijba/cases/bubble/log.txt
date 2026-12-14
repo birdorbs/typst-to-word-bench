@@ -1,0 +1,106 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/bubble-0.2.2/LICENSE",
+    "packages/bubble-0.2.2/README.md",
+    "packages/bubble-0.2.2/lib.typ",
+    "packages/bubble-0.2.2/template/logo.png",
+    "packages/bubble-0.2.2/template/main.typ",
+    "packages/bubble-0.2.2/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt",
+    "assets/fonts/DejaVuSansMono-Bold.ttf",
+    "assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "assets/fonts/DejaVuSansMono.ttf",
+    "assets/fonts/Typst-LICENSES.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: source sans pro",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 38,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 39,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 87,
+      "col": 28,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: barlow",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 90,
+      "col": 28,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/bubble:0.2.2",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "DejaVu Sans Mono"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/bubble/project --today 2026-01-01 -o runs/ci/cases/bubble/out.docx --json
+[exit 1]
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "quill::load_failed",
+      "message": "Failed to load quill: Quill directory not found: runs/ci/cases/bubble/project"
+    }
+  ]
+}
+
+
+Traceback (most recent call last):
+  File "/bench/bench/run.py", line 86, in convert
+    conv.convert(project, case.entry, d / "out.docx", log, e)
+  File "/bench/bench/converters.py", line 97, in convert
+    proc = run(cmd, log, env=env, cwd=project)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bench/bench/converters.py", line 42, in run
+    raise ToolError(f"{Path(cmd[0]).name} exited {proc.returncode}: {proc.stderr.strip()[-300:]}")
+bench.converters.ToolError: qmcli exited 1: 

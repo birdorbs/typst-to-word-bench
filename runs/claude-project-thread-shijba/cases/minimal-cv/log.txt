@@ -1,0 +1,84 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/minimal-cv-0.2.0/LICENSE",
+    "packages/minimal-cv-0.2.0/README.md",
+    "packages/minimal-cv-0.2.0/package.typ",
+    "packages/minimal-cv-0.2.0/template/main.typ",
+    "packages/minimal-cv-0.2.0/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt",
+    "assets/fonts/NewCM10-Bold.ttf",
+    "assets/fonts/NewCM10-BoldItalic.ttf",
+    "assets/fonts/NewCM10-Italic.ttf",
+    "assets/fonts/NewCM10-Regular.ttf",
+    "assets/fonts/Typst-LICENSES.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: inria sans",
+      "code": "typst::compile",
+      "file": "@preview/minimal-cv:0.2.0/package.typ",
+      "line": 140,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "no loaded font has a glyph for `い` (U+3044), `き` (U+304D), `す` (U+3059), `た` (U+305F), `だ` (U+3060), `ま` (U+307E), `喜` (U+559C), `恭` (U+606D), 18 more; the page draws an empty box in its place",
+      "code": "typst::missing_glyph",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/minimal-cv:0.2.0",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "New Computer Modern"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/minimal-cv/project --today 2026-01-01 -o runs/ci/cases/minimal-cv/out.docx --json
+[exit 1]
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "quill::load_failed",
+      "message": "Failed to load quill: Quill directory not found: runs/ci/cases/minimal-cv/project"
+    }
+  ]
+}
+
+
+Traceback (most recent call last):
+  File "/bench/bench/run.py", line 86, in convert
+    conv.convert(project, case.entry, d / "out.docx", log, e)
+  File "/bench/bench/converters.py", line 97, in convert
+    proc = run(cmd, log, env=env, cwd=project)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bench/bench/converters.py", line 42, in run
+    raise ToolError(f"{Path(cmd[0]).name} exited {proc.returncode}: {proc.stderr.strip()[-300:]}")
+bench.converters.ToolError: qmcli exited 1: 

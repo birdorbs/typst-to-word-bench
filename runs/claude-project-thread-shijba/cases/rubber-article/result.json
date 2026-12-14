@@ -1,0 +1,25 @@
+{
+ "split": "tuning",
+ "spec": "@preview/rubber-article:0.5.2",
+ "issues": [],
+ "reference_warnings": [],
+ "status": "failed",
+ "failed_at": "convert",
+ "error": "qmcli exited 1: ",
+ "scores": {
+  "content": 0.0,
+  "placement": 0.0,
+  "spacing": 0.0,
+  "breaks": 0.0,
+  "strict": 0.0,
+  "structure": 0.0,
+  "shapes": 0.0,
+  "paint": 0.0,
+  "follow": null,
+  "gaps": null,
+  "page_ratio": null,
+  "text": 0.0,
+  "layout": 0.0,
+  "editability": null
+ }
+}

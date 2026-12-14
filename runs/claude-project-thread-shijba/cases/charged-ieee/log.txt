@@ -1,0 +1,73 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/charged-ieee-0.1.4/LICENSE",
+    "packages/charged-ieee-0.1.4/README.md",
+    "packages/charged-ieee-0.1.4/lib.typ",
+    "packages/charged-ieee-0.1.4/template/main.typ",
+    "packages/charged-ieee-0.1.4/template/refs.bib",
+    "packages/charged-ieee-0.1.4/typst.toml",
+    "assets/fonts/NewCMMath-Bold.otf",
+    "assets/fonts/NewCMMath-Book.otf",
+    "assets/fonts/NewCMMath-Regular.otf",
+    "assets/fonts/Typst-LICENSES.txt",
+    "assets/fonts/texgyretermes-regular.otf",
+    "assets/fonts/texgyretermes-italic.otf",
+    "assets/fonts/texgyretermes-bold.otf",
+    "assets/fonts/texgyretermes-bolditalic.otf",
+    "assets/fonts/GUST-FONT-LICENSE.txt",
+    "assets/fonts/texgyrecursor-regular.otf",
+    "assets/fonts/texgyrecursor-italic.otf",
+    "assets/fonts/texgyrecursor-bold.otf",
+    "assets/fonts/texgyrecursor-bolditalic.otf"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/charged-ieee:0.1.4",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "NewComputerModern Math",
+    "TeX Gyre Termes",
+    "TeX Gyre Cursor"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/charged-ieee/project --today 2026-01-01 -o runs/ci/cases/charged-ieee/out.docx --json
+[exit 1]
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "quill::load_failed",
+      "message": "Failed to load quill: Quill directory not found: runs/ci/cases/charged-ieee/project"
+    }
+  ]
+}
+
+
+Traceback (most recent call last):
+  File "/bench/bench/run.py", line 86, in convert
+    conv.convert(project, case.entry, d / "out.docx", log, e)
+  File "/bench/bench/converters.py", line 97, in convert
+    proc = run(cmd, log, env=env, cwd=project)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bench/bench/converters.py", line 42, in run
+    raise ToolError(f"{Path(cmd[0]).name} exited {proc.returncode}: {proc.stderr.strip()[-300:]}")
+bench.converters.ToolError: qmcli exited 1: 

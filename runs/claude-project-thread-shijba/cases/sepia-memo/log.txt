@@ -1,0 +1,107 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/sepia-memo-0.4.1/LICENSE",
+    "packages/sepia-memo-0.4.1/NOTICE",
+    "packages/sepia-memo-0.4.1/README.md",
+    "packages/sepia-memo-0.4.1/lib.typ",
+    "packages/sepia-memo-0.4.1/licenses/CC-BY-SA-4.0.txt",
+    "packages/sepia-memo-0.4.1/licenses/MIT-0.txt",
+    "packages/sepia-memo-0.4.1/src/sepia-memo.typ",
+    "packages/sepia-memo-0.4.1/template/main.typ",
+    "packages/sepia-memo-0.4.1/typst.toml",
+    "packages/droplet-0.3.1/LICENSE",
+    "packages/droplet-0.3.1/README.md",
+    "packages/droplet-0.3.1/src/droplet.typ",
+    "packages/droplet-0.3.1/src/extract.typ",
+    "packages/droplet-0.3.1/src/lib.typ",
+    "packages/droplet-0.3.1/src/split.typ",
+    "packages/droplet-0.3.1/src/util.typ",
+    "packages/droplet-0.3.1/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt",
+    "assets/fonts/DejaVuSansMono-Bold.ttf",
+    "assets/fonts/DejaVuSansMono-BoldOblique.ttf",
+    "assets/fonts/DejaVuSansMono-Oblique.ttf",
+    "assets/fonts/DejaVuSansMono.ttf",
+    "assets/fonts/Typst-LICENSES.txt",
+    "assets/fonts/NewCMMath-Bold.otf",
+    "assets/fonts/NewCMMath-Book.otf",
+    "assets/fonts/NewCMMath-Regular.otf"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: eb garamond",
+      "code": "typst::compile",
+      "file": "@preview/sepia-memo:0.4.1/src/sepia-memo.typ",
+      "line": 237,
+      "col": 11,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: garamond-math",
+      "code": "typst::compile",
+      "file": "@preview/sepia-memo:0.4.1/src/sepia-memo.typ",
+      "line": 267,
+      "col": 38,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/sepia-memo:0.4.1",
+      "license": "CC-BY-SA-4.0 AND MIT-0"
+    },
+    {
+      "spec": "@preview/droplet:0.3.1",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif",
+    "DejaVu Sans Mono",
+    "NewComputerModern Math"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/sepia-memo/project --today 2026-01-01 -o runs/ci/cases/sepia-memo/out.docx --json
+[exit 1]
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "quill::load_failed",
+      "message": "Failed to load quill: Quill directory not found: runs/ci/cases/sepia-memo/project"
+    }
+  ]
+}
+
+
+Traceback (most recent call last):
+  File "/bench/bench/run.py", line 86, in convert
+    conv.convert(project, case.entry, d / "out.docx", log, e)
+  File "/bench/bench/converters.py", line 97, in convert
+    proc = run(cmd, log, env=env, cwd=project)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bench/bench/converters.py", line 42, in run
+    raise ToolError(f"{Path(cmd[0]).name} exited {proc.returncode}: {proc.stderr.strip()[-300:]}")
+bench.converters.ToolError: qmcli exited 1: 

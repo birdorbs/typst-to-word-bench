@@ -1,0 +1,29 @@
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/qm-numbered-letter/project --today 2026-01-01 -o runs/ci/cases/qm-numbered-letter/ref.pdf
+[exit 0]
+runs/ci/cases/qm-numbered-letter/ref.pdf
+
+
+$ /bench/quillmark/target/release/qmcli render runs/ci/cases/qm-numbered-letter/project --today 2026-01-01 -o runs/ci/cases/qm-numbered-letter/out.docx --json
+[exit 1]
+{
+  "ok": false,
+  "files": [],
+  "diagnostics": [
+    {
+      "severity": "error",
+      "code": "quill::load_failed",
+      "message": "Failed to load quill: Quill directory not found: runs/ci/cases/qm-numbered-letter/project"
+    }
+  ]
+}
+
+
+Traceback (most recent call last):
+  File "/bench/bench/run.py", line 86, in convert
+    conv.convert(project, case.entry, d / "out.docx", log, e)
+  File "/bench/bench/converters.py", line 97, in convert
+    proc = run(cmd, log, env=env, cwd=project)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bench/bench/converters.py", line 42, in run
+    raise ToolError(f"{Path(cmd[0]).name} exited {proc.returncode}: {proc.stderr.strip()[-300:]}")
+bench.converters.ToolError: qmcli exited 1: 
