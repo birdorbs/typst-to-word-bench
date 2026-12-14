@@ -52,10 +52,63 @@ def _first_line(cmd: list[str]) -> str:
     return text.splitlines()[0] if text else "unknown"
 
 
-def font_files(project: Path) -> list[Path]:
-    """Every font file the bench gives a case, for a tool that takes fonts
-    one file at a time rather than from a directory or fontconfig."""
-    return sorted(p for d in benv.font_dirs(project) for p in d.rglob("*") if p.suffix.lower() in benv.FONT_SUFFIXES)
+def _ship_fonts(project: Path) -> None:
+    """Quillmark sets a family only from the fonts a quill ships in
+    assets/fonts, so the bench's fonts for this case go there: every font
+    outside the project the bench gives the case whose family directory in
+    corpus/fonts the sources name, Typst's defaults, and each installed
+    family the sources name."""
+    import re
+
+    from bench import corpus
+
+    def norm(t: str) -> str:
+        return re.sub(r"[^a-z0-9]", "", t.lower())
+
+    sources = [project, *benv._packages(project)]
+    system = _system_fonts()
+    text = norm(" ".join(f.read_text(errors="replace") for r in sources for f in r.rglob("*.typ")))
+    dest = project / "assets" / "fonts"
+    for d in benv.font_dirs(project):
+        if d.resolve().is_relative_to(project.resolve()):
+            continue
+        for f in d.rglob("*"):
+            if f.suffix.lower() not in benv.FONT_SUFFIXES:
+                continue
+            family_dir = f.parent.name if f.parent != corpus.FONTS else ""
+            if d == corpus.FONTS and family_dir not in ("typst",) and norm(family_dir) not in text:
+                continue
+            dest.mkdir(parents=True, exist_ok=True)
+            _link(f, dest / f.name)
+    for family, files in system.items():
+        if len(norm(family)) >= 5 and norm(family) in text:
+            dest.mkdir(parents=True, exist_ok=True)
+            for f in files:
+                _link(f, dest / f.name)
+
+
+def _link(src: Path, target: Path) -> None:
+    if target.exists():
+        return
+    try:
+        os.link(src, target)
+    except OSError:
+        shutil.copyfile(src, target)
+
+
+def _system_fonts() -> dict[str, list[Path]]:
+    """The machine's installed fonts by family, as fontconfig lists them."""
+    try:
+        out = subprocess.run(["fc-list", "--format", "%{family[0]}\t%{file}\n"], capture_output=True,
+                             text=True, timeout=60).stdout
+    except (OSError, subprocess.TimeoutExpired):
+        return {}
+    fams: dict[str, list[Path]] = {}
+    for line in out.splitlines():
+        family, _, file = line.partition("\t")
+        if file and Path(file).suffix.lower() in benv.FONT_SUFFIXES:
+            fams.setdefault(family, []).append(Path(file))
+    return fams
 
 
 class Converter:
@@ -97,10 +150,10 @@ class Quillmark(Converter):
 
     def convert(self, project: Path, entry: str, docx: Path, log: Path, env: dict) -> None:
         if not (project / "Quill.yaml").exists():
+            _ship_fonts(project)
             run([*self.cli(), "adopt", entry, "--json"], log, env=env, cwd=project)
         render = [str(self.qmcli)] if self.qmcli else [*self.cli()]
-        fonts = [a for f in font_files(project) for a in ("--font", str(f))]
-        cmd = [*render, "render", str(project), "--today", benv.TODAY.isoformat(), "-o", str(docx), "--json", *fonts]
+        cmd = [*render, "render", str(project), "--today", benv.TODAY.isoformat(), "-o", str(docx), "--json"]
         proc = run(cmd, log, env=env, cwd=project)
         (docx.parent / "render.json").write_text(proc.stdout)
         if not docx.exists():
