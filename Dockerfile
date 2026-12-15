@@ -24,7 +24,8 @@ ARG PANDOC_VERSION=3.10.1
 ARG TYPST_VERSION=0.15.1
 ARG NODE_MAJOR=22
 ARG QUILLMARK_NPM=0.202.0
-ENV DEBIAN_FRONTEND=noninteractive LANG=C.UTF-8 TYPLITE_VERSION=${TYPLITE_VERSION} TYP2DOCX_VERSION=${TYP2DOCX_VERSION}
+ARG QMDOCX_VERSION=1.0.0
+ENV DEBIAN_FRONTEND=noninteractive LANG=C.UTF-8 TYPLITE_VERSION=${TYPLITE_VERSION} TYP2DOCX_VERSION=${TYP2DOCX_VERSION} QMDOCX_VERSION=${QMDOCX_VERSION}
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
       ca-certificates curl git xz-utils unzip zip rsync python3 python3-venv \
@@ -38,6 +39,10 @@ RUN curl -fsSL "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION
 
 RUN curl -fsSL "https://github.com/typst/typst/releases/download/v${TYPST_VERSION}/typst-x86_64-unknown-linux-musl.tar.xz" \
     | tar xJ -C /usr/local/bin --strip-components=1 typst-x86_64-unknown-linux-musl/typst
+
+RUN mkdir /tmp/qmdocx && curl -fsSL "https://github.com/birdorbs/quillmark/releases/download/quillmark-docx-v${QMDOCX_VERSION}/quillmark-docx-cli-x86_64-unknown-linux-musl-v${QMDOCX_VERSION}.tar.gz" \
+    | tar xz -C /tmp/qmdocx && find /tmp/qmdocx -type f -name qmdocx -exec install -m 755 {} /usr/local/bin/qmdocx \; \
+ && rm -rf /tmp/qmdocx && qmdocx --version
 
 RUN curl -fsSL "https://deb.nodesource.com/setup_${NODE_MAJOR}.x" | bash - \
  && apt-get install -y --no-install-recommends nodejs && rm -rf /var/lib/apt/lists/* \

@@ -25,7 +25,7 @@ The six diagnostic layers behind these (placement, spacing, breaks, shapes, pain
 
 | Name | Tool | How it is run |
 |---|---|---|
-| `quillmark` | [Quillmark](https://github.com/birdorbs/quillmark)'s quillmark-docx, via its npm CLI | `quillmark adopt`, then `quillmark render -f docx` |
+| `qmdocx` | [qmdocx](https://github.com/birdorbs/quillmark/tree/main/crates/quillmark-docx-cli), the command line on Quillmark's quillmark-docx | `qmdocx main.typ out.docx` |
 | `pandoc` | [Pandoc](https://pandoc.org)'s Typst reader | `pandoc -f typst -t docx` |
 | `typst-html-pandoc` | Typst's HTML export, then Pandoc | `typst compile --format html`, then `pandoc -f html -t docx` |
 | `typlite` | [Typlite](https://github.com/Myriad-Dreamin/tinymist), from Tinymist | `typlite main.typ out.docx` |
