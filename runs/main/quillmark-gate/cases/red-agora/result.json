@@ -4,19 +4,20 @@
  "issues": [],
  "reference_warnings": [],
  "warnings": {
-  "docx::rasterized": 1
+  "docx::rasterized": 1,
+  "docx::font_not_embedded": 1
  },
  "layout": {
   "words_ref": 68,
-  "words_out": 68,
-  "words_matched": 68,
+  "words_out": 69,
+  "words_matched": 67,
   "pages_ref": 5,
   "pages_out": 5,
-  "content": 100.0,
+  "content": 97.81,
   "order": 100.0,
-  "recall": 100.0,
-  "precision": 100.0,
-  "strict": 100.0,
+  "recall": 98.53,
+  "precision": 97.1,
+  "strict": 98.53,
   "placement": 100.0,
   "spacing": 100.0,
   "breaks": 100.0,
@@ -95,25 +96,25 @@
   "follow": 100.0,
   "drawings": 2,
   "gaps": 100.0,
-  "gap_pairs": 14,
+  "gap_pairs": 15,
   "ragged_before": 3,
   "ragged_after": 3
  },
  "status": "ok",
  "scores": {
-  "content": 100.0,
+  "content": 97.81,
   "placement": 100.0,
   "spacing": 100.0,
   "breaks": 100.0,
-  "strict": 100.0,
+  "strict": 98.53,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 89.96,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 100.0,
-  "layout": 100.0,
+  "text": 97.81,
+  "layout": 98.53,
   "editability": 100.0
  }
 }

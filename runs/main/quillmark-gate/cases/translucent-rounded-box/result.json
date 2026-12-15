@@ -3,7 +3,9 @@
  "spec": "cases/translucent-rounded-box",
  "issues": [],
  "reference_warnings": [],
- "warnings": {},
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
  "layout": {
   "words_ref": 158,
   "words_out": 158,
@@ -68,10 +70,10 @@
    "p1 vector #ff4136 1\u00d725 at (215, 127) with square corners",
    "p1 vector #ff4136 166\u00d71 at (215, 151) with square corners",
    "p1 vector #ff4136 1\u00d725 at (380, 127) with square corners",
+   "p1 vector #ff4136 1\u00d740 at (406, 212) with square corners",
    "p1 vector #ff4136 218\u00d71 at (189, 212) with square corners",
    "p1 vector #ff4136 1\u00d740 at (189, 212) with square corners",
-   "p1 vector #ff4136 218\u00d71 at (189, 251) with square corners",
-   "p1 vector #ff4136 1\u00d740 at (406, 212) with square corners"
+   "p1 vector #ff4136 218\u00d71 at (189, 251) with square corners"
   ],
   "extra": []
  },
@@ -90,7 +92,7 @@
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 37,
+  "gap_pairs": 29,
   "ragged_before": 0,
   "ragged_after": 0
  },

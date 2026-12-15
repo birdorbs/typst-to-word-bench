@@ -10,6 +10,7 @@
   "unknown font family: linux libertine"
  ],
  "warnings": {
+  "docx::font_not_embedded": 1,
   "typst::compile": 5
  },
  "layout": {

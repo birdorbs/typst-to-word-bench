@@ -8,7 +8,7 @@
  ],
  "warnings": {
   "docx::spacing_dropped": 1,
-  "docx::font_not_embedded": 1,
+  "docx::font_not_embedded": 2,
   "typst::compile": 2,
   "typst::missing_glyph": 1
  },

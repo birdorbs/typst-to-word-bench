@@ -16,7 +16,7 @@
   "unknown font family: cmu sans serif"
  ],
  "warnings": {
-  "docx::font_not_embedded": 1,
+  "docx::font_not_embedded": 2,
   "typst::compile": 11
  },
  "layout": {

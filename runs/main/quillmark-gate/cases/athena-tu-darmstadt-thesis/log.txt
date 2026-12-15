@@ -94,6 +94,11 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/athena-tu-da
     },
     {
       "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
       "code": "typst::compile",
       "message": "unknown font family: xcharter",
       "file": "@preview/athena-tu-darmstadt-thesis:0.1.2/template/tudapub.typ",
@@ -112,19 +117,19 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/athena-tu-da
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo /bench/runs/ci/cases/athena-tu-darmstadt-thesis/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f3eqi7dl --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo /bench/runs/ci/cases/athena-tu-darmstadt-thesis/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/athena-tu-darmstadt-thesis/out.docx as a Writer document -> /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo /bench/runs/ci/cases/athena-tu-darmstadt-thesis/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f3eqi7dl --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo /bench/runs/ci/cases/athena-tu-darmstadt-thesis/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/athena-tu-darmstadt-thesis/edited.docx as a Writer document -> /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo /bench/runs/ci/cases/athena-tu-darmstadt-thesis/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-f3eqi7dl --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo /bench/runs/ci/cases/athena-tu-darmstadt-thesis/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/athena-tu-darmstadt-thesis/inline.docx as a Writer document -> /bench/runs/ci/cases/athena-tu-darmstadt-thesis/lo/inline.pdf using filter : writer_pdf_Export
 

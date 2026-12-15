@@ -10,7 +10,7 @@
  "warnings": {
   "docx::rasterized": 1,
   "docx::link_internal": 1,
-  "docx::font_not_embedded": 1,
+  "docx::font_not_embedded": 2,
   "typst::compile": 3,
   "typst::missing_glyph": 1
  },
@@ -26,7 +26,7 @@
   "precision": 99.67,
   "strict": 94.59,
   "placement": 97.16,
-  "spacing": 99.6,
+  "spacing": 99.61,
   "breaks": 98.79,
   "drift_pt": {
    "median": 2.7,
@@ -117,7 +117,7 @@
  "scores": {
   "content": 99.59,
   "placement": 97.16,
-  "spacing": 99.6,
+  "spacing": 99.61,
   "breaks": 98.79,
   "strict": 94.59,
   "structure": 100.0,

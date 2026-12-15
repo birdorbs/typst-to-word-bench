@@ -4,7 +4,8 @@
  "issues": [],
  "reference_warnings": [],
  "warnings": {
-  "docx::rasterized": 1
+  "docx::rasterized": 1,
+  "docx::font_not_embedded": 1
  },
  "layout": {
   "words_ref": 158,
@@ -57,7 +58,7 @@
   }
  },
  "visual": {
-  "paint": 99.64,
+  "paint": 99.52,
   "painted_cells_ref": 245,
   "painted_cells_out": 245
  },
@@ -86,7 +87,7 @@
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 10,
+  "gap_pairs": 20,
   "ragged_before": 0,
   "ragged_after": 1
  },
@@ -98,7 +99,7 @@
   "breaks": 92.36,
   "strict": 75.95,
   "structure": 100.0,
-  "paint": 99.64,
+  "paint": 99.52,
   "shapes": 100.0,
   "follow": null,
   "gaps": 100.0,

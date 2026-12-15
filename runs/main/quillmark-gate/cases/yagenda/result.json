@@ -9,19 +9,20 @@
   "unknown font family: source sans pro"
  ],
  "warnings": {
+  "docx::font_not_embedded": 1,
   "typst::compile": 2
  },
  "layout": {
   "words_ref": 678,
   "words_out": 678,
-  "words_matched": 678,
+  "words_matched": 675,
   "pages_ref": 3,
   "pages_out": 3,
-  "content": 100.0,
-  "order": 99.26,
-  "recall": 100.0,
-  "precision": 100.0,
-  "strict": 100.0,
+  "content": 99.56,
+  "order": 99.56,
+  "recall": 99.56,
+  "precision": 99.56,
+  "strict": 99.56,
   "placement": 100.0,
   "spacing": 100.0,
   "breaks": 100.0,
@@ -100,24 +101,24 @@
   "drawings": 4,
   "gaps": 100.0,
   "gap_pairs": 365,
-  "ragged_before": 18,
-  "ragged_after": 18
+  "ragged_before": 17,
+  "ragged_after": 17
  },
  "status": "ok",
  "scores": {
-  "content": 100.0,
+  "content": 99.56,
   "placement": 100.0,
   "spacing": 100.0,
   "breaks": 100.0,
-  "strict": 100.0,
+  "strict": 99.56,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 100.0,
-  "layout": 100.0,
+  "text": 99.56,
+  "layout": 99.56,
   "editability": 100.0
  }
 }

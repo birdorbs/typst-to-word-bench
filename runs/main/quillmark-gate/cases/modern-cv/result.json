@@ -10,7 +10,7 @@
   "unknown font family: font awesome 7 brands"
  ],
  "warnings": {
-  "docx::font_not_embedded": 1,
+  "docx::font_not_embedded": 2,
   "typst::compile": 3,
   "typst::missing_glyph": 1
  },

@@ -3,7 +3,9 @@
  "spec": "cases/repeat-leaders",
  "issues": [],
  "reference_warnings": [],
- "warnings": {},
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
  "layout": {
   "words_ref": 5,
   "words_out": 5,

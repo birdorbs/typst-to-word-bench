@@ -66,6 +66,11 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/yagenda/proj
   "diagnostics": [
     {
       "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
       "code": "typst::compile",
       "message": "unknown font family: source sans pro",
       "file": "@preview/yagenda:0.1.0/agenda.typ",
@@ -84,19 +89,19 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/yagenda/proj
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/yagenda/lo /bench/runs/ci/cases/yagenda/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-oda_f887 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/yagenda/lo /bench/runs/ci/cases/yagenda/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/yagenda/out.docx as a Writer document -> /bench/runs/ci/cases/yagenda/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/yagenda/lo /bench/runs/ci/cases/yagenda/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-oda_f887 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/yagenda/lo /bench/runs/ci/cases/yagenda/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/yagenda/edited.docx as a Writer document -> /bench/runs/ci/cases/yagenda/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/yagenda/lo /bench/runs/ci/cases/yagenda/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-oda_f887 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/yagenda/lo /bench/runs/ci/cases/yagenda/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/yagenda/inline.docx as a Writer document -> /bench/runs/ci/cases/yagenda/lo/inline.pdf using filter : writer_pdf_Export
 

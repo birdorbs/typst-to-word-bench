@@ -7,21 +7,22 @@
  "reference_warnings": [],
  "warnings": {
   "docx::rasterized": 1,
-  "docx::spacing_dropped": 1
+  "docx::spacing_dropped": 1,
+  "docx::font_not_embedded": 1
  },
  "layout": {
   "words_ref": 1737,
   "words_out": 1671,
-  "words_matched": 1658,
+  "words_matched": 1659,
   "pages_ref": 13,
   "pages_out": 13,
-  "content": 97.3,
-  "order": 99.22,
-  "recall": 95.45,
-  "precision": 99.22,
+  "content": 97.36,
+  "order": 99.4,
+  "recall": 95.51,
+  "precision": 99.28,
   "strict": 86.99,
-  "placement": 99.45,
-  "spacing": 98.18,
+  "placement": 99.51,
+  "spacing": 98.26,
   "breaks": 99.5,
   "drift_pt": {
    "median": 0.4,
@@ -73,16 +74,15 @@
   "painted_cells_out": 76
  },
  "drawings": {
-  "shapes": 94.49,
-  "shapes_by_size": 95.03,
-  "shapes_by_count": 93.96,
+  "shapes": 95.2,
+  "shapes_by_size": 95.72,
+  "shapes_by_count": 94.68,
   "drawings_ref": 131,
   "drawings_out": 220,
   "lost": [
    "p8 vector #aaaaaa 2\u00d71 at (230, 547)"
   ],
   "changed": [
-   "p9 vector #008002 45\u00d746 at (405, 86) resized to 37\u00d743",
    "p7 vector #cc0000 1\u00d783 at (524, 282) with square corners",
    "p7 vector #660066 1\u00d727 at (524, 457) with square corners",
    "p7 vector #cc0000 456\u00d71 at (70, 282) with square corners",
@@ -93,13 +93,14 @@
    "p7 vector #cc0000 456\u00d71 at (70, 364) with square corners",
    "p7 vector #0000cc 456\u00d71 at (70, 376) with square corners",
    "p7 vector #0000cc 1\u00d769 at (70, 376) with square corners",
-   "p7 vector #660066 456\u00d71 at (70, 483) with square corners"
+   "p7 vector #660066 456\u00d71 at (70, 483) with square corners",
+   "p7 vector #cc8400 1\u00d727 at (524, 582) with square corners"
   ],
   "extra": [
-   "p9 vector #008002 35\u00d735 at (119, 144)",
-   "p9 vector #008002 35\u00d735 at (343, 144)",
-   "p9 vector #008002 34\u00d735 at (405, 91)",
-   "p9 vector #008002 34\u00d735 at (181, 91)",
+   "p9 vector #008002 38\u00d735 at (341, 146)",
+   "p9 vector #008002 38\u00d735 at (117, 146)",
+   "p9 vector #008002 38\u00d735 at (403, 93)",
+   "p9 vector #008002 38\u00d735 at (179, 93)",
    "p7 vector #660066 455\u00d71 at (70, 517)",
    "p7 vector #660066 455\u00d71 at (70, 570)",
    "p1 vector #800080 455\u00d71 at (70, 207)",
@@ -131,7 +132,7 @@
  },
  "editability": {
   "follow": 100.0,
-  "drawings": 65,
+  "drawings": 61,
   "gaps": 100.0,
   "gap_pairs": 1148,
   "ragged_before": 10,
@@ -139,18 +140,18 @@
  },
  "status": "ok",
  "scores": {
-  "content": 97.3,
-  "placement": 99.45,
-  "spacing": 98.18,
+  "content": 97.36,
+  "placement": 99.51,
+  "spacing": 98.26,
   "breaks": 99.5,
   "strict": 86.99,
   "structure": 91.93,
   "paint": 100.0,
-  "shapes": 94.49,
+  "shapes": 95.2,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 97.3,
+  "text": 97.36,
   "layout": 86.99,
   "editability": 100.0
  }

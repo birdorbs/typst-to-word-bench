@@ -10,6 +10,7 @@
  "warnings": {
   "docx::list_marker_replaced": 1,
   "docx::spacing_dropped": 1,
+  "docx::font_not_embedded": 1,
   "typst::compile": 1
  },
  "layout": {

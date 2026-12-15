@@ -33,23 +33,29 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/curves/proje
   "files": [
     "/bench/runs/ci/cases/curves/out.docx"
   ],
-  "diagnostics": []
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    }
+  ]
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9y26wmd0 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/curves/out.docx as a Writer document -> /bench/runs/ci/cases/curves/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9y26wmd0 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/curves/edited.docx as a Writer document -> /bench/runs/ci/cases/curves/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-9y26wmd0 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/curves/inline.docx as a Writer document -> /bench/runs/ci/cases/curves/lo/inline.pdf using filter : writer_pdf_Export
 
