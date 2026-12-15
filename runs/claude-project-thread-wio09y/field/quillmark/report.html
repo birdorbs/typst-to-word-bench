@@ -7,11 +7,10 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>quillmark: quillmark 0.202.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T02:28:45+00:00</p>
+<p class=muted>quillmark: quillmark 0.202.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T02:39:21+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
-<p><b>tuning</b>: 40 cases, 1 failed · medians content 98.69, placement 99.59, spacing 98.05, breaks 98.16, strict 76.79, structure 100.0, shapes 97.51, paint 100.0, follow 100.0, gaps 100.0</p>
+<p><b>tuning</b>: 40 cases, 0 failed · medians content 98.77, placement 99.6, spacing 98.05, breaks 98.27, strict 77.56, structure 100.0, shapes 97.51, paint 100.0, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
-<tr><td><a href='#pro-letter'>pro-letter</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#orange-book'>orange-book</a></td><td class=>96.95</td><td class=>97.05</td><td class=>96.48</td><td class=>96.96</td><td class=bad>4.09</td><td class=>92.37</td><td class=bad>50.49</td><td class=>89.89</td><td class=>100</td><td class=>100</td><td>29/31</td><td>tuning</td></tr>
 <tr><td><a href='#grape-suite'>grape-suite</a></td><td class=>98.53</td><td class=>100</td><td class=>97.39</td><td class=>96.78</td><td class=bad>4.72</td><td class=>100</td><td class=mid>63.12</td><td class=>100</td><td class=>–</td><td class=>99.86</td><td>6/7</td><td>tuning</td></tr>
 <tr><td><a href='#clean-dhbw'>clean-dhbw</a></td><td class=>98.83</td><td class=>98.93</td><td class=>96.45</td><td class=>87.25</td><td class=bad>7.09</td><td class=>97.27</td><td class=>88.01</td><td class=>99.75</td><td class=>100</td><td class=>100</td><td>12/13</td><td>tuning</td></tr>
@@ -50,6 +49,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#fireside'>fireside</a></td><td class=>100</td><td class=>100</td><td class=>86.6</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#clean-math-thesis'>clean-math-thesis</a></td><td class=>97.36</td><td class=>99.51</td><td class=>98.26</td><td class=>99.5</td><td class=>86.99</td><td class=>91.93</td><td class=>95.2</td><td class=>100</td><td class=>100</td><td class=>100</td><td>13/13</td><td>tuning</td></tr>
 <tr><td><a href='#translucent-rounded-box'>translucent-rounded-box</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>89.13</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#pro-letter'>pro-letter</a></td><td class=>100</td><td class=>100</td><td class=>96.73</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>89.85</td><td class=>100</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#red-agora'>red-agora</a></td><td class=>97.81</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>98.53</td><td class=>100</td><td class=>89.96</td><td class=>100</td><td class=>100</td><td class=>100</td><td>5/5</td><td>tuning</td></tr>
 <tr><td><a href='#ttuile'>ttuile</a></td><td class=>99.3</td><td class=>98.85</td><td class=>100</td><td class=>100</td><td class=>97.89</td><td class=>90</td><td class=>98.42</td><td class=>99.01</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#moderner-cv'>moderner-cv</a></td><td class=>98.7</td><td class=>100</td><td class=>97.75</td><td class=>97.18</td><td class=>92.86</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
@@ -79,10 +79,6 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#rule-under-heading'>rule-under-heading</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#smallcaps-heading-rule'>smallcaps-heading-rule</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 </table>
-<h2 id='pro-letter'>pro-letter <span class=muted>@preview/pro-letter:0.1.1</span></h2>
-<p class=down>Failed at render: soffice exited 1: Warning: failed to launch javaldx - java may not function correctly
-terminate called after throwing an instance of &#x27;com::sun::star::lang::WrappedTargetRuntimeException&#x27;
-Unspecified Application Error</p>
 <h2 id='orange-book'>orange-book <span class=muted>@preview/orange-book:0.7.1</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 47→47, list_items 18→15, tables 2→3, equations 38→35, links 184→145, footnotes 1→1 · pictures 14, shapes 103, text boxes 56, line breaks 3</p>
 <p class=muted>Pages 29/31 · first line offset -0.0 pt · drift {'median': 221.9, 'p90': 1929.8} · words 2594/2688 matched, 94.02% in order</p>
@@ -456,6 +452,15 @@ Unspecified Application Error</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 29, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <p class=muted>Warnings: docx::font_not_embedded×1</p>
 <div class=pair><img src='cases/translucent-rounded-box/pages/ref-1.png' loading=lazy><img src='cases/translucent-rounded-box/pages/out-1.png' loading=lazy></div>
+<h2 id='pro-letter'>pro-letter <span class=muted>@preview/pro-letter:0.1.1</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2677'>#2677</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 2→2, footnotes 0→0 · pictures 0, shapes 2, text boxes 1, line breaks 10</p>
+<p class=muted>Pages 2/2 · first line offset 12.4 pt · drift {'median': 2.8, 'p90': 20.6} · words 191/191 matched, 100.0% in order</p>
+<p class=muted>Drawings lost: p1 vector #000000 43×1 at (160, 582) · changed: p1 vector #000000 79×1 at (72, 582) resized to 141×1 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 10, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 83, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<p class=muted>Warnings: docx::spacing_dropped×1, docx::font_not_embedded×1, typst::compile×8</p>
+<div class=pair><img src='cases/pro-letter/pages/ref-1.png' loading=lazy><img src='cases/pro-letter/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/pro-letter/pages/ref-2.png' loading=lazy><img src='cases/pro-letter/pages/out-2.png' loading=lazy></div>
 <h2 id='red-agora'>red-agora <span class=muted>@preview/red-agora:0.2.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 3→3, list_items 0→0, tables 0→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 1, shapes 2, text boxes 1, line breaks 7</p>
 <p class=muted>Pages 5/5 · first line offset 0.7 pt · drift {'median': 4.3, 'p90': 4.4} · words 67/68 matched, 100.0% in order</p>

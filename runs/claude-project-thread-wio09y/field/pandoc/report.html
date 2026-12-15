@@ -7,7 +7,7 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>pandoc: pandoc 3.10.1 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T02:28:54+00:00</p>
+<p class=muted>pandoc: pandoc 3.10.1 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T02:39:15+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 40 cases, 37 failed · medians content 0.0, placement 0.0, spacing 0.0, breaks 0.0, strict 0.0, structure 0.0, shapes 0.0, paint 0.0, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
@@ -50,7 +50,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#orange-book'>orange-book</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#page-anchored-shapes'>page-anchored-shapes</a></td><td class=mid>72</td><td class=>100</td><td class=>–</td><td class=>87.88</td><td class=bad>10</td><td class=>–</td><td class=bad>0</td><td class=>99.49</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#page-own-callout'>page-own-callout</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
-<tr><td><a href='#page-tint'>page-tint</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
+<tr><td><a href='#page-tint'>page-tint</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>91.09</td><td class=bad>0.98</td><td class=>100</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#paragraphs-in-cell'>paragraphs-in-cell</a></td><td class=>100</td><td class=>90.91</td><td class=mid>75.31</td><td class=mid>84.31</td><td class=bad>5.77</td><td class=>–</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#pesha'>pesha</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#pro-letter'>pro-letter</a></td><td class=mid>80.87</td><td class=>100</td><td class=>94.95</td><td class=>85.27</td><td class=bad>1.05</td><td class=>100</td><td class=bad>0</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/2</td><td>tuning</td></tr>
@@ -250,9 +250,13 @@ Content does not have a method &quot;update&quot; or FieldAccess requires a dict
 unexpected end of input
 expecting end of input</p>
 <h2 id='page-tint'>page-tint <span class=muted>cases/page-tint</span></h2>
-<p class=down>Failed at render: soffice exited 1: Warning: failed to launch javaldx - java may not function correctly
-terminate called after throwing an instance of &#x27;com::sun::star::lang::WrappedTargetRuntimeException&#x27;
-Unspecified Application Error</p>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2658'>#2658</a>, <a href='https://github.com/birdorbs/quillmark/issues/2653'>#2653</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 26.6 pt · drift {'median': 52.2, 'p90': 82.0} · words 102/102 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #f3ead7 612×792 at (0, 0) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 35, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/page-tint/pages/ref-1.png' loading=lazy><img src='cases/page-tint/pages/out-1.png' loading=lazy></div>
 <h2 id='paragraphs-in-cell'>paragraphs-in-cell <span class=muted>cases/paragraphs-in-cell</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2653'>#2653</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 1</p>

@@ -7,9 +7,9 @@
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks",
   "today": "2026-01-01",
-  "started": "2026-12-15T02:28:45+00:00",
+  "started": "2026-12-15T02:39:21+00:00",
   "quillmark_commit": null,
-  "finished": "2026-12-15T02:32:23+00:00"
+  "finished": "2026-12-15T02:43:08+00:00"
  },
  "cases": {
   "abiding-ifacconf": {
@@ -6164,24 +6164,112 @@
     "docx::font_not_embedded": 1,
     "typst::compile": 8
    },
-   "status": "failed",
-   "failed_at": "render",
-   "error": "soffice exited 1: Warning: failed to launch javaldx - java may not function correctly\nterminate called after throwing an instance of 'com::sun::star::lang::WrappedTargetRuntimeException'\nUnspecified Application Error",
+   "layout": {
+    "words_ref": 191,
+    "words_out": 191,
+    "words_matched": 191,
+    "pages_ref": 2,
+    "pages_out": 2,
+    "content": 100.0,
+    "order": 100.0,
+    "recall": 100.0,
+    "precision": 100.0,
+    "strict": 100.0,
+    "placement": 100.0,
+    "spacing": 96.73,
+    "breaks": 100.0,
+    "drift_pt": {
+     "median": 2.8,
+     "p90": 20.6
+    },
+    "first_line_offset_pt": 12.4,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 0,
+     "list_items": 0,
+     "tables": 0,
+     "equations": 0,
+     "links": 2,
+     "footnotes": 0,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 19,
+     "tables": 0,
+     "equations": 0,
+     "links": 2,
+     "footnotes": 0,
+     "line_breaks": 10,
+     "pictures": 0,
+     "shapes": 2,
+     "text_boxes": 1,
+     "anchors_in_text_boxes": 0,
+     "fields": {
+      "PAGE": 1,
+      "NUMPAGES": 1
+     }
+    },
+    "structure": 100.0,
+    "kinds": {
+     "links": 100.0
+    }
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 0,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": 89.85,
+    "shapes_by_size": 92.79,
+    "shapes_by_count": 86.91,
+    "drawings_ref": 11,
+    "drawings_out": 10,
+    "lost": [
+     "p1 vector #000000 43\u00d71 at (160, 582)"
+    ],
+    "changed": [
+     "p1 vector #000000 79\u00d71 at (72, 582) resized to 141\u00d71"
+    ],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
+   "editability": {
+    "follow": 100.0,
+    "drawings": 10,
+    "gaps": 100.0,
+    "gap_pairs": 83,
+    "ragged_before": 0,
+    "ragged_after": 0
+   },
+   "status": "ok",
    "scores": {
-    "content": 0.0,
-    "placement": 0.0,
-    "spacing": 0.0,
-    "breaks": 0.0,
-    "strict": 0.0,
-    "structure": 0.0,
-    "shapes": 0.0,
-    "paint": 0.0,
-    "follow": null,
-    "gaps": null,
-    "page_ratio": null,
-    "text": 0.0,
-    "layout": 0.0,
-    "editability": null
+    "content": 100.0,
+    "placement": 100.0,
+    "spacing": 96.73,
+    "breaks": 100.0,
+    "strict": 100.0,
+    "structure": 100.0,
+    "paint": 100.0,
+    "shapes": 89.85,
+    "follow": 100.0,
+    "gaps": 100.0,
+    "page_ratio": 1.0,
+    "text": 100.0,
+    "layout": 100.0,
+    "editability": 100.0
    }
   },
   "quick-minutes": {
