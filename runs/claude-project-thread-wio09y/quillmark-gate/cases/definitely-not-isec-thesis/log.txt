@@ -1,0 +1,97 @@
+$ quillmark adopt thesis.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/definitely-not-isec-thesis-2.0.0/LICENSE",
+    "packages/definitely-not-isec-thesis-2.0.0/README.md",
+    "packages/definitely-not-isec-thesis-2.0.0/src/assets/tuglogo.svg",
+    "packages/definitely-not-isec-thesis-2.0.0/src/helper.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/lib.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/packages/acrostiche.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/packages/notations.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/pages/abstract.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/pages/acknowledgements.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/pages/acronyms.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/pages/affidavit.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/pages/kurzfassung.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/pages/notations.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/pages/table-of-contents.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/src/pages/title.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/template/bibliography.bib",
+    "packages/definitely-not-isec-thesis-2.0.0/template/thesis.typ",
+    "packages/definitely-not-isec-thesis-2.0.0/typst.toml",
+    "packages/acrostiche-0.5.0/LICENSE",
+    "packages/acrostiche-0.5.0/README.md",
+    "packages/acrostiche-0.5.0/acrostiche.typ",
+    "packages/acrostiche-0.5.0/typst.toml"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "thesis.typ"
+  },
+  "source": "thesis.typ",
+  "packages": [
+    {
+      "spec": "@preview/definitely-not-isec-thesis:2.0.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/acrostiche:0.5.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/definitely-not-isec-thesis/project --today 2026-01-01 -o /bench/runs/ci/cases/definitely-not-isec-thesis/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/definitely-not-isec-thesis/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "1 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern Math without embedding it, so Word substitutes another where it is not installed"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/definitely-not-isec-thesis/lo /bench/runs/ci/cases/definitely-not-isec-thesis/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/definitely-not-isec-thesis/out.docx as a Writer document -> /bench/runs/ci/cases/definitely-not-isec-thesis/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/definitely-not-isec-thesis/lo /bench/runs/ci/cases/definitely-not-isec-thesis/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/definitely-not-isec-thesis/edited.docx as a Writer document -> /bench/runs/ci/cases/definitely-not-isec-thesis/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/definitely-not-isec-thesis/lo /bench/runs/ci/cases/definitely-not-isec-thesis/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/definitely-not-isec-thesis/inline.docx as a Writer document -> /bench/runs/ci/cases/definitely-not-isec-thesis/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

@@ -1,0 +1,100 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/bubble-0.2.2/LICENSE",
+    "packages/bubble-0.2.2/README.md",
+    "packages/bubble-0.2.2/lib.typ",
+    "packages/bubble-0.2.2/template/logo.png",
+    "packages/bubble-0.2.2/template/main.typ",
+    "packages/bubble-0.2.2/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: source sans pro",
+      "code": "typst::compile",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 38,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/bubble:0.2.2",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/bubble/project --today 2026-01-01 -o /bench/runs/ci/cases/bubble/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/bubble/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::list_marker_replaced",
+      "message": "a list's marker is not text, so its items carry a bullet"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::spacing_dropped",
+      "message": "2 fractional spacing(s) on page 1, such as `v(1fr)`, are left out, so what they push to the bottom of a page or cell follows the text before it"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: source sans pro",
+      "file": "@preview/bubble:0.2.2/lib.typ",
+      "line": 38,
+      "col": 18
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/bubble/out.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+libpng warning: iCCP: profile 'Laptop Internal LCD Monitor': 0h: PCS illuminant is not D50
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/bubble/edited.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+libpng warning: iCCP: profile 'Laptop Internal LCD Monitor': 0h: PCS illuminant is not D50
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/bubble/inline.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+libpng warning: iCCP: profile 'Laptop Internal LCD Monitor': 0h: PCS illuminant is not D50
+

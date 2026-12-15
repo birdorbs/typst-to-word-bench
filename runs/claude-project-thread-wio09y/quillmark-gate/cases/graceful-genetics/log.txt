@@ -1,0 +1,77 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/graceful-genetics-0.2.0/CHANGELOG.md",
+    "packages/graceful-genetics-0.2.0/LICENSE",
+    "packages/graceful-genetics-0.2.0/README.md",
+    "packages/graceful-genetics-0.2.0/src/impl.typ",
+    "packages/graceful-genetics-0.2.0/src/lib.typ",
+    "packages/graceful-genetics-0.2.0/template/a-mail.png",
+    "packages/graceful-genetics-0.2.0/template/main.typ",
+    "packages/graceful-genetics-0.2.0/typst.toml",
+    "packages/physica-0.9.3/LICENSE.txt",
+    "packages/physica-0.9.3/README.md",
+    "packages/physica-0.9.3/physica.typ",
+    "packages/physica-0.9.3/typst.toml"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/graceful-genetics:0.2.0",
+      "license": "Unlicense"
+    },
+    {
+      "spec": "@preview/physica:0.9.3",
+      "license": "MIT"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/graceful-genetics/project --today 2026-01-01 -o /bench/runs/ci/cases/graceful-genetics/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/graceful-genetics/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font TeX Gyre Pagella without embedding it, so Word substitutes another where it is not installed"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/graceful-genetics/lo /bench/runs/ci/cases/graceful-genetics/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/graceful-genetics/out.docx as a Writer document -> /bench/runs/ci/cases/graceful-genetics/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/graceful-genetics/lo /bench/runs/ci/cases/graceful-genetics/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/graceful-genetics/edited.docx as a Writer document -> /bench/runs/ci/cases/graceful-genetics/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/graceful-genetics/lo /bench/runs/ci/cases/graceful-genetics/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/graceful-genetics/inline.docx as a Writer document -> /bench/runs/ci/cases/graceful-genetics/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

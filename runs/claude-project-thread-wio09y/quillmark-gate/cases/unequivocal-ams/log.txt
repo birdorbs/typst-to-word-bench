@@ -1,0 +1,92 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/unequivocal-ams-0.1.2/LICENSE",
+    "packages/unequivocal-ams-0.1.2/README.md",
+    "packages/unequivocal-ams-0.1.2/lib.typ",
+    "packages/unequivocal-ams-0.1.2/template/main.typ",
+    "packages/unequivocal-ams-0.1.2/template/refs.bib",
+    "packages/unequivocal-ams-0.1.2/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: new computer modern mono",
+      "code": "typst::compile",
+      "file": "@preview/unequivocal-ams:0.1.2/lib.typ",
+      "line": 130,
+      "col": 29,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/unequivocal-ams:0.1.2",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/unequivocal-ams/project --today 2026-01-01 -o /bench/runs/ci/cases/unequivocal-ams/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/unequivocal-ams/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: new computer modern mono",
+      "file": "@preview/unequivocal-ams:0.1.2/lib.typ",
+      "line": 130,
+      "col": 29
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/unequivocal-ams/lo /bench/runs/ci/cases/unequivocal-ams/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/unequivocal-ams/out.docx as a Writer document -> /bench/runs/ci/cases/unequivocal-ams/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/unequivocal-ams/lo /bench/runs/ci/cases/unequivocal-ams/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/unequivocal-ams/edited.docx as a Writer document -> /bench/runs/ci/cases/unequivocal-ams/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/unequivocal-ams/lo /bench/runs/ci/cases/unequivocal-ams/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/unequivocal-ams/inline.docx as a Writer document -> /bench/runs/ci/cases/unequivocal-ams/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

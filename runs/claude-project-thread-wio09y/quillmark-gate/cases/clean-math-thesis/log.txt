@@ -1,0 +1,153 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/lovelace-0.3.0/LICENSE",
+    "packages/lovelace-0.3.0/lib.typ",
+    "packages/lovelace-0.3.0/lovelace.typ",
+    "packages/lovelace-0.3.0/typst.toml",
+    "packages/great-theorems-0.1.2/LICENSE",
+    "packages/great-theorems-0.1.2/README.md",
+    "packages/great-theorems-0.1.2/lib.typ",
+    "packages/great-theorems-0.1.2/typst.toml",
+    "packages/rich-counters-0.2.2/LICENSE",
+    "packages/rich-counters-0.2.2/README.md",
+    "packages/rich-counters-0.2.2/lib.typ",
+    "packages/rich-counters-0.2.2/typst.toml",
+    "packages/clean-math-thesis-0.4.0/LICENSE",
+    "packages/clean-math-thesis-0.4.0/README.md",
+    "packages/clean-math-thesis-0.4.0/hacks.typ",
+    "packages/clean-math-thesis-0.4.0/headings.typ",
+    "packages/clean-math-thesis-0.4.0/lib.typ",
+    "packages/clean-math-thesis-0.4.0/template/References.bib",
+    "packages/clean-math-thesis-0.4.0/template/chapter/abstract.typ",
+    "packages/clean-math-thesis-0.4.0/template/chapter/appendix.typ",
+    "packages/clean-math-thesis-0.4.0/template/chapter/conclusions_outlook.typ",
+    "packages/clean-math-thesis-0.4.0/template/chapter/declaration.typ",
+    "packages/clean-math-thesis-0.4.0/template/chapter/dummy_chapter.typ",
+    "packages/clean-math-thesis-0.4.0/template/chapter/introduction.typ",
+    "packages/clean-math-thesis-0.4.0/template/customization/colors.typ",
+    "packages/clean-math-thesis-0.4.0/template/customization/great-theorems-customized.typ",
+    "packages/clean-math-thesis-0.4.0/template/images/logo_placeholder.svg",
+    "packages/clean-math-thesis-0.4.0/template/main.typ",
+    "packages/clean-math-thesis-0.4.0/typst.toml",
+    "packages/hydra-0.6.1/CHANGELOG.md",
+    "packages/hydra-0.6.1/LICENSE",
+    "packages/hydra-0.6.1/README.md",
+    "packages/hydra-0.6.1/src/_pkgs.typ",
+    "packages/hydra-0.6.1/src/core.typ",
+    "packages/hydra-0.6.1/src/lib.typ",
+    "packages/hydra-0.6.1/src/selectors.typ",
+    "packages/hydra-0.6.1/src/util/assert.typ",
+    "packages/hydra-0.6.1/src/util/core.typ",
+    "packages/hydra-0.6.1/src/util.typ",
+    "packages/hydra-0.6.1/typst.toml",
+    "packages/equate-0.3.2/LICENSE",
+    "packages/equate-0.3.2/README.md",
+    "packages/equate-0.3.2/src/equate.typ",
+    "packages/equate-0.3.2/src/lib.typ",
+    "packages/equate-0.3.2/typst.toml",
+    "packages/i-figured-0.2.4/LICENSE",
+    "packages/i-figured-0.2.4/i-figured.typ",
+    "packages/i-figured-0.2.4/typst.toml",
+    "packages/oxifmt-0.2.1/LICENSE",
+    "packages/oxifmt-0.2.1/README.md",
+    "packages/oxifmt-0.2.1/oxifmt.typ",
+    "packages/oxifmt-0.2.1/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/lovelace:0.3.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/great-theorems:0.1.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/rich-counters:0.2.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/clean-math-thesis:0.4.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/hydra:0.6.1",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/equate:0.3.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/i-figured:0.2.4",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/oxifmt:0.2.1",
+      "license": "MIT-0"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/clean-math-thesis/project --today 2026-01-01 -o /bench/runs/ci/cases/clean-math-thesis/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/clean-math-thesis/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "5 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::spacing_dropped",
+      "message": "3 fractional spacing(s) on page 1, such as `v(1fr)`, are left out, so what they push to the bottom of a page or cell follows the text before it"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/clean-math-thesis/out.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/clean-math-thesis/edited.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/clean-math-thesis/inline.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

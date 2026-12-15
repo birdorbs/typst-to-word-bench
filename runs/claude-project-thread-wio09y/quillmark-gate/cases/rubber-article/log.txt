@@ -1,0 +1,126 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/rubber-article-0.5.2/CHANGELOG.md",
+    "packages/rubber-article-0.5.2/LICENSE",
+    "packages/rubber-article-0.5.2/README.md",
+    "packages/rubber-article-0.5.2/src/constructors.typ",
+    "packages/rubber-article-0.5.2/src/dependencies.typ",
+    "packages/rubber-article-0.5.2/src/lib.typ",
+    "packages/rubber-article-0.5.2/src/styles.typ",
+    "packages/rubber-article-0.5.2/src/utils.typ",
+    "packages/rubber-article-0.5.2/template/main.typ",
+    "packages/rubber-article-0.5.2/typst.toml",
+    "packages/hydra-0.6.2/CHANGELOG.md",
+    "packages/hydra-0.6.2/LICENSE",
+    "packages/hydra-0.6.2/README.md",
+    "packages/hydra-0.6.2/src/_pkgs.typ",
+    "packages/hydra-0.6.2/src/core.typ",
+    "packages/hydra-0.6.2/src/lib.typ",
+    "packages/hydra-0.6.2/src/selectors.typ",
+    "packages/hydra-0.6.2/src/util/assert.typ",
+    "packages/hydra-0.6.2/src/util/core.typ",
+    "packages/hydra-0.6.2/src/util.typ",
+    "packages/hydra-0.6.2/typst.toml",
+    "packages/pillar-0.3.3/LICENSE",
+    "packages/pillar-0.3.3/README.md",
+    "packages/pillar-0.3.3/src/impl.typ",
+    "packages/pillar-0.3.3/src/pillar.typ",
+    "packages/pillar-0.3.3/typst.toml",
+    "packages/oxifmt-1.0.0/LICENSE",
+    "packages/oxifmt-1.0.0/LICENSE-APACHE",
+    "packages/oxifmt-1.0.0/LICENSE-MIT",
+    "packages/oxifmt-1.0.0/README.md",
+    "packages/oxifmt-1.0.0/lib.typ",
+    "packages/oxifmt-1.0.0/oxifmt.typ",
+    "packages/oxifmt-1.0.0/typst.toml",
+    "packages/zero-0.4.0/LICENSE",
+    "packages/zero-0.4.0/README.md",
+    "packages/zero-0.4.0/src/align-column.typ",
+    "packages/zero-0.4.0/src/assertations.typ",
+    "packages/zero-0.4.0/src/formatting.typ",
+    "packages/zero-0.4.0/src/impl.typ",
+    "packages/zero-0.4.0/src/num.typ",
+    "packages/zero-0.4.0/src/parsing.typ",
+    "packages/zero-0.4.0/src/rounding.typ",
+    "packages/zero-0.4.0/src/state.typ",
+    "packages/zero-0.4.0/src/units.typ",
+    "packages/zero-0.4.0/src/utility.typ",
+    "packages/zero-0.4.0/src/zero.typ",
+    "packages/zero-0.4.0/src/zi.typ",
+    "packages/zero-0.4.0/src/ztable.typ",
+    "packages/zero-0.4.0/typst.toml"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/rubber-article:0.5.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/hydra:0.6.2",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/pillar:0.3.3",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/oxifmt:1.0.0",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "spec": "@preview/zero:0.4.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": []
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/rubber-article/project --today 2026-01-01 -o /bench/runs/ci/cases/rubber-article/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/rubber-article/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/rubber-article/lo /bench/runs/ci/cases/rubber-article/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/rubber-article/out.docx as a Writer document -> /bench/runs/ci/cases/rubber-article/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/rubber-article/lo /bench/runs/ci/cases/rubber-article/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/rubber-article/edited.docx as a Writer document -> /bench/runs/ci/cases/rubber-article/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/rubber-article/lo /bench/runs/ci/cases/rubber-article/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/rubber-article/inline.docx as a Writer document -> /bench/runs/ci/cases/rubber-article/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

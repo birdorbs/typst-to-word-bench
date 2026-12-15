@@ -1,0 +1,34 @@
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/qm-numbered-letter/project --today 2026-01-01 -o /bench/runs/ci/cases/qm-numbered-letter/ref.pdf
+[exit 0]
+/bench/runs/ci/cases/qm-numbered-letter/ref.pdf
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/qm-numbered-letter/project --today 2026-01-01 -o /bench/runs/ci/cases/qm-numbered-letter/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/qm-numbered-letter/out.docx"
+  ],
+  "diagnostics": []
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-numbered-letter/lo /bench/runs/ci/cases/qm-numbered-letter/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-numbered-letter/out.docx as a Writer document -> /bench/runs/ci/cases/qm-numbered-letter/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-numbered-letter/lo /bench/runs/ci/cases/qm-numbered-letter/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-numbered-letter/edited.docx as a Writer document -> /bench/runs/ci/cases/qm-numbered-letter/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-numbered-letter/lo /bench/runs/ci/cases/qm-numbered-letter/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-numbered-letter/inline.docx as a Writer document -> /bench/runs/ci/cases/qm-numbered-letter/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

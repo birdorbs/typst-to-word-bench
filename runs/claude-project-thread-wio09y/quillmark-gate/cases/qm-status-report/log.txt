@@ -1,0 +1,34 @@
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/qm-status-report/project --today 2026-01-01 -o /bench/runs/ci/cases/qm-status-report/ref.pdf
+[exit 0]
+/bench/runs/ci/cases/qm-status-report/ref.pdf
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/qm-status-report/project --today 2026-01-01 -o /bench/runs/ci/cases/qm-status-report/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/qm-status-report/out.docx"
+  ],
+  "diagnostics": []
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-status-report/out.docx as a Writer document -> /bench/runs/ci/cases/qm-status-report/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-status-report/edited.docx as a Writer document -> /bench/runs/ci/cases/qm-status-report/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-status-report/lo /bench/runs/ci/cases/qm-status-report/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-status-report/inline.docx as a Writer document -> /bench/runs/ci/cases/qm-status-report/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

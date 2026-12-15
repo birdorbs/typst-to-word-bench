@@ -1,0 +1,102 @@
+$ quillmark adopt thesis.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/fh-joanneum-iit-thesis-2.4.0/LICENSE",
+    "packages/fh-joanneum-iit-thesis-2.4.0/README.md",
+    "packages/fh-joanneum-iit-thesis-2.4.0/lib.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/biblio.bib",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/biblio.csl",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/1-intro.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/2-related.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/3-background.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/4-concept.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/5-implementation.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/6-evaluation.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/7-conclusion.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/acknowledgements.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/appendix.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/global.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/glossary-definitions.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/chapters/glossary.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/code-snippets/msg.py",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/data/recordings.csv",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/figures/chart-1.svg",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/figures/chart-2.svg",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/figures/logo.svg",
+    "packages/fh-joanneum-iit-thesis-2.4.0/template/thesis.typ",
+    "packages/fh-joanneum-iit-thesis-2.4.0/typst.toml",
+    "packages/glossarium-0.5.10/CHANGELOG.md",
+    "packages/glossarium-0.5.10/LICENSE",
+    "packages/glossarium-0.5.10/README.md",
+    "packages/glossarium-0.5.10/glossarium.typ",
+    "packages/glossarium-0.5.10/themes/default.typ",
+    "packages/glossarium-0.5.10/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "thesis.typ"
+  },
+  "source": "thesis.typ",
+  "packages": [
+    {
+      "spec": "@preview/fh-joanneum-iit-thesis:2.4.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/glossarium:0.5.10",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/fh-joanneum-iit-thesis/project --today 2026-01-01 -o /bench/runs/ci/cases/fh-joanneum-iit-thesis/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/fh-joanneum-iit-thesis/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "4 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fh-joanneum-iit-thesis/lo /bench/runs/ci/cases/fh-joanneum-iit-thesis/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/fh-joanneum-iit-thesis/out.docx as a Writer document -> /bench/runs/ci/cases/fh-joanneum-iit-thesis/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fh-joanneum-iit-thesis/lo /bench/runs/ci/cases/fh-joanneum-iit-thesis/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/fh-joanneum-iit-thesis/edited.docx as a Writer document -> /bench/runs/ci/cases/fh-joanneum-iit-thesis/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fh-joanneum-iit-thesis/lo /bench/runs/ci/cases/fh-joanneum-iit-thesis/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/fh-joanneum-iit-thesis/inline.docx as a Writer document -> /bench/runs/ci/cases/fh-joanneum-iit-thesis/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

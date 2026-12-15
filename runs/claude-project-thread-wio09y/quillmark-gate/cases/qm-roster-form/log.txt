@@ -1,0 +1,34 @@
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/qm-roster-form/project --today 2026-01-01 -o /bench/runs/ci/cases/qm-roster-form/ref.pdf
+[exit 0]
+/bench/runs/ci/cases/qm-roster-form/ref.pdf
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/qm-roster-form/project --today 2026-01-01 -o /bench/runs/ci/cases/qm-roster-form/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/qm-roster-form/out.docx"
+  ],
+  "diagnostics": []
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-roster-form/lo /bench/runs/ci/cases/qm-roster-form/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-roster-form/out.docx as a Writer document -> /bench/runs/ci/cases/qm-roster-form/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-roster-form/lo /bench/runs/ci/cases/qm-roster-form/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-roster-form/edited.docx as a Writer document -> /bench/runs/ci/cases/qm-roster-form/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/qm-roster-form/lo /bench/runs/ci/cases/qm-roster-form/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/qm-roster-form/inline.docx as a Writer document -> /bench/runs/ci/cases/qm-roster-form/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

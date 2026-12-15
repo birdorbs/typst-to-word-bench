@@ -1,0 +1,178 @@
+$ quillmark adopt resume.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/modern-cv-0.10.0/LICENSE",
+    "packages/modern-cv-0.10.0/README.md",
+    "packages/modern-cv-0.10.0/assets/images/coverletter.png",
+    "packages/modern-cv-0.10.0/assets/images/coverletter2.png",
+    "packages/modern-cv-0.10.0/assets/images/header.png",
+    "packages/modern-cv-0.10.0/assets/images/resume2.png",
+    "packages/modern-cv-0.10.0/assets/images/resume_with_logo.png",
+    "packages/modern-cv-0.10.0/assets/images/typst_web_editor.png",
+    "packages/modern-cv-0.10.0/lang.toml",
+    "packages/modern-cv-0.10.0/lib.typ",
+    "packages/modern-cv-0.10.0/template/assets/logo.jpg",
+    "packages/modern-cv-0.10.0/template/assets/profile.png",
+    "packages/modern-cv-0.10.0/template/assets/signature.png",
+    "packages/modern-cv-0.10.0/template/coverletter.typ",
+    "packages/modern-cv-0.10.0/template/coverletter2.typ",
+    "packages/modern-cv-0.10.0/template/resume.typ",
+    "packages/modern-cv-0.10.0/template/resume2.typ",
+    "packages/modern-cv-0.10.0/template/sections/education.typ",
+    "packages/modern-cv-0.10.0/template/sections/experience.typ",
+    "packages/modern-cv-0.10.0/template/sections/projects.typ",
+    "packages/modern-cv-0.10.0/template/sections/skills.typ",
+    "packages/modern-cv-0.10.0/typst.toml",
+    "packages/fontawesome-0.6.0/LICENSE",
+    "packages/fontawesome-0.6.0/README.md",
+    "packages/fontawesome-0.6.0/lib-gen-func.typ",
+    "packages/fontawesome-0.6.0/lib-gen-map.typ",
+    "packages/fontawesome-0.6.0/lib-impl.typ",
+    "packages/fontawesome-0.6.0/lib.typ",
+    "packages/fontawesome-0.6.0/typst.toml",
+    "packages/linguify-0.5.0/CHANGELOG.md",
+    "packages/linguify-0.5.0/LICENSE",
+    "packages/linguify-0.5.0/README.md",
+    "packages/linguify-0.5.0/src/fluent.typ",
+    "packages/linguify-0.5.0/src/lib.typ",
+    "packages/linguify-0.5.0/src/linguify.typ",
+    "packages/linguify-0.5.0/src/linguify_fluent_rs.wasm",
+    "packages/linguify-0.5.0/src/utils.typ",
+    "packages/linguify-0.5.0/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: source sans pro",
+      "code": "typst::compile",
+      "file": "@preview/modern-cv:0.10.0/lib.typ",
+      "line": 427,
+      "col": 11,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 free",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.0/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: font awesome 7 brands",
+      "code": "typst::compile",
+      "file": "@preview/fontawesome:0.6.0/lib-impl.typ",
+      "line": 80,
+      "col": 13,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "no loaded font has a glyph for `` (U+E63B), `` (U+E671), `` (U+F015), `` (U+F08C), `` (U+F098), `` (U+F099), `` (U+F09B), `` (U+F0E0), 3 more; the page draws an empty box in its place",
+      "code": "typst::missing_glyph",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "resume.typ"
+  },
+  "source": "resume.typ",
+  "packages": [
+    {
+      "spec": "@preview/modern-cv:0.10.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/fontawesome:0.6.0",
+      "license": "MIT"
+    },
+    {
+      "spec": "@preview/linguify:0.5.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/modern-cv/project --today 2026-01-01 -o /bench/runs/ci/cases/modern-cv/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/modern-cv/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: source sans pro",
+      "file": "@preview/modern-cv:0.10.0/lib.typ",
+      "line": 427,
+      "col": 11
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: font awesome 7 free",
+      "file": "@preview/fontawesome:0.6.0/lib-impl.typ",
+      "line": 80,
+      "col": 13
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: font awesome 7 brands",
+      "file": "@preview/fontawesome:0.6.0/lib-impl.typ",
+      "line": 80,
+      "col": 13
+    },
+    {
+      "severity": "warning",
+      "code": "typst::missing_glyph",
+      "message": "no loaded font has a glyph for `` (U+E63B), `` (U+E671), `` (U+F015), `` (U+F08C), `` (U+F098), `` (U+F099), `` (U+F09B), `` (U+F0E0), 3 more; the page draws an empty box in its place",
+      "hint": "bundle a font that covers these characters under the quill's `assets/fonts/`"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/modern-cv/out.docx as a Writer document -> /bench/runs/ci/cases/modern-cv/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/modern-cv/edited.docx as a Writer document -> /bench/runs/ci/cases/modern-cv/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/modern-cv/inline.docx as a Writer document -> /bench/runs/ci/cases/modern-cv/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

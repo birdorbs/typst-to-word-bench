@@ -1,0 +1,265 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "packages/smooth-tmlr-0.7.0/LICENSE",
+    "packages/smooth-tmlr-0.7.0/README.md",
+    "packages/smooth-tmlr-0.7.0/template/appendix.typ",
+    "packages/smooth-tmlr-0.7.0/template/logo.typ",
+    "packages/smooth-tmlr-0.7.0/template/main.bib",
+    "packages/smooth-tmlr-0.7.0/template/main.typ",
+    "packages/smooth-tmlr-0.7.0/tmlr.csl",
+    "packages/smooth-tmlr-0.7.0/tmlr.typ",
+    "packages/smooth-tmlr-0.7.0/typst.toml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "message": "unknown font family: latin modern roman",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 283,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: cmu serif",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 283,
+      "col": 18,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: latin modern sans",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 288,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: new computer modern sans",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 288,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: cmu sans serif",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 288,
+      "col": 32,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: latin modern sans",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 145,
+      "col": 16,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: new computer modern sans",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 145,
+      "col": 16,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: cmu sans serif",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 145,
+      "col": 16,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: latin modern sans",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 177,
+      "col": 15,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: new computer modern sans",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 177,
+      "col": 15,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    },
+    {
+      "severity": "warning",
+      "message": "unknown font family: cmu sans serif",
+      "code": "typst::compile",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 177,
+      "col": 15,
+      "hint": "No file supplies this family, so its text sets in another: put the font's files in assets/fonts/."
+    }
+  ],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [
+    {
+      "spec": "@preview/smooth-tmlr:0.7.0",
+      "license": "MIT"
+    }
+  ],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/smooth-tmlr/project --today 2026-01-01 -o /bench/runs/ci/cases/smooth-tmlr/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/smooth-tmlr/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: latin modern roman",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 283,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: cmu serif",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 283,
+      "col": 18
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: latin modern sans",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 288,
+      "col": 32
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: new computer modern sans",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 288,
+      "col": 32
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: cmu sans serif",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 288,
+      "col": 32
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: latin modern sans",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 145,
+      "col": 16
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: new computer modern sans",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 145,
+      "col": 16
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: cmu sans serif",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 145,
+      "col": 16
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: latin modern sans",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 177,
+      "col": 15
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: new computer modern sans",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 177,
+      "col": 15
+    },
+    {
+      "severity": "warning",
+      "code": "typst::compile",
+      "message": "unknown font family: cmu sans serif",
+      "file": "@preview/smooth-tmlr:0.7.0/tmlr.typ",
+      "line": 177,
+      "col": 15
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smooth-tmlr/lo /bench/runs/ci/cases/smooth-tmlr/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/smooth-tmlr/out.docx as a Writer document -> /bench/runs/ci/cases/smooth-tmlr/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smooth-tmlr/lo /bench/runs/ci/cases/smooth-tmlr/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/smooth-tmlr/edited.docx as a Writer document -> /bench/runs/ci/cases/smooth-tmlr/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/smooth-tmlr/lo /bench/runs/ci/cases/smooth-tmlr/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/smooth-tmlr/inline.docx as a Writer document -> /bench/runs/ci/cases/smooth-tmlr/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+

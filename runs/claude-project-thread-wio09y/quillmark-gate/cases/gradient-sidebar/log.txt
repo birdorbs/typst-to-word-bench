@@ -1,0 +1,63 @@
+$ quillmark adopt main.typ --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "Quill.yaml",
+    "assets/fonts/LibertinusSerif-Regular.441c8e6ec20b46bb.ttf",
+    "assets/fonts/LibertinusSerif-Italic.ecd29061b8cb8e80.ttf",
+    "assets/fonts/LibertinusSerif-Bold.0f044667fa361be1.ttf",
+    "assets/fonts/LibertinusSerif-BoldItalic.3fad1372216d19f2.ttf",
+    "assets/fonts/LibertinusSerif-OFL.txt"
+  ],
+  "diagnostics": [],
+  "next": "npx quillmark render -f docx",
+  "quill": {
+    "name": "project",
+    "version": "0.0.1",
+    "path": ".",
+    "plate": "main.typ"
+  },
+  "source": "main.typ",
+  "packages": [],
+  "fonts": [
+    "Libertinus Serif"
+  ]
+}
+
+
+$ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/gradient-sidebar/project --today 2026-01-01 -o /bench/runs/ci/cases/gradient-sidebar/out.docx --json
+[exit 0]
+{
+  "ok": true,
+  "files": [
+    "/bench/runs/ci/cases/gradient-sidebar/out.docx"
+  ],
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::rasterized",
+      "message": "1 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    }
+  ]
+}
+
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/gradient-sidebar/lo /bench/runs/ci/cases/gradient-sidebar/out.docx
+[exit 0]
+convert /bench/runs/ci/cases/gradient-sidebar/out.docx as a Writer document -> /bench/runs/ci/cases/gradient-sidebar/lo/out.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/gradient-sidebar/lo /bench/runs/ci/cases/gradient-sidebar/edited.docx
+[exit 0]
+convert /bench/runs/ci/cases/gradient-sidebar/edited.docx as a Writer document -> /bench/runs/ci/cases/gradient-sidebar/lo/edited.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/gradient-sidebar/lo /bench/runs/ci/cases/gradient-sidebar/inline.docx
+[exit 0]
+convert /bench/runs/ci/cases/gradient-sidebar/inline.docx as a Writer document -> /bench/runs/ci/cases/gradient-sidebar/lo/inline.pdf using filter : writer_pdf_Export
+
+Warning: failed to launch javaldx - java may not function correctly
+
