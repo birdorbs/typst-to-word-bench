@@ -47,6 +47,7 @@ class LibreOffice:
     FILTER = "pdf:writer_pdf_Export"
     KEEP_BLANKS = 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}'
     PARITY_BREAK = re.compile(rb'<w:type w:val="(odd|even)Page"')
+    EMBEDDED = re.compile(rb'<w:font w:name="([^"]+)">(?:(?!</w:font>).)*?<w:embed', re.S)
 
     def __init__(self):
         self.binary = shutil.which("soffice") or shutil.which("libreoffice")
@@ -56,7 +57,7 @@ class LibreOffice:
 
     def version(self) -> str:
         out = subprocess.run([self.binary, "--version"], capture_output=True, text=True).stdout.strip()
-        return f"{out}, blank pages kept after odd/even-page breaks"
+        return f"{out}, blank pages kept after odd/even-page breaks, embedded faces over installed ones"
 
     def render(self, case_id: str, docx: Path, pdf: Path, log: Path, fonts: Path | None) -> None:
         outdir = pdf.parent / "lo"
@@ -64,6 +65,9 @@ class LibreOffice:
         env = dict(os.environ)
         if fonts is not None:
             env["FONTCONFIG_FILE"] = str(fonts)
+        embedded = self._embedded(docx)
+        if embedded:
+            env["FONTCONFIG_FILE"] = str(self._hiding(embedded, fonts, outdir / f"{docx.stem}.fonts.conf"))
         _run(
             [
                 self.binary,
@@ -82,6 +86,33 @@ class LibreOffice:
         if not produced.exists() or produced.stat().st_size == 0:
             raise ToolError("LibreOffice did not convert the Word file")
         produced.replace(pdf)
+
+    @classmethod
+    def _embedded(cls, docx: Path) -> list[str]:
+        try:
+            with zipfile.ZipFile(docx) as z:
+                table = z.read("word/fontTable.xml")
+        except (zipfile.BadZipFile, KeyError):
+            return []
+        return sorted({m.decode("utf-8", "replace") for m in cls.EMBEDDED.findall(table)})
+
+    @staticmethod
+    def _hiding(families: list[str], fonts: Path | None, conf: Path) -> Path:
+        """A fontconfig file over `fonts` (the system's when None) in which no
+        installed face of `families` is listed."""
+        from xml.sax.saxutils import escape
+
+        base = fonts.resolve() if fonts is not None else Path(os.environ.get("FONTCONFIG_FILE", "/etc/fonts/fonts.conf"))
+        rejects = "".join(
+            f'    <rejectfont><pattern><patelt name="family"><string>{escape(f)}</string></patelt></pattern></rejectfont>\n'
+            for f in families
+        )
+        conf.write_text(
+            '<?xml version="1.0"?>\n<!DOCTYPE fontconfig SYSTEM "fonts.dtd">\n<fontconfig>\n'
+            f'  <include ignore_missing="yes">{escape(str(base))}</include>\n'
+            f"  <selectfont>\n{rejects}  </selectfont>\n</fontconfig>\n"
+        )
+        return conf
 
     def _parity_breaks(self, docx: Path) -> bool:
         try:
