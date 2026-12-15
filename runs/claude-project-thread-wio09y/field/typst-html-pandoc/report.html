@@ -1,0 +1,651 @@
+<!doctype html><meta charset=utf-8><title>Typst to Word bench</title><style>
+body{font:14px/1.45 system-ui,sans-serif;margin:24px;color:#1b1b1f;background:#fafafa}
+table{border-collapse:collapse;margin:12px 0}td,th{padding:3px 8px;border-bottom:1px solid #ddd;text-align:right}
+td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{background:#fff3d6}
+.up{color:#1a7f37}.down{color:#cf222e;font-weight:600}.pages{display:flex;gap:6px;flex-wrap:wrap}
+.pair{display:flex;gap:4px;margin:4px 0 12px}.pair img{width:300px;border:1px solid #ccc;background:#fff}
+h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
+</style>
+<h1>Typst to Word bench</h1>
+<p class=muted>typst-html-pandoc: typst-py 0.15.2 + pandoc 3.10.1 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks, embedded faces over installed ones) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T01:54:19+00:00</p>
+<p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
+<p><b>tuning</b>: 40 cases, 4 failed · medians content 84.12, placement 91.64, spacing 72.47, breaks 86.64, strict 0.0, structure 50.0, shapes 0.0, paint 100.0, follow 100.0, gaps 100.0</p>
+<table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
+<tr><td><a href='#abiding-ifacconf'>abiding-ifacconf</a></td><td class=bad>1.57</td><td class=>87.5</td><td class=>–</td><td class=mid>70</td><td class=bad>0.14</td><td class=bad>0</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/3</td><td>tuning</td></tr>
+<tr><td><a href='#article-two-column'>article-two-column</a></td><td class=>–</td><td class=>–</td><td class=>–</td><td class=>–</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>–</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#athena-tu-darmstadt-thesis'>athena-tu-darmstadt-thesis</a></td><td class=bad>15.62</td><td class=mid>80</td><td class=>–</td><td class=>94.44</td><td class=bad>0</td><td class=mid>66.67</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/8</td><td>tuning</td></tr>
+<tr><td><a href='#basic-report'>basic-report</a></td><td class=>99.22</td><td class=>98.4</td><td class=>92.23</td><td class=mid>84.22</td><td class=bad>0</td><td class=>100</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
+<tr><td><a href='#basic-resume'>basic-resume</a></td><td class=>93.73</td><td class=>90.81</td><td class=>–</td><td class=>93.06</td><td class=bad>0</td><td class=bad>42.86</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>2/1</td><td>tuning</td></tr>
+<tr><td><a href='#bookly'>bookly</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#brilliant-cv'>brilliant-cv</a></td><td class=>90.31</td><td class=mid>84.73</td><td class=bad>43.75</td><td class=>89.96</td><td class=bad>0</td><td class=>98.81</td><td class=bad>0</td><td class=>93.24</td><td class=>100</td><td class=>100</td><td>8/2</td><td>tuning</td></tr>
+<tr><td><a href='#bubble'>bubble</a></td><td class=>94.43</td><td class=>94.25</td><td class=mid>81.23</td><td class=>88.95</td><td class=bad>0</td><td class=>100</td><td class=bad>0</td><td class=>89.65</td><td class=>–</td><td class=>100</td><td>1/3</td><td>tuning</td></tr>
+<tr><td><a href='#card-in-grid'>card-in-grid</a></td><td class=bad>48.15</td><td class=bad>18.18</td><td class=>–</td><td class=mid>75</td><td class=bad>0</td><td class=>100</td><td class=bad>0</td><td class=>97.73</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#check-six'>check-six</a></td><td class=bad>2.08</td><td class=mid>66.67</td><td class=>–</td><td class=>100</td><td class=bad>0</td><td class=>–</td><td class=bad>0</td><td class=>99.87</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
+<tr><td><a href='#classy-german-invoice'>classy-german-invoice</a></td><td class=mid>83.52</td><td class=mid>79.37</td><td class=mid>75</td><td class=>86.36</td><td class=bad>0</td><td class=bad>50</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
+<tr><td><a href='#clean-dhbw'>clean-dhbw</a></td><td class=>91.95</td><td class=>90.6</td><td class=>85.82</td><td class=>88.34</td><td class=bad>0</td><td class=>88.18</td><td class=bad>1.74</td><td class=>99.07</td><td class=>100</td><td class=>100</td><td>6/13</td><td>tuning</td></tr>
+<tr><td><a href='#clean-math-thesis'>clean-math-thesis</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#content-sized-cells'>content-sized-cells</a></td><td class=>92.98</td><td class=mid>70.45</td><td class=mid>65.82</td><td class=>94.44</td><td class=bad>0</td><td class=>100</td><td class=bad>9.12</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#cover-svg'>cover-svg</a></td><td class=>96.38</td><td class=>98.53</td><td class=>–</td><td class=mid>84.81</td><td class=bad>0</td><td class=>–</td><td class=bad>0</td><td class=>99.62</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#curves'>curves</a></td><td class=>100</td><td class=>86.36</td><td class=>–</td><td class=>100</td><td class=bad>9.09</td><td class=>–</td><td class=bad>0</td><td class=>99.12</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#dashing-dept-news'>dashing-dept-news</a></td><td class=bad>1.13</td><td class=bad>0</td><td class=>–</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>46.97</td><td class=>–</td><td class=>100</td><td>1/2</td><td>tuning</td></tr>
+<tr><td><a href='#definitely-not-isec-thesis'>definitely-not-isec-thesis</a></td><td class=>88.51</td><td class=mid>84.07</td><td class=bad>37.27</td><td class=>90.08</td><td class=bad>0</td><td class=bad>50</td><td class=bad>0</td><td class=>98.95</td><td class=>100</td><td class=>100</td><td>3/18</td><td>tuning</td></tr>
+<tr><td><a href='#elsearticle'>elsearticle</a></td><td class=bad>55.79</td><td class=>97.71</td><td class=>100</td><td class=mid>84.05</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/6</td><td>tuning</td></tr>
+<tr><td><a href='#fh-joanneum-iit-thesis'>fh-joanneum-iit-thesis</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#fill-in-lines'>fill-in-lines</a></td><td class=>100</td><td class=>100</td><td class=mid>66.67</td><td class=>97.14</td><td class=bad>38.89</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#fireside'>fireside</a></td><td class=>–</td><td class=>–</td><td class=>–</td><td class=>–</td><td class=bad>0</td><td class=>–</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>1/1</td><td>tuning</td></tr>
+<tr><td><a href='#gradient-sidebar'>gradient-sidebar</a></td><td class=>95.02</td><td class=>95.93</td><td class=>100</td><td class=>85.92</td><td class=bad>0</td><td class=>100</td><td class=bad>0</td><td class=mid>70.83</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#grape-suite'>grape-suite</a></td><td class=>85.04</td><td class=>100</td><td class=bad>45.17</td><td class=mid>84</td><td class=bad>0</td><td class=bad>37.5</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>5/7</td><td>tuning</td></tr>
+<tr><td><a href='#half-point-column'>half-point-column</a></td><td class=>89.01</td><td class=>97.06</td><td class=>100</td><td class=mid>83.75</td><td class=bad>0</td><td class=>–</td><td class=bad>0</td><td class=>96.46</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#imprecv'>imprecv</a></td><td class=>94.24</td><td class=>91.34</td><td class=mid>84.45</td><td class=>93.44</td><td class=bad>0</td><td class=bad>52.38</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>4/2</td><td>tuning</td></tr>
+<tr><td><a href='#inline-box-gaps'>inline-box-gaps</a></td><td class=>100</td><td class=>94.05</td><td class=>100</td><td class=>87.37</td><td class=bad>8.33</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#inline-gap-tabs'>inline-gap-tabs</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>86.84</td><td class=bad>7.69</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#ledger-rail'>ledger-rail</a></td><td class=bad>50.09</td><td class=bad>56.25</td><td class=mid>67.51</td><td class=mid>78.51</td><td class=bad>0</td><td class=>100</td><td class=bad>0</td><td class=bad>54.92</td><td class=>100</td><td class=>100</td><td>2/1</td><td>tuning</td></tr>
+<tr><td><a href='#minimal-cv'>minimal-cv</a></td><td class=bad>3.49</td><td class=mid>80</td><td class=>–</td><td class=>100</td><td class=bad>0</td><td class=bad>2.22</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/2</td><td>tuning</td></tr>
+<tr><td><a href='#modern-cv'>modern-cv</a></td><td class=>85.01</td><td class=>91.64</td><td class=mid>66.4</td><td class=>92.69</td><td class=bad>0.96</td><td class=bad>33.33</td><td class=bad>0</td><td class=>99.21</td><td class=>–</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
+<tr><td><a href='#moderner-cv'>moderner-cv</a></td><td class=>90</td><td class=>87.91</td><td class=>–</td><td class=mid>79.82</td><td class=bad>1.3</td><td class=bad>50</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>2/1</td><td>tuning</td></tr>
+<tr><td><a href='#orange-book'>orange-book</a></td><td class=mid>84.58</td><td class=>92.67</td><td class=bad>59.72</td><td class=>88.18</td><td class=bad>0</td><td class=bad>49.29</td><td class=bad>0.37</td><td class=mid>75.21</td><td class=>100</td><td class=>100</td><td>10/31</td><td>tuning</td></tr>
+<tr><td><a href='#page-anchored-shapes'>page-anchored-shapes</a></td><td class=>100</td><td class=>100</td><td class=bad>33.33</td><td class=>87.76</td><td class=bad>10</td><td class=>–</td><td class=bad>0</td><td class=>99.49</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#page-own-callout'>page-own-callout</a></td><td class=>99.53</td><td class=>97.37</td><td class=>100</td><td class=mid>84.39</td><td class=bad>0.31</td><td class=>–</td><td class=bad>0</td><td class=>96.4</td><td class=>–</td><td class=>100</td><td>2/2</td><td>probe</td></tr>
+<tr><td><a href='#page-tint'>page-tint</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>91.09</td><td class=bad>5.88</td><td class=>100</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#paragraphs-in-cell'>paragraphs-in-cell</a></td><td class=>–</td><td class=>–</td><td class=>–</td><td class=>–</td><td class=bad>0</td><td class=>–</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#pesha'>pesha</a></td><td class=bad>38.8</td><td class=>98</td><td class=>–</td><td class=>85.71</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/2</td><td>tuning</td></tr>
+<tr><td><a href='#pro-letter'>pro-letter</a></td><td class=>98.14</td><td class=>99.41</td><td class=mid>69.94</td><td class=>93.26</td><td class=bad>6.81</td><td class=>100</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
+<tr><td><a href='#quick-minutes'>quick-minutes</a></td><td class=bad>41.42</td><td class=>90.1</td><td class=mid>60.35</td><td class=>93.88</td><td class=bad>1.42</td><td class=bad>4.54</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/4</td><td>tuning</td></tr>
+<tr><td><a href='#red-agora'>red-agora</a></td><td class=bad>56.85</td><td class=>100</td><td class=>–</td><td class=mid>73.91</td><td class=bad>0</td><td class=>100</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/5</td><td>tuning</td></tr>
+<tr><td><a href='#repeat-leaders'>repeat-leaders</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=mid>60</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#right-column-dates'>right-column-dates</a></td><td class=bad>8.01</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>–</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#rounded-pills'>rounded-pills</a></td><td class=>100</td><td class=>97.9</td><td class=>89.56</td><td class=>87.12</td><td class=bad>6.71</td><td class=>–</td><td class=bad>0</td><td class=>90.4</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#rubber-article'>rubber-article</a></td><td class=mid>84.12</td><td class=>94.75</td><td class=>93.39</td><td class=>85.61</td><td class=bad>0</td><td class=>97.22</td><td class=bad>9.77</td><td class=>100</td><td class=>100</td><td class=>100</td><td>3/4</td><td>tuning</td></tr>
+<tr><td><a href='#rule-under-heading'>rule-under-heading</a></td><td class=>91.53</td><td class=mid>66.67</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=mid>62.5</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#sepia-memo'>sepia-memo</a></td><td class=mid>72.65</td><td class=>99.13</td><td class=>91.79</td><td class=>86.64</td><td class=bad>0</td><td class=mid>75</td><td class=bad>0</td><td class=bad>0</td><td class=mid>75</td><td class=>100</td><td>5/3</td><td>tuning</td></tr>
+<tr><td><a href='#smallcaps-heading-rule'>smallcaps-heading-rule</a></td><td class=mid>82.14</td><td class=mid>80.95</td><td class=>98.56</td><td class=>94.44</td><td class=bad>26.67</td><td class=bad>0</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#tiled-background'>tiled-background</a></td><td class=>100</td><td class=>98.96</td><td class=>100</td><td class=>86.23</td><td class=bad>0.68</td><td class=>100</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo</a></td><td class=>94.91</td><td class=>98.74</td><td class=>97.31</td><td class=>87.78</td><td class=bad>0</td><td class=mid>66.67</td><td class=bad>13.68</td><td class=>100</td><td class=mid>75</td><td class=>100</td><td>4/6</td><td>tuning</td></tr>
+<tr><td><a href='#translucent-rounded-box'>translucent-rounded-box</a></td><td class=>93.96</td><td class=>97.52</td><td class=>100</td><td class=>86.13</td><td class=bad>8.23</td><td class=>–</td><td class=bad>0</td><td class=>98.86</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#ttuile'>ttuile</a></td><td class=mid>81.03</td><td class=>95.92</td><td class=>100</td><td class=>87.03</td><td class=bad>0.7</td><td class=bad>46.67</td><td class=bad>0</td><td class=>98.53</td><td class=>–</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
+<tr><td><a href='#unequivocal-ams'>unequivocal-ams</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#yagenda'>yagenda</a></td><td class=mid>79.34</td><td class=mid>79.62</td><td class=mid>80</td><td class=bad>56.85</td><td class=bad>0.59</td><td class=>100</td><td class=bad>5.35</td><td class=>100</td><td class=>–</td><td class=>100</td><td>5/3</td><td>tuning</td></tr>
+<tr><td><a href='#classic-jmlr'>classic-jmlr</a></td><td class=>85.54</td><td class=>95.13</td><td class=>87.7</td><td class=>86.14</td><td class=bad>0.76</td><td class=bad>56.67</td><td class=>93.56</td><td class=>100</td><td class=>100</td><td class=>99.83</td><td>3/4</td><td>tuning</td></tr>
+<tr><td><a href='#graceful-genetics'>graceful-genetics</a></td><td class=mid>82.26</td><td class=>95.08</td><td class=>88.24</td><td class=mid>83.12</td><td class=bad>0.76</td><td class=mid>70</td><td class=bad>16.68</td><td class=>98.93</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
+<tr><td><a href='#smooth-tmlr'>smooth-tmlr</a></td><td class=>91.56</td><td class=>95.44</td><td class=>89.56</td><td class=>90.05</td><td class=bad>0.91</td><td class=mid>60</td><td class=bad>17.65</td><td class=>100</td><td class=>100</td><td class=>100</td><td>8/7</td><td>tuning</td></tr>
+<tr><td><a href='#bloated-neurips'>bloated-neurips</a></td><td class=>96.6</td><td class=>98.3</td><td class=bad>36.14</td><td class=>88.29</td><td class=bad>0.98</td><td class=bad>42.09</td><td class=bad>9.91</td><td class=>100</td><td class=>–</td><td class=>100</td><td>19/13</td><td>tuning</td></tr>
+<tr><td><a href='#charged-ieee'>charged-ieee</a></td><td class=>97.98</td><td class=>95.89</td><td class=mid>68.57</td><td class=mid>82.91</td><td class=bad>3.37</td><td class=mid>75</td><td class=bad>15.9</td><td class=>100</td><td class=>100</td><td class=>100</td><td>4/2</td><td>tuning</td></tr>
+<tr><td><a href='#margin-row-numbers'>margin-row-numbers</a></td><td class=>87.42</td><td class=mid>82.14</td><td class=>–</td><td class=mid>73.77</td><td class=bad>5.81</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#runin-heading'>runin-heading</a></td><td class=>100</td><td class=>100</td><td class=>85.71</td><td class=>89.47</td><td class=bad>6.09</td><td class=bad>50</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#appreciated-letter'>appreciated-letter</a></td><td class=>96.6</td><td class=>100</td><td class=>91.67</td><td class=>87.3</td><td class=bad>7.3</td><td class=>–</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
+<tr><td><a href='#fine-lncs'>fine-lncs</a></td><td class=>90.45</td><td class=>92.91</td><td class=mid>60.47</td><td class=>89.96</td><td class=bad>7.35</td><td class=mid>64</td><td class=bad>45.14</td><td class=>100</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
+<tr><td><a href='#chapter-heading'>chapter-heading</a></td><td class=>98.42</td><td class=>97.48</td><td class=mid>75.08</td><td class=>86.26</td><td class=bad>12.11</td><td class=mid>62.5</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#auto-columns'>auto-columns</a></td><td class=>92.59</td><td class=mid>78.95</td><td class=>–</td><td class=mid>68.42</td><td class=bad>18.52</td><td class=>100</td><td class=bad>12.19</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#margin-grid-heading'>margin-grid-heading</a></td><td class=>94.87</td><td class=>97.01</td><td class=>100</td><td class=>90</td><td class=bad>17.07</td><td class=bad>25</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#equations'>equations</a></td><td class=bad>55.08</td><td class=mid>60</td><td class=>–</td><td class=>100</td><td class=bad>33.33</td><td class=>100</td><td class=mid>78.83</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+</table>
+<h2 id='abiding-ifacconf'>abiding-ifacconf <span class=muted>@preview/abiding-ifacconf:0.2.1</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 23→0, list_items 0→0, tables 1→0, equations 31→0, links 14→0, footnotes 2→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/3 · first line offset -10.8 pt · drift {'median': 10.8, 'p90': 35.1} · words 11/1386 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted DejaVuSansMono, NewCM10, NewCMMath. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 414×0 at (91, 264); p1 vector #000000 414×0 at (91, 330); p1 vector #000000 14×0 at (401, 379); p1 vector #000000 19×0 at (438, 379); p1 vector #000000 307×0 at (42, 739); p2 vector #000000 240×1 at (46, 70); p2 vector #000000 1×181 at (46, 70); p2 vector #000000 1×181 at (286, 70); p2 vector #000000 240×1 at (46, 249); p2 vector #000000 9×0 at (339, 262); p2 vector #000000 143×0 at (95, 315); p2 vector #000000 143×0 at (95, 340) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 5, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/abiding-ifacconf/pages/ref-1.png' loading=lazy><img src='cases/abiding-ifacconf/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/abiding-ifacconf/pages/ref-2.png' loading=lazy></div>
+<div class=pair><img src='cases/abiding-ifacconf/pages/ref-3.png' loading=lazy></div>
+<h2 id='article-two-column'>article-two-column <span class=muted>cases/article-two-column</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2731'>#2731</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 4→0, list_items 3→0, tables 1→0, equations 1→0, links 3→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset None pt · drift None · words 0/321 matched, None% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif, NewCMMath. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 1×71 at (106, 531); p1 vector #000000 1×71 at (147, 531); p1 vector #000000 1×71 at (180, 531); p1 vector #000000 1×71 at (243, 531); p1 vector #000000 140×1 at (105, 532); p1 vector #000000 140×1 at (105, 549); p1 vector #000000 140×1 at (105, 566); p1 vector #000000 140×1 at (105, 583); p1 vector #000000 140×1 at (105, 601) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/article-two-column/pages/ref-1.png' loading=lazy><img src='cases/article-two-column/pages/out-1.png' loading=lazy></div>
+<h2 id='athena-tu-darmstadt-thesis'>athena-tu-darmstadt-thesis <span class=muted>@preview/athena-tu-darmstadt-thesis:0.1.2</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 9→0, list_items 2→3, tables 1→2, equations 2→2, links 8→10, footnotes 2→0 · pictures 0, shapes 0, text boxes 0, line breaks 3</p>
+<p class=muted>Pages 1/8 · first line offset None pt · drift {'median': 1704.4, 'p90': 4857.8} · words 25/97 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif, Roboto. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #0074d9 105×0 at (386, 136); p1 vector #ff4136 456×1 at (70, 70); p1 vector #ff4136 1×83 at (70, 70); p1 vector #ff4136 1×83 at (524, 70); p1 vector #ff4136 456×1 at (70, 152); p2 vector #000000 511×1 at (42, 58); p2 vector #000000 511×1 at (42, 221); p2 vector #000000 510×1 at (43, 340); p2 vector #000000 138×62 at (415, 371); p2 vector #000000 510×1 at (43, 802); p2 vector #b90f22 510×11 at (43, 43); p2 vector #b90f22 510×462 at (43, 340) · changed: none · extra: p1 vector #4f81bd 6×1 at (181, 713); p1 vector #4f81bd 6×1 at (411, 699); p1 vector #4f81bd 6×1 at (482, 699); p1 vector #4f81bd 6×1 at (226, 713); p1 vector #4f81bd 6×1 at (254, 713); p1 vector #4f81bd 6×1 at (280, 713); p1 vector #4f81bd 6×1 at (298, 713)</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 117, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
+<div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-1.png' loading=lazy><img src='cases/athena-tu-darmstadt-thesis/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-2.png' loading=lazy></div>
+<div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-3.png' loading=lazy></div>
+<div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-4.png' loading=lazy></div>
+<div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-5.png' loading=lazy></div>
+<div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-6.png' loading=lazy></div>
+<h2 id='basic-report'>basic-report <span class=muted>@preview/basic-report:0.5.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 7→7, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 3/3 · first line offset None pt · drift {'median': 334.0, 'p90': 523.4} · words 891/905 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted Ubuntu, Vollkorn. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p2 vector #000000 383×0 at (127, 85); p3 vector #000000 383×0 at (127, 85) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 663, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/basic-report/pages/ref-1.png' loading=lazy><img src='cases/basic-report/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/basic-report/pages/ref-2.png' loading=lazy><img src='cases/basic-report/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/basic-report/pages/ref-3.png' loading=lazy><img src='cases/basic-report/pages/out-3.png' loading=lazy></div>
+<h2 id='basic-resume'>basic-resume <span class=muted>@preview/basic-resume:0.2.10</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 6→0, list_items 23→23, tables 0→0, equations 0→0, links 7→2, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 5</p>
+<p class=muted>Pages 2/1 · first line offset 48.3 pt · drift {'median': 244.8, 'p90': 537.6} · words 411/452 matched, 98.78% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCM10. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 541×1 at (36, 96); p1 vector #000000 541×1 at (36, 191); p1 vector #000000 541×1 at (36, 502); p1 vector #000000 541×1 at (36, 584); p1 vector #000000 541×1 at (36, 678); p1 vector #26428b 84×0 at (36, 71); p1 vector #26428b 64×0 at (216, 71); p1 vector #26428b 70×0 at (301, 71); p1 vector #26428b 95×0 at (387, 71); p1 vector #26428b 40×0 at (498, 71); p1 vector #26428b 72×0 at (168, 518); p1 vector #26428b 65×0 at (165, 613) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 206, &quot;ragged_before&quot;: 9, &quot;ragged_after&quot;: 9}</p>
+<div class=pair><img src='cases/basic-resume/pages/ref-1.png' loading=lazy><img src='cases/basic-resume/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/basic-resume/pages/out-2.png' loading=lazy></div>
+<h2 id='bookly'>bookly <span class=muted>@preview/bookly:5.3.1</span></h2>
+<p class=down>Failed at convert: typst html export failed: page configuration is not allowed inside of containers</p>
+<h2 id='brilliant-cv'>brilliant-cv <span class=muted>@preview/brilliant-cv:4.1.1</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 28→27, tables 48→48, equations 0→0, links 12→15, footnotes 0→0 · pictures 6, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 8/2 · first line offset 31.2 pt · drift {'median': 3093.7, 'p90': 3927.2} · words 503/610 matched, 99.8% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif, SourceSans3. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 picture 102×102 at (452, 28); p1 picture 16×16 at (40, 165); p1 picture 16×16 at (40, 225); p1 picture 21×20 at (40, 414); p1 picture 16×16 at (40, 569); p1 picture 16×7 at (40, 633); p1 vector #000000 442×1 at (114, 152); p1 vector #000000 345×1 at (211, 402); p1 vector #000000 350×1 at (206, 707); p1 vector #ededee 65×10 at (40, 303); p1 vector #ededee 63×10 at (110, 303); p1 vector #ededee 35×10 at (179, 303) · changed: none · extra: p1 picture 220×384 at (320, 81); p4 picture 118×399 at (86, 74); p2 picture 97×420 at (92, 74); p3 picture 97×420 at (92, 74); p5 picture 97×178 at (92, 406); p5 picture 97×168 at (92, 173)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 253, &quot;ragged_before&quot;: 23, &quot;ragged_after&quot;: 23}</p>
+<div class=pair><img src='cases/brilliant-cv/pages/ref-1.png' loading=lazy><img src='cases/brilliant-cv/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/brilliant-cv/pages/ref-2.png' loading=lazy><img src='cases/brilliant-cv/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/brilliant-cv/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/brilliant-cv/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/brilliant-cv/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/brilliant-cv/pages/out-6.png' loading=lazy></div>
+<h2 id='bubble'>bubble <span class=muted>@preview/bubble:0.2.2</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2710'>#2710</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 5→5, list_items 6→6, tables 0→1, equations 0→0, links 1→1, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 2</p>
+<p class=muted>Pages 1/3 · first line offset -255.9 pt · drift {'median': 1231.8, 'p90': 1253.0} · words 195/218 matched, 97.95% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted Barlow, LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 picture 170×95 at (354, 71); p1 vector #e94845 300×300 at (-88, -125); p1 vector #f6b6b5 150×150 at (26, 71); p1 vector #f6b6b5 300×300 at (406, 681); p2 vector #fdedec 62×11 at (255, 185) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 118, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 3}</p>
+<div class=pair><img src='cases/bubble/pages/ref-1.png' loading=lazy><img src='cases/bubble/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/bubble/pages/ref-2.png' loading=lazy></div>
+<div class=pair><img src='cases/bubble/pages/ref-3.png' loading=lazy></div>
+<h2 id='card-in-grid'>card-in-grid <span class=muted>cases/card-in-grid</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2655'>#2655</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 1→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset None pt · drift {'median': 70.8, 'p90': 72.9} · words 13/39 matched, 76.92% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 1×68 at (56, 145); p1 vector #000000 1×68 at (452, 145); p1 vector #000000 1×68 at (490, 145); p1 vector #000000 1×68 at (538, 145); p1 vector #000000 484×1 at (56, 146); p1 vector #000000 484×1 at (56, 162); p1 vector #000000 484×1 at (56, 179); p1 vector #000000 484×1 at (56, 195); p1 vector #000000 484×1 at (56, 212); p1 vector #ebebeb 235×66 at (57, 57) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 3}</p>
+<div class=pair><img src='cases/card-in-grid/pages/ref-1.png' loading=lazy><img src='cases/card-in-grid/pages/out-1.png' loading=lazy></div>
+<h2 id='check-six'>check-six <span class=muted>@preview/check-six:0.1.0</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2678'>#2678</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 50.2 pt · drift {'median': 50.2, 'p90': 50.2} · words 3/285 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LiberationSans. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #1b3a6b 527×1 at (34, 68); p1 vector #1b3a6b 254×1 at (34, 86); p1 vector #1b3a6b 254×1 at (34, 206); p1 vector #1b3a6b 254×1 at (34, 282); p1 vector #1b3a6b 254×1 at (34, 436); p1 vector #1b3a6b 254×1 at (34, 554); p1 vector #1b3a6b 254×1 at (34, 777); p1 vector #c0202a 255×1 at (307, 118); p1 vector #c0202a 1×15 at (307, 118); p1 vector #c0202a 1×15 at (561, 118); p1 vector #c0202a 255×1 at (307, 132); p1 vector #c0202a 255×1 at (33, 387) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 2, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/check-six/pages/ref-1.png' loading=lazy><img src='cases/check-six/pages/out-1.png' loading=lazy></div>
+<h2 id='classy-german-invoice'>classy-german-invoice <span class=muted>@preview/classy-german-invoice:0.3.2</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 1→0, list_items 0→0, tables 1→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 4</p>
+<p class=muted>Pages 1/1 · first line offset -83.5 pt · drift {'median': 109.0, 'p90': 151.8} · words 76/101 matched, 97.37% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 picture 220×54 at (119, 604); p1 vector #000000 358×0 at (119, 322); p1 vector #000000 359×1 at (118, 339); p1 vector #000000 359×1 at (118, 388); p1 vector #000000 49×1 at (429, 405); p1 vector #000000 49×1 at (429, 432); p1 vector #363636 44×44 at (303, 521) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 25, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 3}</p>
+<div class=pair><img src='cases/classy-german-invoice/pages/ref-1.png' loading=lazy><img src='cases/classy-german-invoice/pages/out-1.png' loading=lazy></div>
+<h2 id='clean-dhbw'>clean-dhbw <span class=muted>@preview/clean-dhbw:0.6.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 16→8, list_items 14→39, tables 2→4, equations 6→6, links 22→20, footnotes 0→0 · pictures 1, shapes 0, text boxes 0, line breaks 3</p>
+<p class=muted>Pages 6/13 · first line offset -143.2 pt · drift {'median': 2593.8, 'p90': 5352.1} · words 1057/1199 matched, 99.05% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif, NewCMMath, SourceSans3, SourceSerif4Italic, SourceSerif4Roman. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #5d6971 66×38 at (303, 75); p1 vector #7d8990 30×29 at (264, 75); p1 vector #8e1016 20×19 at (264, 75); p1 vector #e2001a 30×29 at (255, 66); p1 vector #e2001a 30×19 at (303, 75); p2 vector #000000 397×0 at (113, 97); p3 vector #000000 397×0 at (113, 97); p5 vector #000000 397×0 at (113, 97); p6 vector #000000 397×0 at (113, 97); p6 vector #000000 398×0 at (113, 558); p6 vector #000000 398×0 at (113, 589); p6 vector #000000 39×1 at (308, 622) · changed: none · extra: p3 vector #3178c6 191×191 at (81, 402); p3 vector #ffffff 145×96 at (112, 482); p4 vector #000000 36×1 at (296, 108); p4 vector #000000 15×1 at (293, 153); p4 vector #000000 7×0 at (300, 138)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 5, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 668, &quot;ragged_before&quot;: 15, &quot;ragged_after&quot;: 15}</p>
+<div class=pair><img src='cases/clean-dhbw/pages/ref-1.png' loading=lazy><img src='cases/clean-dhbw/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/clean-dhbw/pages/ref-2.png' loading=lazy><img src='cases/clean-dhbw/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/clean-dhbw/pages/ref-3.png' loading=lazy><img src='cases/clean-dhbw/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/clean-dhbw/pages/ref-4.png' loading=lazy><img src='cases/clean-dhbw/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/clean-dhbw/pages/ref-5.png' loading=lazy><img src='cases/clean-dhbw/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/clean-dhbw/pages/ref-6.png' loading=lazy><img src='cases/clean-dhbw/pages/out-6.png' loading=lazy></div>
+<h2 id='clean-math-thesis'>clean-math-thesis <span class=muted>@preview/clean-math-thesis:0.4.0</span></h2>
+<p class=down>Failed at convert: typst html export failed: failed to determine link anchor</p>
+<h2 id='content-sized-cells'>content-sized-cells <span class=muted>cases/content-sized-cells</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2508'>#2508</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 2→2, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 28.9 pt · drift {'median': 56.2, 'p90': 61.3} · words 53/57 matched, 86.79% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 1×89 at (56, 74); p1 vector #000000 1×89 at (103, 74); p1 vector #000000 1×89 at (334, 74); p1 vector #000000 1×89 at (362, 74); p1 vector #000000 308×1 at (56, 75); p1 vector #000000 308×1 at (56, 93); p1 vector #000000 308×1 at (56, 143); p1 vector #000000 308×1 at (56, 162); p1 vector #000000 45×1 at (56, 206); p1 vector #000000 44×0 at (56, 217); p1 vector #000000 45×1 at (56, 237) · changed: p1 vector #000000 308×1 at (56, 125) resized to 397×1 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 1, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 12, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 3}</p>
+<div class=pair><img src='cases/content-sized-cells/pages/ref-1.png' loading=lazy><img src='cases/content-sized-cells/pages/out-1.png' loading=lazy></div>
+<h2 id='cover-svg'>cover-svg <span class=muted>cases/cover-svg</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset None pt · drift {'median': 75.5, 'p90': 89.1} · words 80/86 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #003366 85×28 at (255, 65); p1 vector #cc0000 36×31 at (279, 64); p1 vector #ccddee 91×31 at (252, 64) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 50, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/cover-svg/pages/ref-1.png' loading=lazy><img src='cases/cover-svg/pages/out-1.png' loading=lazy></div>
+<h2 id='curves'>curves <span class=muted>cases/curves</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2660'>#2660</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→3, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 14.0 pt · drift {'median': 58.6, 'p90': 187.1} · words 22/22 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 69×69 at (263, 91); p1 vector #cfe3f5 114×58 at (240, 186); p1 vector #dcdcdc 114×58 at (240, 271) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 18, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/curves/pages/ref-1.png' loading=lazy><img src='cases/curves/pages/out-1.png' loading=lazy></div>
+<h2 id='dashing-dept-news'>dashing-dept-news <span class=muted>@preview/dashing-dept-news:0.1.1</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 5→0, list_items 0→0, tables 0→0, equations 0→0, links 2→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/2 · first line offset 12.2 pt · drift {'median': 14.9, 'p90': 12.2} · words 2/350 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted Barlow, Syne. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 picture 397×284 at (71, 148); p1 vector #000000 229×1 at (99, 614); p1 vector #ff4136 221×842 at (374, 0); p1 vector #ffffff 3×56 at (482, 376); p1 vector #ffffff 138×2 at (391, 522); p1 vector #ffffff 84×2 at (391, 542); p1 vector #ffffff 140×2 at (391, 561); p1 vector #ffffff 44×1 at (461, 767); p2 vector #000000 287×1 at (70, 284); p2 vector #000000 1×82 at (70, 284); p2 vector #000000 1×82 at (356, 284); p2 vector #000000 287×1 at (70, 365) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/dashing-dept-news/pages/ref-1.png' loading=lazy><img src='cases/dashing-dept-news/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/dashing-dept-news/pages/ref-2.png' loading=lazy></div>
+<h2 id='definitely-not-isec-thesis'>definitely-not-isec-thesis <span class=muted>@preview/definitely-not-isec-thesis:2.0.1</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 16→0, list_items 0→9, tables 0→0, equations 0→0, links 9→9, footnotes 0→0 · pictures 1, shapes 0, text boxes 0, line breaks 4</p>
+<p class=muted>Pages 3/18 · first line offset 188.7 pt · drift {'median': 1658.2, 'p90': 2556.8} · words 258/303 matched, 95.74% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCM10. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 27×16 at (308, 57); p1 vector #000000 22×7 at (313, 73); p2 vector #000000 363×0 at (116, 488) · changed: none · extra: p1 vector #f7094c 403×149 at (92, 172); p1 vector #000000 125×73 at (338, 211); p1 vector #000000 104×34 at (360, 287)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 1, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 135, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-1.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-2.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-3.png' loading=lazy><img src='cases/definitely-not-isec-thesis/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-4.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-5.png' loading=lazy></div>
+<div class=pair><img src='cases/definitely-not-isec-thesis/pages/ref-6.png' loading=lazy></div>
+<h2 id='elsearticle'>elsearticle <span class=muted>@preview/elsearticle:3.1.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 13→0, list_items 0→0, tables 2→0, equations 11→0, links 16→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/6 · first line offset -80.2 pt · drift {'median': 171.6, 'p90': 538.5} · words 260/672 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted STIXTwoMath, STIXTwoText. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 387×0 at (104, 281); p1 vector #000000 115×0 at (104, 626); p2 vector #000000 387×0 at (104, 214); p3 vector #000000 1×56 at (207, 373); p3 vector #000000 1×56 at (267, 373); p3 vector #000000 1×56 at (327, 373); p3 vector #000000 1×56 at (387, 373); p3 vector #000000 182×1 at (207, 374); p3 vector #000000 182×1 at (207, 392); p3 vector #000000 182×1 at (207, 410); p3 vector #000000 182×1 at (207, 427); p3 vector #1cc6b5 72×72 at (264, 497) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 185, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/elsearticle/pages/ref-1.png' loading=lazy><img src='cases/elsearticle/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/elsearticle/pages/ref-2.png' loading=lazy></div>
+<div class=pair><img src='cases/elsearticle/pages/ref-3.png' loading=lazy></div>
+<div class=pair><img src='cases/elsearticle/pages/ref-4.png' loading=lazy></div>
+<div class=pair><img src='cases/elsearticle/pages/ref-5.png' loading=lazy></div>
+<div class=pair><img src='cases/elsearticle/pages/ref-6.png' loading=lazy></div>
+<h2 id='fh-joanneum-iit-thesis'>fh-joanneum-iit-thesis <span class=muted>@preview/fh-joanneum-iit-thesis:2.4.0</span></h2>
+<p class=down>Failed at convert: typst html export failed: label `&lt;slow&gt;` does not exist in the document</p>
+<h2 id='fill-in-lines'>fill-in-lines <span class=muted>cases/fill-in-lines</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2677'>#2677</a>, <a href='https://github.com/birdorbs/quillmark/issues/2610'>#2610</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 1</p>
+<p class=muted>Pages 1/1 · first line offset 12.9 pt · drift {'median': 10.3, 'p90': 22.1} · words 36/36 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 113×0 at (109, 199); p1 vector #000000 113×0 at (120, 213); p1 vector #000000 171×0 at (72, 267) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 14, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/fill-in-lines/pages/ref-1.png' loading=lazy><img src='cases/fill-in-lines/pages/out-1.png' loading=lazy></div>
+<h2 id='fireside'>fireside <span class=muted>@preview/fireside:1.0.0</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2653'>#2653</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset None pt · drift None · words 0/308 matched, None% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted HankenGrotesk. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #f4f1eb 595×842 at (0, 0) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/fireside/pages/ref-1.png' loading=lazy><img src='cases/fireside/pages/out-1.png' loading=lazy></div>
+<h2 id='gradient-sidebar'>gradient-sidebar <span class=muted>cases/gradient-sidebar</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset None pt · drift {'median': 45.0, 'p90': 58.1} · words 143/158 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #23385a 170×842 at (0, 0); p1 vector #b8892b 40×40 at (24, 48); p1 vector #d9b45c 121×1 at (24, 156); p1 vector #d9b45c 6×6 at (24, 178); p1 vector #d9b45c 6×6 at (24, 193); p1 vector #d9b45c 6×6 at (24, 207); p1 vector #d9b45c 6×6 at (24, 221) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 99, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/gradient-sidebar/pages/ref-1.png' loading=lazy><img src='cases/gradient-sidebar/pages/out-1.png' loading=lazy></div>
+<h2 id='grape-suite'>grape-suite <span class=muted>@preview/grape-suite:4.0.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 8→1, list_items 0→0, tables 1→1, equations 0→0, links 6→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 13</p>
+<p class=muted>Pages 5/7 · first line offset -330.8 pt · drift {'median': 1428.3, 'p90': 2697.0} · words 1387/1673 matched, 71.16% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted AtkinsonHyperlegibleNext. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p2 vector #2b2f78 412×1 at (70, 49); p3 vector #2b2f78 412×1 at (70, 49); p3 vector #2b2f78 412×1 at (70, 792); p4 vector #2b2f78 412×1 at (70, 49); p4 vector #2b2f78 412×1 at (70, 792); p5 vector #2b2f78 412×1 at (70, 49); p5 vector #2b2f78 412×1 at (70, 792); p6 vector #2b2f78 412×1 at (70, 49); p6 vector #2b2f78 412×1 at (70, 792); p7 vector #2b2f78 412×1 at (70, 49); p7 vector #ffffff 1×38 at (255, 392); p7 vector #ffffff 1×38 at (70, 392) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1199, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 4}</p>
+<div class=pair><img src='cases/grape-suite/pages/ref-1.png' loading=lazy><img src='cases/grape-suite/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/grape-suite/pages/ref-2.png' loading=lazy><img src='cases/grape-suite/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/grape-suite/pages/ref-3.png' loading=lazy><img src='cases/grape-suite/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/grape-suite/pages/ref-4.png' loading=lazy><img src='cases/grape-suite/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/grape-suite/pages/ref-5.png' loading=lazy><img src='cases/grape-suite/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/grape-suite/pages/ref-6.png' loading=lazy></div>
+<h2 id='half-point-column'>half-point-column <span class=muted>cases/half-point-column</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset None pt · drift {'median': 51.0, 'p90': 53.0} · words 81/100 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #15233b 357×31 at (207, 243); p1 vector #e9edf2 357×49 at (207, 64) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 51, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/half-point-column/pages/ref-1.png' loading=lazy><img src='cases/half-point-column/pages/out-1.png' loading=lazy></div>
+<h2 id='imprecv'>imprecv <span class=muted>@preview/imprecv:1.0.1</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 10→0, list_items 32→32, tables 0→0, equations 0→0, links 14→8, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 21</p>
+<p class=muted>Pages 4/2 · first line offset 664.2 pt · drift {'median': 584.1, 'p90': 1071.9} · words 785/862 matched, 99.49% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 542×1 at (35, 119); p1 vector #000000 542×1 at (35, 409); p1 vector #000000 542×1 at (35, 511); p1 vector #000000 542×1 at (35, 681); p2 vector #000000 542×1 at (35, 48); p2 vector #000000 542×1 at (35, 181); p2 vector #000000 542×1 at (35, 233); p2 vector #000000 542×1 at (35, 285); p2 vector #000000 542×1 at (35, 399); p2 vector #dddddd 14×1 at (549, 755); p2 vector #dddddd 13×0 at (564, 757) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 451, &quot;ragged_before&quot;: 14, &quot;ragged_after&quot;: 15}</p>
+<div class=pair><img src='cases/imprecv/pages/ref-1.png' loading=lazy><img src='cases/imprecv/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/imprecv/pages/ref-2.png' loading=lazy><img src='cases/imprecv/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/imprecv/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/imprecv/pages/out-4.png' loading=lazy></div>
+<h2 id='inline-box-gaps'>inline-box-gaps <span class=muted>cases/inline-box-gaps</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2710'>#2710</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 14.0 pt · drift {'median': 26.7, 'p90': 40.1} · words 96/96 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #e6e6e6 43×13 at (107, 68); p1 vector #e6e6e6 43×13 at (333, 68); p1 vector #e6e6e6 54×13 at (280, 83); p1 vector #e6e6e6 27×13 at (407, 83); p1 vector #e6e6e6 32×13 at (250, 97); p1 vector #e6e6e6 43×13 at (71, 112) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 51, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/inline-box-gaps/pages/ref-1.png' loading=lazy><img src='cases/inline-box-gaps/pages/out-1.png' loading=lazy></div>
+<h2 id='inline-gap-tabs'>inline-gap-tabs <span class=muted>cases/inline-gap-tabs</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2710'>#2710</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 14.0 pt · drift {'median': 14.0, 'p90': 27.7} · words 39/39 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #e6e6e6 9×11 at (237, 69) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 11, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/inline-gap-tabs/pages/ref-1.png' loading=lazy><img src='cases/inline-gap-tabs/pages/out-1.png' loading=lazy></div>
+<h2 id='ledger-rail'>ledger-rail <span class=muted>@preview/ledger-rail:0.1.0</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2655'>#2655</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 1→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 2/1 · first line offset 35.1 pt · drift {'median': 102.0, 'p90': 232.2} · words 143/420 matched, 47.55% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted Inter, PlayfairDisplay. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #0c1626 4×4 at (22, 326); p1 vector #0c1626 4×4 at (22, 353); p1 vector #15233b 84×19 at (480, 31); p1 vector #15233b 357×2 at (207, 96); p1 vector #15233b 357×19 at (207, 227); p1 vector #15233b 357×71 at (207, 575); p1 vector #15233b 357×1 at (207, 677); p1 vector #182234 177×842 at (0, 0); p1 vector #b8892b 2×842 at (177, 0); p1 vector #b8892b 38×38 at (22, 30); p1 vector #b8892b 36×1 at (529, 109); p1 vector #b8892b 1×18 at (529, 109) · changed: none · extra: p1 vector #000000 469×1 at (72, 126); p2 vector #000000 469×1 at (72, 90)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 50, &quot;ragged_before&quot;: 9, &quot;ragged_after&quot;: 9}</p>
+<div class=pair><img src='cases/ledger-rail/pages/ref-1.png' loading=lazy><img src='cases/ledger-rail/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/ledger-rail/pages/out-2.png' loading=lazy></div>
+<h2 id='minimal-cv'>minimal-cv <span class=muted>@preview/minimal-cv:0.2.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 30→2, list_items 3→0, tables 0→0, equations 0→0, links 3→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/2 · first line offset 34.1 pt · drift {'median': 21.0, 'p90': 34.1} · words 5/280 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted EBGaramond, InriaSans, LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #6697c1 144×1 at (411, 347); p1 vector #6697c1 1×8 at (411, 347); p1 vector #6697c1 1×8 at (553, 347); p1 vector #6697c1 144×1 at (411, 354); p1 vector #6697c1 144×1 at (411, 388); p1 vector #6697c1 1×8 at (411, 388); p1 vector #6697c1 1×8 at (553, 388); p1 vector #6697c1 144×1 at (411, 395); p1 vector #6697c1 144×1 at (411, 429); p1 vector #6697c1 1×8 at (411, 429); p1 vector #6697c1 1×8 at (553, 429); p1 vector #6697c1 144×1 at (411, 436) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 4, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/minimal-cv/pages/ref-1.png' loading=lazy><img src='cases/minimal-cv/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/minimal-cv/pages/ref-2.png' loading=lazy></div>
+<h2 id='modern-cv'>modern-cv <span class=muted>@preview/modern-cv:0.10.0</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2644'>#2644</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 15→0, list_items 13→13, tables 0→0, equations 0→0, links 16→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 2/2 · first line offset None pt · drift {'median': 38.5, 'p90': 58.9} · words 309/417 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif, NewCM10, Roboto, SourceSans3. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 picture 113×113 at (466, 22); p1 vector #000000 467×1 at (103, 158); p1 vector #000000 447×1 at (122, 312); p1 vector #000000 486×1 at (84, 617); p2 vector #000000 454×1 at (116, 38) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 193, &quot;ragged_before&quot;: 8, &quot;ragged_after&quot;: 7}</p>
+<div class=pair><img src='cases/modern-cv/pages/ref-1.png' loading=lazy><img src='cases/modern-cv/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/modern-cv/pages/ref-2.png' loading=lazy><img src='cases/modern-cv/pages/out-2.png' loading=lazy></div>
+<h2 id='moderner-cv'>moderner-cv <span class=muted>@preview/moderner-cv:0.2.2</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 5→0, list_items 4→4, tables 14→14, equations 0→0, links 4→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 4</p>
+<p class=muted>Pages 2/1 · first line offset None pt · drift {'median': 238.6, 'p90': 526.5} · words 126/154 matched, 98.41% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif, NewCM10. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #3973af 79×4 at (48, 97); p1 vector #3973af 79×4 at (48, 156); p1 vector #3973af 79×4 at (48, 343); p1 vector #3973af 79×4 at (48, 382); p1 vector #3973af 79×4 at (48, 440) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 62, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 3}</p>
+<div class=pair><img src='cases/moderner-cv/pages/ref-1.png' loading=lazy><img src='cases/moderner-cv/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/moderner-cv/pages/out-2.png' loading=lazy></div>
+<h2 id='orange-book'>orange-book <span class=muted>@preview/orange-book:0.7.1</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 47→1, list_items 18→65, tables 2→4, equations 38→30, links 184→27, footnotes 1→0 · pictures 4, shapes 0, text boxes 0, line breaks 2</p>
+<p class=muted>Pages 10/31 · first line offset -275.3 pt · drift {'median': 7472.0, 'p90': 12892.4} · words 2030/2688 matched, 98.97% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 picture 595×842 at (0, 0); p1 vector #fbd1ba 595×213 at (0, 315); p3 picture 595×266 at (0, 0); p3 vector #f36619 513×48 at (82, 185); p3 vector #fac2a3 391×20 at (119, 323); p3 vector #fac2a3 391×20 at (119, 577); p3 vector #fde0d1 31×20 at (85, 323); p3 vector #fde0d1 31×20 at (85, 577); p3 vector #ffffff 512×46 at (83, 186); p5 picture 595×266 at (0, 0); p5 vector #f36619 513×48 at (82, 185); p5 vector #ffffff 512×46 at (83, 186) · changed: p11 vector #f36619 513×48 at (82, 185) rasterized; p11 vector #ffffff 512×46 at (83, 186) rasterized · extra: p9 picture 419×85 at (81, 151); p9 picture 419×85 at (81, 411); p8 vector #000000 7×0 at (163, 89)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 4, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1329, &quot;ragged_before&quot;: 8, &quot;ragged_after&quot;: 8}</p>
+<div class=pair><img src='cases/orange-book/pages/ref-1.png' loading=lazy><img src='cases/orange-book/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/orange-book/pages/ref-2.png' loading=lazy><img src='cases/orange-book/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/orange-book/pages/ref-3.png' loading=lazy><img src='cases/orange-book/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/orange-book/pages/ref-4.png' loading=lazy><img src='cases/orange-book/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/orange-book/pages/ref-5.png' loading=lazy><img src='cases/orange-book/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/orange-book/pages/ref-6.png' loading=lazy><img src='cases/orange-book/pages/out-6.png' loading=lazy></div>
+<h2 id='page-anchored-shapes'>page-anchored-shapes <span class=muted>cases/page-anchored-shapes</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2610'>#2610</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 14.0 pt · drift {'median': 25.7, 'p90': 28.0} · words 50/50 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #0074d9 113×28 at (71, 120); p1 vector #ff4136 87×1 at (232, 175); p1 vector #ff4136 1×59 at (232, 175); p1 vector #ff4136 1×59 at (318, 175); p1 vector #ff4136 87×1 at (232, 233) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 22, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/page-anchored-shapes/pages/ref-1.png' loading=lazy><img src='cases/page-anchored-shapes/pages/out-1.png' loading=lazy></div>
+<h2 id='page-own-callout'>page-own-callout <span class=muted>cases/page-own-callout</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 2/2 · first line offset None pt · drift {'median': 128.3, 'p90': 323.7} · words 630/636 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p2 vector #e9e8e6 476×105 at (60, 300) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 428, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/page-own-callout/pages/ref-1.png' loading=lazy><img src='cases/page-own-callout/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/page-own-callout/pages/ref-2.png' loading=lazy><img src='cases/page-own-callout/pages/out-2.png' loading=lazy></div>
+<h2 id='page-tint'>page-tint <span class=muted>cases/page-tint</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2658'>#2658</a>, <a href='https://github.com/birdorbs/quillmark/issues/2653'>#2653</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 12.9 pt · drift {'median': 37.6, 'p90': 67.3} · words 102/102 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #f3ead7 612×792 at (0, 0) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 35, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/page-tint/pages/ref-1.png' loading=lazy><img src='cases/page-tint/pages/out-1.png' loading=lazy></div>
+<h2 id='paragraphs-in-cell'>paragraphs-in-cell <span class=muted>cases/paragraphs-in-cell</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2653'>#2653</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset None pt · drift None · words 0/52 matched, None% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #fbf4e6 612×792 at (0, 0) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/paragraphs-in-cell/pages/ref-1.png' loading=lazy><img src='cases/paragraphs-in-cell/pages/out-1.png' loading=lazy></div>
+<h2 id='pesha'>pesha <span class=muted>@preview/pesha:0.5.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 4→0, list_items 14→0, tables 0→0, equations 0→0, links 1→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/2 · first line offset -31.1 pt · drift {'median': 845.8, 'p90': 860.2} · words 58/241 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted Cantarell, LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 429×0 at (83, 187); p1 vector #000000 429×0 at (83, 346); p1 vector #000000 429×0 at (83, 521); p2 vector #000000 429×0 at (83, 109) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 35, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/pesha/pages/ref-1.png' loading=lazy><img src='cases/pesha/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/pesha/pages/ref-2.png' loading=lazy></div>
+<h2 id='pro-letter'>pro-letter <span class=muted>@preview/pro-letter:0.1.1</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2677'>#2677</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 2→2, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 23</p>
+<p class=muted>Pages 2/2 · first line offset 8.4 pt · drift {'median': 47.0, 'p90': 79.8} · words 184/191 matched, 98.37% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 216×0 at (72, 511); p1 vector #000000 79×1 at (72, 582); p1 vector #000000 43×1 at (160, 582); p1 vector #000000 80×0 at (108, 616); p1 vector #000000 80×0 at (120, 685); p2 vector #000000 36×0 at (109, 79); p2 vector #000000 65×0 at (179, 79); p2 vector #000000 22×0 at (313, 79); p2 vector #000000 105×0 at (393, 79); p2 vector #000000 177×0 at (200, 114); p2 vector #000000 170×0 at (72, 392) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 79, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
+<div class=pair><img src='cases/pro-letter/pages/ref-1.png' loading=lazy><img src='cases/pro-letter/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/pro-letter/pages/ref-2.png' loading=lazy><img src='cases/pro-letter/pages/out-2.png' loading=lazy></div>
+<h2 id='quick-minutes'>quick-minutes <span class=muted>@preview/quick-minutes:1.2.5</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2656'>#2656</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 11→1, list_items 0→0, tables 0→0, equations 0→0, links 12→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 3</p>
+<p class=muted>Pages 1/4 · first line offset None pt · drift {'median': 279.4, 'p90': 906.3} · words 111/424 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 329×0 at (210, 239); p1 vector #000000 301×0 at (238, 386); p1 vector #000000 12×0 at (14, 421); p2 vector #000000 12×0 at (14, 421); p2 vector #000000 313×0 at (225, 547); p2 vector #ff4136 200×1 at (226, 161); p2 vector #ff4136 1×29 at (226, 161); p2 vector #ff4136 1×29 at (425, 161); p2 vector #ff4136 200×1 at (226, 189); p2 vector #ff4136 215×1 at (219, 375); p2 vector #ff4136 1×29 at (219, 375); p2 vector #ff4136 1×29 at (432, 375) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 64, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/quick-minutes/pages/ref-1.png' loading=lazy><img src='cases/quick-minutes/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/quick-minutes/pages/ref-2.png' loading=lazy></div>
+<div class=pair><img src='cases/quick-minutes/pages/ref-3.png' loading=lazy></div>
+<div class=pair><img src='cases/quick-minutes/pages/ref-4.png' loading=lazy></div>
+<h2 id='red-agora'>red-agora <span class=muted>@preview/red-agora:0.2.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 3→3, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/5 · first line offset None pt · drift {'median': 256.8, 'p90': 1439.9} · words 27/68 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 49×0 at (71, 107); p1 vector #000000 49×0 at (71, 116); p1 vector #000000 454×0 at (71, 324); p1 vector #000000 454×0 at (71, 437); p1 vector #ec4b38 36×29 at (78, 75); p1 vector #ee372f 7×7 at (91, 109); p1 vector #ee372f 7×7 at (113, 109); p1 vector #ee372f 6×6 at (72, 109); p1 vector #ee372f 7×6 at (81, 109); p1 vector #ee372f 1×6 at (100, 109); p1 vector #ee372f 8×6 at (104, 109); p1 vector #ffffff 36×29 at (78, 75) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 5, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/red-agora/pages/ref-1.png' loading=lazy><img src='cases/red-agora/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/red-agora/pages/ref-2.png' loading=lazy></div>
+<div class=pair><img src='cases/red-agora/pages/ref-3.png' loading=lazy></div>
+<div class=pair><img src='cases/red-agora/pages/ref-4.png' loading=lazy></div>
+<div class=pair><img src='cases/red-agora/pages/ref-5.png' loading=lazy></div>
+<h2 id='repeat-leaders'>repeat-leaders <span class=muted>cases/repeat-leaders</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 14.0 pt · drift {'median': 14.0, 'p90': 16.6} · words 5/5 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 113×0 at (108, 79) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/repeat-leaders/pages/ref-1.png' loading=lazy><img src='cases/repeat-leaders/pages/out-1.png' loading=lazy></div>
+<h2 id='right-column-dates'>right-column-dates <span class=muted>cases/right-column-dates</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2644'>#2644</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 35.4 pt · drift {'median': 35.4, 'p90': 35.4} · words 1/24 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/right-column-dates/pages/ref-1.png' loading=lazy><img src='cases/right-column-dates/pages/out-1.png' loading=lazy></div>
+<h2 id='rounded-pills'>rounded-pills <span class=muted>cases/rounded-pills</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 18.1 pt · drift {'median': 31.2, 'p90': 47.9} · words 164/164 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #1565c0 55×1 at (224, 64); p1 vector #1565c0 1×13 at (224, 64); p1 vector #1565c0 1×13 at (279, 64); p1 vector #1565c0 55×1 at (224, 76); p1 vector #2e7d32 38×13 at (97, 64); p1 vector #cc8400 469×1 at (63, 139); p1 vector #cc8400 1×105 at (63, 139); p1 vector #cc8400 1×105 at (531, 139); p1 vector #cc8400 469×1 at (63, 243); p1 vector #fff6e6 467×103 at (64, 140) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 114, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/rounded-pills/pages/ref-1.png' loading=lazy><img src='cases/rounded-pills/pages/out-1.png' loading=lazy></div>
+<h2 id='rubber-article'>rubber-article <span class=muted>@preview/rubber-article:0.5.2</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 9→8, list_items 0→4, tables 1→3, equations 2→2, links 2→2, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 3/4 · first line offset None pt · drift {'median': 232.5, 'p90': 833.5} · words 694/947 matched, 99.57% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCM10, NewCMMath. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p2 vector #000000 361×1 at (125, 88); p2 vector #000000 115×1 at (248, 368); p2 vector #000000 1×87 at (248, 368); p2 vector #000000 1×87 at (363, 368); p2 vector #000000 115×1 at (248, 454); p3 vector #000000 361×1 at (125, 88); p3 vector #000000 1×102 at (296, 555); p3 vector #000000 62×1 at (275, 556); p3 vector #000000 61×1 at (275, 573); p3 vector #000000 62×1 at (275, 657); p4 vector #000000 361×1 at (125, 88) · changed: p1 vector #000000 37×0 at (319, 606) resized to 43×0 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 466, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 4}</p>
+<div class=pair><img src='cases/rubber-article/pages/ref-1.png' loading=lazy><img src='cases/rubber-article/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/rubber-article/pages/ref-2.png' loading=lazy><img src='cases/rubber-article/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/rubber-article/pages/ref-3.png' loading=lazy><img src='cases/rubber-article/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/rubber-article/pages/ref-4.png' loading=lazy></div>
+<h2 id='rule-under-heading'>rule-under-heading <span class=muted>cases/rule-under-heading</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2678'>#2678</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 4→1, list_items 8→8, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 30.9 pt · drift {'median': 11.5, 'p90': 35.7} · words 27/32 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 243×1 at (54, 89); p1 vector #000000 243×1 at (54, 160); p1 vector #000000 243×1 at (54, 230) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 14, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
+<div class=pair><img src='cases/rule-under-heading/pages/ref-1.png' loading=lazy><img src='cases/rule-under-heading/pages/out-1.png' loading=lazy></div>
+<h2 id='sepia-memo'>sepia-memo <span class=muted>@preview/sepia-memo:0.4.1</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2658'>#2658</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 3→3, list_items 0→0, tables 1→2, equations 10→10, links 2→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 1</p>
+<p class=muted>Pages 5/3 · first line offset None pt · drift {'median': 1016.1, 'p90': 1254.6} · words 797/1101 matched, 95.86% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted EBGaramond, LibertinusSerif, NewCMMath. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #231f1a 32×1 at (266, 137); p1 vector #231f1a 78×0 at (183, 137); p1 vector #231f1a 78×0 at (303, 137); p1 vector #e4dbcd 595×842 at (0, 0); p1 vector #f4ebdd 595×842 at (0, 0); p2 vector #000000 412×1 at (76, 104); p2 vector #000000 412×0 at (76, 168); p2 vector #000000 412×1 at (76, 501); p2 vector #231f1a 7×1 at (245, 723); p2 vector #e8dfd0 595×842 at (0, 0); p2 vector #f4ebdd 595×842 at (0, 0); p3 vector #e6ddce 595×842 at (0, 0) · changed: none · extra: p2 vector #000000 122×1 at (245, 72); p2 vector #000000 122×1 at (245, 258); p1 vector #000000 49×1 at (294, 578); p1 vector #000000 49×1 at (294, 716); p4 vector #000000 7×1 at (276, 425)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 75.0, &quot;drawings&quot;: 4, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 457, &quot;ragged_before&quot;: 9, &quot;ragged_after&quot;: 6}</p>
+<div class=pair><img src='cases/sepia-memo/pages/ref-1.png' loading=lazy><img src='cases/sepia-memo/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/sepia-memo/pages/ref-2.png' loading=lazy><img src='cases/sepia-memo/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/sepia-memo/pages/ref-3.png' loading=lazy><img src='cases/sepia-memo/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/sepia-memo/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/sepia-memo/pages/out-5.png' loading=lazy></div>
+<h2 id='smallcaps-heading-rule'>smallcaps-heading-rule <span class=muted>cases/smallcaps-heading-rule</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2711'>#2711</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 2→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 2</p>
+<p class=muted>Pages 1/1 · first line offset None pt · drift {'median': 8.3, 'p90': 8.3} · words 23/30 matched, 95.65% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 498×1 at (57, 103); p1 vector #000000 498×1 at (57, 167) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 5, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
+<div class=pair><img src='cases/smallcaps-heading-rule/pages/ref-1.png' loading=lazy><img src='cases/smallcaps-heading-rule/pages/out-1.png' loading=lazy></div>
+<h2 id='tiled-background'>tiled-background <span class=muted>cases/tiled-background</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 20.9 pt · drift {'median': 110.1, 'p90': 165.2} · words 444/444 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #d0c8bc 595×842 at (0, 0); p1 vector #f4ebdc 595×842 at (0, 0) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 329, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/tiled-background/pages/ref-1.png' loading=lazy><img src='cases/tiled-background/pages/out-1.png' loading=lazy></div>
+<h2 id='tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo <span class=muted>@preview/tonguetoquill-usaf-memo:5.2.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 2→0, tables 1→1, equations 0→0, links 1→1, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 2</p>
+<p class=muted>Pages 4/6 · first line offset None pt · drift {'median': 214.2, 'p90': 744.6} · words 1363/1506 matched, 99.05% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 picture 72×72 at (36, 36); p1 vector #0563c1 91×1 at (302, 428); p4 vector #000000 1×170 at (72, 71); p4 vector #000000 1×170 at (228, 71); p4 vector #000000 1×170 at (384, 71); p4 vector #000000 1×170 at (540, 71); p4 vector #000000 470×1 at (71, 72); p4 vector #000000 470×1 at (71, 122); p4 vector #000000 470×1 at (71, 139); p4 vector #000000 470×1 at (71, 171); p4 vector #000000 470×1 at (71, 189); p4 vector #000000 470×1 at (71, 207) · changed: p4 vector #000000 470×1 at (71, 90) resized to 397×1; p5 vector #000000 54×1 at (116, 164) resized to 69×1; p4 vector #000000 470×1 at (71, 239) resized to 397×1 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 75.0, &quot;drawings&quot;: 4, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 641, &quot;ragged_before&quot;: 15, &quot;ragged_after&quot;: 15}</p>
+<div class=pair><img src='cases/tonguetoquill-usaf-memo/pages/ref-1.png' loading=lazy><img src='cases/tonguetoquill-usaf-memo/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/tonguetoquill-usaf-memo/pages/ref-2.png' loading=lazy><img src='cases/tonguetoquill-usaf-memo/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/tonguetoquill-usaf-memo/pages/ref-3.png' loading=lazy><img src='cases/tonguetoquill-usaf-memo/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/tonguetoquill-usaf-memo/pages/ref-4.png' loading=lazy><img src='cases/tonguetoquill-usaf-memo/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/tonguetoquill-usaf-memo/pages/ref-5.png' loading=lazy></div>
+<div class=pair><img src='cases/tonguetoquill-usaf-memo/pages/ref-6.png' loading=lazy></div>
+<h2 id='translucent-rounded-box'>translucent-rounded-box <span class=muted>cases/translucent-rounded-box</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 20.9 pt · drift {'median': 21.6, 'p90': 35.2} · words 140/158 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #ff4136 166×1 at (215, 127); p1 vector #ff4136 1×25 at (215, 127); p1 vector #ff4136 1×25 at (380, 127); p1 vector #ff4136 166×1 at (215, 151); p1 vector #ff4136 218×1 at (189, 212); p1 vector #ff4136 1×40 at (189, 212); p1 vector #ff4136 1×40 at (406, 212); p1 vector #ff4136 218×1 at (189, 251); p1 vector #ffd9d7 164×23 at (216, 128); p1 vector #ffd9d7 216×38 at (190, 213) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 93, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/translucent-rounded-box/pages/ref-1.png' loading=lazy><img src='cases/translucent-rounded-box/pages/out-1.png' loading=lazy></div>
+<h2 id='ttuile'>ttuile <span class=muted>@preview/ttuile:0.2.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 10→0, list_items 2→9, tables 0→1, equations 6→2, links 8→8, footnotes 1→0 · pictures 0, shapes 0, text boxes 0, line breaks 4</p>
+<p class=muted>Pages 3/3 · first line offset None pt · drift {'median': 218.1, 'p90': 415.1} · words 519/710 matched, 91.91% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif, NewCMMath; synthesized LiberationSerif Bold. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 picture 79×18 at (460, 35); p1 vector #000000 483×1 at (56, 70); p1 vector #000000 1×48 at (56, 70); p1 vector #000000 1×48 at (539, 70); p1 vector #000000 483×1 at (56, 118); p1 vector #000000 47×47 at (60, 495); p1 vector #000000 47×1 at (113, 495); p1 vector #000000 1×47 at (113, 495); p1 vector #000000 1×47 at (160, 495); p1 vector #000000 47×1 at (167, 495); p1 vector #000000 1×47 at (167, 495); p1 vector #000000 1×47 at (213, 495) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 356, &quot;ragged_before&quot;: 7, &quot;ragged_after&quot;: 7}</p>
+<div class=pair><img src='cases/ttuile/pages/ref-1.png' loading=lazy><img src='cases/ttuile/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/ttuile/pages/ref-2.png' loading=lazy><img src='cases/ttuile/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/ttuile/pages/ref-3.png' loading=lazy><img src='cases/ttuile/pages/out-3.png' loading=lazy></div>
+<h2 id='unequivocal-ams'>unequivocal-ams <span class=muted>@preview/unequivocal-ams:0.1.2</span></h2>
+<p class=down>Failed at convert: typst html export failed: failed to determine link anchor</p>
+<h2 id='yagenda'>yagenda <span class=muted>@preview/yagenda:0.1.0</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2657'>#2657</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 55→55, tables 1→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 5/3 · first line offset None pt · drift {'median': 1580.2, 'p90': 2441.3} · words 482/678 matched, 81.95% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 716×1 at (70, 213); p1 vector #000000 716×1 at (70, 287); p1 vector #000000 716×1 at (70, 361); p1 vector #000000 716×1 at (70, 435); p1 vector #aaaaaa 0×427 at (212, 112); p1 vector #aaaaaa 0×427 at (444, 112); p1 vector #aaaaaa 0×427 at (71, 112); p1 vector #aaaaaa 715×0 at (71, 555); p1 vector #f0f0f0 104×1 at (682, 71); p1 vector #f0f0f0 104×1 at (682, 85); p1 vector #f0f0f0 174×1 at (70, 97); p1 vector #f0f0f0 104×1 at (682, 100) · changed: p2 vector #000000 716×1 at (70, 83) resized to 469×1; p1 vector #000000 716×1 at (70, 139) resized to 469×1; p2 vector #000000 716×1 at (70, 157) resized to 469×1 · extra: p4 vector #000000 469×1 at (72, 104); p5 vector #000000 469×1 at (72, 104)</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 151, &quot;ragged_before&quot;: 96, &quot;ragged_after&quot;: 96}</p>
+<div class=pair><img src='cases/yagenda/pages/ref-1.png' loading=lazy><img src='cases/yagenda/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/yagenda/pages/ref-2.png' loading=lazy><img src='cases/yagenda/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/yagenda/pages/ref-3.png' loading=lazy><img src='cases/yagenda/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/yagenda/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/yagenda/pages/out-5.png' loading=lazy></div>
+<h2 id='classic-jmlr'>classic-jmlr <span class=muted>@preview/classic-jmlr:0.7.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 5→1, list_items 0→1, tables 0→0, equations 22→22, links 4→2, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 3/4 · first line offset None pt · drift {'median': 222.6, 'p90': 556.4} · words 949/1187 matched, 98.95% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted DejaVuSansMono, NewCM10, NewCMMath. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: none · changed: p1 vector #000000 85×1 at (301, 613) resized to 68×1; p4 vector #000000 19×1 at (387, 310) resized to 26×1; p2 vector #000000 50×1 at (268, 136) resized to 37×0; p2 vector #000000 6×1 at (413, 152) resized to 7×1; p2 vector #000000 6×1 at (251, 152) resized to 9×1 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 20, &quot;gaps&quot;: 99.83, &quot;gap_pairs&quot;: 595, &quot;ragged_before&quot;: 16, &quot;ragged_after&quot;: 19}</p>
+<div class=pair><img src='cases/classic-jmlr/pages/ref-1.png' loading=lazy><img src='cases/classic-jmlr/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/classic-jmlr/pages/ref-2.png' loading=lazy><img src='cases/classic-jmlr/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/classic-jmlr/pages/ref-3.png' loading=lazy><img src='cases/classic-jmlr/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/classic-jmlr/pages/ref-4.png' loading=lazy></div>
+<h2 id='graceful-genetics'>graceful-genetics <span class=muted>@preview/graceful-genetics:0.2.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 5→4, list_items 3→3, tables 0→0, equations 1→1, links 3→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 2/2 · first line offset None pt · drift {'median': 53.3, 'p90': 373.6} · words 466/660 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath, TeXGyreHeros, TeXGyrePagella. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #8c8c8c 108×71 at (45, 0); p2 picture 242×85 at (45, 332) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 1, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 252, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/graceful-genetics/pages/ref-1.png' loading=lazy><img src='cases/graceful-genetics/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/graceful-genetics/pages/ref-2.png' loading=lazy><img src='cases/graceful-genetics/pages/out-2.png' loading=lazy></div>
+<h2 id='smooth-tmlr'>smooth-tmlr <span class=muted>@preview/smooth-tmlr:0.7.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 21→0, list_items 0→3, tables 7→9, equations 135→135, links 11→13, footnotes 2→0 · pictures 0, shapes 0, text boxes 0, line breaks 5</p>
+<p class=muted>Pages 8/7 · first line offset None pt · drift {'median': 337.5, 'p90': 740.9} · words 1774/1979 matched, 97.18% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCM10, NewCMMath; synthesized LibertinusSerif Bold. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 468×0 at (72, 39); p2 vector #000000 468×0 at (72, 39); p2 vector #000000 144×0 at (72, 714); p3 vector #000000 198×0 at (207, 112); p3 vector #000000 121×0 at (246, 201); p3 vector #000000 0×121 at (246, 201); p3 vector #000000 0×121 at (366, 201); p3 vector #000000 121×0 at (246, 322); p3 vector #000000 5×0 at (470, 491); p4 vector #000000 468×0 at (72, 39); p5 vector #000000 468×0 at (72, 39); p6 vector #000000 468×0 at (72, 39) · changed: p3 vector #000000 5×0 at (391, 503) resized to 7×0; p4 vector #000000 12×0 at (78, 489) resized to 15×1; p4 vector #000000 13×0 at (78, 587) resized to 7×0; p4 vector #000000 12×0 at (78, 513) resized to 16×1; p3 vector #000000 468×0 at (72, 39) resized to 391×1 · extra: p5 vector #000000 17×1 at (78, 268)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 5, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 895, &quot;ragged_before&quot;: 35, &quot;ragged_after&quot;: 35}</p>
+<div class=pair><img src='cases/smooth-tmlr/pages/ref-1.png' loading=lazy><img src='cases/smooth-tmlr/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/smooth-tmlr/pages/ref-2.png' loading=lazy><img src='cases/smooth-tmlr/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/smooth-tmlr/pages/ref-3.png' loading=lazy><img src='cases/smooth-tmlr/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/smooth-tmlr/pages/ref-4.png' loading=lazy><img src='cases/smooth-tmlr/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/smooth-tmlr/pages/ref-5.png' loading=lazy><img src='cases/smooth-tmlr/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/smooth-tmlr/pages/ref-6.png' loading=lazy><img src='cases/smooth-tmlr/pages/out-6.png' loading=lazy></div>
+<h2 id='bloated-neurips'>bloated-neurips <span class=muted>@preview/bloated-neurips:0.8.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 19→0, list_items 114→185, tables 1→0, equations 11→7, links 18→16, footnotes 2→0 · pictures 0, shapes 0, text boxes 0, line breaks 3</p>
+<p class=muted>Pages 19/13 · first line offset 183.5 pt · drift {'median': 1323.0, 'p90': 3880.4} · words 4983/5215 matched, 99.56% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath, TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 400×4 at (106, 79); p1 vector #000000 397×1 at (108, 132); p3 vector #000000 121×0 at (245, 72); p3 vector #000000 0×121 at (245, 72); p3 vector #000000 0×121 at (366, 72); p3 vector #000000 121×0 at (245, 192); p3 vector #000000 144×0 at (108, 698); p4 vector #000000 171×1 at (221, 99); p4 vector #000000 120×0 at (221, 116); p4 vector #000000 170×0 at (221, 133); p4 vector #000000 171×1 at (221, 183) · changed: p2 vector #000000 5×0 at (176, 150) resized to 7×0; p3 vector #000000 5×0 at (267, 463) resized to 7×0; p1 vector #000000 5×0 at (362, 587) resized to 7×0; p3 vector #000000 5×0 at (142, 392) resized to 7×0 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 2302, &quot;ragged_before&quot;: 9, &quot;ragged_after&quot;: 9}</p>
+<div class=pair><img src='cases/bloated-neurips/pages/ref-1.png' loading=lazy><img src='cases/bloated-neurips/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/bloated-neurips/pages/ref-2.png' loading=lazy><img src='cases/bloated-neurips/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/bloated-neurips/pages/ref-3.png' loading=lazy><img src='cases/bloated-neurips/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/bloated-neurips/pages/ref-4.png' loading=lazy><img src='cases/bloated-neurips/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/bloated-neurips/pages/ref-5.png' loading=lazy><img src='cases/bloated-neurips/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/bloated-neurips/pages/ref-6.png' loading=lazy><img src='cases/bloated-neurips/pages/out-6.png' loading=lazy></div>
+<h2 id='charged-ieee'>charged-ieee <span class=muted>@preview/charged-ieee:0.1.4</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2660'>#2660</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 4→0, list_items 0→2, tables 1→3, equations 1→1, links 8→8, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 1</p>
+<p class=muted>Pages 4/2 · first line offset 315.6 pt · drift {'median': 712.1, 'p90': 1617.4} · words 1235/1275 matched, 95.38% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath, TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 31×31 at (422, 501); p2 vector #efefef 136×13 at (107, 111); p2 vector #efefef 136×13 at (107, 137); p2 vector #efefef 136×13 at (107, 164); p2 vector #efefef 136×13 at (107, 191) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 862, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
+<div class=pair><img src='cases/charged-ieee/pages/ref-1.png' loading=lazy><img src='cases/charged-ieee/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/charged-ieee/pages/ref-2.png' loading=lazy><img src='cases/charged-ieee/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/charged-ieee/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/charged-ieee/pages/out-4.png' loading=lazy></div>
+<h2 id='margin-row-numbers'>margin-row-numbers <span class=muted>cases/margin-row-numbers</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2657'>#2657</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 1→1, list_items 0→0, tables 1→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 14.1 pt · drift {'median': 108.0, 'p90': 188.8} · words 73/86 matched, 89.04% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 30, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 4}</p>
+<div class=pair><img src='cases/margin-row-numbers/pages/ref-1.png' loading=lazy><img src='cases/margin-row-numbers/pages/out-1.png' loading=lazy></div>
+<h2 id='runin-heading'>runin-heading <span class=muted>cases/runin-heading</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2675'>#2675</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 4→2, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 14.1 pt · drift {'median': 43.4, 'p90': 57.0} · words 115/115 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 73, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/runin-heading/pages/ref-1.png' loading=lazy><img src='cases/runin-heading/pages/out-1.png' loading=lazy></div>
+<h2 id='appreciated-letter'>appreciated-letter <span class=muted>@preview/appreciated-letter:0.1.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 4</p>
+<p class=muted>Pages 1/1 · first line offset 29.2 pt · drift {'median': 118.5, 'p90': 131.6} · words 128/137 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted PTSans. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 76, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
+<div class=pair><img src='cases/appreciated-letter/pages/ref-1.png' loading=lazy><img src='cases/appreciated-letter/pages/out-1.png' loading=lazy></div>
+<h2 id='fine-lncs'>fine-lncs <span class=muted>@preview/fine-lncs:0.6.5</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2675'>#2675</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 5→1, list_items 0→5, tables 1→2, equations 3→3, links 13→19, footnotes 2→0 · pictures 1, shapes 0, text boxes 0, line breaks 6</p>
+<p class=muted>Pages 3/3 · first line offset -27.8 pt · drift {'median': 169.1, 'p90': 441.9} · words 497/585 matched, 96.18% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCM10, NewCMMath. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 0×71 at (134, 572); p1 vector #000000 0×71 at (207, 572); p1 vector #000000 0×71 at (388, 572); p1 vector #000000 0×71 at (465, 572); p1 vector #000000 332×0 at (134, 572); p1 vector #000000 332×0 at (134, 582); p1 vector #000000 332×0 at (134, 642); p1 vector #000000 58×0 at (134, 653); p2 vector #000000 58×0 at (134, 642); p2 vector #87898c 1×127 at (150, 226) · changed: p2 vector #231f20 8×5 at (135, 236) resized to 5×4; p2 vector #231f20 8×5 at (135, 223) resized to 5×4; p2 vector #231f20 8×5 at (135, 249) resized to 5×4; p2 vector #231f20 8×5 at (135, 261) resized to 5×4; p2 vector #231f20 27×1 at (193, 250) resized to 19×1; p2 vector #bf4c49 27×1 at (193, 262) resized to 20×1; p2 vector #87898c 3×128 at (148, 226) resized to 2×92; p2 vector #231f20 7×5 at (258, 361) resized to 6×4; p2 vector #231f20 7×5 at (313, 361) resized to 6×4; p2 vector #231f20 8×5 at (135, 274) resized to 6×4; p2 vector #87898c 333×1 at (151, 353) resized to 239×1; p2 vector #ffffff 333×127 at (151, 226) resized to 239×91 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 18, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 263, &quot;ragged_before&quot;: 4, &quot;ragged_after&quot;: 6}</p>
+<div class=pair><img src='cases/fine-lncs/pages/ref-1.png' loading=lazy><img src='cases/fine-lncs/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/fine-lncs/pages/ref-2.png' loading=lazy><img src='cases/fine-lncs/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/fine-lncs/pages/ref-3.png' loading=lazy><img src='cases/fine-lncs/pages/out-3.png' loading=lazy></div>
+<h2 id='chapter-heading'>chapter-heading <span class=muted>cases/chapter-heading</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2642'>#2642</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 4→1, list_items 0→3, tables 0→0, equations 0→0, links 3→3, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 12.9 pt · drift {'median': 22.9, 'p90': 39.3} · words 187/190 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 127, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/chapter-heading/pages/ref-1.png' loading=lazy><img src='cases/chapter-heading/pages/out-1.png' loading=lazy></div>
+<h2 id='auto-columns'>auto-columns <span class=muted>cases/auto-columns</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2508'>#2508</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 1→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset -0.2 pt · drift {'median': 27.9, 'p90': 69.6} · words 25/27 matched, 92.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted TeXGyreTermes. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #000000 1×74 at (72, 71); p1 vector #000000 1×74 at (116, 71); p1 vector #000000 1×74 at (505, 71); p1 vector #000000 1×74 at (540, 71); p1 vector #000000 470×1 at (71, 72); p1 vector #000000 470×1 at (71, 108); p1 vector #000000 470×1 at (71, 126); p1 vector #000000 470×1 at (71, 143) · changed: p1 vector #000000 470×1 at (71, 90) resized to 397×1 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 1, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 3, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 3}</p>
+<div class=pair><img src='cases/auto-columns/pages/ref-1.png' loading=lazy><img src='cases/auto-columns/pages/out-1.png' loading=lazy></div>
+<h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2656'>#2656</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 4→1, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 28.2 pt · drift {'median': 28.2, 'p90': 36.7} · words 74/82 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 11, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/margin-grid-heading/pages/ref-1.png' loading=lazy><img src='cases/margin-grid-heading/pages/out-1.png' loading=lazy></div>
+<h2 id='equations'>equations <span class=muted>cases/equations</span></h2>
+<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2713'>#2713</a></p>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 5→5, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
+<p class=muted>Pages 1/1 · first line offset 14.0 pt · drift {'median': 19.4, 'p90': 24.6} · words 19/36 matched, 94.74% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LibertinusSerif, NewCMMath. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: none · changed: p1 vector #000000 28×1 at (207, 138) resized to 36×1; p1 vector #000000 6×1 at (324, 169) resized to 7×1 · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 16, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
+<div class=pair><img src='cases/equations/pages/ref-1.png' loading=lazy><img src='cases/equations/pages/out-1.png' loading=lazy></div>

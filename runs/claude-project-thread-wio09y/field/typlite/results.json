@@ -1,0 +1,2094 @@
+{
+ "meta": {
+  "metrics_version": 41,
+  "converter": "typlite",
+  "converter_version": "typlite 0.15.2",
+  "reference": "typst-py 0.15.2",
+  "renderer": "libreoffice",
+  "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks, embedded faces over installed ones",
+  "today": "2026-01-01",
+  "started": "2026-12-15T01:53:43+00:00",
+  "finished": "2026-12-15T01:53:53+00:00"
+ },
+ "cases": {
+  "abiding-ifacconf": {
+   "split": "tuning",
+   "spec": "@preview/abiding-ifacconf:0.2.1",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/abiding-ifacconf/0.2.1/lib.typ:38:2\n   \u2502\n38 \u2502   set document(title: title, author: authors.map(author => author.name))\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "appreciated-letter": {
+   "split": "tuning",
+   "spec": "@preview/appreciated-letter:0.1.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/appreciated-letter/0.1.0/lib.typ:23:2\n   \u2502\n23 \u2502   set page(margin: (top: 2cm))\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "article-two-column": {
+   "split": "probe",
+   "spec": "cases/article-two-column",
+   "issues": [
+    2731
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: iguration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/article-two-column/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"us-letter\", margin: 0.75in, numbering: \"1\")\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "athena-tu-darmstadt-thesis": {
+   "split": "tuning",
+   "spec": "@preview/athena-tu-darmstadt-thesis:0.1.2",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: xcharter",
+    "unknown font family: xcharter"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: document set rules are not allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/athena-tu-darmstadt-thesis/0.1.2/template/tudapub.typ:201:2\n    \u2502  \n201 \u2502 \u256d   set document(\n202 \u2502 \u2502     title: title,\n203 \u2502 \u2502     author: author\n204 \u2502 \u2502   )\n    \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "auto-columns": {
+   "split": "probe",
+   "spec": "cases/auto-columns",
+   "issues": [
+    2508
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/auto-columns/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"us-letter\", margin: 1in)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "basic-report": {
+   "split": "tuning",
+   "spec": "@preview/basic-report:0.5.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/basic-report/0.5.0/lib.typ:24:2\n   \u2502\n24 \u2502   set document(title: doc-title, author: author)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "basic-resume": {
+   "split": "tuning",
+   "spec": "@preview/basic-resume:0.2.10",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/basic-resume/0.2.10/src/resume.typ:23:2\n   \u2502\n23 \u2502   set document(author: author, title: author)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "bloated-neurips": {
+   "split": "tuning",
+   "spec": "@preview/bloated-neurips:0.8.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: times new roman",
+    "unknown font family: nimbus roman"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/bloated-neurips/0.8.0/neurips2023.typ:271:2\n    \u2502  \n271 \u2502 \u256d   set document(\n272 \u2502 \u2502     title: title,\n273 \u2502 \u2502     author: format-author-names(authors),\n274 \u2502 \u2502     keywords: keywords,\n275 \u2502 \u2502     date: date,\n276 \u2502 \u2502   )\n    \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "bookly": {
+   "split": "tuning",
+   "spec": "@preview/bookly:5.3.1",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: lete sans math"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/bookly/5.3.1/src/bookly.typ:25:2\n   \u2502\n25 \u2502   set document(author: to-string(author), title: title)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "brilliant-cv": {
+   "split": "tuning",
+   "spec": "@preview/brilliant-cv:4.1.1",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: font awesome 7 free",
+    "unknown font family: font awesome 7 brands",
+    "unknown font family: font awesome 7 free solid"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: ners\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/brilliant-cv/4.1.1/src/lib.typ:170:2\n    \u2502  \n170 \u2502 \u256d   set page(\n171 \u2502 \u2502     paper: paper-size,\n172 \u2502 \u2502     margin: _page-margin(paper-size),\n173 \u2502 \u2502     footer: context _cv._cv-footer(metadata),\n174 \u2502 \u2502   )\n    \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "bubble": {
+   "split": "tuning",
+   "spec": "@preview/bubble:0.2.2",
+   "issues": [
+    2710
+   ],
+   "reference_warnings": [
+    "unknown font family: source sans pro"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/bubble/0.2.2/lib.typ:17:2\n   \u2502\n17 \u2502   set document(author: author, title: title)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "card-in-grid": {
+   "split": "probe",
+   "spec": "cases/card-in-grid",
+   "issues": [
+    2655
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/card-in-grid/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 2cm)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "chapter-heading": {
+   "split": "probe",
+   "spec": "cases/chapter-heading",
+   "issues": [
+    2642
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/chapter-heading/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 2.5cm)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "charged-ieee": {
+   "split": "tuning",
+   "spec": "@preview/charged-ieee:0.1.4",
+   "issues": [
+    2660
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/charged-ieee/0.1.4/lib.typ:32:2\n   \u2502\n32 \u2502   set document(title: title, author: authors.map(author => author.name))\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "check-six": {
+   "split": "tuning",
+   "spec": "@preview/check-six:0.1.0",
+   "issues": [
+    2678
+   ],
+   "reference_warnings": [
+    "unknown font family: arial",
+    "unknown font family: helvetica"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/check-six/0.1.0/lib.typ:197:2\n    \u2502\n197 \u2502   set document(title: title)\n    \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "classic-jmlr": {
+   "split": "tuning",
+   "spec": "@preview/classic-jmlr:0.7.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: times new roman",
+    "unknown font family: latin modern roman",
+    "unknown font family: cmu serif",
+    "unknown font family: serif"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1:  not allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/classic-jmlr/0.7.0/jmlr.typ:241:2\n    \u2502  \n241 \u2502 \u256d   set document(title: title, author: meta-authors, keywords: keywords,\n242 \u2502 \u2502                date: date)\n    \u2502 \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "classy-german-invoice": {
+   "split": "tuning",
+   "spec": "@preview/classy-german-invoice:0.3.2",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: ed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/classy-german-invoice/0.3.2/lib.typ:31:2\n   \u2502\n31 \u2502   set page(paper: \"a4\", margin: (x: 20%, y: 20%, top: 20%, bottom: 20%))\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "clean-dhbw": {
+   "split": "tuning",
+   "spec": "@preview/clean-dhbw:0.6.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1:  allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/clean-dhbw/0.6.0/lib.typ:165:2\n    \u2502\n165 \u2502   set document(title: title, author: authors.map(author => author.name))\n    \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "clean-math-thesis": {
+   "split": "tuning",
+   "spec": "@preview/clean-math-thesis:0.4.0",
+   "issues": [
+    2642
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/clean-math-thesis/0.4.0/lib.typ:50:0\n   \u2502\n50 \u2502 set document(author: author, title: title)\n   \u2502 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "content-sized-cells": {
+   "split": "probe",
+   "spec": "cases/content-sized-cells",
+   "issues": [
+    2508
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/content-sized-cells/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a5\", margin: 2cm)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "cover-svg": {
+   "split": "probe",
+   "spec": "cases/cover-svg",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/cover-svg/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 64pt)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "curves": {
+   "split": "probe",
+   "spec": "cases/curves",
+   "issues": [
+    2660
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/curves/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 2.5cm)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "dashing-dept-news": {
+   "split": "tuning",
+   "spec": "@preview/dashing-dept-news:0.1.1",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/dashing-dept-news/0.1.1/lib.typ:25:2\n   \u2502\n25 \u2502   set document(title: title)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "definitely-not-isec-thesis": {
+   "split": "tuning",
+   "spec": "@preview/definitely-not-isec-thesis:2.0.1",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: es/preview/definitely-not-isec-thesis/2.0.0/src/lib.typ:80:2\n   \u2502  \n80 \u2502     #set document(\n   \u2502 \u256d\u2500\u2500\u2500\u2500^\n81 \u2502 \u2502     title: title,\n82 \u2502 \u2502     author: if type(author) == content { author.text } else { author.at(0).text },\n83 \u2502 \u2502     keywords: content-to-string(keywords.join(\", \"))\n84 \u2502 \u2502   )\n   \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "elsearticle": {
+   "split": "tuning",
+   "spec": "@preview/elsearticle:3.1.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: xits",
+    "unknown font family: xits math",
+    "unknown font family: xits"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1:  /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/elsearticle/3.1.0/src/elsearticle.typ:131:2\n    \u2502  \n131 \u2502 \u256d   set page(\n132 \u2502 \u2502     paper: els-paper,\n133 \u2502 \u2502     numbering: \"1\",\n134 \u2502 \u2502     margin: els-margins,\n    \u00b7 \u2502\n137 \u2502 \u2502     // columns: els-columns\n138 \u2502 \u2502   )\n    \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "equations": {
+   "split": "probe",
+   "spec": "cases/equations",
+   "issues": [
+    2713
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/equations/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 2.5cm)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "fh-joanneum-iit-thesis": {
+   "split": "tuning",
+   "spec": "@preview/fh-joanneum-iit-thesis:2.4.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/fh-joanneum-iit-thesis/2.4.0/lib.typ:193:2\n    \u2502\n193 \u2502   set document(title: title, author: author)\n    \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "fill-in-lines": {
+   "split": "probe",
+   "spec": "cases/fill-in-lines",
+   "issues": [
+    2677,
+    2610
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/fill-in-lines/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"us-letter\", margin: 1in)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "fine-lncs": {
+   "split": "tuning",
+   "spec": "@preview/fine-lncs:0.6.5",
+   "issues": [
+    2675
+   ],
+   "reference_warnings": [
+    "unknown font family: new computer modern mono"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: ment set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/fine-lncs/0.6.5/src/lib.typ:49:2\n   \u2502\n49 \u2502   set document(author: authors.map(a => a.name), title: title)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "fireside": {
+   "split": "tuning",
+   "spec": "@preview/fireside:1.0.0",
+   "issues": [
+    2653
+   ],
+   "reference_warnings": [
+    "unknown font family: hk grotesk",
+    "`show par: set block(spacing: ..)` has no effect anymore"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/fireside/1.0.0/lib.typ:12:2\n   \u2502\n12 \u2502   set page(fill: background, margin: margin)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "graceful-genetics": {
+   "split": "tuning",
+   "spec": "@preview/graceful-genetics:0.2.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1:  inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/graceful-genetics/0.2.0/src/impl.typ:62:4\n   \u2502  \n62 \u2502 \u256d     set page(\n63 \u2502 \u2502       paper: \"a4\",\n64 \u2502 \u2502       margin: (top: 1.9cm, bottom: 1in, x: 1.6cm),\n65 \u2502 \u2502       columns: 2\n66 \u2502 \u2502     )\n   \u2502 \u2570\u2500\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "gradient-sidebar": {
+   "split": "probe",
+   "spec": "cases/gradient-sidebar",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1:  #set page(paper: \"a4\", margin: (left: 200pt, rest: 48pt),\n  \u2502 \u256d\u2500\u2500^\n3 \u2502 \u2502   background: place(left + top, rect(width: 170pt, height: 100%,\n4 \u2502 \u2502     fill: gradient.linear(rgb(\"#15233b\"), rgb(\"#2c4a7a\"), angle: 90deg))))\n  \u2502 \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "grape-suite": {
+   "split": "tuning",
+   "spec": "@preview/grape-suite:4.0.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: .0.0/src/seminar-paper.typ:190:8\n    \u2502  \n190 \u2502 \u256d         set page(\n191 \u2502 \u2502             margin: if page-margins != none { page-margins } else {\n192 \u2502 \u2502                 (top: 2.5cm, bottom: 2.5cm, right: 4cm)\n193 \u2502 \u2502             },\n    \u00b7 \u2502\n220 \u2502 \u2502                 },\n221 \u2502 \u2502         )\n    \u2502 \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "half-point-column": {
+   "split": "probe",
+   "spec": "cases/half-point-column",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: rs\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/half-point-column/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: (left: 207pt, right: 31pt, top: 64pt, bottom: 64pt))\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "imprecv": {
+   "split": "tuning",
+   "spec": "@preview/imprecv:1.0.1",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: linux libertine",
+    "unknown font family: consolas",
+    "unknown font family: linux libertine",
+    "unknown font family: linux libertine",
+    "unknown font family: linux libertine"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: ses/imprecv/project/__wrap_md_main.typ:28:4\n   \u2502  \n28 \u2502 \u256d     set page(\n29 \u2502 \u2502         paper: \"us-letter\", // a4, us-letter\n30 \u2502 \u2502         numbering: \"1 / 1\",\n31 \u2502 \u2502         number-align: center, // left, center, right\n32 \u2502 \u2502         margin: 1.25cm, // 1.25cm, 1.87cm, 2.5cm\n33 \u2502 \u2502     )\n   \u2502 \u2570\u2500\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "inline-box-gaps": {
+   "split": "probe",
+   "spec": "cases/inline-box-gaps",
+   "issues": [
+    2710
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/inline-box-gaps/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 2.5cm)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "inline-gap-tabs": {
+   "split": "probe",
+   "spec": "cases/inline-gap-tabs",
+   "issues": [
+    2710
+   ],
+   "reference_warnings": [],
+   "warnings": {},
+   "layout": {
+    "words_ref": 39,
+    "words_out": 39,
+    "words_matched": 39,
+    "pages_ref": 1,
+    "pages_out": 1,
+    "content": 100.0,
+    "order": 100.0,
+    "recall": 100.0,
+    "precision": 100.0,
+    "strict": 10.26,
+    "placement": 91.43,
+    "spacing": null,
+    "breaks": 89.47,
+    "drift_pt": {
+     "median": 28.2,
+     "p90": 30.5
+    },
+    "first_line_offset_pt": 30.5,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 0,
+     "list_items": 0,
+     "tables": 0,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 1,
+     "tables": 0,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "line_breaks": 0,
+     "pictures": 0,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": null,
+    "kinds": {}
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 0,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": 0.0,
+    "shapes_by_size": 0.0,
+    "shapes_by_count": 0.0,
+    "drawings_ref": 1,
+    "drawings_out": 0,
+    "lost": [
+     "p1 vector #e6e6e6 9\u00d711 at (237, 69)"
+    ],
+    "changed": [],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "DejaVuSansMono",
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LiberationMono",
+     "LiberationSerif"
+    ],
+    "substituted": [
+     "LibertinusSerif"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
+   "editability": {
+    "follow": null,
+    "drawings": 0,
+    "gaps": 100.0,
+    "gap_pairs": 19,
+    "ragged_before": 0,
+    "ragged_after": 0
+   },
+   "status": "ok",
+   "scores": {
+    "content": 100.0,
+    "placement": 91.43,
+    "spacing": null,
+    "breaks": 89.47,
+    "strict": 10.26,
+    "structure": null,
+    "paint": 100.0,
+    "shapes": 0.0,
+    "follow": null,
+    "gaps": 100.0,
+    "page_ratio": 1.0,
+    "text": 100.0,
+    "layout": 10.26,
+    "editability": 100.0
+   }
+  },
+  "ledger-rail": {
+   "split": "tuning",
+   "spec": "@preview/ledger-rail:0.1.0",
+   "issues": [
+    2655
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/ledger-rail/0.1.0/lib.typ:247:2\n    \u2502\n247 \u2502   set document(title: [#labels.title #number])\n    \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "margin-grid-heading": {
+   "split": "probe",
+   "spec": "cases/margin-grid-heading",
+   "issues": [
+    2656
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/margin-grid-heading/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: (left: 3.5cm, rest: 2cm))\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "margin-row-numbers": {
+   "split": "probe",
+   "spec": "cases/margin-row-numbers",
+   "issues": [
+    2657
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/margin-row-numbers/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 2.5cm)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "minimal-cv": {
+   "split": "tuning",
+   "spec": "@preview/minimal-cv:0.2.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: o-word-bench/runs/typlite/cases/minimal-cv/project/__wrap_md_main.typ:5:1\n   \u2502  \n 5 \u2502   #set document(\n   \u2502 \u256d\u2500\u2500^\n 6 \u2502 \u2502   title: \"Curriculum Vitae\",\n 7 \u2502 \u2502   author: \"John Doe <john@doe>\",\n 8 \u2502 \u2502   keywords: (\"cv\", \"resume\"),\n 9 \u2502 \u2502   date: datetime(year: 1999, month: 12, day: 31),\n10 \u2502 \u2502 )\n   \u2502 \u2570\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "modern-cv": {
+   "split": "tuning",
+   "spec": "@preview/modern-cv:0.10.0",
+   "issues": [
+    2644
+   ],
+   "reference_warnings": [
+    "unknown font family: source sans pro",
+    "unknown font family: font awesome 7 free",
+    "unknown font family: font awesome 7 brands"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: cv/0.10.0/lib.typ:417:4\n    \u2502  \n417 \u2502 \u256d     set document(\n418 \u2502 \u2502       author: author.firstname + \" \" + author.lastname,\n419 \u2502 \u2502       title: lflib._linguify(\"resume\", lang: language, from: lang_data).ok,\n420 \u2502 \u2502       description: desc,\n421 \u2502 \u2502       keywords: keywords,\n422 \u2502 \u2502     )\n    \u2502 \u2570\u2500\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "moderner-cv": {
+   "split": "tuning",
+   "spec": "@preview/moderner-cv:0.2.2",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: font awesome 7 free",
+    "unknown font family: font awesome 7 brands"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/moderner-cv/0.2.2/lib.typ:182:3\n    \u2502  \n182 \u2502     #set page(\n    \u2502 \u256d\u2500\u2500\u2500\u2500^\n183 \u2502 \u2502     paper: paper,\n184 \u2502 \u2502     margin: margin,\n185 \u2502 \u2502   )\n    \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "orange-book": {
+   "split": "tuning",
+   "spec": "@preview/orange-book:0.7.1",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/orange-book/0.7.1/lib.typ:312:2\n    \u2502\n312 \u2502   set document(author: author, title: title)\n    \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "page-anchored-shapes": {
+   "split": "probe",
+   "spec": "cases/page-anchored-shapes",
+   "issues": [
+    2610
+   ],
+   "reference_warnings": [],
+   "warnings": {},
+   "layout": {
+    "words_ref": 50,
+    "words_out": 50,
+    "words_matched": 50,
+    "pages_ref": 1,
+    "pages_out": 1,
+    "content": 100.0,
+    "order": 100.0,
+    "recall": 100.0,
+    "precision": 100.0,
+    "strict": 14.0,
+    "placement": 100.0,
+    "spacing": null,
+    "breaks": 89.8,
+    "drift_pt": {
+     "median": 30.5,
+     "p90": 37.2
+    },
+    "first_line_offset_pt": 30.5,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 0,
+     "list_items": 0,
+     "tables": 0,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 2,
+     "tables": 0,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "line_breaks": 0,
+     "pictures": 0,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": null,
+    "kinds": {}
+   },
+   "visual": {
+    "paint": 99.52,
+    "painted_cells_ref": 4,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": 0.0,
+    "shapes_by_size": 0.0,
+    "shapes_by_count": 0.0,
+    "drawings_ref": 5,
+    "drawings_out": 0,
+    "lost": [
+     "p1 vector #0074d9 113\u00d728 at (71, 120)",
+     "p1 vector #ff4136 87\u00d71 at (232, 175)",
+     "p1 vector #ff4136 1\u00d759 at (232, 175)",
+     "p1 vector #ff4136 1\u00d759 at (318, 175)",
+     "p1 vector #ff4136 87\u00d71 at (232, 233)"
+    ],
+    "changed": [],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LiberationSerif"
+    ],
+    "substituted": [
+     "LibertinusSerif"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
+   "editability": {
+    "follow": null,
+    "drawings": 0,
+    "gaps": 100.0,
+    "gap_pairs": 17,
+    "ragged_before": 0,
+    "ragged_after": 0
+   },
+   "status": "ok",
+   "scores": {
+    "content": 100.0,
+    "placement": 100.0,
+    "spacing": null,
+    "breaks": 89.8,
+    "strict": 14.0,
+    "structure": null,
+    "paint": 99.52,
+    "shapes": 0.0,
+    "follow": null,
+    "gaps": 100.0,
+    "page_ratio": 1.0,
+    "text": 100.0,
+    "layout": 14.0,
+    "editability": 100.0
+   }
+  },
+  "page-own-callout": {
+   "split": "probe",
+   "spec": "cases/page-own-callout",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: Field notes #h(1fr) #context counter(page).display()],\n4 \u2502 \u2502   background: context if here().page() == 2 {\n5 \u2502 \u2502     place(dx: 60pt, dy: 300pt, polygon(fill: rgb(101, 89, 76, 36),\n6 \u2502 \u2502       (0pt, 2pt), (240pt, 0pt), (476pt, 3pt), (474pt, 104pt), (230pt, 102pt), (2pt, 105pt)))\n7 \u2502 \u2502   })\n  \u2502 \u2570\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "page-tint": {
+   "split": "probe",
+   "spec": "cases/page-tint",
+   "issues": [
+    2658,
+    2653
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: onfiguration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/page-tint/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"us-letter\", fill: rgb(\"#f3ead7\"), margin: 1in)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "paragraphs-in-cell": {
+   "split": "probe",
+   "spec": "cases/paragraphs-in-cell",
+   "issues": [
+    2653
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: ion is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/paragraphs-in-cell/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"us-letter\", margin: 1in, fill: rgb(\"#fbf4e6\"))\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "pesha": {
+   "split": "tuning",
+   "spec": "@preview/pesha:0.5.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: hk grotesk"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: e not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/pesha/0.5.0/lib.typ:12:2\n   \u2502  \n12 \u2502 \u256d   set document(\n13 \u2502 \u2502     title: name,\n14 \u2502 \u2502     author: name,\n15 \u2502 \u2502     keywords: (name, \"curriculum vitae\", \"cv\", \"resume\"),\n16 \u2502 \u2502   )\n   \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "pro-letter": {
+   "split": "tuning",
+   "spec": "@preview/pro-letter:0.1.1",
+   "issues": [
+    2677
+   ],
+   "reference_warnings": [
+    "pagebreak may not occur inside of a paragraph and was ignored",
+    "parbreak may not occur inside of a paragraph and was ignored",
+    "parbreak may not occur inside of a paragraph and was ignored",
+    "parbreak may not occur inside of a paragraph and was ignored",
+    "parbreak may not occur inside of a paragraph and was ignored",
+    "parbreak may not occur inside of a paragraph and was ignored",
+    "v may not occur inside of a paragraph and was ignored",
+    "parbreak may not occur inside of a paragraph and was ignored"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: ntainers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/pro-letter/0.1.1/lib.typ:67:2\n   \u2502  \n67 \u2502 \u256d   set page(\n68 \u2502 \u2502     paper: paper,\n69 \u2502 \u2502     margin: margin,\n70 \u2502 \u2502     footer: align(right, context(counter(page).display(\"1 of 1\", both: true))),\n71 \u2502 \u2502   )\n   \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "quick-minutes": {
+   "split": "tuning",
+   "spec": "@preview/quick-minutes:1.2.5",
+   "issues": [
+    2656
+   ],
+   "reference_warnings": [
+    "the numeral system `latin` cannot represent zero"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1:     \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/quick-minutes/1.2.5/quick-minutes.typ:814:2\n    \u2502  \n814 \u2502 \u256d   set page(\n815 \u2502 \u2502     header: {\n816 \u2502 \u2502       let formatted-date = if (date == none) {\n817 \u2502 \u2502         [XX.XX.XXXX]\n    \u00b7 \u2502\n881 \u2502 \u2502     },\n882 \u2502 \u2502   )\n    \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "red-agora": {
+   "split": "tuning",
+   "spec": "@preview/red-agora:0.2.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/red-agora/0.2.0/lib.typ:44:2\n   \u2502\n44 \u2502   set document(author: authors, title: title)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "repeat-leaders": {
+   "split": "probe",
+   "spec": "cases/repeat-leaders",
+   "issues": [],
+   "reference_warnings": [],
+   "warnings": {},
+   "layout": {
+    "words_ref": 5,
+    "words_out": 5,
+    "words_matched": 5,
+    "pages_ref": 1,
+    "pages_out": 1,
+    "content": 100.0,
+    "order": 100.0,
+    "recall": 100.0,
+    "precision": 100.0,
+    "strict": 20.0,
+    "placement": 33.33,
+    "spacing": null,
+    "breaks": 100.0,
+    "drift_pt": {
+     "median": 30.5,
+     "p90": 30.5
+    },
+    "first_line_offset_pt": 30.5,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 0,
+     "list_items": 0,
+     "tables": 0,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 2,
+     "tables": 0,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "line_breaks": 0,
+     "pictures": 0,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": null,
+    "kinds": {}
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 0,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": 0.0,
+    "shapes_by_size": 0.0,
+    "shapes_by_count": 0.0,
+    "drawings_ref": 1,
+    "drawings_out": 0,
+    "lost": [
+     "p1 vector #000000 113\u00d70 at (108, 79)"
+    ],
+    "changed": [],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LiberationSerif"
+    ],
+    "substituted": [
+     "LibertinusSerif"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
+   "editability": {
+    "follow": null,
+    "drawings": 0,
+    "gaps": 100.0,
+    "gap_pairs": 1,
+    "ragged_before": 0,
+    "ragged_after": 0
+   },
+   "status": "ok",
+   "scores": {
+    "content": 100.0,
+    "placement": 33.33,
+    "spacing": null,
+    "breaks": 100.0,
+    "strict": 20.0,
+    "structure": null,
+    "paint": 100.0,
+    "shapes": 0.0,
+    "follow": null,
+    "gaps": 100.0,
+    "page_ratio": 1.0,
+    "text": 100.0,
+    "layout": 20.0,
+    "editability": 100.0
+   }
+  },
+  "right-column-dates": {
+   "split": "probe",
+   "spec": "cases/right-column-dates",
+   "issues": [
+    2644
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/right-column-dates/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"us-letter\", margin: 0.7in)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "rounded-pills": {
+   "split": "probe",
+   "spec": "cases/rounded-pills",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/rounded-pills/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 64pt)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "rubber-article": {
+   "split": "tuning",
+   "spec": "@preview/rubber-article:0.5.2",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: word-bench/typst-to-word-bench/corpus/packages/preview/rubber-article/0.5.2/src/styles.typ:100:2\n    \u2502  \n100 \u2502 \u256d   set page(\n101 \u2502 \u2502     margin: page-margins,\n102 \u2502 \u2502     numbering: page-numbering,\n103 \u2502 \u2502     number-align: page-numbering-align,\n104 \u2502 \u2502     paper: page-paper,\n105 \u2502 \u2502   )\n    \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "rule-under-heading": {
+   "split": "probe",
+   "spec": "cases/rule-under-heading",
+   "issues": [
+    2678
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: age configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/rule-under-heading/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"us-letter\", margin: 0.75in, columns: 2)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "runin-heading": {
+   "split": "probe",
+   "spec": "cases/runin-heading",
+   "issues": [
+    2675
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/runin-heading/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 2.5cm)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "sepia-memo": {
+   "split": "tuning",
+   "spec": "@preview/sepia-memo:0.4.1",
+   "issues": [
+    2658
+   ],
+   "reference_warnings": [
+    "unknown font family: garamond-math"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: t set rules are not allowed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/sepia-memo/0.4.1/src/sepia-memo.typ:215:2\n    \u2502\n215 \u2502   set document(title: title, author: authors.map(_plain))\n    \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "smallcaps-heading-rule": {
+   "split": "probe",
+   "spec": "cases/smallcaps-heading-rule",
+   "issues": [
+    2711
+   ],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/smallcaps-heading-rule/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"us-letter\", margin: 0.8in)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "smooth-tmlr": {
+   "split": "tuning",
+   "spec": "@preview/smooth-tmlr:0.7.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: latin modern roman",
+    "unknown font family: cmu serif",
+    "unknown font family: latin modern sans",
+    "unknown font family: new computer modern sans",
+    "unknown font family: cmu sans serif",
+    "unknown font family: latin modern sans",
+    "unknown font family: new computer modern sans",
+    "unknown font family: cmu sans serif",
+    "unknown font family: latin modern sans",
+    "unknown font family: new computer modern sans",
+    "unknown font family: cmu sans serif"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: owed inside of containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/smooth-tmlr/0.7.0/tmlr.typ:254:2\n    \u2502  \n254 \u2502 \u256d   set document(\n255 \u2502 \u2502     title: title,\n256 \u2502 \u2502     author: author,\n257 \u2502 \u2502     keywords: keywords,\n258 \u2502 \u2502     date: date)\n    \u2502 \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "tiled-background": {
+   "split": "probe",
+   "spec": "cases/tiled-background",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: ap_md_main.typ:7:1\n   \u2502  \n 7 \u2502   #set page(paper: \"a4\", margin: 64pt, background: {\n   \u2502 \u256d\u2500\u2500^\n 8 \u2502 \u2502   place(rect(width: 100%, height: 100%, fill: grain))\n 9 \u2502 \u2502   place(rect(width: 100%, height: 100%, fill: gradient.radial(white.transparentize(100%), black.transparentize(85%))))\n10 \u2502 \u2502 })\n   \u2502 \u2570\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "tonguetoquill-usaf-memo": {
+   "split": "tuning",
+   "spec": "@preview/tonguetoquill-usaf-memo:5.2.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: copperplate cc"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: word-bench/corpus/packages/preview/tonguetoquill-usaf-memo/5.2.0/src/frontmatter.typ:108:2\n    \u2502  \n108 \u2502 \u256d   set page(\n109 \u2502 \u2502     paper: \"us-letter\",\n110 \u2502 \u2502     // AFH 33-337 \u00a74: \"Use 1-inch margins on the left, right and bottom\"\n111 \u2502 \u2502     margin: (\n    \u00b7 \u2502\n154 \u2502 \u2502     },\n155 \u2502 \u2502   )\n    \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "translucent-rounded-box": {
+   "split": "probe",
+   "spec": "cases/translucent-rounded-box",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: page configuration is not allowed inside of containers\n  \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/translucent-rounded-box/project/__wrap_md_main.typ:2:1\n  \u2502\n2 \u2502 #set page(paper: \"a4\", margin: 64pt)\n  \u2502  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "ttuile": {
+   "split": "tuning",
+   "spec": "@preview/ttuile:0.2.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: hk grotesk",
+    "unknown font family: hk grotesk",
+    "unknown font family: hk grotesk"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: or: page configuration is not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/ttuile/0.2.0/ttuile.typ:44:2\n   \u2502  \n44 \u2502 \u256d   set page(\n45 \u2502 \u2502     paper: \"a4\",\n46 \u2502 \u2502     margin: (\n47 \u2502 \u2502       left: 2cm,\n   \u00b7 \u2502\n95 \u2502 \u2502     ],\n96 \u2502 \u2502   )\n   \u2502 \u2570\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "unequivocal-ams": {
+   "split": "tuning",
+   "spec": "@preview/unequivocal-ams:0.1.2",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: new computer modern mono"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: error: document set rules are not allowed inside of containers\n   \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/unequivocal-ams/0.1.2/lib.typ:41:2\n   \u2502\n41 \u2502   set document(title: title, author: names)\n   \u2502   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "yagenda": {
+   "split": "tuning",
+   "spec": "@preview/yagenda:0.1.0",
+   "issues": [
+    2657
+   ],
+   "reference_warnings": [
+    "unknown font family: source sans pro",
+    "unknown font family: source sans pro"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typlite exited 1: containers\n    \u250c\u2500 /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/yagenda/0.1.0/agenda.typ:99:0\n    \u2502  \n 99 \u2502 \u256d set page(\"a4\",\n100 \u2502 \u2502   margin:(top: 2cm,\n101 \u2502 \u2502   bottom: 2cm,\n102 \u2502 \u2502   left: 2.5cm, right: 2cm), flipped: true)\n    \u2502 \u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500^",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  }
+ }
+}
