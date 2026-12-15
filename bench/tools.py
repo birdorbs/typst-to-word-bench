@@ -48,6 +48,8 @@ class LibreOffice:
     KEEP_BLANKS = 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}'
     PARITY_BREAK = re.compile(rb'<w:type w:val="(odd|even)Page"')
     EMBEDDED = re.compile(rb'<w:font w:name="([^"]+)">(?:(?!</w:font>).)*?<w:embed', re.S)
+    FONT = re.compile(rb'<w:font w:name="([^"]+)">.*?</w:font>', re.S)
+    EMBED = re.compile(rb"<w:embed(?:Regular|Bold|Italic|BoldItalic)\b[^>]*/>")
 
     def __init__(self):
         self.binary = shutil.which("soffice") or shutil.which("libreoffice")
@@ -57,7 +59,7 @@ class LibreOffice:
 
     def version(self) -> str:
         out = subprocess.run([self.binary, "--version"], capture_output=True, text=True).stdout.strip()
-        return f"{out}, blank pages kept after odd/even-page breaks, embedded faces over installed ones"
+        return f"{out}, blank pages kept after odd/even-page breaks, installed faces over embedded ones"
 
     def render(self, case_id: str, docx: Path, pdf: Path, log: Path, fonts: Path | None) -> None:
         outdir = pdf.parent / "lo"
@@ -65,9 +67,7 @@ class LibreOffice:
         env = dict(os.environ)
         if fonts is not None:
             env["FONTCONFIG_FILE"] = str(fonts)
-        embedded = self._embedded(docx)
-        if embedded:
-            env["FONTCONFIG_FILE"] = str(self._hiding(embedded, fonts, outdir / f"{docx.stem}.fonts.conf"))
+        source = self._without_installed_embeds(docx, env, outdir / docx.name)
         _run(
             [
                 self.binary,
@@ -77,7 +77,7 @@ class LibreOffice:
                 self.KEEP_BLANKS if self._parity_breaks(docx) else self.FILTER,
                 "--outdir",
                 str(outdir),
-                str(docx),
+                str(source),
             ],
             log,
             env=env,
@@ -88,31 +88,34 @@ class LibreOffice:
         produced.replace(pdf)
 
     @classmethod
-    def _embedded(cls, docx: Path) -> list[str]:
+    def _without_installed_embeds(cls, docx: Path, env: dict, dest: Path) -> Path:
+        """`docx`, or a copy at `dest` whose font table embeds no face of a
+        family `env`'s fontconfig installs."""
         try:
             with zipfile.ZipFile(docx) as z:
                 table = z.read("word/fontTable.xml")
         except (zipfile.BadZipFile, KeyError):
-            return []
-        return sorted({m.decode("utf-8", "replace") for m in cls.EMBEDDED.findall(table)})
+            return docx
+        embedded = {m.decode("utf-8", "replace") for m in cls.EMBEDDED.findall(table)}
+        if not embedded:
+            return docx
+        listed = subprocess.run(["fc-list", ":", "family"], capture_output=True, text=True, env=env).stdout
+        installed = {f.strip() for line in listed.splitlines() for f in line.split(",")}
+        drop = embedded & installed
+        if not drop:
+            return docx
 
-    @staticmethod
-    def _hiding(families: list[str], fonts: Path | None, conf: Path) -> Path:
-        """A fontconfig file over `fonts` (the system's when None) in which no
-        installed face of `families` is listed."""
-        from xml.sax.saxutils import escape
+        def unembed(m: re.Match) -> bytes:
+            name = m.group(1).decode("utf-8", "replace")
+            return cls.EMBED.sub(b"", m.group(0)) if name in drop else m.group(0)
 
-        base = fonts.resolve() if fonts is not None else Path(os.environ.get("FONTCONFIG_FILE", "/etc/fonts/fonts.conf"))
-        rejects = "".join(
-            f'    <rejectfont><pattern><patelt name="family"><string>{escape(f)}</string></patelt></pattern></rejectfont>\n'
-            for f in families
-        )
-        conf.write_text(
-            '<?xml version="1.0"?>\n<!DOCTYPE fontconfig SYSTEM "fonts.dtd">\n<fontconfig>\n'
-            f'  <include ignore_missing="yes">{escape(str(base))}</include>\n'
-            f"  <selectfont>\n{rejects}  </selectfont>\n</fontconfig>\n"
-        )
-        return conf
+        with zipfile.ZipFile(docx) as src, zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as out:
+            for item in src.infolist():
+                data = src.read(item)
+                if item.filename == "word/fontTable.xml":
+                    data = cls.FONT.sub(unembed, data)
+                out.writestr(item, data)
+        return dest
 
     def _parity_breaks(self, docx: Path) -> bool:
         try:
