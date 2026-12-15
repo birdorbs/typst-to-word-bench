@@ -87,6 +87,31 @@ def _ship_fonts(project: Path) -> None:
                 _link(f, dest / f.name)
 
 
+def _font_files(d: Path) -> set[Path]:
+    return {f for f in d.glob("*") if f.suffix.lower() in benv.FONT_SUFFIXES} if d.is_dir() else set()
+
+
+def _family(f: Path) -> str | None:
+    try:
+        out = subprocess.run(["fc-scan", "--format", "%{family[0]}\n", str(f)], capture_output=True, text=True,
+                             timeout=60).stdout
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    return out.splitlines()[0].strip() if out.strip() else None
+
+
+def _drop_second_builds(fonts: Path, shipped: set[Path]) -> None:
+    """Removes each face `quillmark adopt` added of a family the bench already
+    shipped, so the quill holds the build every other tool in the run sees.
+    Two builds of one family can share their advances and differ in the
+    Windows ascent and descent Word lays lines out with, and a renderer
+    offered both takes either from one print to the next."""
+    families = {_family(f) for f in shipped} - {None}
+    for f in _font_files(fonts) - shipped:
+        if _family(f) in families:
+            f.unlink()
+
+
 def _link(src: Path, target: Path) -> None:
     if target.exists():
         return
@@ -151,7 +176,9 @@ class Quillmark(Converter):
     def convert(self, project: Path, entry: str, docx: Path, log: Path, env: dict) -> None:
         if not (project / "Quill.yaml").exists():
             _ship_fonts(project)
+            shipped = _font_files(project / "assets" / "fonts")
             run([*self.cli(), "adopt", entry, "--json"], log, env=env, cwd=project)
+            _drop_second_builds(project / "assets" / "fonts", shipped)
         render = [str(self.qmcli)] if self.qmcli else [*self.cli()]
         cmd = [*render, "render", str(project), "--today", benv.TODAY.isoformat(), "-o", str(docx), "--json"]
         proc = run(cmd, log, env=env, cwd=project)
