@@ -7,8 +7,8 @@
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks",
   "today": "2026-01-01",
-  "started": "2026-12-15T00:51:37+00:00",
-  "finished": "2026-12-15T00:52:03+00:00"
+  "started": "2026-12-15T04:24:49+00:00",
+  "finished": "2026-12-15T04:25:30+00:00"
  },
  "cases": {
   "abiding-ifacconf": {
@@ -1711,6 +1711,7 @@
     "`show par: set block(spacing: ..)` has no effect anymore"
    ],
    "warnings": {},
+   "edit_error": "soffice exited 1: Warning: failed to launch javaldx - java may not function correctly\nterminate called after throwing an instance of 'com::sun::star::lang::WrappedTargetRuntimeException'\nUnspecified Application Error",
    "layout": {
     "words_ref": 308,
     "words_out": 0,
@@ -1783,8 +1784,6 @@
     "ok": false
    },
    "editability": {
-    "follow": null,
-    "drawings": 0,
     "gaps": null,
     "gap_pairs": 0,
     "ragged_before": 0,
