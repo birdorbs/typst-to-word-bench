@@ -11,13 +11,13 @@
   "pages_ref": 1,
   "pages_out": 1,
   "content": 100.0,
-  "order": 95.0,
+  "order": 100.0,
   "recall": 100.0,
   "precision": 100.0,
   "strict": 73.0,
   "placement": 100.0,
-  "spacing": 100.0,
-  "breaks": 92.71,
+  "spacing": 95.22,
+  "breaks": 92.93,
   "drift_pt": {
    "median": 3.3,
    "p90": 3.3
@@ -96,8 +96,8 @@
  "scores": {
   "content": 100.0,
   "placement": 100.0,
-  "spacing": 100.0,
-  "breaks": 92.71,
+  "spacing": 95.22,
+  "breaks": 92.93,
   "strict": 73.0,
   "structure": null,
   "paint": 96.67,

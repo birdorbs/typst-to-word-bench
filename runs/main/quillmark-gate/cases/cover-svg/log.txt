@@ -43,19 +43,19 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/cover-svg/pr
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/cover-svg/out.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/cover-svg/edited.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-6_cjha4z --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/cover-svg/inline.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/inline.pdf using filter : writer_pdf_Export
 

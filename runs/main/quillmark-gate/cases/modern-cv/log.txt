@@ -158,19 +158,19 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/modern-cv/pr
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-ewha98a4 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/modern-cv/out.docx as a Writer document -> /bench/runs/ci/cases/modern-cv/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-ewha98a4 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/modern-cv/edited.docx as a Writer document -> /bench/runs/ci/cases/modern-cv/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-exkhy89m --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-ewha98a4 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/modern-cv/lo /bench/runs/ci/cases/modern-cv/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/modern-cv/inline.docx as a Writer document -> /bench/runs/ci/cases/modern-cv/lo/inline.pdf using filter : writer_pdf_Export
 
