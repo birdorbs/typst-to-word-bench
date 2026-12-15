@@ -5,10 +5,10 @@
   "converter_version": "typlite 0.15.2",
   "reference": "typst-py 0.15.2",
   "renderer": "libreoffice",
-  "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks, embedded faces over installed ones",
+  "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks, installed faces over embedded ones",
   "today": "2026-01-01",
-  "started": "2026-12-15T01:53:43+00:00",
-  "finished": "2026-12-15T01:53:53+00:00"
+  "started": "2026-12-15T02:12:27+00:00",
+  "finished": "2026-12-15T02:12:36+00:00"
  },
  "cases": {
   "abiding-ifacconf": {

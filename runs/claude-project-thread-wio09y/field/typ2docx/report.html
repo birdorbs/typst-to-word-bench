@@ -7,7 +7,7 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>typ2docx: typ2docx 0.8.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks, embedded faces over installed ones) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T01:53:38+00:00</p>
+<p class=muted>typ2docx: typ2docx 0.8.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks, installed faces over embedded ones) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T02:12:21+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 40 cases, 20 failed · medians content 30.36, placement 39.38, spacing 34.02, breaks 42.83, strict 1.65, structure 0.0, shapes 0.0, paint 6.43, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
@@ -84,19 +84,19 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 project should compile: [SourceDiagnostic { severity: Error, span: Span(4262331485236308), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;compact-title&quot;)), Call(Some(&quot;basic-report&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bookly'>bookly <span class=muted>@preview/bookly:5.3.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: med&gt;&#x27; (1053) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: med&gt;&#x27; (1057) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: &quot;unable to get the current date&quot;, trace: [Import, Import, Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='brilliant-cv'>brilliant-cv <span class=muted>@preview/brilliant-cv:4.1.1</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (662) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (661) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bubble'>bubble <span class=muted>@preview/bubble:0.2.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (593) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (586) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='chapter-heading'>chapter-heading <span class=muted>cases/chapter-heading</span></h2>
@@ -133,13 +133,13 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='clean-dhbw'>clean-dhbw <span class=muted>@preview/clean-dhbw:0.6.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (731) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (736) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='clean-math-thesis'>clean-math-thesis <span class=muted>@preview/clean-math-thesis:0.4.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (597) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (635) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='definitely-not-isec-thesis'>definitely-not-isec-thesis <span class=muted>@preview/definitely-not-isec-thesis:2.0.1</span></h2>
@@ -163,7 +163,7 @@ warning: unknown font family: xits
 101 │   set math.equation(numbering: (..n) =&gt; text(font: textfont, numbering(&quot;(1a)&quot;, ..n)) , supplement: none)
     │                                                    ^^^^^^^^</p>
 <h2 id='fh-joanneum-iit-thesis'>fh-joanneum-iit-thesis <span class=muted>@preview/fh-joanneum-iit-thesis:2.4.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: nnamed&gt;&#x27; (1258) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: nnamed&gt;&#x27; (1275) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;thesis&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='fill-in-lines'>fill-in-lines <span class=muted>cases/fill-in-lines</span></h2>
@@ -196,7 +196,7 @@ Identifier &quot;physica&quot; not found</p>
 project should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: &quot;unable to get the current date&quot;, trace: [Import, Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='imprecv'>imprecv <span class=muted>@preview/imprecv:1.0.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: unnamed&gt;&#x27; (663) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: unnamed&gt;&#x27; (669) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;endnote&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
@@ -208,14 +208,13 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='modern-cv'>modern-cv <span class=muted>@preview/modern-cv:0.10.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (530) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (569) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='moderner-cv'>moderner-cv <span class=muted>@preview/moderner-cv:0.2.2</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ^^^^^^^^
+<p class=down>Failed at convert: typ2docx exited 1: ngs.warn(
 
-
-thread &#x27;&lt;unnamed&gt;&#x27; (1064) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (1074) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='page-own-callout'>page-own-callout <span class=muted>cases/page-own-callout</span></h2>
@@ -246,7 +245,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='quick-minutes'>quick-minutes <span class=muted>@preview/quick-minutes:1.2.5</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (227) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (231) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='red-agora'>red-agora <span class=muted>@preview/red-agora:0.2.0</span></h2>
@@ -269,7 +268,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='rubber-article'>rubber-article <span class=muted>@preview/rubber-article:0.5.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (767) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (770) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='rule-under-heading'>rule-under-heading <span class=muted>cases/rule-under-heading</span></h2>
@@ -298,7 +297,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='smooth-tmlr'>smooth-tmlr <span class=muted>@preview/smooth-tmlr:0.7.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (941) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (944) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='tiled-background'>tiled-background <span class=muted>cases/tiled-background</span></h2>
@@ -320,7 +319,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='ttuile'>ttuile <span class=muted>@preview/ttuile:0.2.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (720) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (726) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bloated-neurips'>bloated-neurips <span class=muted>@preview/bloated-neurips:0.8.0</span></h2>
@@ -463,7 +462,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <div class=pair><img src='cases/yagenda/pages/ref-2.png' loading=lazy><img src='cases/yagenda/pages/out-2.png' loading=lazy></div>
 <div class=pair><img src='cases/yagenda/pages/ref-3.png' loading=lazy><img src='cases/yagenda/pages/out-3.png' loading=lazy></div>
 <h2 id='basic-resume'>basic-resume <span class=muted>@preview/basic-resume:0.2.10</span></h2>
-<p class=muted>Structure (PDF tags → Word): headings 6→0, list_items 23→0, tables 0→4, equations 0→0, links 7→16, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 9</p>
+<p class=muted>Structure (PDF tags → Word): headings 6→0, list_items 23→0, tables 0→4, equations 0→0, links 7→17, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 9</p>
 <p class=muted>Pages 2/1 · first line offset -0.1 pt · drift {'median': 22.3, 'p90': 34.7} · words 423/452 matched, 96.45% in order</p>
 <p class=down>Fonts substituted in the renderer: substituted NewCM10. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p1 vector #000000 541×1 at (36, 678); p1 vector #26428b 84×0 at (36, 71); p1 vector #26428b 64×0 at (216, 71); p1 vector #26428b 70×0 at (301, 71); p1 vector #26428b 95×0 at (387, 71); p1 vector #26428b 40×0 at (498, 71); p1 vector #26428b 72×0 at (168, 518); p1 vector #26428b 65×0 at (165, 613) · changed: none · extra: none</p>
