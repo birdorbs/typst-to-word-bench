@@ -37,19 +37,19 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/curves/proje
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-er40c646 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dc5737q_ --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/out.docx
 [exit 0]
 convert /bench/runs/ci/cases/curves/out.docx as a Writer document -> /bench/runs/ci/cases/curves/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-er40c646 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dc5737q_ --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/edited.docx
 [exit 0]
 convert /bench/runs/ci/cases/curves/edited.docx as a Writer document -> /bench/runs/ci/cases/curves/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-er40c646 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-dc5737q_ --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/curves/lo /bench/runs/ci/cases/curves/inline.docx
 [exit 0]
 convert /bench/runs/ci/cases/curves/inline.docx as a Writer document -> /bench/runs/ci/cases/curves/lo/inline.pdf using filter : writer_pdf_Export
 
