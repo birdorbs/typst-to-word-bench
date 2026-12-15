@@ -7,8 +7,8 @@
   "renderer": "libreoffice",
   "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks",
   "today": "2026-01-01",
-  "started": "2026-12-14T20:36:07+00:00",
-  "finished": "2026-12-14T20:37:31+00:00"
+  "started": "2026-12-15T00:37:00+00:00",
+  "finished": "2026-12-15T00:38:58+00:00"
  },
  "cases": {
   "abiding-ifacconf": {
@@ -256,6 +256,31 @@
     "text": 100.0,
     "layout": 100.0,
     "editability": 100.0
+   }
+  },
+  "arkheion": {
+   "split": "heldout",
+   "spec": "@preview/arkheion:0.1.3",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typ2docx exited 1:  panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(281758416872487), message: \"package requires Typst 0.15.0 or newer (current version is 0.14.1)\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
    }
   },
   "article-two-column": {
@@ -699,7 +724,7 @@
      "paragraphs": 24,
      "tables": 4,
      "equations": 0,
-     "links": 16,
+     "links": 17,
      "footnotes": 0,
      "line_breaks": 9,
      "pictures": 0,
@@ -927,7 +952,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: med>' (1063) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: \"unable to get the current date\", trace: [Import, Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: med>' (1313) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: \"unable to get the current date\", trace: [Import, Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -956,7 +981,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (651) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (646) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -985,7 +1010,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (589) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (580) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1756,7 +1781,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (740) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (835) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -1783,7 +1808,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (620) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (611) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -2539,7 +2564,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: nnamed>' (1227) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: \"unable to get the current date\", trace: [Call(Some(\"thesis\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: nnamed>' (1483) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: \"unable to get the current date\", trace: [Call(Some(\"thesis\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -3073,7 +3098,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ad '<unnamed>' (1173) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: \"unable to get the current date\", trace: [Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ad '<unnamed>' (1462) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: \"unable to get the current date\", trace: [Import, Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -3198,6 +3223,31 @@
     "editability": 100.0
    }
   },
+  "ilm": {
+   "split": "heldout",
+   "spec": "@preview/ilm:3.1.0",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typ2docx exited 1:  panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(281588328424857), message: \"package requires Typst 0.15.0 or newer (current version is 0.14.1)\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
   "imprecv": {
    "split": "tuning",
    "spec": "@preview/imprecv:1.0.1",
@@ -3211,7 +3261,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: unnamed>' (675) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: \"unable to get the current date\", trace: [Call(Some(\"endnote\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: unnamed>' (688) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: \"unable to get the current date\", trace: [Call(Some(\"endnote\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -3458,6 +3508,153 @@
     "editability": 100.0
    }
   },
+  "invoice-maker": {
+   "split": "heldout",
+   "spec": "@preview/invoice-maker:1.1.0",
+   "issues": [],
+   "reference_warnings": [],
+   "warnings": {},
+   "layout": {
+    "words_ref": 109,
+    "words_out": 107,
+    "words_matched": 102,
+    "pages_ref": 1,
+    "pages_out": 1,
+    "content": 94.45,
+    "order": 93.14,
+    "recall": 93.58,
+    "precision": 95.33,
+    "strict": 72.48,
+    "placement": 65.52,
+    "spacing": 100.0,
+    "breaks": 82.95,
+    "drift_pt": {
+     "median": 0.3,
+     "p90": 0.5
+    },
+    "first_line_offset_pt": 0.6,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 3,
+     "list_items": 0,
+     "tables": 4,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "figures": 1
+    },
+    "converted": {
+     "paragraphs": 88,
+     "tables": 2,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "line_breaks": 2,
+     "pictures": 1,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": 25.0,
+    "kinds": {
+     "headings": 0.0,
+     "tables": 50.0
+    }
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 0,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": 76.86,
+    "shapes_by_size": 85.99,
+    "shapes_by_count": 67.74,
+    "drawings_ref": 10,
+    "drawings_out": 10,
+    "lost": [],
+    "changed": [
+     "p1 vector #000000 255\u00d70 at (170, 648) resized to 431\u00d70",
+     "p1 vector #000000 255\u00d70 at (170, 703) resized to 431\u00d70",
+     "p1 vector #f5f5f5 254\u00d755 at (171, 648) resized to 431\u00d755"
+    ],
+    "extra": [
+     "p1 vector #000000 456\u00d70 at (65, 592)"
+    ]
+   },
+   "fonts": {
+    "ref": [
+     "LiberationSans"
+    ],
+    "out": [
+     "LiberationSans"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
+   "editability": {
+    "follow": 100.0,
+    "drawings": 4,
+    "gaps": 100.0,
+    "gap_pairs": 35,
+    "ragged_before": 3,
+    "ragged_after": 3
+   },
+   "status": "ok",
+   "scores": {
+    "content": 94.45,
+    "placement": 65.52,
+    "spacing": 100.0,
+    "breaks": 82.95,
+    "strict": 72.48,
+    "structure": 25.0,
+    "paint": 100.0,
+    "shapes": 76.86,
+    "follow": 100.0,
+    "gaps": 100.0,
+    "page_ratio": 1.0,
+    "text": 94.45,
+    "layout": 72.48,
+    "editability": 100.0
+   }
+  },
+  "kunskap": {
+   "split": "heldout",
+   "spec": "@preview/kunskap:0.1.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: hack nerd font",
+    "unknown font family: hack",
+    "unknown font family: source sans pro",
+    "unknown font family: source sans pro",
+    "unknown font family: source sans pro",
+    "unknown font family: source sans pro",
+    "unknown font family: source sans pro"
+   ],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typ2docx exited 1: rn(\n\nthread '<unnamed>' (1034) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(849052281065758), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
   "ledger-rail": {
    "split": "tuning",
    "spec": "@preview/ledger-rail:0.1.0",
@@ -3581,6 +3778,121 @@
     "page_ratio": 1.0,
     "text": 64.66,
     "layout": 44.05,
+    "editability": 100.0
+   }
+  },
+  "letter-pro": {
+   "split": "heldout",
+   "spec": "@preview/letter-pro:3.0.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: source sans pro"
+   ],
+   "warnings": {},
+   "layout": {
+    "words_ref": 109,
+    "words_out": 105,
+    "words_matched": 105,
+    "pages_ref": 1,
+    "pages_out": 1,
+    "content": 98.13,
+    "order": 100.0,
+    "recall": 96.33,
+    "precision": 100.0,
+    "strict": 93.58,
+    "placement": 100.0,
+    "spacing": 100.0,
+    "breaks": 98.04,
+    "drift_pt": {
+     "median": 0.6,
+     "p90": 0.6
+    },
+    "first_line_offset_pt": 1.2,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 0,
+     "list_items": 1,
+     "tables": 0,
+     "equations": 0,
+     "links": 2,
+     "footnotes": 0,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 15,
+     "tables": 0,
+     "equations": 0,
+     "links": 2,
+     "footnotes": 0,
+     "line_breaks": 9,
+     "pictures": 0,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": 50.0,
+    "kinds": {
+     "list_items": 0.0,
+     "links": 100.0
+    }
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 0,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": 0.0,
+    "shapes_by_size": 0.0,
+    "shapes_by_count": 0.0,
+    "drawings_ref": 4,
+    "drawings_out": 0,
+    "lost": [
+     "p1 vector #000000 150\u00d70 at (71, 139)",
+     "p1 vector #000000 7\u00d70 at (14, 298)",
+     "p1 vector #000000 12\u00d70 at (14, 421)",
+     "p1 vector #000000 7\u00d70 at (14, 595)"
+    ],
+    "changed": [],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
+   "editability": {
+    "follow": null,
+    "drawings": 0,
+    "gaps": 100.0,
+    "gap_pairs": 32,
+    "ragged_before": 1,
+    "ragged_after": 1
+   },
+   "status": "ok",
+   "scores": {
+    "content": 98.13,
+    "placement": 100.0,
+    "spacing": 100.0,
+    "breaks": 98.04,
+    "strict": 93.58,
+    "structure": 50.0,
+    "paint": 100.0,
+    "shapes": 0.0,
+    "follow": null,
+    "gaps": 100.0,
+    "page_ratio": 1.0,
+    "text": 98.13,
+    "layout": 93.58,
     "editability": 100.0
    }
   },
@@ -3958,7 +4270,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (566) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: arn(\n\nthread '<unnamed>' (564) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: \"unable to get the current date\", trace: [Import], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -3986,7 +4298,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ngs.warn(\n\nthread '<unnamed>' (1067) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ngs.warn(\n\nthread '<unnamed>' (1340) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -4775,7 +5087,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (232) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (227) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -5254,7 +5566,7 @@
    "reference_warnings": [],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (775) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (877) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -5495,6 +5807,164 @@
     "editability": 100.0
    }
   },
+  "scholarly-epfl-thesis": {
+   "split": "heldout",
+   "spec": "@preview/scholarly-epfl-thesis:0.2.0",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: latin modern sans",
+    "unknown font family: utopia latex",
+    "unknown font family: iosevka"
+   ],
+   "warnings": {},
+   "layout": {
+    "words_ref": 3462,
+    "words_out": 3410,
+    "words_matched": 3351,
+    "pages_ref": 30,
+    "pages_out": 34,
+    "content": 97.52,
+    "order": 99.73,
+    "recall": 96.79,
+    "precision": 98.27,
+    "strict": 1.88,
+    "placement": 98.61,
+    "spacing": 100.0,
+    "breaks": 93.9,
+    "drift_pt": {
+     "median": 842.1,
+     "p90": 3351.2
+    },
+    "first_line_offset_pt": 0.3,
+    "page_ratio": 1.133
+   },
+   "structure": {
+    "reference": {
+     "headings": 20,
+     "list_items": 3,
+     "tables": 1,
+     "equations": 3,
+     "links": 38,
+     "footnotes": 2,
+     "figures": 8
+    },
+    "converted": {
+     "paragraphs": 254,
+     "tables": 15,
+     "equations": 3,
+     "links": 8,
+     "footnotes": 0,
+     "line_breaks": 32,
+     "pictures": 16,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": 36.84,
+    "kinds": {
+     "headings": 0.0,
+     "list_items": 0.0,
+     "tables": 100.0,
+     "equations": 100.0,
+     "links": 21.05,
+     "footnotes": 0.0
+    }
+   },
+   "visual": {
+    "paint": 97.95,
+    "painted_cells_ref": 287,
+    "painted_cells_out": 229
+   },
+   "drawings": {
+    "shapes": 27.92,
+    "shapes_by_size": 42.04,
+    "shapes_by_count": 13.79,
+    "drawings_ref": 172,
+    "drawings_out": 47,
+    "lost": [
+     "p1 vector #ff0000 29\u00d736 at (128, 520)",
+     "p1 vector #ff0000 26\u00d715 at (162, 520)",
+     "p1 vector #ff0000 26\u00d736 at (194, 520)",
+     "p1 vector #ff0000 17\u00d77 at (170, 535)",
+     "p1 vector #ff0000 8\u00d715 at (162, 542)",
+     "p4 vector #000000 100\u00d744 at (0, 185)",
+     "p5 vector #000000 100\u00d744 at (-31, 185)",
+     "p6 vector #000000 100\u00d744 at (0, 185)",
+     "p7 vector #000000 100\u00d744 at (-31, 185)",
+     "p8 vector #000000 100\u00d744 at (0, 185)",
+     "p9 vector #000000 100\u00d744 at (-31, 185)",
+     "p10 vector #000000 100\u00d744 at (0, 185)"
+    ],
+    "changed": [
+     "p18 vector #000000 3\u00d74 at (246, 177) rasterized",
+     "p18 vector #000000 118\u00d7118 at (264, 116) rasterized",
+     "p10 vector #993333 3\u00d73 at (277, 271) rasterized",
+     "p16 vector #993333 3\u00d73 at (230, 614) rasterized",
+     "p25 vector #993333 3\u00d73 at (291, 379) rasterized",
+     "p30 vector #993333 3\u00d73 at (227, 373) rasterized",
+     "3 vectors rasterized as one picture, moved to p1 125\u00d737 at (104, 520)",
+     "6 vectors rasterized as one picture, moved to p19 60\u00d77 at (285, 244)"
+    ],
+    "extra": [
+     "p20 picture 203\u00d7152 at (197, 33)",
+     "p21 picture 203\u00d7152 at (197, 33)",
+     "p20 picture 199\u00d7152 at (114, 212)",
+     "p30 vector #000000 455\u00d70 at (99, 79)",
+     "p31 vector #000000 452\u00d70 at (68, 79)",
+     "p33 vector #000000 452\u00d70 at (68, 79)",
+     "p32 vector #000000 16\u00d725 at (83, 186)",
+     "p16 vector #000000 379\u00d71 at (216, 389)",
+     "p16 vector #000000 379\u00d70 at (216, 406)",
+     "p16 vector #000000 379\u00d71 at (216, 475)",
+     "p13 vector #000000 11\u00d725 at (83, 186)",
+     "p16 vector #000000 11\u00d725 at (52, 186)"
+    ]
+   },
+   "fonts": {
+    "ref": [
+     "FiraMono",
+     "LibertinusSerif",
+     "NewCMMath"
+    ],
+    "out": [
+     "FiraMono",
+     "LiberationSerif",
+     "LibertinusSerif",
+     "OpenSymbol"
+    ],
+    "substituted": [
+     "NewCMMath"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
+   "editability": {
+    "follow": 100.0,
+    "drawings": 21,
+    "gaps": 100.0,
+    "gap_pairs": 2310,
+    "ragged_before": 19,
+    "ragged_after": 18
+   },
+   "status": "ok",
+   "scores": {
+    "content": 97.52,
+    "placement": 98.61,
+    "spacing": 100.0,
+    "breaks": 93.9,
+    "strict": 1.88,
+    "structure": 36.84,
+    "paint": 97.95,
+    "shapes": 27.92,
+    "follow": 100.0,
+    "gaps": 100.0,
+    "page_ratio": 1.133,
+    "text": 97.52,
+    "layout": 1.88,
+    "editability": 100.0
+   }
+  },
   "sepia-memo": {
    "split": "tuning",
    "spec": "@preview/sepia-memo:0.4.1",
@@ -5507,6 +5977,147 @@
    "status": "failed",
    "failed_at": "convert",
    "error": "typ2docx exited 1:  panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(282175550491183), message: \"package requires Typst 0.15.0 or newer (current version is 0.14.1)\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "scores": {
+    "content": 0.0,
+    "placement": 0.0,
+    "spacing": 0.0,
+    "breaks": 0.0,
+    "strict": 0.0,
+    "structure": 0.0,
+    "shapes": 0.0,
+    "paint": 0.0,
+    "follow": null,
+    "gaps": null,
+    "page_ratio": null,
+    "text": 0.0,
+    "layout": 0.0,
+    "editability": null
+   }
+  },
+  "silky-report-insa": {
+   "split": "heldout",
+   "spec": "@preview/silky-report-insa:0.5.3",
+   "issues": [],
+   "reference_warnings": [
+    "unknown font family: arial",
+    "unknown font family: arial",
+    "unknown font family: source serif",
+    "unknown font family: georgia",
+    "unknown font family: arial"
+   ],
+   "warnings": {},
+   "layout": {
+    "words_ref": 27,
+    "words_out": 27,
+    "words_matched": 27,
+    "pages_ref": 2,
+    "pages_out": 2,
+    "content": 100.0,
+    "order": 100.0,
+    "recall": 100.0,
+    "precision": 100.0,
+    "strict": 100.0,
+    "placement": 96.3,
+    "spacing": 100.0,
+    "breaks": 100.0,
+    "drift_pt": {
+     "median": 2.1,
+     "p90": 2.3
+    },
+    "first_line_offset_pt": 1.4,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 0,
+     "list_items": 0,
+     "tables": 0,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "figures": 1
+    },
+    "converted": {
+     "paragraphs": 9,
+     "tables": 1,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "line_breaks": 4,
+     "pictures": 2,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": null,
+    "kinds": {}
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 57,
+    "painted_cells_out": 59
+   },
+   "drawings": {
+    "shapes": 100.0,
+    "shapes_by_size": 100.0,
+    "shapes_by_count": 100.0,
+    "drawings_ref": 3,
+    "drawings_out": 3,
+    "lost": [],
+    "changed": [],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LeagueSpartan",
+     "LiberationSans",
+     "SourceSerif4Roman"
+    ],
+    "out": [
+     "LiberationSans",
+     "SourceSerif4Roman"
+    ],
+    "substituted": [
+     "LeagueSpartan"
+    ],
+    "synthesized": [],
+    "ok": false
+   },
+   "editability": {
+    "follow": null,
+    "drawings": 0,
+    "gaps": 100.0,
+    "gap_pairs": 17,
+    "ragged_before": 0,
+    "ragged_after": 0
+   },
+   "status": "ok",
+   "scores": {
+    "content": 100.0,
+    "placement": 96.3,
+    "spacing": 100.0,
+    "breaks": 100.0,
+    "strict": 100.0,
+    "structure": null,
+    "paint": 100.0,
+    "shapes": 100.0,
+    "follow": null,
+    "gaps": 100.0,
+    "page_ratio": 1.0,
+    "text": 100.0,
+    "layout": 100.0,
+    "editability": 100.0
+   }
+  },
+  "simple-technical-resume": {
+   "split": "heldout",
+   "spec": "@preview/simple-technical-resume:0.1.1",
+   "issues": [],
+   "reference_warnings": [],
+   "status": "failed",
+   "failed_at": "convert",
+   "error": "typ2docx exited 1: 7:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(1164224046828953), message: \"unable to get the current date\", trace: [Call(Some(\"period_worked\")), Call(Some(\"education-heading\"))], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -5652,7 +6263,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (944) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ngs.warn(\n\nthread '<unnamed>' (1210) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -5668,6 +6279,117 @@
     "text": 0.0,
     "layout": 0.0,
     "editability": null
+   }
+  },
+  "starter-journal-article": {
+   "split": "heldout",
+   "spec": "@preview/starter-journal-article:0.5.1",
+   "issues": [],
+   "reference_warnings": [],
+   "warnings": {},
+   "layout": {
+    "words_ref": 352,
+    "words_out": 349,
+    "words_matched": 346,
+    "pages_ref": 1,
+    "pages_out": 1,
+    "content": 98.72,
+    "order": 100.0,
+    "recall": 98.3,
+    "precision": 99.14,
+    "strict": 94.03,
+    "placement": 99.71,
+    "spacing": 100.0,
+    "breaks": 98.83,
+    "drift_pt": {
+     "median": 0.2,
+     "p90": 0.4
+    },
+    "first_line_offset_pt": 0.3,
+    "page_ratio": 1.0
+   },
+   "structure": {
+    "reference": {
+     "headings": 5,
+     "list_items": 0,
+     "tables": 0,
+     "equations": 0,
+     "links": 1,
+     "footnotes": 2,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 14,
+     "tables": 0,
+     "equations": 0,
+     "links": 0,
+     "footnotes": 0,
+     "line_breaks": 3,
+     "pictures": 0,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": 0.0,
+    "kinds": {
+     "headings": 0.0,
+     "links": 0.0,
+     "footnotes": 0.0
+    }
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 0,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": 0.0,
+    "shapes_by_size": 0.0,
+    "shapes_by_count": 0.0,
+    "drawings_ref": 1,
+    "drawings_out": 0,
+    "lost": [
+     "p1 vector #000000 137\u00d71 at (71, 737)"
+    ],
+    "changed": [],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "LibertinusSerif"
+    ],
+    "out": [
+     "LibertinusSerif"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
+   "editability": {
+    "follow": null,
+    "drawings": 0,
+    "gaps": 100.0,
+    "gap_pairs": 207,
+    "ragged_before": 2,
+    "ragged_after": 2
+   },
+   "status": "ok",
+   "scores": {
+    "content": 98.72,
+    "placement": 99.71,
+    "spacing": 100.0,
+    "breaks": 98.83,
+    "strict": 94.03,
+    "structure": 0.0,
+    "paint": 100.0,
+    "shapes": 0.0,
+    "follow": null,
+    "gaps": 100.0,
+    "page_ratio": 1.0,
+    "text": 98.72,
+    "layout": 94.03,
+    "editability": 100.0
    }
   },
   "tiled-background": {
@@ -5925,7 +6647,7 @@
    ],
    "status": "failed",
    "failed_at": "convert",
-   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (736) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
+   "error": "typ2docx exited 1: ings.warn(\n\nthread '<unnamed>' (871) panicked at extract.rs:57:6:\nproject should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: \"unable to get the current date\", trace: [], hints: [] }]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace",
    "scores": {
     "content": 0.0,
     "placement": 0.0,
@@ -6085,6 +6807,114 @@
     "page_ratio": 2.0,
     "text": 91.57,
     "layout": 4.98,
+    "editability": 100.0
+   }
+  },
+  "wonderous-book": {
+   "split": "heldout",
+   "spec": "@preview/wonderous-book:0.1.2",
+   "issues": [],
+   "reference_warnings": [],
+   "warnings": {},
+   "layout": {
+    "words_ref": 2534,
+    "words_out": 2533,
+    "words_matched": 2533,
+    "pages_ref": 14,
+    "pages_out": 15,
+    "content": 99.98,
+    "order": 100.0,
+    "recall": 99.96,
+    "precision": 100.0,
+    "strict": 23.4,
+    "placement": 100.0,
+    "spacing": 100.0,
+    "breaks": 88.46,
+    "drift_pt": {
+     "median": 708.4,
+     "p90": 724.8
+    },
+    "first_line_offset_pt": 1.2,
+    "page_ratio": 1.071
+   },
+   "structure": {
+    "reference": {
+     "headings": 4,
+     "list_items": 0,
+     "tables": 0,
+     "equations": 0,
+     "links": 4,
+     "footnotes": 0,
+     "figures": 0
+    },
+    "converted": {
+     "paragraphs": 49,
+     "tables": 0,
+     "equations": 0,
+     "links": 1,
+     "footnotes": 0,
+     "line_breaks": 3,
+     "pictures": 0,
+     "shapes": 0,
+     "text_boxes": 0,
+     "anchors_in_text_boxes": 0,
+     "fields": {}
+    },
+    "structure": 12.5,
+    "kinds": {
+     "headings": 0.0,
+     "links": 25.0
+    }
+   },
+   "visual": {
+    "paint": 100.0,
+    "painted_cells_ref": 0,
+    "painted_cells_out": 0
+   },
+   "drawings": {
+    "shapes": null,
+    "shapes_by_size": null,
+    "shapes_by_count": null,
+    "drawings_ref": 0,
+    "drawings_out": 0,
+    "lost": [],
+    "changed": [],
+    "extra": []
+   },
+   "fonts": {
+    "ref": [
+     "TeXGyrePagella"
+    ],
+    "out": [
+     "TeXGyrePagella"
+    ],
+    "substituted": [],
+    "synthesized": [],
+    "ok": true
+   },
+   "editability": {
+    "follow": null,
+    "drawings": 0,
+    "gaps": 100.0,
+    "gap_pairs": 1790,
+    "ragged_before": 1,
+    "ragged_after": 1
+   },
+   "status": "ok",
+   "scores": {
+    "content": 99.98,
+    "placement": 100.0,
+    "spacing": 100.0,
+    "breaks": 88.46,
+    "strict": 23.4,
+    "structure": 12.5,
+    "paint": 100.0,
+    "shapes": null,
+    "follow": null,
+    "gaps": 100.0,
+    "page_ratio": 1.071,
+    "text": 99.98,
+    "layout": 23.4,
     "editability": 100.0
    }
   },
