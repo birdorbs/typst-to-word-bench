@@ -19,13 +19,13 @@
   "pages_ref": 2,
   "pages_out": 2,
   "content": 100.0,
-  "order": 99.19,
+  "order": 100.0,
   "recall": 100.0,
   "precision": 100.0,
-  "strict": 99.77,
+  "strict": 99.65,
   "placement": 100.0,
   "spacing": 100.0,
-  "breaks": 99.53,
+  "breaks": 99.3,
   "drift_pt": {
    "median": 0.9,
    "p90": 3.8
@@ -101,7 +101,6 @@
    "LibertinusSerif"
   ],
   "out": [
-   "DejaVuSans",
    "DejaVuSansMono",
    "LibertinusSerif"
   ],
@@ -113,7 +112,7 @@
   "follow": 100.0,
   "drawings": 8,
   "gaps": 100.0,
-  "gap_pairs": 438,
+  "gap_pairs": 458,
   "ragged_before": 37,
   "ragged_after": 36
  },
@@ -122,8 +121,8 @@
   "content": 100.0,
   "placement": 100.0,
   "spacing": 100.0,
-  "breaks": 99.53,
-  "strict": 99.77,
+  "breaks": 99.3,
+  "strict": 99.65,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 99.06,
@@ -131,7 +130,7 @@
   "gaps": 100.0,
   "page_ratio": 1.0,
   "text": 100.0,
-  "layout": 99.77,
+  "layout": 99.65,
   "editability": 100.0
  }
 }

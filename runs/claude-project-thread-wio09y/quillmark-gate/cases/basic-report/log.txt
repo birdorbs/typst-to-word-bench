@@ -69,21 +69,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/basic-report
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/lo/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/basic-report/out.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/basic-report/lo/out.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/lo/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/basic-report/edited.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/basic-report/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-sx8zf41a --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/basic-report/lo /bench/runs/ci/cases/basic-report/lo/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/basic-report/inline.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/basic-report/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/basic-report/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

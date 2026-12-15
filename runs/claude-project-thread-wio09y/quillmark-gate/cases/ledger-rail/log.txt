@@ -40,21 +40,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/ledger-rail/
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/lo/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/ledger-rail/out.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/ledger-rail/lo/out.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/lo/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/ledger-rail/edited.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/ledger-rail/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-hvt7yak5 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ledger-rail/lo /bench/runs/ci/cases/ledger-rail/lo/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/ledger-rail/inline.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/ledger-rail/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/ledger-rail/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

@@ -43,21 +43,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/tiled-backgr
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tiled-background/lo /bench/runs/ci/cases/tiled-background/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tiled-background/lo /bench/runs/ci/cases/tiled-background/lo/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/tiled-background/out.docx as a Writer document -> /bench/runs/ci/cases/tiled-background/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/tiled-background/lo/out.docx as a Writer document -> /bench/runs/ci/cases/tiled-background/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tiled-background/lo /bench/runs/ci/cases/tiled-background/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tiled-background/lo /bench/runs/ci/cases/tiled-background/lo/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/tiled-background/edited.docx as a Writer document -> /bench/runs/ci/cases/tiled-background/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/tiled-background/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/tiled-background/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-fw___vaz --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tiled-background/lo /bench/runs/ci/cases/tiled-background/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/tiled-background/lo /bench/runs/ci/cases/tiled-background/lo/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/tiled-background/inline.docx as a Writer document -> /bench/runs/ci/cases/tiled-background/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/tiled-background/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/tiled-background/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

@@ -8,18 +8,18 @@
  "warnings": {},
  "layout": {
   "words_ref": 420,
-  "words_out": 404,
-  "words_matched": 389,
+  "words_out": 423,
+  "words_matched": 410,
   "pages_ref": 1,
   "pages_out": 1,
-  "content": 94.42,
-  "order": 87.4,
-  "recall": 92.62,
-  "precision": 96.29,
-  "strict": 92.14,
-  "placement": 99.74,
-  "spacing": 81.33,
-  "breaks": 99.13,
+  "content": 97.27,
+  "order": 86.59,
+  "recall": 97.62,
+  "precision": 96.93,
+  "strict": 97.14,
+  "placement": 99.75,
+  "spacing": 80.63,
+  "breaks": 99.15,
   "drift_pt": {
    "median": 6.4,
    "p90": 7.4
@@ -58,9 +58,9 @@
   }
  },
  "visual": {
-  "paint": 85.83,
+  "paint": 88.45,
   "painted_cells_ref": 371,
-  "painted_cells_out": 340
+  "painted_cells_out": 357
  },
  "drawings": {
   "shapes": 99.01,
@@ -92,36 +92,37 @@
    "PlayfairDisplay"
   ],
   "out": [
-   "Inter",
+   "Inter"
+  ],
+  "substituted": [
    "PlayfairDisplay"
   ],
-  "substituted": [],
   "synthesized": [],
-  "ok": true
+  "ok": false
  },
  "editability": {
   "follow": null,
   "drawings": 0,
   "gaps": 100.0,
-  "gap_pairs": 250,
+  "gap_pairs": 269,
   "ragged_before": 0,
   "ragged_after": 0
  },
  "status": "ok",
  "scores": {
-  "content": 94.42,
-  "placement": 99.74,
-  "spacing": 81.33,
-  "breaks": 99.13,
-  "strict": 92.14,
+  "content": 97.27,
+  "placement": 99.75,
+  "spacing": 80.63,
+  "breaks": 99.15,
+  "strict": 97.14,
   "structure": 100.0,
-  "paint": 85.83,
+  "paint": 88.45,
   "shapes": 99.01,
   "follow": null,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 94.42,
-  "layout": 92.14,
+  "text": 97.27,
+  "layout": 97.14,
   "editability": 100.0
  }
 }

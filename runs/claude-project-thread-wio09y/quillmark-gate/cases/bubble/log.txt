@@ -77,23 +77,23 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/bubble/proje
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/lo/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/bubble/out.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/bubble/lo/out.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 libpng warning: iCCP: profile 'Laptop Internal LCD Monitor': 0h: PCS illuminant is not D50
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/lo/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/bubble/edited.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/bubble/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 libpng warning: iCCP: profile 'Laptop Internal LCD Monitor': 0h: PCS illuminant is not D50
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-y3johehr --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/bubble/lo /bench/runs/ci/cases/bubble/lo/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/bubble/inline.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/bubble/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/bubble/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 libpng warning: iCCP: profile 'Laptop Internal LCD Monitor': 0h: PCS illuminant is not D50
