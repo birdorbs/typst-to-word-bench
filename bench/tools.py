@@ -47,9 +47,6 @@ class LibreOffice:
     FILTER = "pdf:writer_pdf_Export"
     KEEP_BLANKS = 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}'
     PARITY_BREAK = re.compile(rb'<w:type w:val="(odd|even)Page"')
-    EMBEDDED = re.compile(rb'<w:font w:name="([^"]+)">(?:(?!</w:font>).)*?<w:embed', re.S)
-    FONT = re.compile(rb'<w:font w:name="([^"]+)">.*?</w:font>', re.S)
-    EMBED = re.compile(rb"<w:embed(?:Regular|Bold|Italic|BoldItalic)\b[^>]*/>")
 
     def __init__(self):
         self.binary = shutil.which("soffice") or shutil.which("libreoffice")
@@ -59,7 +56,7 @@ class LibreOffice:
 
     def version(self) -> str:
         out = subprocess.run([self.binary, "--version"], capture_output=True, text=True).stdout.strip()
-        return f"{out}, blank pages kept after odd/even-page breaks, installed faces over embedded ones"
+        return f"{out}, blank pages kept after odd/even-page breaks"
 
     def render(self, case_id: str, docx: Path, pdf: Path, log: Path, fonts: Path | None) -> None:
         outdir = pdf.parent / "lo"
@@ -67,7 +64,6 @@ class LibreOffice:
         env = dict(os.environ)
         if fonts is not None:
             env["FONTCONFIG_FILE"] = str(fonts)
-        source = self._without_installed_embeds(docx, env, outdir / docx.name)
         _run(
             [
                 self.binary,
@@ -77,7 +73,7 @@ class LibreOffice:
                 self.KEEP_BLANKS if self._parity_breaks(docx) else self.FILTER,
                 "--outdir",
                 str(outdir),
-                str(source),
+                str(docx),
             ],
             log,
             env=env,
@@ -86,36 +82,6 @@ class LibreOffice:
         if not produced.exists() or produced.stat().st_size == 0:
             raise ToolError("LibreOffice did not convert the Word file")
         produced.replace(pdf)
-
-    @classmethod
-    def _without_installed_embeds(cls, docx: Path, env: dict, dest: Path) -> Path:
-        """`docx`, or a copy at `dest` whose font table embeds no face of a
-        family `env`'s fontconfig installs."""
-        try:
-            with zipfile.ZipFile(docx) as z:
-                table = z.read("word/fontTable.xml")
-        except (zipfile.BadZipFile, KeyError):
-            return docx
-        embedded = {m.decode("utf-8", "replace") for m in cls.EMBEDDED.findall(table)}
-        if not embedded:
-            return docx
-        listed = subprocess.run(["fc-list", ":", "family"], capture_output=True, text=True, env=env).stdout
-        installed = {f.strip() for line in listed.splitlines() for f in line.split(",")}
-        drop = embedded & installed
-        if not drop:
-            return docx
-
-        def unembed(m: re.Match) -> bytes:
-            name = m.group(1).decode("utf-8", "replace")
-            return cls.EMBED.sub(b"", m.group(0)) if name in drop else m.group(0)
-
-        with zipfile.ZipFile(docx) as src, zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as out:
-            for item in src.infolist():
-                data = src.read(item)
-                if item.filename == "word/fontTable.xml":
-                    data = cls.FONT.sub(unembed, data)
-                out.writestr(item, data)
-        return dest
 
     def _parity_breaks(self, docx: Path) -> bool:
         try:
