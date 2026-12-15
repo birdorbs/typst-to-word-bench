@@ -6,6 +6,7 @@
   "unknown font family: hk grotesk"
  ],
  "warnings": {
+  "docx::font_not_embedded": 1,
   "typst::compile": 1
  },
  "layout": {

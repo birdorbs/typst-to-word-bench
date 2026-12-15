@@ -38,26 +38,31 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/cover-svg/pr
       "severity": "warning",
       "code": "docx::rasterized",
       "message": "1 equation(s), curve(s), gradient(s), vector image(s), or rotated, mirrored or clipped group(s) are carried as pictures"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
     }
   ]
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7do8ksx9 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/cover-svg/lo/out.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/cover-svg/out.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7do8ksx9 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/cover-svg/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/cover-svg/edited.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7do8ksx9 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/cover-svg/lo /bench/runs/ci/cases/cover-svg/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/cover-svg/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/cover-svg/inline.docx as a Writer document -> /bench/runs/ci/cases/cover-svg/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

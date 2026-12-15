@@ -10,7 +10,7 @@
   "unknown font family: font awesome 7 brands"
  ],
  "warnings": {
-  "docx::font_not_embedded": 1,
+  "docx::font_not_embedded": 2,
   "typst::compile": 3,
   "typst::missing_glyph": 1
  },
@@ -24,13 +24,13 @@
   "order": 97.32,
   "recall": 98.56,
   "precision": 98.09,
-  "strict": 83.69,
+  "strict": 97.84,
   "placement": 100.0,
-  "spacing": 94.04,
-  "breaks": 95.73,
+  "spacing": 94.98,
+  "breaks": 100.0,
   "drift_pt": {
-   "median": 3.6,
-   "p90": 16.5
+   "median": 3.5,
+   "p90": 4.7
   },
   "first_line_offset_pt": 3.0,
   "page_ratio": 1.0
@@ -73,18 +73,13 @@
   "painted_cells_out": 12
  },
  "drawings": {
-  "shapes": 90.74,
-  "shapes_by_size": 97.48,
-  "shapes_by_count": 84.0,
+  "shapes": 100.0,
+  "shapes_by_size": 100.0,
+  "shapes_by_count": 100.0,
   "drawings_ref": 5,
   "drawings_out": 5,
   "lost": [],
-  "changed": [
-   "p1 vector #000000 447\u00d71 at (122, 312) stroked 1.7 pt, not 1 pt",
-   "p1 vector #000000 467\u00d71 at (103, 158) stroked 1.7 pt, not 1 pt",
-   "p2 vector #000000 454\u00d71 at (116, 38) stroked 1.7 pt, not 1 pt",
-   "p1 vector #000000 486\u00d71 at (84, 617) stroked 1.7 pt, not 1 pt"
-  ],
+  "changed": [],
   "extra": []
  },
  "fonts": {
@@ -97,37 +92,36 @@
   "out": [
    "LibertinusSerif",
    "NewCM10",
-   "Roboto"
-  ],
-  "substituted": [
+   "Roboto",
    "SourceSans3"
   ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
   "drawings": 1,
   "gaps": 100.0,
-  "gap_pairs": 249,
+  "gap_pairs": 251,
   "ragged_before": 12,
-  "ragged_after": 14
+  "ragged_after": 12
  },
  "status": "ok",
  "scores": {
   "content": 98.32,
   "placement": 100.0,
-  "spacing": 94.04,
-  "breaks": 95.73,
-  "strict": 83.69,
+  "spacing": 94.98,
+  "breaks": 100.0,
+  "strict": 97.84,
   "structure": 100.0,
   "paint": 99.7,
-  "shapes": 90.74,
+  "shapes": 100.0,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,
   "text": 98.32,
-  "layout": 83.69,
+  "layout": 97.84,
   "editability": 100.0
  }
 }

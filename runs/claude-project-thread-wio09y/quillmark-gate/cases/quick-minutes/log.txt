@@ -62,6 +62,11 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/quick-minute
     },
     {
       "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
       "code": "typst::compile",
       "message": "the numeral system `latin` cannot represent zero",
       "file": "@preview/quick-minutes:1.2.5/quick-minutes.typ",
@@ -73,21 +78,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/quick-minute
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/quick-minutes/lo /bench/runs/ci/cases/quick-minutes/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mvzazp29 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/quick-minutes/lo /bench/runs/ci/cases/quick-minutes/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/quick-minutes/lo/out.docx as a Writer document -> /bench/runs/ci/cases/quick-minutes/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/quick-minutes/out.docx as a Writer document -> /bench/runs/ci/cases/quick-minutes/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/quick-minutes/lo /bench/runs/ci/cases/quick-minutes/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mvzazp29 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/quick-minutes/lo /bench/runs/ci/cases/quick-minutes/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/quick-minutes/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/quick-minutes/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/quick-minutes/edited.docx as a Writer document -> /bench/runs/ci/cases/quick-minutes/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nnn30u0u --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/quick-minutes/lo /bench/runs/ci/cases/quick-minutes/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mvzazp29 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/quick-minutes/lo /bench/runs/ci/cases/quick-minutes/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/quick-minutes/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/quick-minutes/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/quick-minutes/inline.docx as a Writer document -> /bench/runs/ci/cases/quick-minutes/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

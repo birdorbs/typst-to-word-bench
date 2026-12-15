@@ -4,21 +4,22 @@
  "issues": [],
  "reference_warnings": [],
  "warnings": {
-  "docx::rasterized": 1
+  "docx::rasterized": 1,
+  "docx::font_not_embedded": 1
  },
  "layout": {
   "words_ref": 1199,
-  "words_out": 1189,
-  "words_matched": 1173,
+  "words_out": 1197,
+  "words_matched": 1184,
   "pages_ref": 13,
   "pages_out": 12,
-  "content": 98.24,
-  "order": 99.23,
-  "recall": 97.83,
-  "precision": 98.65,
-  "strict": 6.26,
-  "placement": 99.11,
-  "spacing": 96.4,
+  "content": 98.83,
+  "order": 98.73,
+  "recall": 98.75,
+  "precision": 98.91,
+  "strict": 7.09,
+  "placement": 98.93,
+  "spacing": 96.45,
   "breaks": 87.25,
   "drift_pt": {
    "median": 893.7,
@@ -65,9 +66,9 @@
   }
  },
  "visual": {
-  "paint": 99.74,
+  "paint": 99.75,
   "painted_cells_ref": 17,
-  "painted_cells_out": 13
+  "painted_cells_out": 10
  },
  "drawings": {
   "shapes": 88.01,
@@ -105,13 +106,13 @@
    "DejaVuSansMono",
    "LiberationSerif",
    "OpenSymbol",
+   "SourceSans3",
    "SourceSerif4Italic",
    "SourceSerif4Roman"
   ],
   "substituted": [
    "LibertinusSerif",
-   "NewCMMath",
-   "SourceSans3"
+   "NewCMMath"
   ],
   "synthesized": [],
   "ok": false
@@ -120,25 +121,25 @@
   "follow": 100.0,
   "drawings": 11,
   "gaps": 100.0,
-  "gap_pairs": 937,
-  "ragged_before": 4,
-  "ragged_after": 4
+  "gap_pairs": 959,
+  "ragged_before": 3,
+  "ragged_after": 3
  },
  "status": "ok",
  "scores": {
-  "content": 98.24,
-  "placement": 99.11,
-  "spacing": 96.4,
+  "content": 98.83,
+  "placement": 98.93,
+  "spacing": 96.45,
   "breaks": 87.25,
-  "strict": 6.26,
+  "strict": 7.09,
   "structure": 97.27,
-  "paint": 99.74,
+  "paint": 99.75,
   "shapes": 88.01,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 0.923,
-  "text": 98.24,
-  "layout": 6.26,
+  "text": 98.83,
+  "layout": 7.09,
   "editability": 100.0
  }
 }

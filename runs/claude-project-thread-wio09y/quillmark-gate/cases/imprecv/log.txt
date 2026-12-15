@@ -96,6 +96,11 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/imprecv/proj
   "diagnostics": [
     {
       "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
       "code": "typst::compile",
       "message": "unknown font family: linux libertine",
       "file": "@preview/imprecv:1.0.1/cv.typ",
@@ -138,21 +143,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/imprecv/proj
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/imprecv/lo/out.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/imprecv/out.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/imprecv/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/imprecv/edited.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/imprecv/lo /bench/runs/ci/cases/imprecv/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/imprecv/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/imprecv/inline.docx as a Writer document -> /bench/runs/ci/cases/imprecv/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

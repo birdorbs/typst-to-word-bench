@@ -128,26 +128,31 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/clean-math-t
       "severity": "warning",
       "code": "docx::spacing_dropped",
       "message": "3 fractional spacing(s) on page 1, such as `v(1fr)`, are left out, so what they push to the bottom of a page or cell follows the text before it"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
     }
   ]
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-bjsfax6t --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nbpizsf2 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/clean-math-thesis/lo/out.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/clean-math-thesis/out.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-bjsfax6t --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nbpizsf2 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/clean-math-thesis/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/clean-math-thesis/edited.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-bjsfax6t --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nbpizsf2 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/clean-math-thesis/lo /bench/runs/ci/cases/clean-math-thesis/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/clean-math-thesis/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/clean-math-thesis/inline.docx as a Writer document -> /bench/runs/ci/cases/clean-math-thesis/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

@@ -33,25 +33,31 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/page-tint/pr
   "files": [
     "/bench/runs/ci/cases/page-tint/out.docx"
   ],
-  "diagnostics": []
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    }
+  ]
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-bjsfax6t --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/page-tint/lo /bench/runs/ci/cases/page-tint/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nbpizsf2 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/page-tint/lo /bench/runs/ci/cases/page-tint/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/page-tint/lo/out.docx as a Writer document -> /bench/runs/ci/cases/page-tint/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/page-tint/out.docx as a Writer document -> /bench/runs/ci/cases/page-tint/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-bjsfax6t --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/page-tint/lo /bench/runs/ci/cases/page-tint/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nbpizsf2 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/page-tint/lo /bench/runs/ci/cases/page-tint/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/page-tint/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/page-tint/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/page-tint/edited.docx as a Writer document -> /bench/runs/ci/cases/page-tint/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-bjsfax6t --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/page-tint/lo /bench/runs/ci/cases/page-tint/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-nbpizsf2 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/page-tint/lo /bench/runs/ci/cases/page-tint/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/page-tint/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/page-tint/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/page-tint/inline.docx as a Writer document -> /bench/runs/ci/cases/page-tint/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

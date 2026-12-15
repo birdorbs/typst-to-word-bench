@@ -10,26 +10,26 @@
  "warnings": {
   "docx::rasterized": 1,
   "docx::link_internal": 1,
-  "docx::font_not_embedded": 1,
+  "docx::font_not_embedded": 2,
   "typst::compile": 3,
   "typst::missing_glyph": 1
  },
  "layout": {
   "words_ref": 610,
   "words_out": 609,
-  "words_matched": 608,
+  "words_matched": 607,
   "pages_ref": 2,
   "pages_out": 2,
-  "content": 99.75,
-  "order": 96.22,
-  "recall": 99.67,
-  "precision": 99.84,
-  "strict": 96.23,
-  "placement": 97.82,
-  "spacing": 99.67,
-  "breaks": 99.13,
+  "content": 99.59,
+  "order": 97.03,
+  "recall": 99.51,
+  "precision": 99.67,
+  "strict": 94.59,
+  "placement": 97.16,
+  "spacing": 99.61,
+  "breaks": 98.79,
   "drift_pt": {
-   "median": 2.6,
+   "median": 2.7,
    "p90": 7.1
   },
   "first_line_offset_pt": 0.6,
@@ -72,23 +72,17 @@
   "painted_cells_out": 10
  },
  "drawings": {
-  "shapes": 93.26,
-  "shapes_by_size": 93.62,
-  "shapes_by_count": 92.9,
+  "shapes": 93.39,
+  "shapes_by_size": 92.33,
+  "shapes_by_count": 94.46,
   "drawings_ref": 31,
   "drawings_out": 31,
   "lost": [],
   "changed": [
-   "p1 vector #000000 442\u00d71 at (114, 152) stroked 1.5 pt, not 0.9 pt",
-   "p2 vector #000000 363\u00d71 at (193, 213) stroked 1.5 pt, not 0.9 pt",
-   "p1 vector #000000 345\u00d71 at (211, 402) stroked 1.5 pt, not 0.9 pt",
-   "p1 vector #000000 350\u00d71 at (206, 707) stroked 1.5 pt, not 0.9 pt",
-   "p2 vector #000000 425\u00d71 at (131, 289) stroked 1.5 pt, not 0.9 pt",
-   "p2 vector #000000 475\u00d71 at (81, 373) stroked 1.5 pt, not 0.9 pt",
-   "p2 vector #ededee 65\u00d716 at (137, 443) with square corners",
-   "p2 vector #ededee 78\u00d716 at (295, 443) with square corners",
-   "p2 vector #ededee 66\u00d716 at (380, 443) with square corners",
-   "p2 vector #ededee 78\u00d716 at (210, 443) with square corners"
+   "p2 vector #ededee 78\u00d716 at (295, 443) resized to 66\u00d714, with square corners",
+   "p2 vector #ededee 78\u00d716 at (210, 443) resized to 66\u00d714, with square corners",
+   "p2 vector #ededee 66\u00d716 at (380, 443) resized to 54\u00d714, with square corners",
+   "p2 vector #ededee 65\u00d716 at (137, 443) resized to 53\u00d714, with square corners"
   ],
   "extra": []
  },
@@ -104,37 +98,36 @@
    "LibertinusSerif",
    "NewCM10",
    "Roboto",
+   "SourceSans3",
    "Ubuntu"
   ],
-  "substituted": [
-   "SourceSans3"
-  ],
+  "substituted": [],
   "synthesized": [],
-  "ok": false
+  "ok": true
  },
  "editability": {
   "follow": 100.0,
   "drawings": 22,
   "gaps": 100.0,
-  "gap_pairs": 322,
-  "ragged_before": 6,
+  "gap_pairs": 308,
+  "ragged_before": 5,
   "ragged_after": 7
  },
  "status": "ok",
  "scores": {
-  "content": 99.75,
-  "placement": 97.82,
-  "spacing": 99.67,
-  "breaks": 99.13,
-  "strict": 96.23,
+  "content": 99.59,
+  "placement": 97.16,
+  "spacing": 99.61,
+  "breaks": 98.79,
+  "strict": 94.59,
   "structure": 100.0,
   "paint": 100.0,
-  "shapes": 93.26,
+  "shapes": 93.39,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,
-  "text": 99.75,
-  "layout": 96.23,
+  "text": 99.59,
+  "layout": 94.59,
   "editability": 100.0
  }
 }

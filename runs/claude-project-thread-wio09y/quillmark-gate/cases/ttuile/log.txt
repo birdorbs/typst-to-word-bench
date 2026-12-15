@@ -84,6 +84,11 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/ttuile/proje
     {
       "severity": "warning",
       "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
       "message": "the Word file names the font New Computer Modern Math without embedding it, so Word substitutes another where it is not installed"
     },
     {
@@ -120,21 +125,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/ttuile/proje
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ttuile/lo /bench/runs/ci/cases/ttuile/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ttuile/lo /bench/runs/ci/cases/ttuile/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/ttuile/lo/out.docx as a Writer document -> /bench/runs/ci/cases/ttuile/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/ttuile/out.docx as a Writer document -> /bench/runs/ci/cases/ttuile/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ttuile/lo /bench/runs/ci/cases/ttuile/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ttuile/lo /bench/runs/ci/cases/ttuile/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/ttuile/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/ttuile/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/ttuile/edited.docx as a Writer document -> /bench/runs/ci/cases/ttuile/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ttuile/lo /bench/runs/ci/cases/ttuile/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/ttuile/lo /bench/runs/ci/cases/ttuile/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/ttuile/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/ttuile/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/ttuile/inline.docx as a Writer document -> /bench/runs/ci/cases/ttuile/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

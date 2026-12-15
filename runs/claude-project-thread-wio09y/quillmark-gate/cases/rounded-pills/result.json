@@ -3,7 +3,9 @@
  "spec": "cases/rounded-pills",
  "issues": [],
  "reference_warnings": [],
- "warnings": {},
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
  "layout": {
   "words_ref": 164,
   "words_out": 164,

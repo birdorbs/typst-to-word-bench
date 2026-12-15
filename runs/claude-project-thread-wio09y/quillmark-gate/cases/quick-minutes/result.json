@@ -9,6 +9,7 @@
  ],
  "warnings": {
   "docx::link_internal": 1,
+  "docx::font_not_embedded": 1,
   "typst::compile": 1
  },
  "layout": {
@@ -80,15 +81,15 @@
   "lost": [],
   "changed": [
    "p4 vector #ff4136 246\u00d71 at (175, 118) with square corners",
+   "p4 vector #ff4136 1\u00d745 at (420, 74) with square corners",
    "p4 vector #ff4136 246\u00d71 at (175, 74) with square corners",
    "p4 vector #ff4136 1\u00d745 at (175, 74) with square corners",
-   "p4 vector #ff4136 1\u00d745 at (420, 74) with square corners",
    "p2 vector #ff4136 215\u00d71 at (219, 375) with square corners",
    "p2 vector #ff4136 200\u00d71 at (226, 161) with square corners",
-   "p2 vector #ff4136 1\u00d729 at (226, 161) with square corners",
    "p2 vector #ff4136 1\u00d729 at (425, 161) with square corners",
-   "p2 vector #ff4136 1\u00d729 at (432, 375) with square corners",
+   "p2 vector #ff4136 1\u00d729 at (226, 161) with square corners",
    "p2 vector #ff4136 1\u00d729 at (219, 375) with square corners",
+   "p2 vector #ff4136 1\u00d729 at (432, 375) with square corners",
    "p2 vector #ff4136 200\u00d71 at (226, 189) with square corners",
    "p2 vector #ff4136 215\u00d71 at (219, 402) with square corners"
   ],

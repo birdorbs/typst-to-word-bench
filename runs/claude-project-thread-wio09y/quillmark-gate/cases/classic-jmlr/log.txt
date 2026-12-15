@@ -123,21 +123,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/classic-jmlr
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mvzazp29 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/classic-jmlr/lo/out.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/classic-jmlr/out.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mvzazp29 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/classic-jmlr/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/classic-jmlr/edited.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-mvzazp29 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/classic-jmlr/lo /bench/runs/ci/cases/classic-jmlr/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/classic-jmlr/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/classic-jmlr/inline.docx as a Writer document -> /bench/runs/ci/cases/classic-jmlr/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

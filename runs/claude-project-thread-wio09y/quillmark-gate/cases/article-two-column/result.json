@@ -5,7 +5,9 @@
   2731
  ],
  "reference_warnings": [],
- "warnings": {},
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
  "layout": {
   "words_ref": 321,
   "words_out": 322,

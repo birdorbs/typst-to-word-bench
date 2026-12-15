@@ -72,27 +72,32 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/orange-book/
     {
       "severity": "warning",
       "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
       "message": "the Word file names the font New Computer Modern Math without embedding it, so Word substitutes another where it is not installed"
     }
   ]
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/orange-book/lo /bench/runs/ci/cases/orange-book/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/orange-book/lo /bench/runs/ci/cases/orange-book/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/orange-book/lo/out.docx as a Writer document -> /bench/runs/ci/cases/orange-book/lo/out.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+convert /bench/runs/ci/cases/orange-book/out.docx as a Writer document -> /bench/runs/ci/cases/orange-book/lo/out.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/orange-book/lo /bench/runs/ci/cases/orange-book/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/orange-book/lo /bench/runs/ci/cases/orange-book/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/orange-book/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/orange-book/lo/edited.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+convert /bench/runs/ci/cases/orange-book/edited.docx as a Writer document -> /bench/runs/ci/cases/orange-book/lo/edited.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/orange-book/lo /bench/runs/ci/cases/orange-book/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to 'pdf:writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}' --outdir /bench/runs/ci/cases/orange-book/lo /bench/runs/ci/cases/orange-book/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/orange-book/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/orange-book/lo/inline.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
+convert /bench/runs/ci/cases/orange-book/inline.docx as a Writer document -> /bench/runs/ci/cases/orange-book/lo/inline.pdf using filter : writer_pdf_Export:{"IsSkipEmptyPages":{"type":"boolean","value":"false"}}
 
 Warning: failed to launch javaldx - java may not function correctly
 

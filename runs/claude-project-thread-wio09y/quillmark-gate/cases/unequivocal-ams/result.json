@@ -6,7 +6,7 @@
   "unknown font family: new computer modern mono"
  ],
  "warnings": {
-  "docx::font_not_embedded": 1,
+  "docx::font_not_embedded": 2,
   "typst::compile": 1
  },
  "layout": {

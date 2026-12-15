@@ -5,7 +5,9 @@
   2710
  ],
  "reference_warnings": [],
- "warnings": {},
+ "warnings": {
+  "docx::font_not_embedded": 1
+ },
  "layout": {
   "words_ref": 96,
   "words_out": 96,
@@ -59,9 +61,9 @@
   "painted_cells_out": 0
  },
  "drawings": {
-  "shapes": 71.39,
-  "shapes_by_size": 71.71,
-  "shapes_by_count": 71.07,
+  "shapes": 71.42,
+  "shapes_by_size": 71.74,
+  "shapes_by_count": 71.11,
   "drawings_ref": 6,
   "drawings_out": 6,
   "lost": [],
@@ -105,7 +107,7 @@
   "strict": 84.38,
   "structure": null,
   "paint": 100.0,
-  "shapes": 71.39,
+  "shapes": 71.42,
   "follow": 100.0,
   "gaps": 100.0,
   "page_ratio": 1.0,

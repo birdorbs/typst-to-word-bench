@@ -4,6 +4,7 @@
  "issues": [],
  "reference_warnings": [],
  "warnings": {
+  "docx::font_not_embedded": 1,
   "typst::missing_glyph": 1
  },
  "layout": {
@@ -16,13 +17,13 @@
   "order": 88.19,
   "recall": 90.71,
   "precision": 90.71,
-  "strict": 47.86,
+  "strict": 48.57,
   "placement": 99.58,
   "spacing": 97.51,
   "breaks": 93.45,
   "drift_pt": {
-   "median": 29.5,
-   "p90": 71.5
+   "median": 28.0,
+   "p90": 70.0
   },
   "first_line_offset_pt": 29.3,
   "page_ratio": 1.0
@@ -78,7 +79,7 @@
   ],
   "extra": [
    "p1 vector #6697c1 5\u00d75 at (65, 156)",
-   "p1 vector #6697c1 5\u00d75 at (65, 660)"
+   "p1 vector #6697c1 5\u00d75 at (65, 658)"
   ]
  },
  "fonts": {
@@ -102,7 +103,7 @@
   "follow": 95.24,
   "drawings": 21,
   "gaps": 100.0,
-  "gap_pairs": 68,
+  "gap_pairs": 70,
   "ragged_before": 4,
   "ragged_after": 5
  },
@@ -112,7 +113,7 @@
   "placement": 99.58,
   "spacing": 97.51,
   "breaks": 93.45,
-  "strict": 47.86,
+  "strict": 48.57,
   "structure": 100.0,
   "paint": 100.0,
   "shapes": 98.11,
@@ -120,7 +121,7 @@
   "gaps": 100.0,
   "page_ratio": 1.0,
   "text": 90.71,
-  "layout": 47.86,
+  "layout": 48.57,
   "editability": 97.62
  }
 }

@@ -40,21 +40,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/appreciated-
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/appreciated-letter/lo/out.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/appreciated-letter/out.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/appreciated-letter/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/appreciated-letter/edited.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-tmt1ry0h --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-b0olp58r --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/appreciated-letter/lo /bench/runs/ci/cases/appreciated-letter/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/appreciated-letter/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/appreciated-letter/inline.docx as a Writer document -> /bench/runs/ci/cases/appreciated-letter/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 

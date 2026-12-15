@@ -82,6 +82,11 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/fine-lncs/pr
     {
       "severity": "warning",
       "code": "docx::font_not_embedded",
+      "message": "the Word file names the font Libertinus Serif without embedding it, so Word substitutes another where it is not installed"
+    },
+    {
+      "severity": "warning",
+      "code": "docx::font_not_embedded",
       "message": "the Word file names the font New Computer Modern without embedding it, so Word substitutes another where it is not installed"
     },
     {
@@ -96,21 +101,21 @@ $ /bench/quillmark/target/release/qmcli render /bench/runs/ci/cases/fine-lncs/pr
 }
 
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/lo/out.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7do8ksx9 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/out.docx
 [exit 0]
-convert /bench/runs/ci/cases/fine-lncs/lo/out.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/out.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/fine-lncs/out.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/out.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/lo/edited.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7do8ksx9 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/edited.docx
 [exit 0]
-convert /bench/runs/ci/cases/fine-lncs/lo/edited.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/edited.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/fine-lncs/edited.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/edited.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
-$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-1gb9rsq3 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/lo/inline.docx
+$ /usr/bin/soffice --headless -env:UserInstallation=file:///tmp/bench-lo-7do8ksx9 --convert-to pdf:writer_pdf_Export --outdir /bench/runs/ci/cases/fine-lncs/lo /bench/runs/ci/cases/fine-lncs/inline.docx
 [exit 0]
-convert /bench/runs/ci/cases/fine-lncs/lo/inline.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/inline.pdf using filter : writer_pdf_Export
+convert /bench/runs/ci/cases/fine-lncs/inline.docx as a Writer document -> /bench/runs/ci/cases/fine-lncs/lo/inline.pdf using filter : writer_pdf_Export
 
 Warning: failed to launch javaldx - java may not function correctly
 
