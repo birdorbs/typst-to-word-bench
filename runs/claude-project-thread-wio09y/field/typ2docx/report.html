@@ -7,9 +7,9 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>typ2docx: typ2docx 0.8.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks, installed faces over embedded ones) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T02:12:21+00:00</p>
+<p class=muted>typ2docx: typ2docx 0.8.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T02:28:49+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
-<p><b>tuning</b>: 40 cases, 20 failed · medians content 30.36, placement 39.38, spacing 34.02, breaks 42.83, strict 1.65, structure 0.0, shapes 0.0, paint 6.43, follow 100.0, gaps 100.0</p>
+<p><b>tuning</b>: 40 cases, 21 failed · medians content 0.0, placement 0.0, spacing 0.0, breaks 0.0, strict 0.0, structure 0.0, shapes 0.0, paint 0.0, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
 <tr><td><a href='#basic-report'>basic-report</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#bookly'>bookly</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
@@ -24,6 +24,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#elsearticle'>elsearticle</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#fh-joanneum-iit-thesis'>fh-joanneum-iit-thesis</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#fill-in-lines'>fill-in-lines</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#fine-lncs'>fine-lncs</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#fireside'>fireside</a></td><td class=>98.37</td><td class=>99</td><td class=>100</td><td class=>99.67</td><td class=>96.43</td><td class=>–</td><td class=bad>0</td><td class=bad>12.86</td><td class=>100</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#graceful-genetics'>graceful-genetics</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#gradient-sidebar'>gradient-sidebar</a></td><td class=mid>80.84</td><td class=>95.45</td><td class=>–</td><td class=mid>80.61</td><td class=bad>12.66</td><td class=bad>0</td><td class=bad>50</td><td class=>97.62</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
@@ -58,7 +59,6 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#article-two-column'>article-two-column</a></td><td class=mid>66.31</td><td class=>92.57</td><td class=>100</td><td class=mid>84.76</td><td class=bad>14.02</td><td class=bad>46.67</td><td class=bad>59.31</td><td class=>100</td><td class=>–</td><td class=>100</td><td>2/1</td><td>probe</td></tr>
 <tr><td><a href='#pro-letter'>pro-letter</a></td><td class=>99.47</td><td class=>98.39</td><td class=mid>69.67</td><td class=>98.39</td><td class=>94.76</td><td class=>100</td><td class=bad>14.76</td><td class=>100</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#rounded-pills'>rounded-pills</a></td><td class=>100</td><td class=>98.77</td><td class=>100</td><td class=>98.77</td><td class=>98.78</td><td class=>–</td><td class=bad>14.91</td><td class=>95.48</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
-<tr><td><a href='#fine-lncs'>fine-lncs</a></td><td class=>92.32</td><td class=>98.08</td><td class=>98.69</td><td class=>89.19</td><td class=bad>15.9</td><td class=bad>42.56</td><td class=bad>22.29</td><td class=>100</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#orange-book'>orange-book</a></td><td class=>94.61</td><td class=>94.05</td><td class=>97.77</td><td class=>92.93</td><td class=bad>59.64</td><td class=bad>17.39</td><td class=mid>67.78</td><td class=>91.84</td><td class=>100</td><td class=>100</td><td>32/31</td><td>tuning</td></tr>
 <tr><td><a href='#cover-svg'>cover-svg</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=bad>19.45</td><td class=>99.76</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#page-anchored-shapes'>page-anchored-shapes</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=bad>19.51</td><td class=>99.52</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
@@ -84,19 +84,19 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 project should compile: [SourceDiagnostic { severity: Error, span: Span(4262331485236308), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;compact-title&quot;)), Call(Some(&quot;basic-report&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bookly'>bookly <span class=muted>@preview/bookly:5.3.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: med&gt;&#x27; (1057) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: med&gt;&#x27; (1067) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: &quot;unable to get the current date&quot;, trace: [Import, Import, Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='brilliant-cv'>brilliant-cv <span class=muted>@preview/brilliant-cv:4.1.1</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (661) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (640) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bubble'>bubble <span class=muted>@preview/bubble:0.2.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (586) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (585) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='chapter-heading'>chapter-heading <span class=muted>cases/chapter-heading</span></h2>
@@ -133,13 +133,13 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='clean-dhbw'>clean-dhbw <span class=muted>@preview/clean-dhbw:0.6.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (736) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (713) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='clean-math-thesis'>clean-math-thesis <span class=muted>@preview/clean-math-thesis:0.4.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (635) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (631) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='definitely-not-isec-thesis'>definitely-not-isec-thesis <span class=muted>@preview/definitely-not-isec-thesis:2.0.1</span></h2>
@@ -163,7 +163,7 @@ warning: unknown font family: xits
 101 │   set math.equation(numbering: (..n) =&gt; text(font: textfont, numbering(&quot;(1a)&quot;, ..n)) , supplement: none)
     │                                                    ^^^^^^^^</p>
 <h2 id='fh-joanneum-iit-thesis'>fh-joanneum-iit-thesis <span class=muted>@preview/fh-joanneum-iit-thesis:2.4.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: nnamed&gt;&#x27; (1275) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: nnamed&gt;&#x27; (1224) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;thesis&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='fill-in-lines'>fill-in-lines <span class=muted>cases/fill-in-lines</span></h2>
@@ -173,6 +173,10 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <p class=muted>Drawings lost: p1 vector #000000 113×0 at (109, 199); p1 vector #000000 113×0 at (120, 213); p1 vector #000000 171×0 at (72, 267) · changed: none · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 19, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/fill-in-lines/pages/ref-1.png' loading=lazy><img src='cases/fill-in-lines/pages/out-1.png' loading=lazy></div>
+<h2 id='fine-lncs'>fine-lncs <span class=muted>@preview/fine-lncs:0.6.5</span></h2>
+<p class=down>Failed at render: soffice exited 1: Warning: failed to launch javaldx - java may not function correctly
+terminate called after throwing an instance of &#x27;com::sun::star::lang::WrappedTargetRuntimeException&#x27;
+Unspecified Application Error</p>
 <h2 id='fireside'>fireside <span class=muted>@preview/fireside:1.0.0</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2653'>#2653</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→3, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 10</p>
@@ -192,11 +196,11 @@ Identifier &quot;physica&quot; not found</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 64, &quot;ragged_before&quot;: 32, &quot;ragged_after&quot;: 32}</p>
 <div class=pair><img src='cases/gradient-sidebar/pages/ref-1.png' loading=lazy><img src='cases/gradient-sidebar/pages/out-1.png' loading=lazy></div>
 <h2 id='grape-suite'>grape-suite <span class=muted>@preview/grape-suite:4.0.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ad &#x27;&lt;unnamed&gt;&#x27; (1193) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: ad &#x27;&lt;unnamed&gt;&#x27; (1177) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: &quot;unable to get the current date&quot;, trace: [Import, Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='imprecv'>imprecv <span class=muted>@preview/imprecv:1.0.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: unnamed&gt;&#x27; (669) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: unnamed&gt;&#x27; (666) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;endnote&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
@@ -208,13 +212,13 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='modern-cv'>modern-cv <span class=muted>@preview/modern-cv:0.10.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (569) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (579) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='moderner-cv'>moderner-cv <span class=muted>@preview/moderner-cv:0.2.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ngs.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (1074) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (1063) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='page-own-callout'>page-own-callout <span class=muted>cases/page-own-callout</span></h2>
@@ -245,7 +249,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='quick-minutes'>quick-minutes <span class=muted>@preview/quick-minutes:1.2.5</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (231) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (230) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='red-agora'>red-agora <span class=muted>@preview/red-agora:0.2.0</span></h2>
@@ -268,7 +272,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='rubber-article'>rubber-article <span class=muted>@preview/rubber-article:0.5.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (770) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (772) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='rule-under-heading'>rule-under-heading <span class=muted>cases/rule-under-heading</span></h2>
@@ -297,7 +301,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='smooth-tmlr'>smooth-tmlr <span class=muted>@preview/smooth-tmlr:0.7.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (944) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (941) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='tiled-background'>tiled-background <span class=muted>cases/tiled-background</span></h2>
@@ -319,7 +323,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='ttuile'>ttuile <span class=muted>@preview/ttuile:0.2.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (726) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (716) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bloated-neurips'>bloated-neurips <span class=muted>@preview/bloated-neurips:0.8.0</span></h2>
@@ -403,16 +407,6 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <p class=muted>Drawings lost: p1 vector #1565c0 55×1 at (224, 64); p1 vector #1565c0 1×13 at (224, 64); p1 vector #1565c0 1×13 at (279, 64); p1 vector #cc8400 1×105 at (63, 139); p1 vector #cc8400 1×105 at (531, 139); p1 vector #fff6e6 467×103 at (64, 140) · changed: p1 vector #cc8400 469×1 at (63, 139) with square corners; p1 vector #2e7d32 38×13 at (97, 64) resized to 27×12; p1 vector #cc8400 469×1 at (63, 243) with square corners; p1 vector #1565c0 55×1 at (224, 76) resized to 44×0, with square corners · extra: p1 vector #fef6e5 471×23 at (66, 151); p1 vector #fef6e5 471×23 at (66, 237); p1 vector #fef6e5 471×14 at (64, 206); p1 vector #fef6e5 471×14 at (64, 175); p1 vector #fef6e5 471×14 at (64, 191); p1 vector #fef6e5 471×14 at (64, 221)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 8, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 90, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
 <div class=pair><img src='cases/rounded-pills/pages/ref-1.png' loading=lazy><img src='cases/rounded-pills/pages/out-1.png' loading=lazy></div>
-<h2 id='fine-lncs'>fine-lncs <span class=muted>@preview/fine-lncs:0.6.5</span></h2>
-<p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2675'>#2675</a></p>
-<p class=muted>Structure (PDF tags → Word): headings 5→0, list_items 0→0, tables 1→3, equations 3→2, links 13→6, footnotes 2→0 · pictures 7, shapes 0, text boxes 0, line breaks 7</p>
-<p class=muted>Pages 3/3 · first line offset -0.1 pt · drift {'median': 83.5, 'p90': 379.6} · words 535/585 matched, 94.95% in order</p>
-<p class=down>Fonts substituted in the renderer: substituted NewCM10, NewCMMath. Widths and line breaks may differ for that reason.</p>
-<p class=muted>Drawings lost: p1 vector #000000 58×0 at (134, 653); p2 vector #000000 58×0 at (134, 642); p2 vector #231f20 8×5 at (135, 223); p2 vector #231f20 8×5 at (135, 236); p2 vector #231f20 22×5 at (223, 247); p2 vector #231f20 8×5 at (135, 249); p2 vector #231f20 27×1 at (193, 250); p2 vector #231f20 21×5 at (223, 260); p2 vector #231f20 8×5 at (135, 261); p2 vector #231f20 8×5 at (135, 274); p2 vector #231f20 8×5 at (135, 287); p2 vector #231f20 8×5 at (135, 299) · changed: p2 vector #231f20 333×116 at (151, 238) rasterized; p2 vector #231f20 8×5 at (369, 361) rasterized; p2 vector #231f20 7×5 at (313, 361) rasterized; p2 vector #231f20 8×5 at (480, 361) rasterized; p2 vector #231f20 7×5 at (258, 361) rasterized; p2 vector #231f20 4×5 at (139, 350) rasterized; p2 vector #231f20 8×5 at (424, 361) rasterized; p1 vector #000000 332×0 at (134, 572) resized to 469×0; p1 vector #000000 332×0 at (134, 582) resized to 468×0; p1 vector #000000 332×0 at (134, 642) resized to 469×0 · extra: none</p>
-<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 7, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 287, &quot;ragged_before&quot;: 13, &quot;ragged_after&quot;: 13}</p>
-<div class=pair><img src='cases/fine-lncs/pages/ref-1.png' loading=lazy><img src='cases/fine-lncs/pages/out-1.png' loading=lazy></div>
-<div class=pair><img src='cases/fine-lncs/pages/ref-2.png' loading=lazy><img src='cases/fine-lncs/pages/out-2.png' loading=lazy></div>
-<div class=pair><img src='cases/fine-lncs/pages/ref-3.png' loading=lazy><img src='cases/fine-lncs/pages/out-3.png' loading=lazy></div>
 <h2 id='orange-book'>orange-book <span class=muted>@preview/orange-book:0.7.1</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 47→0, list_items 18→0, tables 2→48, equations 38→0, links 184→8, footnotes 1→0 · pictures 26, shapes 0, text boxes 0, line breaks 61</p>
 <p class=muted>Pages 32/31 · first line offset 0.4 pt · drift {'median': 1.0, 'p90': 176.0} · words 2469/2688 matched, 97.61% in order</p>
@@ -462,7 +456,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <div class=pair><img src='cases/yagenda/pages/ref-2.png' loading=lazy><img src='cases/yagenda/pages/out-2.png' loading=lazy></div>
 <div class=pair><img src='cases/yagenda/pages/ref-3.png' loading=lazy><img src='cases/yagenda/pages/out-3.png' loading=lazy></div>
 <h2 id='basic-resume'>basic-resume <span class=muted>@preview/basic-resume:0.2.10</span></h2>
-<p class=muted>Structure (PDF tags → Word): headings 6→0, list_items 23→0, tables 0→4, equations 0→0, links 7→17, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 9</p>
+<p class=muted>Structure (PDF tags → Word): headings 6→0, list_items 23→0, tables 0→4, equations 0→0, links 7→16, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 9</p>
 <p class=muted>Pages 2/1 · first line offset -0.1 pt · drift {'median': 22.3, 'p90': 34.7} · words 423/452 matched, 96.45% in order</p>
 <p class=down>Fonts substituted in the renderer: substituted NewCM10. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p1 vector #000000 541×1 at (36, 678); p1 vector #26428b 84×0 at (36, 71); p1 vector #26428b 64×0 at (216, 71); p1 vector #26428b 70×0 at (301, 71); p1 vector #26428b 95×0 at (387, 71); p1 vector #26428b 40×0 at (498, 71); p1 vector #26428b 72×0 at (168, 518); p1 vector #26428b 65×0 at (165, 613) · changed: none · extra: none</p>

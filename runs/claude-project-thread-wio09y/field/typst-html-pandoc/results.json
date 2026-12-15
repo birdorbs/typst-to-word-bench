@@ -5,10 +5,10 @@
   "converter_version": "typst-py 0.15.2 + pandoc 3.10.1",
   "reference": "typst-py 0.15.2",
   "renderer": "libreoffice",
-  "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks, installed faces over embedded ones",
+  "renderer_version": "LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks",
   "today": "2026-01-01",
-  "started": "2026-12-15T02:12:24+00:00",
-  "finished": "2026-12-15T02:14:10+00:00"
+  "started": "2026-12-15T02:28:42+00:00",
+  "finished": "2026-12-15T02:30:31+00:00"
  },
  "cases": {
   "abiding-ifacconf": {
