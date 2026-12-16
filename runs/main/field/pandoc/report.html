@@ -7,11 +7,13 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>pandoc: pandoc 3.10.1 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T04:24:49+00:00</p>
+<p class=muted>pandoc: pandoc 3.10.1 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-16T00:33:36+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 40 cases, 37 failed · medians content 0.0, placement 0.0, spacing 0.0, breaks 0.0, strict 0.0, structure 0.0, shapes 0.0, paint 0.0, follow 100.0, gaps 100.0</p>
+<p><b>heldout</b>: 10 cases, 10 failed · medians content 0.0, placement 0.0, spacing 0.0, breaks 0.0, strict 0.0, structure 0.0, shapes 0.0, paint 0.0, follow None, gaps None</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
 <tr><td><a href='#abiding-ifacconf'>abiding-ifacconf</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#arkheion'>arkheion</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#athena-tu-darmstadt-thesis'>athena-tu-darmstadt-thesis</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#basic-report'>basic-report</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#basic-resume'>basic-resume</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
@@ -39,10 +41,14 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#gradient-sidebar'>gradient-sidebar</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#grape-suite'>grape-suite</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#half-point-column'>half-point-column</a></td><td class=bad>42</td><td class=mid>74.29</td><td class=bad>50</td><td class=>90.91</td><td class=bad>0</td><td class=>–</td><td class=bad>0</td><td class=>96.46</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#ilm'>ilm</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#imprecv'>imprecv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#inline-box-gaps'>inline-box-gaps</a></td><td class=>88.54</td><td class=>100</td><td class=>–</td><td class=>90.36</td><td class=bad>5.21</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#inline-gap-tabs'>inline-gap-tabs</a></td><td class=mid>71.79</td><td class=>95.83</td><td class=>–</td><td class=>88.46</td><td class=bad>7.69</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#invoice-maker'>invoice-maker</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
+<tr><td><a href='#kunskap'>kunskap</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#ledger-rail'>ledger-rail</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#letter-pro'>letter-pro</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#margin-grid-heading'>margin-grid-heading</a></td><td class=>100</td><td class=>88</td><td class=bad>44.88</td><td class=>91.36</td><td class=bad>0</td><td class=bad>25</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#minimal-cv'>minimal-cv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#modern-cv'>modern-cv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
@@ -61,14 +67,19 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#rounded-pills'>rounded-pills</a></td><td class=bad>44.51</td><td class=>95.16</td><td class=>100</td><td class=>90.77</td><td class=bad>5.49</td><td class=>–</td><td class=bad>0</td><td class=>90.4</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#rubber-article'>rubber-article</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#rule-under-heading'>rule-under-heading</a></td><td class=>100</td><td class=mid>62.5</td><td class=>–</td><td class=>100</td><td class=bad>0</td><td class=mid>62.5</td><td class=bad>51.97</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#scholarly-epfl-thesis'>scholarly-epfl-thesis</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#sepia-memo'>sepia-memo</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#silky-report-insa'>silky-report-insa</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
+<tr><td><a href='#simple-technical-resume'>simple-technical-resume</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#smallcaps-heading-rule'>smallcaps-heading-rule</a></td><td class=>100</td><td class=mid>75.86</td><td class=>–</td><td class=>95.83</td><td class=bad>3.33</td><td class=bad>0</td><td class=mid>80</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#smooth-tmlr'>smooth-tmlr</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#starter-journal-article'>starter-journal-article</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#tiled-background'>tiled-background</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#translucent-rounded-box'>translucent-rounded-box</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#ttuile'>ttuile</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#unequivocal-ams'>unequivocal-ams</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#wonderous-book'>wonderous-book</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#yagenda'>yagenda</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#runin-heading'>runin-heading</a></td><td class=mid>63.72</td><td class=>100</td><td class=>–</td><td class=>90.91</td><td class=bad>0.87</td><td class=bad>50</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#chapter-heading'>chapter-heading</a></td><td class=bad>37.06</td><td class=>98.11</td><td class=mid>73.13</td><td class=>89.09</td><td class=bad>1.05</td><td class=bad>12.5</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
@@ -84,6 +95,9 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 &quot;lib.typ&quot; (line 248, column 2):
 &quot;/__w/typst-to-word-bench/typst-to-word-bench/runs/pandoc/cases/abiding-ifacconf/env/data/typst/packages/preview/abiding-ifacconf/0.2.1/lib.typ&quot; (line 169, column 2):
 Content does not have a method &quot;update&quot; or FieldAccess requires a dictionary</p>
+<h2 id='arkheion'>arkheion <span class=muted>@preview/arkheion:0.1.3</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;template.typ&quot; (line 141, column 21):
+Content does not have a method &quot;numbering&quot; or FieldAccess requires a dictionary</p>
 <h2 id='athena-tu-darmstadt-thesis'>athena-tu-darmstadt-thesis <span class=muted>@preview/athena-tu-darmstadt-thesis:0.1.2</span></h2>
 <p class=down>Failed at convert: pandoc exited 1: /__w/typst-to-word-bench/typst-to-word-bench/runs/pandoc/cases/athena-tu-darmstadt-thesis/env/data/typst/packages/preview/athena-tu-darmstadt-thesis/0.1.2/tudapub.typ: withBinaryFile: does not exist (No such file or directory)</p>
 <h2 id='basic-report'>basic-report <span class=muted>@preview/basic-report:0.5.0</span></h2>
@@ -178,7 +192,7 @@ Content does not have a method &quot;get&quot; or FieldAccess requires a diction
 <p class=muted>Pages 1/1 · first line offset None pt · drift None · words 0/308 matched, None% in order</p>
 <p class=down>Fonts substituted in the renderer: substituted HankenGrotesk. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p1 vector #f4f1eb 595×842 at (0, 0) · changed: none · extra: none</p>
-<p class=muted>Edits: {&quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: null, &quot;gap_pairs&quot;: 0, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/fireside/pages/ref-1.png' loading=lazy><img src='cases/fireside/pages/out-1.png' loading=lazy></div>
 <h2 id='graceful-genetics'>graceful-genetics <span class=muted>@preview/graceful-genetics:0.2.0</span></h2>
 <p class=down>Failed at convert: pandoc exited 1: /__w/typst-to-word-bench/typst-to-word-bench/runs/pandoc/cases/graceful-genetics/env/data/typst/packages/preview/graceful-genetics/0.2.0/impl.typ: withBinaryFile: does not exist (No such file or directory)</p>
@@ -194,6 +208,9 @@ Identifier &quot;gradient&quot; not found</p>
 <p class=muted>Drawings lost: p1 vector #15233b 357×31 at (207, 243); p1 vector #e9edf2 357×49 at (207, 64) · changed: none · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 54, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
 <div class=pair><img src='cases/half-point-column/pages/ref-1.png' loading=lazy><img src='cases/half-point-column/pages/out-1.png' loading=lazy></div>
+<h2 id='ilm'>ilm <span class=muted>@preview/ilm:3.1.0</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 18, column 2):
+Content does not have a method &quot;get&quot; or FieldAccess requires a dictionary</p>
 <h2 id='imprecv'>imprecv <span class=muted>@preview/imprecv:1.0.1</span></h2>
 <p class=down>Failed at convert: pandoc exited 64: l&quot; (line 2, column 29):
 unexpected &quot;,&quot;
@@ -214,11 +231,25 @@ expecting &quot;*/&quot;, &quot;//&quot;, &quot;/*&quot;, operator, &quot;;&quot
 <p class=muted>Drawings lost: p1 vector #e6e6e6 9×11 at (237, 69) · changed: none · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 10, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/inline-gap-tabs/pages/ref-1.png' loading=lazy><img src='cases/inline-gap-tabs/pages/out-1.png' loading=lazy></div>
+<h2 id='invoice-maker'>invoice-maker <span class=muted>@preview/invoice-maker:1.1.0</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;lib.typ&quot; (line 334, column 21):
+unexpected end of input
+expecting end of input</p>
+<h2 id='kunskap'>kunskap <span class=muted>@preview/kunskap:0.1.0</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 38, column 2):
+unexpected end of input
+expecting end of input
+Function does not have a method &quot;item&quot;, Counter does not have a method &quot;get&quot; or FieldAccess requires a dictionary</p>
 <h2 id='ledger-rail'>ledger-rail <span class=muted>@preview/ledger-rail:0.1.0</span></h2>
 <p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 3, column 2):
 unexpected end of input
 expecting end of input
 Module does not have a method &quot;round&quot;, Color does not have a method &quot;transparentize&quot; or FieldAccess requires a dictionary</p>
+<h2 id='letter-pro'>letter-pro <span class=muted>@preview/letter-pro:3.0.0</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 47, column 2):
+unexpected end of input
+expecting end of input
+Identifier &quot;here&quot; not found</p>
 <h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2656'>#2656</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 4→1, list_items 0→0, tables 0→3, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
@@ -314,11 +345,23 @@ Method &quot;final&quot; is not yet implemented or FieldAccess requires a dictio
 <p class=muted>Drawings lost: none · changed: p1 vector #000000 243×1 at (54, 160) resized to 467×0; p1 vector #000000 243×1 at (54, 230) resized to 467×0; p1 vector #000000 243×1 at (54, 89) resized to 467×0 · extra: p1 vector #ffffff 468×2 at (72, 145); p1 vector #ffffff 468×2 at (72, 264); p1 vector #ffffff 468×2 at (72, 383)</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 3, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 20, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/rule-under-heading/pages/ref-1.png' loading=lazy><img src='cases/rule-under-heading/pages/out-1.png' loading=lazy></div>
+<h2 id='scholarly-epfl-thesis'>scholarly-epfl-thesis <span class=muted>@preview/scholarly-epfl-thesis:0.2.0</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 27, column 2):
+&quot;main/ch2_figures_tables.typ&quot; (line 54, column 2):
+unexpected end of input
+expecting end of input
+Content does not have a method &quot;get&quot; or FieldAccess requires a dictionary</p>
 <h2 id='sepia-memo'>sepia-memo <span class=muted>@preview/sepia-memo:0.4.1</span></h2>
 <p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 7, column 2):
 &quot;lib.typ&quot; (line 4, column 2):
 &quot;/__w/typst-to-word-bench/typst-to-word-bench/runs/pandoc/cases/sepia-memo/env/data/typst/packages/preview/sepia-memo/0.4.1/src/sepia-memo.typ&quot; (line 80, column 2):
 cannot convert to rational or Identifier &quot;tiling&quot; not found</p>
+<h2 id='silky-report-insa'>silky-report-insa <span class=muted>@preview/silky-report-insa:0.5.3</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;document-template.typ&quot; (line 261, column 6):
+unexpected end of input
+expecting end of input</p>
+<h2 id='simple-technical-resume'>simple-technical-resume <span class=muted>@preview/simple-technical-resume:0.1.1</span></h2>
+<p class=down>Failed at convert: pandoc exited 1: /__w/typst-to-word-bench/typst-to-word-bench/runs/pandoc/cases/simple-technical-resume/env/data/typst/packages/preview/simple-technical-resume/0.1.1/resume.typ: withBinaryFile: does not exist (No such file or directory)</p>
 <h2 id='smallcaps-heading-rule'>smallcaps-heading-rule <span class=muted>cases/smallcaps-heading-rule</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2711'>#2711</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 2→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 2</p>
@@ -329,6 +372,11 @@ cannot convert to rational or Identifier &quot;tiling&quot; not found</p>
 <div class=pair><img src='cases/smallcaps-heading-rule/pages/ref-1.png' loading=lazy><img src='cases/smallcaps-heading-rule/pages/out-1.png' loading=lazy></div>
 <h2 id='smooth-tmlr'>smooth-tmlr <span class=muted>@preview/smooth-tmlr:0.7.0</span></h2>
 <p class=down>Failed at convert: pandoc exited 64: dentifier &quot;h&quot;, eltPos = Just &quot;./logo.typ&quot; (line 2, column 2), eltFields = fromList [(Identifier &quot;amount&quot;,VLength (LExact (-0.125) LEm)),(Identifier &quot;weak&quot;,VBoolean True)]},Txt &quot;X&quot;]))]}]))]}]) and VSymbol (Symbol {symDefault = &quot;\8198&quot;, symAccent = False, symVariants = [(fromList [&quot;sixth&quot;],&quot;\8198&quot;)]})</p>
+<h2 id='starter-journal-article'>starter-journal-article <span class=muted>@preview/starter-journal-article:0.5.1</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 38, column 2):
+unexpected end of input
+expecting end of input
+Function does not have a method &quot;entry&quot;, Function does not have a method &quot;lang&quot; or Function scope does not contain &quot;lang&quot;</p>
 <h2 id='tiled-background'>tiled-background <span class=muted>cases/tiled-background</span></h2>
 <p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 1, column 2):
 Identifier &quot;tiling&quot; not found</p>
@@ -346,6 +394,11 @@ Type does not have a method &quot;red&quot; or Type TColor does not contain &quo
 unexpected end of input
 expecting end of input
 Counter does not have a method &quot;get&quot; or FieldAccess requires a dictionary</p>
+<h2 id='wonderous-book'>wonderous-book <span class=muted>@preview/wonderous-book:0.1.2</span></h2>
+<p class=down>Failed at convert: pandoc exited 64: &quot;main.typ&quot; (line 33, column 2):
+unexpected end of input
+expecting end of input
+Identifier &quot;here&quot; not found</p>
 <h2 id='yagenda'>yagenda <span class=muted>@preview/yagenda:0.1.0</span></h2>
 <p class=down>Failed at convert: pandoc exited 64: &quot;agenda.typ&quot; (line 52, column 16):
 eval: &quot;eval&quot; (line 1, column 1):

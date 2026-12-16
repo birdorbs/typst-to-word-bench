@@ -7,10 +7,12 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>typ2docx: typ2docx 0.8.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T04:24:52+00:00</p>
+<p class=muted>typ2docx: typ2docx 0.8.0 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-16T00:33:43+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 40 cases, 20 failed · medians content 30.36, placement 39.38, spacing 34.02, breaks 42.83, strict 1.65, structure 0.0, shapes 0.0, paint 6.43, follow 100.0, gaps 100.0</p>
+<p><b>heldout</b>: 10 cases, 4 failed · medians content 95.98, placement 80.91, spacing 100.0, breaks 85.7, strict 12.64, structure 0.0, shapes 0.0, paint 98.97, follow 100.0, gaps 100.0</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
+<tr><td><a href='#arkheion'>arkheion</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#basic-report'>basic-report</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#bookly'>bookly</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#brilliant-cv'>brilliant-cv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
@@ -28,7 +30,10 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#graceful-genetics'>graceful-genetics</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#gradient-sidebar'>gradient-sidebar</a></td><td class=mid>80.84</td><td class=>95.45</td><td class=>–</td><td class=mid>80.61</td><td class=bad>12.66</td><td class=bad>0</td><td class=bad>50</td><td class=>97.62</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#grape-suite'>grape-suite</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#ilm'>ilm</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#imprecv'>imprecv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#kunskap'>kunskap</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
+<tr><td><a href='#letter-pro'>letter-pro</a></td><td class=>98.13</td><td class=>100</td><td class=>100</td><td class=>98.04</td><td class=>93.58</td><td class=bad>50</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>heldout</td></tr>
 <tr><td><a href='#margin-grid-heading'>margin-grid-heading</a></td><td class=>100</td><td class=>100</td><td class=>88.06</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#modern-cv'>modern-cv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#moderner-cv'>moderner-cv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
@@ -43,18 +48,22 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#rule-under-heading'>rule-under-heading</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#runin-heading'>runin-heading</a></td><td class=>98.69</td><td class=>100</td><td class=>100</td><td class=>94.64</td><td class=>92.17</td><td class=bad>0</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#sepia-memo'>sepia-memo</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#simple-technical-resume'>simple-technical-resume</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#smallcaps-heading-rule'>smallcaps-heading-rule</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#smooth-tmlr'>smooth-tmlr</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#starter-journal-article'>starter-journal-article</a></td><td class=>98.72</td><td class=>99.71</td><td class=>100</td><td class=>98.83</td><td class=>94.03</td><td class=bad>0</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>heldout</td></tr>
 <tr><td><a href='#tiled-background'>tiled-background</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=bad>0</td><td class=bad>50</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#translucent-rounded-box'>translucent-rounded-box</a></td><td class=>100</td><td class=>98.08</td><td class=>100</td><td class=>98.73</td><td class=>87.97</td><td class=>–</td><td class=bad>0</td><td class=>98.93</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#ttuile'>ttuile</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#scholarly-epfl-thesis'>scholarly-epfl-thesis</a></td><td class=>97.52</td><td class=>98.61</td><td class=>100</td><td class=>93.9</td><td class=bad>1.88</td><td class=bad>36.84</td><td class=bad>27.92</td><td class=>97.95</td><td class=>100</td><td class=>100</td><td>34/30</td><td>heldout</td></tr>
 <tr><td><a href='#bloated-neurips'>bloated-neurips</a></td><td class=>95.49</td><td class=>97.54</td><td class=mid>68.05</td><td class=>97.74</td><td class=bad>4.03</td><td class=bad>46.63</td><td class=bad>37.11</td><td class=>100</td><td class=>100</td><td class=>100</td><td>14/13</td><td>tuning</td></tr>
 <tr><td><a href='#minimal-cv'>minimal-cv</a></td><td class=mid>60.71</td><td class=mid>82.43</td><td class=>100</td><td class=>92.7</td><td class=bad>4.29</td><td class=bad>33.33</td><td class=bad>33.97</td><td class=>100</td><td class=>100</td><td class=>100</td><td>3/2</td><td>tuning</td></tr>
 <tr><td><a href='#abiding-ifacconf'>abiding-ifacconf</a></td><td class=>86.58</td><td class=>95.61</td><td class=>93.63</td><td class=>85.65</td><td class=bad>4.47</td><td class=bad>42.86</td><td class=bad>6.92</td><td class=>100</td><td class=>100</td><td class=>100</td><td>13/3</td><td>tuning</td></tr>
 <tr><td><a href='#unequivocal-ams'>unequivocal-ams</a></td><td class=>91.57</td><td class=>95.53</td><td class=>100</td><td class=>86.75</td><td class=bad>4.98</td><td class=bad>49</td><td class=bad>13.7</td><td class=>100</td><td class=>100</td><td class=>100</td><td>4/2</td><td>tuning</td></tr>
 <tr><td><a href='#check-six'>check-six</a></td><td class=mid>83.39</td><td class=mid>79.43</td><td class=>91.43</td><td class=>94.3</td><td class=bad>8.77</td><td class=>–</td><td class=bad>16.46</td><td class=>99.88</td><td class=>100</td><td class=>100</td><td>2/1</td><td>tuning</td></tr>
 <tr><td><a href='#card-in-grid'>card-in-grid</a></td><td class=>100</td><td class=mid>71.05</td><td class=>87.5</td><td class=>96.67</td><td class=bad>10.26</td><td class=>100</td><td class=bad>52.43</td><td class=>97.86</td><td class=>100</td><td class=>100</td><td>2/1</td><td>probe</td></tr>
+<tr><td><a href='#wonderous-book'>wonderous-book</a></td><td class=>99.98</td><td class=>100</td><td class=>100</td><td class=>88.46</td><td class=bad>23.4</td><td class=bad>12.5</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>15/14</td><td>heldout</td></tr>
 <tr><td><a href='#article-two-column'>article-two-column</a></td><td class=mid>66.31</td><td class=>92.57</td><td class=>100</td><td class=mid>84.76</td><td class=bad>14.02</td><td class=bad>46.67</td><td class=bad>59.31</td><td class=>100</td><td class=>–</td><td class=>100</td><td>2/1</td><td>probe</td></tr>
 <tr><td><a href='#pro-letter'>pro-letter</a></td><td class=>99.47</td><td class=>98.39</td><td class=mid>69.67</td><td class=>98.39</td><td class=>94.76</td><td class=>100</td><td class=bad>14.76</td><td class=>100</td><td class=>100</td><td class=>100</td><td>2/2</td><td>tuning</td></tr>
 <tr><td><a href='#rounded-pills'>rounded-pills</a></td><td class=>100</td><td class=>98.77</td><td class=>100</td><td class=>98.77</td><td class=>98.78</td><td class=>–</td><td class=bad>14.91</td><td class=>95.48</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
@@ -67,6 +76,7 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#yagenda'>yagenda</a></td><td class=mid>78.5</td><td class=mid>83.53</td><td class=>98.59</td><td class=>96.86</td><td class=bad>22.12</td><td class=bad>33.33</td><td class=bad>49.73</td><td class=>100</td><td class=>100</td><td class=>100</td><td>3/3</td><td>tuning</td></tr>
 <tr><td><a href='#basic-resume'>basic-resume</a></td><td class=>95.49</td><td class=>99.21</td><td class=>100</td><td class=>92.88</td><td class=bad>24.78</td><td class=bad>33.33</td><td class=bad>50.53</td><td class=>100</td><td class=>100</td><td class=>100</td><td>2/1</td><td>tuning</td></tr>
 <tr><td><a href='#athena-tu-darmstadt-thesis'>athena-tu-darmstadt-thesis</a></td><td class=>94.56</td><td class=>96.47</td><td class=>100</td><td class=>97.59</td><td class=bad>48.45</td><td class=bad>25</td><td class=bad>33.16</td><td class=>91.13</td><td class=>100</td><td class=>100</td><td>9/8</td><td>tuning</td></tr>
+<tr><td><a href='#invoice-maker'>invoice-maker</a></td><td class=>94.45</td><td class=mid>65.52</td><td class=>100</td><td class=mid>82.95</td><td class=mid>72.48</td><td class=bad>25</td><td class=mid>76.86</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>heldout</td></tr>
 <tr><td><a href='#dashing-dept-news'>dashing-dept-news</a></td><td class=>90.42</td><td class=>87.23</td><td class=>100</td><td class=>90.24</td><td class=bad>31.71</td><td class=bad>50</td><td class=bad>38.01</td><td class=mid>64.11</td><td class=>100</td><td class=>100</td><td>3/2</td><td>tuning</td></tr>
 <tr><td><a href='#auto-columns'>auto-columns</a></td><td class=>100</td><td class=mid>77.27</td><td class=>100</td><td class=>86.96</td><td class=bad>37.04</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#ledger-rail'>ledger-rail</a></td><td class=mid>64.66</td><td class=mid>78.75</td><td class=>100</td><td class=>96.36</td><td class=bad>44.05</td><td class=>100</td><td class=bad>42.41</td><td class=>86.67</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
@@ -76,27 +86,32 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#inline-gap-tabs'>inline-gap-tabs</a></td><td class=>100</td><td class=>97.44</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=bad>55.22</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#half-point-column'>half-point-column</a></td><td class=>95.29</td><td class=>98.81</td><td class=>100</td><td class=>92.13</td><td class=bad>59</td><td class=>–</td><td class=mid>78.04</td><td class=>96.43</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 <tr><td><a href='#inline-box-gaps'>inline-box-gaps</a></td><td class=>100</td><td class=>90</td><td class=>–</td><td class=>93.68</td><td class=>97.92</td><td class=>–</td><td class=mid>68.99</td><td class=>100</td><td class=>100</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#silky-report-insa'>silky-report-insa</a></td><td class=>100</td><td class=>96.3</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td>2/2</td><td>heldout</td></tr>
 <tr><td><a href='#appreciated-letter'>appreciated-letter</a></td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>–</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>tuning</td></tr>
 <tr><td><a href='#repeat-leaders'>repeat-leaders</a></td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
 </table>
+<h2 id='arkheion'>arkheion <span class=muted>@preview/arkheion:0.1.3</span></h2>
+<p class=down>Failed at convert: typ2docx exited 1:  panicked at extract.rs:57:6:
+project should compile: [SourceDiagnostic { severity: Error, span: Span(281758416872487), message: &quot;package requires Typst 0.15.0 or newer (current version is 0.14.1)&quot;, trace: [], hints: [] }]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='basic-report'>basic-report <span class=muted>@preview/basic-report:0.5.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: .rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(4262331485236308), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;compact-title&quot;)), Call(Some(&quot;basic-report&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bookly'>bookly <span class=muted>@preview/bookly:5.3.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: med&gt;&#x27; (1066) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: med&gt;&#x27; (1334) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(10715155042307851), message: &quot;unable to get the current date&quot;, trace: [Import, Import, Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='brilliant-cv'>brilliant-cv <span class=muted>@preview/brilliant-cv:4.1.1</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (656) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (647) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(897602967644801), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='bubble'>bubble <span class=muted>@preview/bubble:0.2.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (587) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (578) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(845043594212356), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='chapter-heading'>chapter-heading <span class=muted>cases/chapter-heading</span></h2>
@@ -133,13 +148,13 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='clean-dhbw'>clean-dhbw <span class=muted>@preview/clean-dhbw:0.6.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (730) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (817) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(284541471802280), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='clean-math-thesis'>clean-math-thesis <span class=muted>@preview/clean-math-thesis:0.4.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: arn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (621) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (629) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(846500858790794), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='definitely-not-isec-thesis'>definitely-not-isec-thesis <span class=muted>@preview/definitely-not-isec-thesis:2.0.1</span></h2>
@@ -163,7 +178,7 @@ warning: unknown font family: xits
 101 │   set math.equation(numbering: (..n) =&gt; text(font: textfont, numbering(&quot;(1a)&quot;, ..n)) , supplement: none)
     │                                                    ^^^^^^^^</p>
 <h2 id='fh-joanneum-iit-thesis'>fh-joanneum-iit-thesis <span class=muted>@preview/fh-joanneum-iit-thesis:2.4.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: nnamed&gt;&#x27; (1222) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: nnamed&gt;&#x27; (1515) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(1148889801158344), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;thesis&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='fill-in-lines'>fill-in-lines <span class=muted>cases/fill-in-lines</span></h2>
@@ -192,13 +207,29 @@ Identifier &quot;physica&quot; not found</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 64, &quot;ragged_before&quot;: 32, &quot;ragged_after&quot;: 32}</p>
 <div class=pair><img src='cases/gradient-sidebar/pages/ref-1.png' loading=lazy><img src='cases/gradient-sidebar/pages/out-1.png' loading=lazy></div>
 <h2 id='grape-suite'>grape-suite <span class=muted>@preview/grape-suite:4.0.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ad &#x27;&lt;unnamed&gt;&#x27; (1177) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: ad &#x27;&lt;unnamed&gt;&#x27; (1448) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(1126635859194468), message: &quot;unable to get the current date&quot;, trace: [Import, Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
+<h2 id='ilm'>ilm <span class=muted>@preview/ilm:3.1.0</span></h2>
+<p class=down>Failed at convert: typ2docx exited 1:  panicked at extract.rs:57:6:
+project should compile: [SourceDiagnostic { severity: Error, span: Span(281588328424857), message: &quot;package requires Typst 0.15.0 or newer (current version is 0.14.1)&quot;, trace: [], hints: [] }]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='imprecv'>imprecv <span class=muted>@preview/imprecv:1.0.1</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: unnamed&gt;&#x27; (661) panicked at extract.rs:57:6:
+<p class=down>Failed at convert: typ2docx exited 1: unnamed&gt;&#x27; (689) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(910268685455923), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;endnote&quot;))], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
+<h2 id='kunskap'>kunskap <span class=muted>@preview/kunskap:0.1.0</span></h2>
+<p class=down>Failed at convert: typ2docx exited 1: rn(
+
+thread &#x27;&lt;unnamed&gt;&#x27; (1032) panicked at extract.rs:57:6:
+project should compile: [SourceDiagnostic { severity: Error, span: Span(849052281065758), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
+<h2 id='letter-pro'>letter-pro <span class=muted>@preview/letter-pro:3.0.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 1→0, tables 0→0, equations 0→0, links 2→2, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 9</p>
+<p class=muted>Pages 1/1 · first line offset 1.2 pt · drift {'median': 0.6, 'p90': 0.6} · words 105/109 matched, 100.0% in order</p>
+<p class=muted>Drawings lost: p1 vector #000000 150×0 at (71, 139); p1 vector #000000 7×0 at (14, 298); p1 vector #000000 12×0 at (14, 421); p1 vector #000000 7×0 at (14, 595) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 32, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
+<div class=pair><img src='cases/letter-pro/pages/ref-1.png' loading=lazy><img src='cases/letter-pro/pages/out-1.png' loading=lazy></div>
 <h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2656'>#2656</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 4→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 4</p>
@@ -206,17 +237,15 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 40, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/margin-grid-heading/pages/ref-1.png' loading=lazy><img src='cases/margin-grid-heading/pages/out-1.png' loading=lazy></div>
 <h2 id='modern-cv'>modern-cv <span class=muted>@preview/modern-cv:0.10.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: mily: font awesome 7 brands
-   ┌─ @preview/fontawesome:0.6.0/lib-impl.typ:80:12
-   │
-80 │       font: default_fonts, // If you see warning here, please check whether the FA font is installed
-   │             ^^^^^^^^^^^^^
+<p class=down>Failed at convert: typ2docx exited 1: arn(
 
+thread &#x27;&lt;unnamed&gt;&#x27; (554) panicked at extract.rs:57:6:
+project should compile: [SourceDiagnostic { severity: Error, span: Span(871591720849879), message: &quot;unable to get the current date&quot;, trace: [Import], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='moderner-cv'>moderner-cv <span class=muted>@preview/moderner-cv:0.2.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ngs.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (1063) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (1348) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(884667300954342), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='page-own-callout'>page-own-callout <span class=muted>cases/page-own-callout</span></h2>
@@ -247,7 +276,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='quick-minutes'>quick-minutes <span class=muted>@preview/quick-minutes:1.2.5</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (230) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (233) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(848286191569497), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='red-agora'>red-agora <span class=muted>@preview/red-agora:0.2.0</span></h2>
@@ -270,7 +299,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='rubber-article'>rubber-article <span class=muted>@preview/rubber-article:0.5.2</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (776) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (876) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(293777003470106), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='rule-under-heading'>rule-under-heading <span class=muted>cases/rule-under-heading</span></h2>
@@ -290,6 +319,10 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <p class=down>Failed at convert: typ2docx exited 1:  panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(282175550491183), message: &quot;package requires Typst 0.15.0 or newer (current version is 0.14.1)&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
+<h2 id='simple-technical-resume'>simple-technical-resume <span class=muted>@preview/simple-technical-resume:0.1.1</span></h2>
+<p class=down>Failed at convert: typ2docx exited 1: 7:6:
+project should compile: [SourceDiagnostic { severity: Error, span: Span(1164224046828953), message: &quot;unable to get the current date&quot;, trace: [Call(Some(&quot;period_worked&quot;)), Call(Some(&quot;education-heading&quot;))], hints: [] }]
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
 <h2 id='smallcaps-heading-rule'>smallcaps-heading-rule <span class=muted>cases/smallcaps-heading-rule</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2711'>#2711</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 2→0, list_items 0→0, tables 0→2, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 0</p>
@@ -297,11 +330,17 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 2, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 19, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
 <div class=pair><img src='cases/smallcaps-heading-rule/pages/ref-1.png' loading=lazy><img src='cases/smallcaps-heading-rule/pages/out-1.png' loading=lazy></div>
 <h2 id='smooth-tmlr'>smooth-tmlr <span class=muted>@preview/smooth-tmlr:0.7.0</span></h2>
-<p class=down>Failed at convert: typ2docx exited 1: ings.warn(
+<p class=down>Failed at convert: typ2docx exited 1: ngs.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (938) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (1180) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(880617039738627), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
+<h2 id='starter-journal-article'>starter-journal-article <span class=muted>@preview/starter-journal-article:0.5.1</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 5→0, list_items 0→0, tables 0→0, equations 0→0, links 1→0, footnotes 2→0 · pictures 0, shapes 0, text boxes 0, line breaks 3</p>
+<p class=muted>Pages 1/1 · first line offset 0.3 pt · drift {'median': 0.2, 'p90': 0.4} · words 346/352 matched, 100.0% in order</p>
+<p class=muted>Drawings lost: p1 vector #000000 137×1 at (71, 737) · changed: none · extra: none</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 207, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
+<div class=pair><img src='cases/starter-journal-article/pages/ref-1.png' loading=lazy><img src='cases/starter-journal-article/pages/out-1.png' loading=lazy></div>
 <h2 id='tiled-background'>tiled-background <span class=muted>cases/tiled-background</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 1→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 1, shapes 0, text boxes 0, line breaks 1</p>
 <p class=muted>Pages 1/1 · first line offset -2.2 pt · drift {'median': 3.1, 'p90': 3.3} · words 444/444 matched, 100.0% in order</p>
@@ -321,9 +360,21 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <h2 id='ttuile'>ttuile <span class=muted>@preview/ttuile:0.2.0</span></h2>
 <p class=down>Failed at convert: typ2docx exited 1: ings.warn(
 
-thread &#x27;&lt;unnamed&gt;&#x27; (734) panicked at extract.rs:57:6:
+thread &#x27;&lt;unnamed&gt;&#x27; (862) panicked at extract.rs:57:6:
 project should compile: [SourceDiagnostic { severity: Error, span: Span(284190473524713), message: &quot;unable to get the current date&quot;, trace: [], hints: [] }]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p>
+<h2 id='scholarly-epfl-thesis'>scholarly-epfl-thesis <span class=muted>@preview/scholarly-epfl-thesis:0.2.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 20→0, list_items 3→0, tables 1→15, equations 3→3, links 38→8, footnotes 2→0 · pictures 16, shapes 0, text boxes 0, line breaks 32</p>
+<p class=muted>Pages 34/30 · first line offset 0.3 pt · drift {'median': 842.1, 'p90': 3351.2} · words 3351/3462 matched, 99.73% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted NewCMMath. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Drawings lost: p1 vector #ff0000 29×36 at (128, 520); p1 vector #ff0000 26×15 at (162, 520); p1 vector #ff0000 26×36 at (194, 520); p1 vector #ff0000 17×7 at (170, 535); p1 vector #ff0000 8×15 at (162, 542); p4 vector #000000 100×44 at (0, 185); p5 vector #000000 100×44 at (-31, 185); p6 vector #000000 100×44 at (0, 185); p7 vector #000000 100×44 at (-31, 185); p8 vector #000000 100×44 at (0, 185); p9 vector #000000 100×44 at (-31, 185); p10 vector #000000 100×44 at (0, 185) · changed: p18 vector #000000 3×4 at (246, 177) rasterized; p18 vector #000000 118×118 at (264, 116) rasterized; p10 vector #993333 3×3 at (277, 271) rasterized; p16 vector #993333 3×3 at (230, 614) rasterized; p25 vector #993333 3×3 at (291, 379) rasterized; p30 vector #993333 3×3 at (227, 373) rasterized; 3 vectors rasterized as one picture, moved to p1 125×37 at (104, 520); 6 vectors rasterized as one picture, moved to p19 60×7 at (285, 244) · extra: p20 picture 203×152 at (197, 33); p21 picture 203×152 at (197, 33); p20 picture 199×152 at (114, 212); p30 vector #000000 455×0 at (99, 79); p31 vector #000000 452×0 at (68, 79); p33 vector #000000 452×0 at (68, 79); p32 vector #000000 16×25 at (83, 186); p16 vector #000000 379×1 at (216, 389); p16 vector #000000 379×0 at (216, 406); p16 vector #000000 379×1 at (216, 475); p13 vector #000000 11×25 at (83, 186); p16 vector #000000 11×25 at (52, 186)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 21, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 2310, &quot;ragged_before&quot;: 19, &quot;ragged_after&quot;: 18}</p>
+<div class=pair><img src='cases/scholarly-epfl-thesis/pages/ref-1.png' loading=lazy><img src='cases/scholarly-epfl-thesis/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/scholarly-epfl-thesis/pages/ref-2.png' loading=lazy><img src='cases/scholarly-epfl-thesis/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/scholarly-epfl-thesis/pages/ref-3.png' loading=lazy><img src='cases/scholarly-epfl-thesis/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/scholarly-epfl-thesis/pages/ref-4.png' loading=lazy><img src='cases/scholarly-epfl-thesis/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/scholarly-epfl-thesis/pages/ref-5.png' loading=lazy><img src='cases/scholarly-epfl-thesis/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/scholarly-epfl-thesis/pages/ref-6.png' loading=lazy><img src='cases/scholarly-epfl-thesis/pages/out-6.png' loading=lazy></div>
 <h2 id='bloated-neurips'>bloated-neurips <span class=muted>@preview/bloated-neurips:0.8.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 19→0, list_items 114→0, tables 1→5, equations 11→10, links 18→16, footnotes 2→0 · pictures 0, shapes 0, text boxes 0, line breaks 68</p>
 <p class=muted>Pages 14/13 · first line offset -0.1 pt · drift {'median': 683.6, 'p90': 771.0} · words 5015/5215 matched, 98.62% in order</p>
@@ -382,6 +433,16 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 1, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 15, &quot;ragged_before&quot;: 2, &quot;ragged_after&quot;: 2}</p>
 <div class=pair><img src='cases/card-in-grid/pages/ref-1.png' loading=lazy><img src='cases/card-in-grid/pages/out-1.png' loading=lazy></div>
 <div class=pair><img src='cases/card-in-grid/pages/out-2.png' loading=lazy></div>
+<h2 id='wonderous-book'>wonderous-book <span class=muted>@preview/wonderous-book:0.1.2</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 4→0, list_items 0→0, tables 0→0, equations 0→0, links 4→1, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 3</p>
+<p class=muted>Pages 15/14 · first line offset 1.2 pt · drift {'median': 708.4, 'p90': 724.8} · words 2533/2534 matched, 100.0% in order</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 1790, &quot;ragged_before&quot;: 1, &quot;ragged_after&quot;: 1}</p>
+<div class=pair><img src='cases/wonderous-book/pages/ref-1.png' loading=lazy><img src='cases/wonderous-book/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/wonderous-book/pages/ref-2.png' loading=lazy><img src='cases/wonderous-book/pages/out-2.png' loading=lazy></div>
+<div class=pair><img src='cases/wonderous-book/pages/ref-3.png' loading=lazy><img src='cases/wonderous-book/pages/out-3.png' loading=lazy></div>
+<div class=pair><img src='cases/wonderous-book/pages/ref-4.png' loading=lazy><img src='cases/wonderous-book/pages/out-4.png' loading=lazy></div>
+<div class=pair><img src='cases/wonderous-book/pages/ref-5.png' loading=lazy><img src='cases/wonderous-book/pages/out-5.png' loading=lazy></div>
+<div class=pair><img src='cases/wonderous-book/pages/ref-6.png' loading=lazy><img src='cases/wonderous-book/pages/out-6.png' loading=lazy></div>
 <h2 id='article-two-column'>article-two-column <span class=muted>cases/article-two-column</span></h2>
 <p>Issues: <a href='https://github.com/birdorbs/quillmark/issues/2731'>#2731</a></p>
 <p class=muted>Structure (PDF tags → Word): headings 4→0, list_items 3→0, tables 1→1, equations 1→1, links 3→1, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 5</p>
@@ -464,7 +525,7 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <div class=pair><img src='cases/yagenda/pages/ref-2.png' loading=lazy><img src='cases/yagenda/pages/out-2.png' loading=lazy></div>
 <div class=pair><img src='cases/yagenda/pages/ref-3.png' loading=lazy><img src='cases/yagenda/pages/out-3.png' loading=lazy></div>
 <h2 id='basic-resume'>basic-resume <span class=muted>@preview/basic-resume:0.2.10</span></h2>
-<p class=muted>Structure (PDF tags → Word): headings 6→0, list_items 23→0, tables 0→4, equations 0→0, links 7→16, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 9</p>
+<p class=muted>Structure (PDF tags → Word): headings 6→0, list_items 23→0, tables 0→4, equations 0→0, links 7→17, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 9</p>
 <p class=muted>Pages 2/1 · first line offset -0.1 pt · drift {'median': 22.3, 'p90': 34.7} · words 423/452 matched, 96.45% in order</p>
 <p class=down>Fonts substituted in the renderer: substituted NewCM10. Widths and line breaks may differ for that reason.</p>
 <p class=muted>Drawings lost: p1 vector #000000 541×1 at (36, 678); p1 vector #26428b 84×0 at (36, 71); p1 vector #26428b 64×0 at (216, 71); p1 vector #26428b 70×0 at (301, 71); p1 vector #26428b 95×0 at (387, 71); p1 vector #26428b 40×0 at (498, 71); p1 vector #26428b 72×0 at (168, 518); p1 vector #26428b 65×0 at (165, 613) · changed: none · extra: none</p>
@@ -482,6 +543,12 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-4.png' loading=lazy><img src='cases/athena-tu-darmstadt-thesis/pages/out-4.png' loading=lazy></div>
 <div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-5.png' loading=lazy><img src='cases/athena-tu-darmstadt-thesis/pages/out-5.png' loading=lazy></div>
 <div class=pair><img src='cases/athena-tu-darmstadt-thesis/pages/ref-6.png' loading=lazy><img src='cases/athena-tu-darmstadt-thesis/pages/out-6.png' loading=lazy></div>
+<h2 id='invoice-maker'>invoice-maker <span class=muted>@preview/invoice-maker:1.1.0</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 3→0, list_items 0→0, tables 4→2, equations 0→0, links 0→0, footnotes 0→0 · pictures 1, shapes 0, text boxes 0, line breaks 2</p>
+<p class=muted>Pages 1/1 · first line offset 0.6 pt · drift {'median': 0.3, 'p90': 0.5} · words 102/109 matched, 93.14% in order</p>
+<p class=muted>Drawings lost: none · changed: p1 vector #000000 255×0 at (170, 648) resized to 431×0; p1 vector #000000 255×0 at (170, 703) resized to 431×0; p1 vector #f5f5f5 254×55 at (171, 648) resized to 431×55 · extra: p1 vector #000000 456×0 at (65, 592)</p>
+<p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 4, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 35, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 3}</p>
+<div class=pair><img src='cases/invoice-maker/pages/ref-1.png' loading=lazy><img src='cases/invoice-maker/pages/out-1.png' loading=lazy></div>
 <h2 id='dashing-dept-news'>dashing-dept-news <span class=muted>@preview/dashing-dept-news:0.1.1</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 5→0, list_items 0→0, tables 0→6, equations 0→0, links 2→5, footnotes 0→0 · pictures 1, shapes 0, text boxes 0, line breaks 11</p>
 <p class=muted>Pages 3/2 · first line offset 0.3 pt · drift {'median': 1.9, 'p90': 792.5} · words 302/350 matched, 82.45% in order</p>
@@ -543,6 +610,13 @@ note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace</p
 <p class=muted>Drawings lost: none · changed: p1 vector #e6e6e6 43×13 at (71, 112) resized to 37×10; p1 vector #e6e6e6 43×13 at (107, 68) resized to 37×10; p1 vector #e6e6e6 32×13 at (250, 97) resized to 26×10; p1 vector #e6e6e6 43×13 at (333, 68) resized to 37×10; p1 vector #e6e6e6 54×13 at (280, 83) resized to 47×10; p1 vector #e6e6e6 27×13 at (407, 83) resized to 21×10 · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: 100.0, &quot;drawings&quot;: 6, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 60, &quot;ragged_before&quot;: 3, &quot;ragged_after&quot;: 2}</p>
 <div class=pair><img src='cases/inline-box-gaps/pages/ref-1.png' loading=lazy><img src='cases/inline-box-gaps/pages/out-1.png' loading=lazy></div>
+<h2 id='silky-report-insa'>silky-report-insa <span class=muted>@preview/silky-report-insa:0.5.3</span></h2>
+<p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→1, equations 0→0, links 0→0, footnotes 0→0 · pictures 2, shapes 0, text boxes 0, line breaks 4</p>
+<p class=muted>Pages 2/2 · first line offset 1.4 pt · drift {'median': 2.1, 'p90': 2.3} · words 27/27 matched, 100.0% in order</p>
+<p class=down>Fonts substituted in the renderer: substituted LeagueSpartan. Widths and line breaks may differ for that reason.</p>
+<p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 17, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
+<div class=pair><img src='cases/silky-report-insa/pages/ref-1.png' loading=lazy><img src='cases/silky-report-insa/pages/out-1.png' loading=lazy></div>
+<div class=pair><img src='cases/silky-report-insa/pages/ref-2.png' loading=lazy><img src='cases/silky-report-insa/pages/out-2.png' loading=lazy></div>
 <h2 id='appreciated-letter'>appreciated-letter <span class=muted>@preview/appreciated-letter:0.1.0</span></h2>
 <p class=muted>Structure (PDF tags → Word): headings 0→0, list_items 0→0, tables 0→0, equations 0→0, links 0→0, footnotes 0→0 · pictures 0, shapes 0, text boxes 0, line breaks 3</p>
 <p class=muted>Pages 1/1 · first line offset 0.2 pt · drift {'median': 0.1, 'p90': 0.2} · words 137/137 matched, 100.0% in order</p>

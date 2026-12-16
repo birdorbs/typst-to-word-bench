@@ -7,12 +7,14 @@ td:first-child,th:first-child{text-align:left}.bad{background:#fde2e1}.mid{backg
 h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{color:#666}
 </style>
 <h1>Typst to Word bench</h1>
-<p class=muted>typlite: typlite 0.15.2 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-15T04:24:50+00:00</p>
+<p class=muted>typlite: typlite 0.15.2 · renderer libreoffice (LibreOffice 24.2.7.2 420(Build:2), blank pages kept after odd/even-page breaks) · reference typst-py 0.15.2 · metrics v41 · 2026-12-16T00:33:50+00:00</p>
 <p class=muted>Every score is a percentage. <b>content</b>: reference words found in order (F1). <b>placement</b>: line edges and word gaps where the reference sets them, free of reflow. <b>spacing</b>: distance between neighbouring lines. <b>breaks</b>: line breaks in the same places. <b>strict</b>: words on the same page within 3% of the diagonal (the layout headline). <b>structure</b>: headings, list items, tables, equations, links and footnotes the PDF tags hold, as Word's own. <b>shapes</b>: the reference's vector drawings and pictures found again by kind, colour and size. <b>paint</b>: page fills and tints agree. <b>follow</b>, <b>gaps</b>: drawings and gaps after a typed edit.</p>
 <p><b>tuning</b>: 40 cases, 40 failed · medians content 0.0, placement 0.0, spacing 0.0, breaks 0.0, strict 0.0, structure 0.0, shapes 0.0, paint 0.0, follow None, gaps None</p>
+<p><b>heldout</b>: 10 cases, 10 failed · medians content 0.0, placement 0.0, spacing 0.0, breaks 0.0, strict 0.0, structure 0.0, shapes 0.0, paint 0.0, follow None, gaps None</p>
 <table><tr><th>case</th><th>content</th><th>placement</th><th>spacing</th><th>breaks</th><th>strict</th><th>structure</th><th>shapes</th><th>paint</th><th>follow</th><th>gaps</th><th>pages</th><th>split</th></tr>
 <tr><td><a href='#abiding-ifacconf'>abiding-ifacconf</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#appreciated-letter'>appreciated-letter</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#arkheion'>arkheion</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#article-two-column'>article-two-column</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#athena-tu-darmstadt-thesis'>athena-tu-darmstadt-thesis</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#auto-columns'>auto-columns</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
@@ -45,10 +47,14 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#gradient-sidebar'>gradient-sidebar</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#grape-suite'>grape-suite</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#half-point-column'>half-point-column</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
+<tr><td><a href='#ilm'>ilm</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#imprecv'>imprecv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#inline-box-gaps'>inline-box-gaps</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#inline-gap-tabs'>inline-gap-tabs</a></td><td class=>100</td><td class=>91.43</td><td class=>–</td><td class=>89.47</td><td class=bad>10.26</td><td class=>–</td><td class=bad>0</td><td class=>100</td><td class=>–</td><td class=>100</td><td>1/1</td><td>probe</td></tr>
+<tr><td><a href='#invoice-maker'>invoice-maker</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
+<tr><td><a href='#kunskap'>kunskap</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#ledger-rail'>ledger-rail</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#letter-pro'>letter-pro</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#margin-grid-heading'>margin-grid-heading</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#margin-row-numbers'>margin-row-numbers</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#minimal-cv'>minimal-cv</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
@@ -69,14 +75,19 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <tr><td><a href='#rubber-article'>rubber-article</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#rule-under-heading'>rule-under-heading</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#runin-heading'>runin-heading</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
+<tr><td><a href='#scholarly-epfl-thesis'>scholarly-epfl-thesis</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#sepia-memo'>sepia-memo</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#silky-report-insa'>silky-report-insa</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
+<tr><td><a href='#simple-technical-resume'>simple-technical-resume</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#smallcaps-heading-rule'>smallcaps-heading-rule</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#smooth-tmlr'>smooth-tmlr</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#starter-journal-article'>starter-journal-article</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#tiled-background'>tiled-background</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#tonguetoquill-usaf-memo'>tonguetoquill-usaf-memo</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#translucent-rounded-box'>translucent-rounded-box</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>probe</td></tr>
 <tr><td><a href='#ttuile'>ttuile</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 <tr><td><a href='#unequivocal-ams'>unequivocal-ams</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
+<tr><td><a href='#wonderous-book'>wonderous-book</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>heldout</td></tr>
 <tr><td><a href='#yagenda'>yagenda</a> ✗</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=bad>0</td><td class=>–</td><td class=>–</td><td>?/?</td><td>tuning</td></tr>
 </table>
 <h2 id='abiding-ifacconf'>abiding-ifacconf <span class=muted>@preview/abiding-ifacconf:0.2.1</span></h2>
@@ -91,6 +102,12 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
    │
 23 │   set page(margin: (top: 2cm))
    │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<h2 id='arkheion'>arkheion <span class=muted>@preview/arkheion:0.1.3</span></h2>
+<p class=down>Failed at convert: typlite exited 1: ment set rules are not allowed inside of containers
+   ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/arkheion/0.1.3/template.typ:11:2
+   │
+11 │   set document(author: authors.map(a =&gt; a.name), title: title)
+   │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
 <h2 id='article-two-column'>article-two-column <span class=muted>cases/article-two-column</span></h2>
 <p class=down>Failed at convert: typlite exited 1: iguration is not allowed inside of containers
   ┌─ /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/article-two-column/project/__wrap_md_main.typ:2:1
@@ -313,6 +330,18 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
   │
 2 │ #set page(paper: &quot;a4&quot;, margin: (left: 207pt, right: 31pt, top: 64pt, bottom: 64pt))
   │  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<h2 id='ilm'>ilm <span class=muted>@preview/ilm:3.1.0</span></h2>
+<p class=down>Failed at convert: typlite exited 1: e of containers
+    ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/ilm/3.1.0/lib.typ:344:2
+    │  
+344 │ ╭   set document(
+345 │ │     title: title,
+346 │ │     ..if authors.len() &gt; 0 {
+347 │ │       (author: authors.join(&quot;, &quot;))
+    · │
+350 │ │     },
+351 │ │   )
+    │ ╰───^</p>
 <h2 id='imprecv'>imprecv <span class=muted>@preview/imprecv:1.0.1</span></h2>
 <p class=down>Failed at convert: typlite exited 1: ses/imprecv/project/__wrap_md_main.typ:28:4
    │  
@@ -337,12 +366,40 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 <p class=muted>Drawings lost: p1 vector #e6e6e6 9×11 at (237, 69) · changed: none · extra: none</p>
 <p class=muted>Edits: {&quot;follow&quot;: null, &quot;drawings&quot;: 0, &quot;gaps&quot;: 100.0, &quot;gap_pairs&quot;: 19, &quot;ragged_before&quot;: 0, &quot;ragged_after&quot;: 0}</p>
 <div class=pair><img src='cases/inline-gap-tabs/pages/ref-1.png' loading=lazy><img src='cases/inline-gap-tabs/pages/out-1.png' loading=lazy></div>
+<h2 id='invoice-maker'>invoice-maker <span class=muted>@preview/invoice-maker:1.1.0</span></h2>
+<p class=down>Failed at convert: typlite exited 1: not allowed inside of containers
+    ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/invoice-maker/1.1.0/lib.typ:215:2
+    │  
+215 │ ╭   set document(
+216 │ │     title: title,
+217 │ │     keywords: keywords,
+218 │ │     date: parse-date(issuing-date),
+219 │ │   )
+    │ ╰───^</p>
+<h2 id='kunskap'>kunskap <span class=muted>@preview/kunskap:0.1.0</span></h2>
+<p class=down>Failed at convert: typlite exited 1: error: page configuration is not allowed inside of containers
+   ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/kunskap/0.1.0/lib.typ:35:4
+   │  
+35 │ ╭     set page(
+36 │ │         paper: paper-size,
+37 │ │         margin: (top: 2.625cm),
+38 │ │     )
+   │ ╰─────^</p>
 <h2 id='ledger-rail'>ledger-rail <span class=muted>@preview/ledger-rail:0.1.0</span></h2>
 <p class=down>Failed at convert: typlite exited 1: error: document set rules are not allowed inside of containers
     ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/ledger-rail/0.1.0/lib.typ:247:2
     │
 247 │   set document(title: [#labels.title #number])
     │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<h2 id='letter-pro'>letter-pro <span class=muted>@preview/letter-pro:3.0.0</span></h2>
+<p class=down>Failed at convert: typlite exited 1: error: document set rules are not allowed inside of containers
+    ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/letter-pro/3.0.0/src/lib.typ:537:2
+    │  
+537 │ ╭   set document(
+538 │ │     title: subject,
+539 │ │     author: sender.name,
+540 │ │   )
+    │ ╰───^</p>
 <h2 id='margin-grid-heading'>margin-grid-heading <span class=muted>cases/margin-grid-heading</span></h2>
 <p class=down>Failed at convert: typlite exited 1: page configuration is not allowed inside of containers
   ┌─ /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/margin-grid-heading/project/__wrap_md_main.typ:2:1
@@ -497,12 +554,35 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
   │
 2 │ #set page(paper: &quot;a4&quot;, margin: 2.5cm)
   │  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<h2 id='scholarly-epfl-thesis'>scholarly-epfl-thesis <span class=muted>@preview/scholarly-epfl-thesis:0.2.0</span></h2>
+<p class=down>Failed at convert: typlite exited 1: ules are not allowed inside of containers
+   ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/scholarly-epfl-thesis/0.2.0/src/lib.typ:66:2
+   │  
+66 │ ╭   set document(
+67 │ │     title: title, author: author, date: if date != none { date } else { auto },
+68 │ │   )
+   │ ╰───^</p>
 <h2 id='sepia-memo'>sepia-memo <span class=muted>@preview/sepia-memo:0.4.1</span></h2>
 <p class=down>Failed at convert: typlite exited 1: t set rules are not allowed inside of containers
     ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/sepia-memo/0.4.1/src/sepia-memo.typ:215:2
     │
 215 │   set document(title: title, author: authors.map(_plain))
     │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<h2 id='silky-report-insa'>silky-report-insa <span class=muted>@preview/silky-report-insa:0.5.3</span></h2>
+<p class=down>Failed at convert: typlite exited 1: /typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/silky-report-insa/0.5.3/document-template.typ:60:2
+   │
+60 │   set document(author: metadata-authors, date: metadata-date, title: metadata-title)
+   │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<h2 id='simple-technical-resume'>simple-technical-resume <span class=muted>@preview/simple-technical-resume:0.1.1</span></h2>
+<p class=down>Failed at convert: typlite exited 1:  ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/simple-technical-resume/0.1.1/src/resume.typ:21:2
+   │  
+21 │ ╭   set document(
+22 │ │     title: &quot;Résumé | &quot; + author-name,
+23 │ │     author: author-name,
+24 │ │     keywords: &quot;cv&quot;,
+25 │ │     date: none
+26 │ │   )
+   │ ╰───^</p>
 <h2 id='smallcaps-heading-rule'>smallcaps-heading-rule <span class=muted>cases/smallcaps-heading-rule</span></h2>
 <p class=down>Failed at convert: typlite exited 1: error: page configuration is not allowed inside of containers
   ┌─ /__w/typst-to-word-bench/typst-to-word-bench/runs/typlite/cases/smallcaps-heading-rule/project/__wrap_md_main.typ:2:1
@@ -519,6 +599,12 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
 257 │ │     keywords: keywords,
 258 │ │     date: date)
     │ ╰───────────────^</p>
+<h2 id='starter-journal-article'>starter-journal-article <span class=muted>@preview/starter-journal-article:0.5.1</span></h2>
+<p class=down>Failed at convert: typlite exited 1: rror: document set rules are not allowed inside of containers
+   ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/starter-journal-article/0.5.1/lib.typ:84:2
+   │
+84 │   set document(title: title, author: authors.keys())
+   │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
 <h2 id='tiled-background'>tiled-background <span class=muted>cases/tiled-background</span></h2>
 <p class=down>Failed at convert: typlite exited 1: ap_md_main.typ:7:1
    │  
@@ -563,6 +649,12 @@ h2{margin-top:32px;font-size:18px}code{background:#eee;padding:0 3px}.muted{colo
    │
 41 │   set document(title: title, author: names)
    │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
+<h2 id='wonderous-book'>wonderous-book <span class=muted>@preview/wonderous-book:0.1.2</span></h2>
+<p class=down>Failed at convert: typlite exited 1: error: document set rules are not allowed inside of containers
+   ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/wonderous-book/0.1.2/lib.typ:43:2
+   │
+43 │   set document(title: title, author: author)
+   │   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</p>
 <h2 id='yagenda'>yagenda <span class=muted>@preview/yagenda:0.1.0</span></h2>
 <p class=down>Failed at convert: typlite exited 1: containers
     ┌─ /__w/typst-to-word-bench/typst-to-word-bench/corpus/packages/preview/yagenda/0.1.0/agenda.typ:99:0
