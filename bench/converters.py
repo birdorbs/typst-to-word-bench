@@ -208,6 +208,22 @@ class Quillmark(Converter):
         return codes
 
 
+class Qmdocx(Converter):
+    """qmdocx, the command-line converter on quillmark-docx: a Typst file in,
+    a .docx out, with Typst's own flags for root, fonts and packages."""
+
+    name = "qmdocx"
+    description = "qmdocx (quillmark-docx), qmdocx main.typ out.docx"
+
+    def version(self) -> str:
+        return _first_line(["qmdocx", "--version"])
+
+    def convert(self, project: Path, entry: str, docx: Path, log: Path, env: dict) -> None:
+        fonts = [a for d in benv.font_dirs(project) for a in ("--font-path", str(d))]
+        run(["qmdocx", "--root", str(project), *fonts, "--package-path", env["TYPST_PACKAGE_PATH"],
+             entry, str(docx)], log, env=env, cwd=project)
+
+
 class Pandoc(Converter):
     """Pandoc's Typst reader, which evaluates the Typst source itself (through
     typst-hs) and writes Pandoc's own Word document."""
@@ -303,7 +319,7 @@ class Command(Converter):
 
 
 REGISTRY: dict[str, type[Converter]] = {
-    c.name: c for c in (Quillmark, Pandoc, TypstHtmlPandoc, Typlite, Typ2docx)
+    c.name: c for c in (Qmdocx, Quillmark, Pandoc, TypstHtmlPandoc, Typlite, Typ2docx)
 }
 
 

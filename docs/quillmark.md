@@ -1,6 +1,6 @@
 # Quillmark's dev loop
 
-Quillmark uses the bench as its regression gate. Nothing here changes how other converters are scored: the `quillmark` converter runs the same projects, fonts and reference as every other.
+Quillmark uses the bench as its regression gate. Nothing here changes how other converters are scored. The field table runs `qmdocx`, the standalone command a Typst user installs; the `quillmark` converter below runs Quillmark's own CLI, quills and all, for the gate, on the same projects, fonts and reference as every other.
 
 ## Scoring a qmcli you built
 
