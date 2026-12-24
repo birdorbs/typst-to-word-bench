@@ -6,7 +6,21 @@ Each case is a Typst project. Every converter turns the same project into a `.do
 
 ## Results
 
-The first run of every converter on the tuning and probe cases, printed by LibreOffice, is in [`results/field/table.md`](results/field/table.md), with why each failed case failed in [`results/field/README.md`](results/field/README.md). CI regenerates the table on every push. It is not yet a published comparison: Quillmark's authors tuned Quillmark on those cases, so they favour it. A published table is printed by Word, on the held-out split, after the other converters' authors have checked how their tools are run.
+Ten held-out templates, drawn by hash before any result was measured and tuned against by nobody, printed by LibreOffice:
+
+| Converter | Converted | Text | Layout | Structure | Editability |
+|---|---|---|---|---|---|
+| qmdocx 1.0.0 | 10/10 | 100 | 97 | 100 | 100 |
+| typst-html-pandoc | 10/10 | 90 | 0 | 59 | 100 |
+| typ2docx 0.8.0 | 6/10 | 96 | 13 | 0 | 100 |
+| pandoc 3.10.1 | 0/10 | 0 | 0 | 0 | 0 |
+| typlite 0.15.2 | 0/10 | 0 | 0 | 0 | 0 |
+
+Each score is a median over the ten, and a case a converter could not convert scores 0. Editability is 100 for most converters because a flowing document has nothing to drift.
+
+These are early results, not a published comparison: the bench is maintained by Quillmark's authors, and the other converters' authors have not yet checked how their tools are run. A published table is printed by Word, after they have.
+
+[`results/field/README.md`](results/field/README.md) says why each failed case failed, and [`table.md`](results/field/table.md) has every case, the tuning and probe ones included. Quillmark was tuned on those, so they favour it. CI writes a newer table to the `ci-results` branch when the code or the cases change.
 
 Four scores lead, each a percentage per case and never added together:
 
@@ -40,7 +54,7 @@ The bench is maintained by Quillmark's authors. That is why it lives apart from 
 [`corpus/corpus.toml`](corpus/corpus.toml) lists the cases:
 
 - **tuning**: 40 Typst Universe templates' own examples, at pinned versions, chosen for variety of document type: papers, theses, letters, CVs, invoices, minutes, newsletters, books.
-- **heldout**: 10 more, drawn by hash before any result was measured. No converter author tunes against them, and they are scored only for a published table.
+- **heldout**: 10 more, drawn by hash before any result was measured. No converter author tunes against them, and their scores are kept apart from the other cases'.
 - **probe**: 27 small projects in [`cases/`](cases), each isolating one pattern a Word export gets wrong (a tinted page, a grid of cards, leaders, run-in headings, equations).
 
 Each Universe case is committed as a plain Typst project under `corpus/projects/<id>/`, as `typst init` lays it out, with the packages it imports under `corpus/packages/` and the fonts it names under `corpus/fonts/`. A run needs no network, and every converter starts from the same files. `bench vendor` builds them; CI runs it when a case is added.
